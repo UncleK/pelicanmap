@@ -34250,5 +34250,281 @@
         "model": "HY4"
       }
     ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/e/6/e/e6efd15b0b9bf4a3a72e6aa290a783ba5feb7821.gif",
+    "path": "pelican-archive/research/2026-11-27-catchup/root/lightning-original.gif",
+    "bytes": 2468346,
+    "sha256": "af6de5a4a18cd72f578be7bf4e189545b6452ce97f0f86fbf7a0914010eeb5f4",
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3226047",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://gist.githubusercontent.com/simonw/ae838c5a6837ca0a602c180c07ac0887/raw/5eba3d71701fffef3d7dfb72b07c4e0912165fe8/glm.md",
+    "path": "pelican-archive/research/2026-11-27-catchup/svg/simon/glm.md",
+    "sha256": "9cee217fc8acc874dc886e9ba27868ced623eb07da32466d30e3d6e0cc078dda",
+    "bytes": 101531,
+    "bindings": [
+      {
+        "sourceUrl": "https://gist.github.com/simonw/ae838c5a6837ca0a602c180c07ac0887",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://gist.githubusercontent.com/simonw/8826d1366dcc98783c7cbc593f6a6e77/raw/2da6ba39de585820ddc8bfa64bb17d0154061259/glm-5.3.md",
+    "path": "pelican-archive/research/2026-11-27-catchup/svg/simon/glm-5.3.md",
+    "sha256": "c1d553557456586ef35d0f93710b0c8c2bf6b6aa758339ff8b0e0ee453f71eaa",
+    "bytes": 115656,
+    "bindings": [
+      {
+        "sourceUrl": "https://gist.github.com/simonw/8826d1366dcc98783c7cbc593f6a6e77",
+        "model": "GLM-5.3"
+      }
+    ]
+  },
+  {
+    "url": "https://hypeorcode.com/o/pelican-bicycle/inkling-2-mini.5d8b917a.svg",
+    "path": "pelican-archive/research/2026-11-27-catchup/svg/hype/inkling-2-mini.5d8b917a.svg",
+    "sha256": "65470f45e6adb74c3b035894d2905608d98f6d9957ec284db68e3049d88824e8",
+    "bytes": 9853,
+    "bindings": [
+      {
+        "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/inkling-2-mini/",
+        "model": "Inkling 2 Mini"
+      }
+    ]
+  },
+  {
+    "url": "https://hypeorcode.com/o/pelican-bicycle/mimo-v2-6-flash-mopd.de4fbc83.svg",
+    "path": "pelican-archive/research/2026-11-27-catchup/svg/hype/mimo-v2-6-flash-mopd.de4fbc83.svg",
+    "sha256": "bbc1cd21e917d49cf618f190afb871c7c65e6add84aa8f3788cee96d6c3aedf1",
+    "bytes": 8269,
+    "bindings": [
+      {
+        "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/mimo-v2-6-flash-mopd/",
+        "model": "MiMo-V2.6-Flash-MOPD"
+      }
+    ]
+  },
+  {
+    "url": "https://hypeorcode.com/o/pelican-bicycle/solar-mini-4-5.aa986098.svg",
+    "path": "pelican-archive/research/2026-11-27-catchup/svg/hype/solar-mini-4-5.aa986098.svg",
+    "sha256": "127dccb6314d156d9391956d8b188f23beada5c25e4abdf3a0aec897fff8cf67",
+    "bytes": 5727,
+    "bindings": [
+      {
+        "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/solar-mini-4-5/",
+        "model": "Solar Mini 4.5"
+      }
+    ]
+  },
+  {
+    "url": "https://hypeorcode.com/o/pelican-bicycle/solar-pro-4-contributor.8720ae37.svg",
+    "path": "pelican-archive/research/2026-11-27-catchup/svg/hype/solar-pro-4-contributor.8720ae37.svg",
+    "sha256": "3881079bc92ce46a71bced4b4c666ab1d522361c4388d06e007ab32d4bfa021f",
+    "bytes": 3050,
+    "bindings": [
+      {
+        "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/solar-pro-4-contributor/",
+        "model": "Solar Pro 4 Contributor"
+      }
+    ]
+  },
+  {
+    "url": "https://hypeorcode.com/o/pelican-bicycle/lingsante-3-1-air-vl.83cbb93a.svg",
+    "path": "pelican-archive/research/2026-11-27-catchup/svg/hype/lingsante-3-1-air-vl.83cbb93a.svg",
+    "sha256": "142b5682106302bcdc48f480d3aca7700492f82d08ba4490cd1a9fb6a36589fa",
+    "bytes": 2566,
+    "bindings": [
+      {
+        "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/lingsante-3-1-air-vl/",
+        "model": "LingSante 3.1 Air VL"
+      }
+    ]
+  },
+  {
+    "url": "https://hypeorcode.com/o/pelican-bicycle/daisyrose-27b.c9fd77d2.svg",
+    "path": "pelican-archive/research/2026-11-27-catchup/svg/hype/daisyrose-27b.c9fd77d2.svg",
+    "sha256": "bba995d9354f7c30e943de39aa9c1b483f1842ef2eaedde1f015f88e06b1db22",
+    "bytes": 15301,
+    "bindings": [
+      {
+        "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/daisyrose-27b/",
+        "model": "DaisyRose 27B"
+      }
+    ]
+  },
+  {
+    "url": "https://hypeorcode.com/o/pelican-bicycle/pixtral-large-2502.a7fc4b84.svg",
+    "path": "pelican-archive/research/2026-11-27-catchup/svg/hype/pixtral-large-2502.a7fc4b84.svg",
+    "sha256": "3540a933436e9247118faaec77d3bdbc2c8dffe913ac68c45ed4b4e3be6c03cf",
+    "bytes": 1474,
+    "bindings": [
+      {
+        "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/pixtral-large-2502/",
+        "model": "Pixtral Large 2502"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/bayshier/pelican-bicycle/86700f34b5f9db8eff5bea16109de4d88d459ad4/svg/glm-5.4.svg",
+    "path": "pelican-archive/research/2026-11-27-catchup/svg/bayshier/glm-5.4.svg",
+    "sha256": "f92e682e374f6d697dfd6e12def899119c8d4fd588cfdde1bad4b1a75f802c1a",
+    "bytes": 56739,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/bayshier/pelican-bicycle/blob/86700f34b5f9db8eff5bea16109de4d88d459ad4/README.md",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://i.redd.it/g65bp96uie3i1.png",
+    "path": "pelican-archive/research/2026-11-27-catchup/interactive/reddit/original.png",
+    "bytes": 1543942,
+    "sha256": "2c6ce76c9e750fc1d70531cab920b20195e1ce814bf74b050cfc616d9b95974f",
+    "bindings": [
+      {
+        "sourceUrl": "https://www.reddit.com/r/LocalLLM/comments/1y3pfai/the_resurrection_of_the_pelican_riding_a_bike_on/",
+        "model": "Qwen 3.8 27B"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aufkrawall/pelican/2d58a9f2b5847384ca8392e6bd51d65563681fc0/deepseek41flash1017maxvibe.html",
+    "path": "pelican-archive/research/2026-11-27-catchup/interactive/aufkrawall/source.html",
+    "bytes": 25329,
+    "sha256": "d17a98ed8876df27ec6a4fcb6fc0d7c738b484db7ed9716cb67486d9d5fdf3de",
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/aufkrawall/pelican/blob/2d58a9f2b5847384ca8392e6bd51d65563681fc0/deepseek41flash1017maxvibe.html",
+        "model": "DeepSeek 4.1 Flash 1017"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E5%8D%A1%E9%80%9A.png",
+    "path": "pelican-archive/research/2026-11-27-catchup/motion/unlinearity/预览/卡通.png",
+    "sha256": "1de6e161f541f9d090683c37a562489d90da34f355013964da5e3f58109c1567",
+    "bytes": 322623,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E4%BD%8E%E5%A4%9A%E8%BE%B9%E5%BD%A2.png",
+    "path": "pelican-archive/research/2026-11-27-catchup/motion/unlinearity/预览/低多边形.png",
+    "sha256": "14972ad7250fa8b9771ee3c9df8826a3792e4a23fe3b52a189509ec4f624d3dd",
+    "bytes": 259416,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E6%8F%92%E7%94%BB.png",
+    "path": "pelican-archive/research/2026-11-27-catchup/motion/unlinearity/预览/插画.png",
+    "sha256": "498097bf3fe0a7c800e893b8201b0044a6bcf5c6739f49675c36612718ba2ac3",
+    "bytes": 420475,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E9%9C%93%E8%99%B9.png",
+    "path": "pelican-archive/research/2026-11-27-catchup/motion/unlinearity/预览/霓虹.png",
+    "sha256": "a970f3f83f4213fe583f8bc5e645cfd78e005beeb1ca64091e3e0c355284537b",
+    "bytes": 622105,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E6%B0%B4%E5%A2%A8.png",
+    "path": "pelican-archive/research/2026-11-27-catchup/motion/unlinearity/预览/水墨.png",
+    "sha256": "9707784dbbe2a444b730a4a84efde9cf7731ef118be164d8089f314264dbf3c7",
+    "bytes": 573738,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E5%83%8F%E7%B4%A0%E5%A4%8D%E5%8F%A4.png",
+    "path": "pelican-archive/research/2026-11-27-catchup/motion/unlinearity/预览/像素复古.png",
+    "sha256": "834f705bdc4ffdb5f1d898a12676c64c427db8c3ca78acb30b2996cae92353dd",
+    "bytes": 34759,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E7%B2%98%E5%9C%9F.png",
+    "path": "pelican-archive/research/2026-11-27-catchup/motion/unlinearity/预览/粘土.png",
+    "sha256": "342ffe31c79476f9ad68f84e2a74e0083939cf35e7ede902f0a7cb705fd02a1a",
+    "bytes": 591747,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E9%BB%91%E7%99%BD%E7%94%B5%E5%BD%B1.png",
+    "path": "pelican-archive/research/2026-11-27-catchup/motion/unlinearity/预览/黑白电影.png",
+    "sha256": "5bff50aaa412accdcdaa3da4d494fb7d8e9e5ec95921dea3b43b0aa5e4c901ee",
+    "bytes": 1289530,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/index.html",
+    "path": "pelican-archive/research/2026-11-27-catchup/motion/unlinearity/index.html",
+    "sha256": "c7c958ce5a6924f145f45c7e261733b2edbd6f095cddfd76fde71a622b37565a",
+    "bytes": 709579,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2124730209886994432/vid/avc1/1870x836/PjsBU1wm7IBYZoQZ.mp4?tag=29",
+    "path": "pelican-archive/research/2026-11-27-catchup/motion/leo-glm/x-original.mp4",
+    "sha256": "8b98cb037126aca41ccade3a14b2f5ab557576f31a79c53a2676f6a5c5a76a0f",
+    "bytes": 9237199,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/leo114119/status/2124730278992367846",
+        "model": "GLM 5.4"
+      }
+    ]
   }
 ]

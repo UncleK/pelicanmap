@@ -1114,5 +1114,28 @@
     "fullDocument": true,
     "reviewEvidence": "2026-11-21-1500-daily/motion/chetas-ascii-review.json",
     "safety": "Pinned MIT standalone original, archived byte-for-byte. Isolated Chromium review confirmed moving ASCII frames and no outbound requests."
+  },
+  "github-unlinearity-glm54-pelican-3d-2026-11-23": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+    "sourceCodeUrl": "https://github.com/UNLINEARITY/pelican-bike-3d/blob/b94c9f74d3fe33b202db577b228f31e0c302905d/index.html",
+    "sourceArtifactUrl": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/pelican-bike-unlinearity/",
+    "sha256": "c7c958ce5a6924f145f45c7e261733b2edbd6f095cddfd76fde71a622b37565a",
+    "sourceBytes": 709579,
+    "fullDocument": true,
+    "reviewEvidence": "2026-11-27-catchup/motion/unlinearity/review.json",
+    "safety": "Pinned standalone HTML and author Pages response matched byte for byte. Original modules use procedural graphics, camera controls and one local language preference, with no external runtime dependencies. The archived HTML ran under a network-denied Chromium context with WebGL and no page errors. Two distinct in-motion canvas frames, style selection, steering input, pause/resume and language switch were observed. Three.js MIT notice is preserved within the source HTML."
+  },
+  "github-aufkrawall-deepseek41-flash1017-night-ride-2026-11-21": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/aufkrawall/pelican/blob/2d58a9f2b5847384ca8392e6bd51d65563681fc0/deepseek41flash1017maxvibe.html",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/aufkrawall/pelican/2d58a9f2b5847384ca8392e6bd51d65563681fc0/deepseek41flash1017maxvibe.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/daily-2026-11-27/github-aufkrawall-deepseek41-flash1017-night-ride-2026-11-21/",
+    "sha256": "d17a98ed8876df27ec6a4fcb6fc0d7c738b484db7ed9716cb67486d9d5fdf3de",
+    "sourceBytes": 25329,
+    "fullDocument": true,
+    "reviewEvidence": "2026-11-27-catchup/interactive/aufkrawall/browser-receipt.json",
+    "safety": "Standalone HTML, inline CSS and native SMIL only. The commit and live author Pages bytes match. No scripts, dependencies or observed outbound requests. The browser measured the original crank transform changing and captured two distinct frames. Automatic playback is the only observed behavior."
   }
 }

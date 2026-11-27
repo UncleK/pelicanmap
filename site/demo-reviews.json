@@ -143,5 +143,23 @@
       "Clicked the sky button. The preset changed from clear sky to sunset."
     ],
     "safety": "Complete standalone HTML retained byte for byte. Inline CSS, SVG and JavaScript with Web Audio synthesis. Fresh cross-origin sandboxed Chromium iframe, no external requests or script errors. Pedal geometry and visible frames changed after load."
+  },
+  "github-unlinearity-glm54-pelican-3d-2026-11-23": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/pelican-bike-unlinearity/",
+    "controls": {
+      "zh": "方向键或 WASD 控制转向和车速，空格起跳，按 1–8 切换画风，拖动旋转视角。",
+      "en": "Steer and change speed with the arrow keys or WASD, jump with Space, switch styles with 1–8, or drag to orbit."
+    },
+    "reviewedAt": "2026-11-27",
+    "sourceUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+    "sourceCodeUrl": "https://github.com/UNLINEARITY/pelican-bike-3d/blob/b94c9f74d3fe33b202db577b228f31e0c302905d/index.html",
+    "sourceSha256": "c7c958ce5a6924f145f45c7e261733b2edbd6f095cddfd76fde71a622b37565a",
+    "license": "Public original by UNLINEARITY. No separate repository license stated. The complete HTML retains its bundled Three.js MIT license notice.",
+    "verifiedActions": [
+      "Clicked Ink wash. The canvas changed to the ink wash scene and its style toggle became pressed.",
+      "Held and released the right arrow. The steering input became active, then inactive.",
+      "Triggered pause and resume with P and switched the language with the author UI."
+    ],
+    "safety": "Pinned standalone HTML and author Pages response matched byte for byte. Original modules use procedural graphics, camera controls and one local language preference, with no external runtime dependencies. The archived HTML ran under a network-denied Chromium context with WebGL and no page errors. Two distinct in-motion canvas frames, style selection, steering input, pause/resume and language switch were observed. Three.js MIT notice is preserved within the source HTML."
   }
 }

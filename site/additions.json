@@ -358193,5 +358193,1807 @@
       "sourceReportedCostUsd": 0.0107505535
     },
     "sourcePublicationDate": "2026-11-09"
+  },
+  {
+    "id": "linuxdo-lightningmaster-glm54-max-pelican-2026-11-23",
+    "originalId": "linuxdo-lightningmaster-glm54-max-pelican-2026-11-23",
+    "kind": "timeline",
+    "title": "GLM-5.4 Max · 海滨骑行",
+    "model": "GLM-5.4",
+    "author": "LightningMaster",
+    "date": "2026-11-23",
+    "month": "2026-11",
+    "notes": "作者在 ZCode 使用 GLM-5.4 Max，经过多轮视觉检查并发布骑行动图。馆藏保留作者上传的完整 GIF 原字节。原帖另附 HTML 压缩包，现无法读到该附件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3226047",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Max",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/lightningmaster-glm54-max-original.gif",
+        "source": "https://cdn3.ldstatic.com/original/4X/e/6/e/e6efd15b0b9bf4a3a72e6aa290a783ba5feb7821.gif",
+        "sha256": "af6de5a4a18cd72f578be7bf4e189545b6452ce97f0f86fbf7a0914010eeb5f4",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/lightningmaster-glm54-max-original.gif",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-lightningmaster-glm54-max-pelican-2026-11-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-lightningmaster-glm54-max-pelican-2026-11-23/",
+    "markdown": "/specimens/linuxdo-lightningmaster-glm54-max-pelican-2026-11-23/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、原帖和完整动图，来源未单列许可。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.4 Max · Seaside Ride",
+        "model": "GLM-5.4",
+        "notes": "The author used GLM-5.4 Max in ZCode and reported several rounds of visual checks. Their complete uploaded GIF is preserved. The separate HTML archive linked by the author was inaccessible during review.",
+        "rights": "Author credit, source post and original animation are preserved. No separate license was published.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3226047",
+        "https://cdn3.ldstatic.com/original/4X/e/6/e/e6efd15b0b9bf4a3a72e6aa290a783ba5feb7821.gif",
+        "https://linux.do/uploads/short-url/3XAHZBap37qjGGdjFaUygclbkwL.zip"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3226047"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GLM-5.4",
+      "reasoningEffort": "Max",
+      "tool": "ZCode",
+      "sourceReportedDuration": "18m59s",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-11-23"
+  },
+  {
+    "id": "simon-glm-5-4-low-2026-11-23",
+    "originalId": "simon-glm-5-4-low-2026-11-23",
+    "kind": "timeline",
+    "title": "GLM-5.4 (low) · 鹈鹕骑行",
+    "model": "GLM-5.4",
+    "author": "Simon Willison",
+    "date": "2026-11-23",
+    "month": "2026-11",
+    "notes": "Simon Willison 的原始 LLM 日志通过 Z.ai API 记录 low 推理档。素描线条画里的白色鹈鹕骑红车。作品日期采用固定 Gist 首次公开的 UTC 日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/ae838c5a6837ca0a602c180c07ac0887",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "low",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/simon-glm-5-4-low.svg",
+        "source": "https://gist.githubusercontent.com/simonw/ae838c5a6837ca0a602c180c07ac0887/raw/5eba3d71701fffef3d7dfb72b07c4e0912165fe8/glm.md",
+        "sha256": "930612dd96e98e6a699a92757fa969ee223dca1e454634639aa35ee7c77c95c7",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "9cee217fc8acc874dc886e9ba27868ced623eb07da32466d30e3d6e0cc078dda",
+          "responseIndex": 0,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/simon-glm-5-4-low.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/ae838c5a6837ca0a602c180c07ac0887/raw/5eba3d71701fffef3d7dfb72b07c4e0912165fe8/glm.md",
+    "path": "/specimens/simon-glm-5-4-low-2026-11-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-glm-5-4-low-2026-11-23/",
+    "markdown": "/specimens/simon-glm-5-4-low-2026-11-23/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、公开出处和原始作品。来源未标注单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.4 (low) · Pelican Ride",
+        "model": "GLM-5.4",
+        "notes": "Simon Willison's LLM transcript records low reasoning effort through the Z.ai API. A white pelican on a red bicycle in a sparse line drawing. The artwork date uses the UTC day the Gist was first published.",
+        "rights": "Original creator attribution, public source and source artwork are preserved. The source states no separate artwork license.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/ae838c5a6837ca0a602c180c07ac0887",
+        "https://gist.githubusercontent.com/simonw/ae838c5a6837ca0a602c180c07ac0887/raw/5eba3d71701fffef3d7dfb72b07c4e0912165fe8/glm.md",
+        "https://simonwillison.net/2026/Nov/23/glm-54/",
+        "https://api.github.com/gists/ae838c5a6837ca0a602c180c07ac0887"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/ae838c5a6837ca0a602c180c07ac0887",
+      "https://gist.githubusercontent.com/simonw/ae838c5a6837ca0a602c180c07ac0887/raw/5eba3d71701fffef3d7dfb72b07c4e0912165fe8/glm.md",
+      "https://simonwillison.net/2026/Nov/23/glm-54/",
+      "https://api.github.com/gists/ae838c5a6837ca0a602c180c07ac0887"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "zai/glm-5.4",
+      "reasoningEffort": "low",
+      "harness": "LLM via Z.ai API",
+      "sourcePublicationTimestamp": "2026-11-23T17:56:43Z",
+      "sourceReportedRunAt": "2026-11-23T17:48:49",
+      "sourceConversationId": "01m84rcpk0kcjj50e40qzzt5gx",
+      "sourceResponseId": "01m84rcpk0kcjj50e40qzzt5gy"
+    },
+    "modelRunGroup": "simon-glm-5-4-2026-11-23",
+    "sourcePublicationDate": "2026-11-23"
+  },
+  {
+    "id": "simon-glm-5-4-high-2026-11-23",
+    "originalId": "simon-glm-5-4-high-2026-11-23",
+    "kind": "timeline",
+    "title": "GLM-5.4 (high) · 鹈鹕骑行",
+    "model": "GLM-5.4",
+    "author": "Simon Willison",
+    "date": "2026-11-23",
+    "month": "2026-11",
+    "notes": "Simon Willison 的原始 LLM 日志通过 Z.ai API 记录 high 推理档。草地上，鹈鹕骑红车从阳光下一路向右。作品日期采用固定 Gist 首次公开的 UTC 日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/ae838c5a6837ca0a602c180c07ac0887",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "high",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/simon-glm-5-4-high.svg",
+        "source": "https://gist.githubusercontent.com/simonw/ae838c5a6837ca0a602c180c07ac0887/raw/5eba3d71701fffef3d7dfb72b07c4e0912165fe8/glm.md",
+        "sha256": "c89dacaa0f7f716788d7ea0af7fc4ddf60a4385afe9c9112dd95b58d3901a2c0",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "9cee217fc8acc874dc886e9ba27868ced623eb07da32466d30e3d6e0cc078dda",
+          "responseIndex": 1,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/simon-glm-5-4-high.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/ae838c5a6837ca0a602c180c07ac0887/raw/5eba3d71701fffef3d7dfb72b07c4e0912165fe8/glm.md",
+    "path": "/specimens/simon-glm-5-4-high-2026-11-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-glm-5-4-high-2026-11-23/",
+    "markdown": "/specimens/simon-glm-5-4-high-2026-11-23/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、公开出处和原始作品。来源未标注单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.4 (high) · Pelican Ride",
+        "model": "GLM-5.4",
+        "notes": "Simon Willison's LLM transcript records high reasoning effort through the Z.ai API. A pelican rides a red bicycle across grass in the sun. The artwork date uses the UTC day the Gist was first published.",
+        "rights": "Original creator attribution, public source and source artwork are preserved. The source states no separate artwork license.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/ae838c5a6837ca0a602c180c07ac0887",
+        "https://gist.githubusercontent.com/simonw/ae838c5a6837ca0a602c180c07ac0887/raw/5eba3d71701fffef3d7dfb72b07c4e0912165fe8/glm.md",
+        "https://simonwillison.net/2026/Nov/23/glm-54/",
+        "https://api.github.com/gists/ae838c5a6837ca0a602c180c07ac0887"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/ae838c5a6837ca0a602c180c07ac0887",
+      "https://gist.githubusercontent.com/simonw/ae838c5a6837ca0a602c180c07ac0887/raw/5eba3d71701fffef3d7dfb72b07c4e0912165fe8/glm.md",
+      "https://simonwillison.net/2026/Nov/23/glm-54/",
+      "https://api.github.com/gists/ae838c5a6837ca0a602c180c07ac0887"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "zai/glm-5.4",
+      "reasoningEffort": "high",
+      "harness": "LLM via Z.ai API",
+      "sourcePublicationTimestamp": "2026-11-23T17:56:43Z",
+      "sourceReportedRunAt": "2026-11-23T17:49:11",
+      "sourceConversationId": "01m84rdbjmmy7e5zwezd9zfs8k",
+      "sourceResponseId": "01m84rdbjnj24zsz5rv4t418cj"
+    },
+    "modelRunGroup": "simon-glm-5-4-2026-11-23",
+    "sourcePublicationDate": "2026-11-23"
+  },
+  {
+    "id": "simon-glm-5-4-max-2026-11-23",
+    "originalId": "simon-glm-5-4-max-2026-11-23",
+    "kind": "timeline",
+    "title": "GLM-5.4 (max) · 鹈鹕骑行",
+    "model": "GLM-5.4",
+    "author": "Simon Willison",
+    "date": "2026-11-23",
+    "month": "2026-11",
+    "notes": "Simon Willison 的原始 LLM 日志通过 Z.ai API 记录 max 推理档。鹈鹕踩踏红车，背景是绿地和蓝天。Simon 指出车架前部的接法有缺陷。作品日期采用固定 Gist 首次公开的 UTC 日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/ae838c5a6837ca0a602c180c07ac0887",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "max",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/simon-glm-5-4-max.svg",
+        "source": "https://gist.githubusercontent.com/simonw/ae838c5a6837ca0a602c180c07ac0887/raw/5eba3d71701fffef3d7dfb72b07c4e0912165fe8/glm.md",
+        "sha256": "5c6517eadeb8529848564eb00501dbf032e6645917cedca1ef1baad968707a3b",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "9cee217fc8acc874dc886e9ba27868ced623eb07da32466d30e3d6e0cc078dda",
+          "responseIndex": 2,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/simon-glm-5-4-max.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/ae838c5a6837ca0a602c180c07ac0887/raw/5eba3d71701fffef3d7dfb72b07c4e0912165fe8/glm.md",
+    "path": "/specimens/simon-glm-5-4-max-2026-11-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-glm-5-4-max-2026-11-23/",
+    "markdown": "/specimens/simon-glm-5-4-max-2026-11-23/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、公开出处和原始作品。来源未标注单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.4 (max) · Pelican Ride",
+        "model": "GLM-5.4",
+        "notes": "Simon Willison's LLM transcript records max reasoning effort through the Z.ai API. A pelican pedals a red bicycle against grass and blue sky. Simon notes the awkward front frame connection. The artwork date uses the UTC day the Gist was first published.",
+        "rights": "Original creator attribution, public source and source artwork are preserved. The source states no separate artwork license.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/ae838c5a6837ca0a602c180c07ac0887",
+        "https://gist.githubusercontent.com/simonw/ae838c5a6837ca0a602c180c07ac0887/raw/5eba3d71701fffef3d7dfb72b07c4e0912165fe8/glm.md",
+        "https://simonwillison.net/2026/Nov/23/glm-54/",
+        "https://api.github.com/gists/ae838c5a6837ca0a602c180c07ac0887"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/ae838c5a6837ca0a602c180c07ac0887",
+      "https://gist.githubusercontent.com/simonw/ae838c5a6837ca0a602c180c07ac0887/raw/5eba3d71701fffef3d7dfb72b07c4e0912165fe8/glm.md",
+      "https://simonwillison.net/2026/Nov/23/glm-54/",
+      "https://api.github.com/gists/ae838c5a6837ca0a602c180c07ac0887"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "zai/glm-5.4",
+      "reasoningEffort": "max",
+      "harness": "LLM via Z.ai API",
+      "sourcePublicationTimestamp": "2026-11-23T17:56:43Z",
+      "sourceReportedRunAt": "2026-11-23T17:52:15",
+      "sourceConversationId": "01m84rk03maf7jb7gsctdp3k69",
+      "sourceResponseId": "01m84rk03maf7jb7gsctdp3k6a"
+    },
+    "modelRunGroup": "simon-glm-5-4-2026-11-23",
+    "sourcePublicationDate": "2026-11-23"
+  },
+  {
+    "id": "simon-glm-5-3-low-2026-11-23",
+    "originalId": "simon-glm-5-3-low-2026-11-23",
+    "kind": "timeline",
+    "title": "GLM-5.3 (low) · 鹈鹕骑行",
+    "model": "GLM-5.3",
+    "author": "Simon Willison",
+    "date": "2026-11-23",
+    "month": "2026-11",
+    "notes": "Simon Willison 的原始 LLM 日志通过 Z.ai API 记录 low 推理档。鹈鹕骑细线车架的自行车，背景是浅色天空。作品日期采用固定 Gist 首次公开的 UTC 日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/8826d1366dcc98783c7cbc593f6a6e77",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "low",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/simon-glm-5-3-low.svg",
+        "source": "https://gist.githubusercontent.com/simonw/8826d1366dcc98783c7cbc593f6a6e77/raw/2da6ba39de585820ddc8bfa64bb17d0154061259/glm-5.3.md",
+        "sha256": "72a8db7f137388ea363f8df086ccd204c05ec40a29969ecdf5570a52ae474680",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "c1d553557456586ef35d0f93710b0c8c2bf6b6aa758339ff8b0e0ee453f71eaa",
+          "responseIndex": 0,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/simon-glm-5-3-low.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/8826d1366dcc98783c7cbc593f6a6e77/raw/2da6ba39de585820ddc8bfa64bb17d0154061259/glm-5.3.md",
+    "path": "/specimens/simon-glm-5-3-low-2026-11-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-glm-5-3-low-2026-11-23/",
+    "markdown": "/specimens/simon-glm-5-3-low-2026-11-23/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、公开出处和原始作品。来源未标注单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.3 (low) · Pelican Ride",
+        "model": "GLM-5.3",
+        "notes": "Simon Willison's LLM transcript records low reasoning effort through the Z.ai API. A pelican rides a thin-framed bicycle against a pale sky. The artwork date uses the UTC day the Gist was first published.",
+        "rights": "Original creator attribution, public source and source artwork are preserved. The source states no separate artwork license.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/8826d1366dcc98783c7cbc593f6a6e77",
+        "https://gist.githubusercontent.com/simonw/8826d1366dcc98783c7cbc593f6a6e77/raw/2da6ba39de585820ddc8bfa64bb17d0154061259/glm-5.3.md",
+        "https://simonwillison.net/2026/Nov/23/glm-54/",
+        "https://api.github.com/gists/8826d1366dcc98783c7cbc593f6a6e77"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.3"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/8826d1366dcc98783c7cbc593f6a6e77",
+      "https://gist.githubusercontent.com/simonw/8826d1366dcc98783c7cbc593f6a6e77/raw/2da6ba39de585820ddc8bfa64bb17d0154061259/glm-5.3.md",
+      "https://simonwillison.net/2026/Nov/23/glm-54/",
+      "https://api.github.com/gists/8826d1366dcc98783c7cbc593f6a6e77"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "zai/glm-5.3",
+      "reasoningEffort": "low",
+      "harness": "LLM via Z.ai API",
+      "sourcePublicationTimestamp": "2026-11-23T19:00:10Z",
+      "sourceReportedRunAt": "2026-11-23T18:03:55",
+      "sourceConversationId": "01m84s8b896dtajg5nm3w3aw2n",
+      "sourceResponseId": "01m84s8b896dtajg5nm3w3aw2p"
+    },
+    "modelRunGroup": "simon-glm-5-3-2026-11-23",
+    "sourcePublicationDate": "2026-11-23"
+  },
+  {
+    "id": "simon-glm-5-3-high-2026-11-23",
+    "originalId": "simon-glm-5-3-high-2026-11-23",
+    "kind": "timeline",
+    "title": "GLM-5.3 (high) · 鹈鹕骑行",
+    "model": "GLM-5.3",
+    "author": "Simon Willison",
+    "date": "2026-11-23",
+    "month": "2026-11",
+    "notes": "Simon Willison 的原始 LLM 日志通过 Z.ai API 记录 high 推理档。白色鹈鹕骑红车，远处有草地、太阳和云。作品日期采用固定 Gist 首次公开的 UTC 日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/8826d1366dcc98783c7cbc593f6a6e77",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "high",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/simon-glm-5-3-high.svg",
+        "source": "https://gist.githubusercontent.com/simonw/8826d1366dcc98783c7cbc593f6a6e77/raw/2da6ba39de585820ddc8bfa64bb17d0154061259/glm-5.3.md",
+        "sha256": "6f6020f2607d4fb8fa8476859c0e7394f6290cf6bfe0aa30603f25c1988c2206",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "c1d553557456586ef35d0f93710b0c8c2bf6b6aa758339ff8b0e0ee453f71eaa",
+          "responseIndex": 1,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/simon-glm-5-3-high.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/8826d1366dcc98783c7cbc593f6a6e77/raw/2da6ba39de585820ddc8bfa64bb17d0154061259/glm-5.3.md",
+    "path": "/specimens/simon-glm-5-3-high-2026-11-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-glm-5-3-high-2026-11-23/",
+    "markdown": "/specimens/simon-glm-5-3-high-2026-11-23/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、公开出处和原始作品。来源未标注单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.3 (high) · Pelican Ride",
+        "model": "GLM-5.3",
+        "notes": "Simon Willison's LLM transcript records high reasoning effort through the Z.ai API. A white pelican rides a red bicycle with grass, sun and clouds behind it. The artwork date uses the UTC day the Gist was first published.",
+        "rights": "Original creator attribution, public source and source artwork are preserved. The source states no separate artwork license.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/8826d1366dcc98783c7cbc593f6a6e77",
+        "https://gist.githubusercontent.com/simonw/8826d1366dcc98783c7cbc593f6a6e77/raw/2da6ba39de585820ddc8bfa64bb17d0154061259/glm-5.3.md",
+        "https://simonwillison.net/2026/Nov/23/glm-54/",
+        "https://api.github.com/gists/8826d1366dcc98783c7cbc593f6a6e77"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.3"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/8826d1366dcc98783c7cbc593f6a6e77",
+      "https://gist.githubusercontent.com/simonw/8826d1366dcc98783c7cbc593f6a6e77/raw/2da6ba39de585820ddc8bfa64bb17d0154061259/glm-5.3.md",
+      "https://simonwillison.net/2026/Nov/23/glm-54/",
+      "https://api.github.com/gists/8826d1366dcc98783c7cbc593f6a6e77"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "zai/glm-5.3",
+      "reasoningEffort": "high",
+      "harness": "LLM via Z.ai API",
+      "sourcePublicationTimestamp": "2026-11-23T19:00:10Z",
+      "sourceReportedRunAt": "2026-11-23T18:04:15",
+      "sourceConversationId": "01m84s8z0hd00h4sdrfb06gp5t",
+      "sourceResponseId": "01m84s8z0hd00h4sdrfb06gp5v"
+    },
+    "modelRunGroup": "simon-glm-5-3-2026-11-23",
+    "sourcePublicationDate": "2026-11-23"
+  },
+  {
+    "id": "simon-glm-5-3-max-2026-11-23",
+    "originalId": "simon-glm-5-3-max-2026-11-23",
+    "kind": "timeline",
+    "title": "GLM-5.3 (max) · 鹈鹕骑行",
+    "model": "GLM-5.3",
+    "author": "Simon Willison",
+    "date": "2026-11-23",
+    "month": "2026-11",
+    "notes": "Simon Willison 的原始 LLM 日志通过 Z.ai API 记录 max 推理档。白色鹈鹕骑红车，前轮旁是短草和路面。作品日期采用固定 Gist 首次公开的 UTC 日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/8826d1366dcc98783c7cbc593f6a6e77",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "max",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/simon-glm-5-3-max.svg",
+        "source": "https://gist.githubusercontent.com/simonw/8826d1366dcc98783c7cbc593f6a6e77/raw/2da6ba39de585820ddc8bfa64bb17d0154061259/glm-5.3.md",
+        "sha256": "3951b4371172384d55e60dffc98f7dbdbd182a73832fab8b4d3ad49513800a87",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "c1d553557456586ef35d0f93710b0c8c2bf6b6aa758339ff8b0e0ee453f71eaa",
+          "responseIndex": 2,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/simon-glm-5-3-max.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/8826d1366dcc98783c7cbc593f6a6e77/raw/2da6ba39de585820ddc8bfa64bb17d0154061259/glm-5.3.md",
+    "path": "/specimens/simon-glm-5-3-max-2026-11-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-glm-5-3-max-2026-11-23/",
+    "markdown": "/specimens/simon-glm-5-3-max-2026-11-23/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、公开出处和原始作品。来源未标注单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.3 (max) · Pelican Ride",
+        "model": "GLM-5.3",
+        "notes": "Simon Willison's LLM transcript records max reasoning effort through the Z.ai API. A white pelican rides a red bicycle beside short grass and a road. The artwork date uses the UTC day the Gist was first published.",
+        "rights": "Original creator attribution, public source and source artwork are preserved. The source states no separate artwork license.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/8826d1366dcc98783c7cbc593f6a6e77",
+        "https://gist.githubusercontent.com/simonw/8826d1366dcc98783c7cbc593f6a6e77/raw/2da6ba39de585820ddc8bfa64bb17d0154061259/glm-5.3.md",
+        "https://simonwillison.net/2026/Nov/23/glm-54/",
+        "https://api.github.com/gists/8826d1366dcc98783c7cbc593f6a6e77"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.3"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/8826d1366dcc98783c7cbc593f6a6e77",
+      "https://gist.githubusercontent.com/simonw/8826d1366dcc98783c7cbc593f6a6e77/raw/2da6ba39de585820ddc8bfa64bb17d0154061259/glm-5.3.md",
+      "https://simonwillison.net/2026/Nov/23/glm-54/",
+      "https://api.github.com/gists/8826d1366dcc98783c7cbc593f6a6e77"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "zai/glm-5.3",
+      "reasoningEffort": "max",
+      "harness": "LLM via Z.ai API",
+      "sourcePublicationTimestamp": "2026-11-23T19:00:10Z",
+      "sourceReportedRunAt": "2026-11-23T18:11:08",
+      "sourceConversationId": "01m84snhk9r0fd1j61fcks1kpr",
+      "sourceResponseId": "01m84snhk9r0fd1j61fcks1kps"
+    },
+    "modelRunGroup": "simon-glm-5-3-2026-11-23",
+    "sourcePublicationDate": "2026-11-23"
+  },
+  {
+    "id": "hypeorcode-inkling-2-mini-2026-11-21",
+    "originalId": "hypeorcode-inkling-2-mini-2026-11-21",
+    "kind": "timeline",
+    "title": "Inkling 2 Mini · Hype or Code 鹈鹕骑行",
+    "model": "Inkling 2 Mini",
+    "author": "hype or code",
+    "date": "2026-11-21",
+    "month": "2026-11",
+    "notes": "红车经过公路，鹈鹕戴着红色头盔。来源报告经 OpenRouter API 单次运行，网站 SVG 与模型原始输出字节相同。日期采用 UTC 运行日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/inkling-2-mini/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "high",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle\n\nIt must be one standalone SVG file with no scripts, external fonts or linked images. Reply with the file in a single ```svg code block.",
+    "dateBasis": "source-described-generation",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/inkling-2-mini.5d8b917a.svg",
+        "source": "https://hypeorcode.com/o/pelican-bicycle/inkling-2-mini.5d8b917a.svg",
+        "sha256": "65470f45e6adb74c3b035894d2905608d98f6d9957ec284db68e3049d88824e8",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/inkling-2-mini.5d8b917a.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://hypeorcode.com/o/raw/pelican-bicycle/inkling-2-mini.5d8b917a.txt",
+    "path": "/specimens/hypeorcode-inkling-2-mini-2026-11-21/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/hypeorcode-inkling-2-mini-2026-11-21/",
+    "markdown": "/specimens/hypeorcode-inkling-2-mini-2026-11-21/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、公开出处和原始作品。来源未标注单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "Inkling 2 Mini · Hype or Code pelican ride",
+        "model": "Inkling 2 Mini",
+        "notes": "The pelican wears a red helmet and rides a red bicycle on a road. The source reports one OpenRouter API run, and the published SVG matches the raw output byte for byte. The date follows the UTC run day.",
+        "rights": "Original creator attribution, public source and source artwork are preserved. The source states no separate artwork license.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle\n\nIt must be one standalone SVG file with no scripts, external fonts or linked images. Reply with the file in a single ```svg code block.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://hypeorcode.com/c/pelican-bicycle/inkling-2-mini/",
+        "https://hypeorcode.com/o/pelican-bicycle/inkling-2-mini.5d8b917a.svg",
+        "https://hypeorcode.com/o/raw/pelican-bicycle/inkling-2-mini.5d8b917a.txt",
+        "https://hypeorcode.com/o/raw/pelican-bicycle/inkling-2-mini.d2d28cf1.json"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Inkling 2 Mini"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://hypeorcode.com/c/pelican-bicycle/inkling-2-mini/",
+      "https://hypeorcode.com/o/pelican-bicycle/inkling-2-mini.5d8b917a.svg",
+      "https://hypeorcode.com/o/raw/pelican-bicycle/inkling-2-mini.5d8b917a.txt",
+      "https://hypeorcode.com/o/raw/pelican-bicycle/inkling-2-mini.d2d28cf1.json"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "apiModel": "thinkingmachines/inkling-2-mini",
+      "harness": "OpenRouter API",
+      "effort": "high",
+      "servedBy": "PrimeIntellect",
+      "sourceReportedRunAt": "2026-11-21T13:29:11.132Z",
+      "attempts": 1
+    }
+  },
+  {
+    "id": "hypeorcode-mimo-v2-6-flash-mopd-2026-11-24",
+    "originalId": "hypeorcode-mimo-v2-6-flash-mopd-2026-11-24",
+    "kind": "timeline",
+    "title": "MiMo-V2.6-Flash-MOPD · Hype or Code 鹈鹕骑行",
+    "model": "MiMo-V2.6-Flash-MOPD",
+    "author": "hype or code",
+    "date": "2026-11-24",
+    "month": "2026-11",
+    "notes": "鹈鹕骑蓝绿色自行车，阳光下有轻微的速度线。来源报告经 OpenRouter API 单次运行，网站 SVG 与模型原始输出字节相同。日期采用 UTC 运行日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/mimo-v2-6-flash-mopd/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle\n\nIt must be one standalone SVG file with no scripts, external fonts or linked images. Reply with the file in a single ```svg code block.",
+    "dateBasis": "source-described-generation",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/mimo-v2-6-flash-mopd.de4fbc83.svg",
+        "source": "https://hypeorcode.com/o/pelican-bicycle/mimo-v2-6-flash-mopd.de4fbc83.svg",
+        "sha256": "bbc1cd21e917d49cf618f190afb871c7c65e6add84aa8f3788cee96d6c3aedf1",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/mimo-v2-6-flash-mopd.de4fbc83.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://hypeorcode.com/o/raw/pelican-bicycle/mimo-v2-6-flash-mopd.de4fbc83.txt",
+    "path": "/specimens/hypeorcode-mimo-v2-6-flash-mopd-2026-11-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/hypeorcode-mimo-v2-6-flash-mopd-2026-11-24/",
+    "markdown": "/specimens/hypeorcode-mimo-v2-6-flash-mopd-2026-11-24/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、公开出处和原始作品。来源未标注单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "MiMo-V2.6-Flash-MOPD · Hype or Code pelican ride",
+        "model": "MiMo-V2.6-Flash-MOPD",
+        "notes": "A pelican rides a teal bicycle in the sun with short speed lines. The source reports one OpenRouter API run, and the published SVG matches the raw output byte for byte. The date follows the UTC run day.",
+        "rights": "Original creator attribution, public source and source artwork are preserved. The source states no separate artwork license.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle\n\nIt must be one standalone SVG file with no scripts, external fonts or linked images. Reply with the file in a single ```svg code block.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://hypeorcode.com/c/pelican-bicycle/mimo-v2-6-flash-mopd/",
+        "https://hypeorcode.com/o/pelican-bicycle/mimo-v2-6-flash-mopd.de4fbc83.svg",
+        "https://hypeorcode.com/o/raw/pelican-bicycle/mimo-v2-6-flash-mopd.de4fbc83.txt",
+        "https://hypeorcode.com/o/raw/pelican-bicycle/mimo-v2-6-flash-mopd.6128d196.json"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "MiMo-V2.6-Flash-MOPD"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://hypeorcode.com/c/pelican-bicycle/mimo-v2-6-flash-mopd/",
+      "https://hypeorcode.com/o/pelican-bicycle/mimo-v2-6-flash-mopd.de4fbc83.svg",
+      "https://hypeorcode.com/o/raw/pelican-bicycle/mimo-v2-6-flash-mopd.de4fbc83.txt",
+      "https://hypeorcode.com/o/raw/pelican-bicycle/mimo-v2-6-flash-mopd.6128d196.json"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "apiModel": "xiaomi/mimo-v2.6-flash-mopd",
+      "harness": "OpenRouter API",
+      "effort": null,
+      "servedBy": "Featherless",
+      "sourceReportedRunAt": "2026-11-24T22:37:16.227Z",
+      "attempts": 1
+    }
+  },
+  {
+    "id": "hypeorcode-solar-mini-4-5-2026-11-25",
+    "originalId": "hypeorcode-solar-mini-4-5-2026-11-25",
+    "kind": "timeline",
+    "title": "Solar Mini 4.5 · Hype or Code 鹈鹕骑行",
+    "model": "Solar Mini 4.5",
+    "author": "hype or code",
+    "date": "2026-11-25",
+    "month": "2026-11",
+    "notes": "蓝色公路车上的白色鹈鹕露出红色领巾。来源报告经 OpenRouter API 单次运行，网站 SVG 与模型原始输出字节相同。日期采用 UTC 运行日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/solar-mini-4-5/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "medium",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle\n\nIt must be one standalone SVG file with no scripts, external fonts or linked images. Reply with the file in a single ```svg code block.",
+    "dateBasis": "source-described-generation",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/solar-mini-4-5.aa986098.svg",
+        "source": "https://hypeorcode.com/o/pelican-bicycle/solar-mini-4-5.aa986098.svg",
+        "sha256": "127dccb6314d156d9391956d8b188f23beada5c25e4abdf3a0aec897fff8cf67",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/solar-mini-4-5.aa986098.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://hypeorcode.com/o/raw/pelican-bicycle/solar-mini-4-5.aa986098.txt",
+    "path": "/specimens/hypeorcode-solar-mini-4-5-2026-11-25/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/hypeorcode-solar-mini-4-5-2026-11-25/",
+    "markdown": "/specimens/hypeorcode-solar-mini-4-5-2026-11-25/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、公开出处和原始作品。来源未标注单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "Solar Mini 4.5 · Hype or Code pelican ride",
+        "model": "Solar Mini 4.5",
+        "notes": "A white pelican with a red neckerchief rides a blue road bicycle. The source reports one OpenRouter API run, and the published SVG matches the raw output byte for byte. The date follows the UTC run day.",
+        "rights": "Original creator attribution, public source and source artwork are preserved. The source states no separate artwork license.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle\n\nIt must be one standalone SVG file with no scripts, external fonts or linked images. Reply with the file in a single ```svg code block.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://hypeorcode.com/c/pelican-bicycle/solar-mini-4-5/",
+        "https://hypeorcode.com/o/pelican-bicycle/solar-mini-4-5.aa986098.svg",
+        "https://hypeorcode.com/o/raw/pelican-bicycle/solar-mini-4-5.aa986098.txt",
+        "https://hypeorcode.com/o/raw/pelican-bicycle/solar-mini-4-5.930d3898.json"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Solar Mini 4.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://hypeorcode.com/c/pelican-bicycle/solar-mini-4-5/",
+      "https://hypeorcode.com/o/pelican-bicycle/solar-mini-4-5.aa986098.svg",
+      "https://hypeorcode.com/o/raw/pelican-bicycle/solar-mini-4-5.aa986098.txt",
+      "https://hypeorcode.com/o/raw/pelican-bicycle/solar-mini-4-5.930d3898.json"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "apiModel": "upstage/solar-mini-4-5",
+      "harness": "OpenRouter API",
+      "effort": "medium",
+      "servedBy": "Upstage",
+      "sourceReportedRunAt": "2026-11-25T00:23:41.239Z",
+      "attempts": 1
+    }
+  },
+  {
+    "id": "hypeorcode-solar-pro-4-contributor-2026-11-25",
+    "originalId": "hypeorcode-solar-pro-4-contributor-2026-11-25",
+    "kind": "timeline",
+    "title": "Solar Pro 4 Contributor · Hype or Code 鹈鹕骑行",
+    "model": "Solar Pro 4 Contributor",
+    "author": "hype or code",
+    "date": "2026-11-25",
+    "month": "2026-11",
+    "notes": "简化的黑色车架和浅色鹈鹕。车轮未清楚成形，保留实际输出。来源报告经 OpenRouter API 单次运行，网站 SVG 与模型原始输出字节相同。日期采用 UTC 运行日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/solar-pro-4-contributor/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "medium",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle\n\nIt must be one standalone SVG file with no scripts, external fonts or linked images. Reply with the file in a single ```svg code block.",
+    "dateBasis": "source-described-generation",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/solar-pro-4-contributor.8720ae37.svg",
+        "source": "https://hypeorcode.com/o/pelican-bicycle/solar-pro-4-contributor.8720ae37.svg",
+        "sha256": "3881079bc92ce46a71bced4b4c666ab1d522361c4388d06e007ab32d4bfa021f",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/solar-pro-4-contributor.8720ae37.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://hypeorcode.com/o/raw/pelican-bicycle/solar-pro-4-contributor.8720ae37.txt",
+    "path": "/specimens/hypeorcode-solar-pro-4-contributor-2026-11-25/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/hypeorcode-solar-pro-4-contributor-2026-11-25/",
+    "markdown": "/specimens/hypeorcode-solar-pro-4-contributor-2026-11-25/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、公开出处和原始作品。来源未标注单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "Solar Pro 4 Contributor · Hype or Code pelican ride",
+        "model": "Solar Pro 4 Contributor",
+        "notes": "A pale pelican and simplified black frame. The wheels are indistinct in the original output. The source reports one OpenRouter API run, and the published SVG matches the raw output byte for byte. The date follows the UTC run day.",
+        "rights": "Original creator attribution, public source and source artwork are preserved. The source states no separate artwork license.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle\n\nIt must be one standalone SVG file with no scripts, external fonts or linked images. Reply with the file in a single ```svg code block.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://hypeorcode.com/c/pelican-bicycle/solar-pro-4-contributor/",
+        "https://hypeorcode.com/o/pelican-bicycle/solar-pro-4-contributor.8720ae37.svg",
+        "https://hypeorcode.com/o/raw/pelican-bicycle/solar-pro-4-contributor.8720ae37.txt",
+        "https://hypeorcode.com/o/raw/pelican-bicycle/solar-pro-4-contributor.161b3341.json"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Solar Pro 4 Contributor"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://hypeorcode.com/c/pelican-bicycle/solar-pro-4-contributor/",
+      "https://hypeorcode.com/o/pelican-bicycle/solar-pro-4-contributor.8720ae37.svg",
+      "https://hypeorcode.com/o/raw/pelican-bicycle/solar-pro-4-contributor.8720ae37.txt",
+      "https://hypeorcode.com/o/raw/pelican-bicycle/solar-pro-4-contributor.161b3341.json"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "apiModel": "upstage/solar-pro-4-contributor",
+      "harness": "OpenRouter API",
+      "effort": "medium",
+      "servedBy": "Upstage",
+      "sourceReportedRunAt": "2026-11-25T00:23:20.086Z",
+      "attempts": 1
+    }
+  },
+  {
+    "id": "hypeorcode-lingsante-3-1-air-vl-2026-11-26",
+    "originalId": "hypeorcode-lingsante-3-1-air-vl-2026-11-26",
+    "kind": "timeline",
+    "title": "LingSante 3.1 Air VL · Hype or Code 鹈鹕骑行",
+    "model": "LingSante 3.1 Air VL",
+    "author": "hype or code",
+    "date": "2026-11-26",
+    "month": "2026-11",
+    "notes": "留白上的小幅骑行插画。来源报告经 OpenRouter API 单次运行，网站 SVG 与模型原始输出字节相同。日期采用 UTC 运行日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/lingsante-3-1-air-vl/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle\n\nIt must be one standalone SVG file with no scripts, external fonts or linked images. Reply with the file in a single ```svg code block.",
+    "dateBasis": "source-described-generation",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/lingsante-3-1-air-vl.83cbb93a.svg",
+        "source": "https://hypeorcode.com/o/pelican-bicycle/lingsante-3-1-air-vl.83cbb93a.svg",
+        "sha256": "142b5682106302bcdc48f480d3aca7700492f82d08ba4490cd1a9fb6a36589fa",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/lingsante-3-1-air-vl.83cbb93a.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://hypeorcode.com/o/raw/pelican-bicycle/lingsante-3-1-air-vl.83cbb93a.txt",
+    "path": "/specimens/hypeorcode-lingsante-3-1-air-vl-2026-11-26/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/hypeorcode-lingsante-3-1-air-vl-2026-11-26/",
+    "markdown": "/specimens/hypeorcode-lingsante-3-1-air-vl-2026-11-26/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、公开出处和原始作品。来源未标注单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "LingSante 3.1 Air VL · Hype or Code pelican ride",
+        "model": "LingSante 3.1 Air VL",
+        "notes": "A compact pelican and bicycle illustration on a white background. The source reports one OpenRouter API run, and the published SVG matches the raw output byte for byte. The date follows the UTC run day.",
+        "rights": "Original creator attribution, public source and source artwork are preserved. The source states no separate artwork license.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle\n\nIt must be one standalone SVG file with no scripts, external fonts or linked images. Reply with the file in a single ```svg code block.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://hypeorcode.com/c/pelican-bicycle/lingsante-3-1-air-vl/",
+        "https://hypeorcode.com/o/pelican-bicycle/lingsante-3-1-air-vl.83cbb93a.svg",
+        "https://hypeorcode.com/o/raw/pelican-bicycle/lingsante-3-1-air-vl.83cbb93a.txt",
+        "https://hypeorcode.com/o/raw/pelican-bicycle/lingsante-3-1-air-vl.e812da55.json"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "LingSante 3.1 Air VL"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://hypeorcode.com/c/pelican-bicycle/lingsante-3-1-air-vl/",
+      "https://hypeorcode.com/o/pelican-bicycle/lingsante-3-1-air-vl.83cbb93a.svg",
+      "https://hypeorcode.com/o/raw/pelican-bicycle/lingsante-3-1-air-vl.83cbb93a.txt",
+      "https://hypeorcode.com/o/raw/pelican-bicycle/lingsante-3-1-air-vl.e812da55.json"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "apiModel": "inclusionai/lingsante-3.1-air-vl",
+      "harness": "OpenRouter API",
+      "effort": null,
+      "servedBy": "DeepInfra",
+      "sourceReportedRunAt": "2026-11-26T17:05:11.294Z",
+      "attempts": 1
+    }
+  },
+  {
+    "id": "hypeorcode-daisyrose-27b-2026-11-26",
+    "originalId": "hypeorcode-daisyrose-27b-2026-11-26",
+    "kind": "timeline",
+    "title": "DaisyRose 27B · Hype or Code 鹈鹕骑行",
+    "model": "DaisyRose 27B",
+    "author": "hype or code",
+    "date": "2026-11-26",
+    "month": "2026-11",
+    "notes": "鹈鹕在海边踩红色自行车，原件有原生动画。来源报告经 OpenRouter API 单次运行，网站 SVG 与模型原始输出字节相同。日期采用 UTC 运行日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/daisyrose-27b/",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "xhigh",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle\n\nIt must be one standalone SVG file with no scripts, external fonts or linked images. Reply with the file in a single ```svg code block.",
+    "dateBasis": "source-described-generation",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/daisyrose-27b.c9fd77d2.svg",
+        "source": "https://hypeorcode.com/o/pelican-bicycle/daisyrose-27b.c9fd77d2.svg",
+        "sha256": "bba995d9354f7c30e943de39aa9c1b483f1842ef2eaedde1f015f88e06b1db22",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/daisyrose-27b.c9fd77d2.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://hypeorcode.com/o/raw/pelican-bicycle/daisyrose-27b.c9fd77d2.txt",
+    "path": "/specimens/hypeorcode-daisyrose-27b-2026-11-26/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/hypeorcode-daisyrose-27b-2026-11-26/",
+    "markdown": "/specimens/hypeorcode-daisyrose-27b-2026-11-26/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、公开出处和原始作品。来源未标注单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "DaisyRose 27B · Hype or Code pelican ride",
+        "model": "DaisyRose 27B",
+        "notes": "A pelican rides a red bicycle by the sea, with native animation in the source SVG. The source reports one OpenRouter API run, and the published SVG matches the raw output byte for byte. The date follows the UTC run day.",
+        "rights": "Original creator attribution, public source and source artwork are preserved. The source states no separate artwork license.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle\n\nIt must be one standalone SVG file with no scripts, external fonts or linked images. Reply with the file in a single ```svg code block.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://hypeorcode.com/c/pelican-bicycle/daisyrose-27b/",
+        "https://hypeorcode.com/o/pelican-bicycle/daisyrose-27b.c9fd77d2.svg",
+        "https://hypeorcode.com/o/raw/pelican-bicycle/daisyrose-27b.c9fd77d2.txt",
+        "https://hypeorcode.com/o/raw/pelican-bicycle/daisyrose-27b.514c9505.json"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DaisyRose 27B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://hypeorcode.com/c/pelican-bicycle/daisyrose-27b/",
+      "https://hypeorcode.com/o/pelican-bicycle/daisyrose-27b.c9fd77d2.svg",
+      "https://hypeorcode.com/o/raw/pelican-bicycle/daisyrose-27b.c9fd77d2.txt",
+      "https://hypeorcode.com/o/raw/pelican-bicycle/daisyrose-27b.514c9505.json"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "apiModel": "radixark/daisyrose-27b",
+      "harness": "OpenRouter API",
+      "effort": "xhigh",
+      "servedBy": "DeepInfra",
+      "sourceReportedRunAt": "2026-11-26T17:51:26.013Z",
+      "attempts": 1
+    }
+  },
+  {
+    "id": "hypeorcode-pixtral-large-2502-2026-11-26",
+    "originalId": "hypeorcode-pixtral-large-2502-2026-11-26",
+    "kind": "timeline",
+    "title": "Pixtral Large 2502 · Hype or Code 鹈鹕骑行",
+    "model": "Pixtral Large 2502",
+    "author": "hype or code",
+    "date": "2026-11-26",
+    "month": "2026-11",
+    "notes": "灰黑和黄色几何图形组成简化鹈鹕和自行车。来源报告经 OpenRouter API 单次运行，网站 SVG 与模型原始输出字节相同。日期采用 UTC 运行日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/pixtral-large-2502/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle\n\nIt must be one standalone SVG file with no scripts, external fonts or linked images. Reply with the file in a single ```svg code block.",
+    "dateBasis": "source-described-generation",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/pixtral-large-2502.a7fc4b84.svg",
+        "source": "https://hypeorcode.com/o/pelican-bicycle/pixtral-large-2502.a7fc4b84.svg",
+        "sha256": "3540a933436e9247118faaec77d3bdbc2c8dffe913ac68c45ed4b4e3be6c03cf",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/pixtral-large-2502.a7fc4b84.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://hypeorcode.com/o/raw/pelican-bicycle/pixtral-large-2502.a7fc4b84.txt",
+    "path": "/specimens/hypeorcode-pixtral-large-2502-2026-11-26/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/hypeorcode-pixtral-large-2502-2026-11-26/",
+    "markdown": "/specimens/hypeorcode-pixtral-large-2502-2026-11-26/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、公开出处和原始作品。来源未标注单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "Pixtral Large 2502 · Hype or Code pelican ride",
+        "model": "Pixtral Large 2502",
+        "notes": "Gray, black and yellow geometry forms a simplified bird and bicycle. The source reports one OpenRouter API run, and the published SVG matches the raw output byte for byte. The date follows the UTC run day.",
+        "rights": "Original creator attribution, public source and source artwork are preserved. The source states no separate artwork license.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle\n\nIt must be one standalone SVG file with no scripts, external fonts or linked images. Reply with the file in a single ```svg code block.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://hypeorcode.com/c/pelican-bicycle/pixtral-large-2502/",
+        "https://hypeorcode.com/o/pelican-bicycle/pixtral-large-2502.a7fc4b84.svg",
+        "https://hypeorcode.com/o/raw/pelican-bicycle/pixtral-large-2502.a7fc4b84.txt",
+        "https://hypeorcode.com/o/raw/pelican-bicycle/pixtral-large-2502.27d575dc.json"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Pixtral Large 2502"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://hypeorcode.com/c/pelican-bicycle/pixtral-large-2502/",
+      "https://hypeorcode.com/o/pelican-bicycle/pixtral-large-2502.a7fc4b84.svg",
+      "https://hypeorcode.com/o/raw/pelican-bicycle/pixtral-large-2502.a7fc4b84.txt",
+      "https://hypeorcode.com/o/raw/pelican-bicycle/pixtral-large-2502.27d575dc.json"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "apiModel": "mistralai/pixtral-large-2502",
+      "harness": "OpenRouter API",
+      "effort": null,
+      "servedBy": "Amazon Bedrock",
+      "sourceReportedRunAt": "2026-11-26T17:58:02.734Z",
+      "attempts": 1
+    }
+  },
+  {
+    "id": "github-bayshier-glm-5-4-smil-2026-11-25",
+    "originalId": "github-bayshier-glm-5-4-smil-2026-11-25",
+    "kind": "timeline",
+    "title": "GLM-5.4 · 海堤午后骑行",
+    "model": "GLM-5.4",
+    "author": "bayshier",
+    "date": "2026-11-25",
+    "month": "2026-11",
+    "notes": "作者记录 GLM-5.4 以智能体方式编写 Python 生成脚本，仓库 SVG 是脚本的完整输出。脚踏、腿部、车轮与链条由原生 SMIL 驱动，画面有海堤、帆船和灯塔。日期为原文件首次公开提交的 UTC 日期，推理档未披露。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/bayshier/pelican-bicycle/blob/86700f34b5f9db8eff5bea16109de4d88d459ad4/README.md",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "一只骑自行车的鹈鹕",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/bayshier-glm-5-4.original.svg",
+        "source": "https://raw.githubusercontent.com/bayshier/pelican-bicycle/86700f34b5f9db8eff5bea16109de4d88d459ad4/svg/glm-5.4.svg",
+        "sha256": "f92e682e374f6d697dfd6e12def899119c8d4fd588cfdde1bad4b1a75f802c1a",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/bayshier-glm-5-4.original.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/bayshier/pelican-bicycle/86700f34b5f9db8eff5bea16109de4d88d459ad4/tools/gen_glm54.py",
+    "path": "/specimens/github-bayshier-glm-5-4-smil-2026-11-25/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-bayshier-glm-5-4-smil-2026-11-25/",
+    "markdown": "/specimens/github-bayshier-glm-5-4-smil-2026-11-25/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者、公开出处、原生成脚本与动画。固定来源未列单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.4 · Afternoon Ride on the Seawall",
+        "model": "GLM-5.4",
+        "notes": "The author reports that GLM-5.4 wrote the Python generator in an agent workflow. The repository SVG is its complete output. Native SMIL drives the pedals, legs, wheels and chain along a seawall with sailboats and a lighthouse. The date is the UTC day of the file's first public commit. The reasoning setting is undisclosed.",
+        "rights": "The original attribution, public source, generator and animation are preserved. The pinned source does not list a separate artwork license.",
+        "promptStatus": "一只骑自行车的鹈鹕",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/bayshier/pelican-bicycle/blob/86700f34b5f9db8eff5bea16109de4d88d459ad4/README.md",
+        "https://github.com/bayshier/pelican-bicycle/commit/86700f34b5f9db8eff5bea16109de4d88d459ad4",
+        "https://github.com/bayshier/pelican-bicycle/blob/86700f34b5f9db8eff5bea16109de4d88d459ad4/svg/glm-5.4.svg",
+        "https://raw.githubusercontent.com/bayshier/pelican-bicycle/86700f34b5f9db8eff5bea16109de4d88d459ad4/svg/glm-5.4.svg",
+        "https://raw.githubusercontent.com/bayshier/pelican-bicycle/86700f34b5f9db8eff5bea16109de4d88d459ad4/tools/gen_glm54.py",
+        "https://bayshier.github.io/pelican-bicycle/"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/bayshier/pelican-bicycle/blob/86700f34b5f9db8eff5bea16109de4d88d459ad4/README.md",
+      "https://github.com/bayshier/pelican-bicycle/commit/86700f34b5f9db8eff5bea16109de4d88d459ad4",
+      "https://github.com/bayshier/pelican-bicycle/blob/86700f34b5f9db8eff5bea16109de4d88d459ad4/svg/glm-5.4.svg",
+      "https://raw.githubusercontent.com/bayshier/pelican-bicycle/86700f34b5f9db8eff5bea16109de4d88d459ad4/svg/glm-5.4.svg",
+      "https://raw.githubusercontent.com/bayshier/pelican-bicycle/86700f34b5f9db8eff5bea16109de4d88d459ad4/tools/gen_glm54.py",
+      "https://bayshier.github.io/pelican-bicycle/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "glm-5.4",
+      "harness": "Agent code generation with a Python SVG generator",
+      "sourceRevision": "86700f34b5f9db8eff5bea16109de4d88d459ad4",
+      "sourcePublicationTimestamp": "2026-11-25T01:46:28Z"
+    },
+    "sourcePublicationDate": "2026-11-25"
+  },
+  {
+    "id": "reddit-ntdls-qwen-3-8-27b-procedural-raster-2026-11-23",
+    "originalId": "reddit-ntdls-qwen-3-8-27b-procedural-raster-2026-11-23",
+    "kind": "timeline",
+    "title": "Qwen 3.8 27B · 暖光下的鹈鹕骑行",
+    "model": "Qwen 3.8 27B",
+    "author": "NTDLS",
+    "date": "2026-11-23",
+    "month": "2026-11",
+    "notes": "NTDLS 用自建 Electron 工具和 vLLM 运行 Qwen 3.8 27B，提交一条提示词后未再干预。模型用 NumPy 和 Pillow 编写分层渲染程序，自行检查并迭代 12 轮，得到这张 PNG。作者报告使用 FP8 Marlin 和 xhigh。日期取 Reddit 公开帖的 UTC 日期，北京时间为 11 月 24 日。生成时间未公开。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://www.reddit.com/r/LocalLLM/comments/1y3pfai/the_resurrection_of_the_pelican_riding_a_bike_on/",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/ntdls-qwen-3-8-27b-procedural-raster.png",
+        "source": "https://i.redd.it/g65bp96uie3i1.png",
+        "sha256": "2c6ce76c9e750fc1d70531cab920b20195e1ce814bf74b050cfc616d9b95974f",
+        "caption": "作者公开上传的 2048 × 1536 PNG",
+        "captionEn": "The author’s publicly uploaded 2048 × 1536 PNG",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/ntdls-qwen-3-8-27b-procedural-raster.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/reddit-ntdls-qwen-3-8-27b-procedural-raster-2026-11-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/reddit-ntdls-qwen-3-8-27b-procedural-raster-2026-11-23/",
+    "markdown": "/specimens/reddit-ntdls-qwen-3-8-27b-procedural-raster-2026-11-23/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留作者署名、Reddit 原帖及公开上传的完整 PNG。原帖未列单独作品许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen 3.8 27B · Pelican Ride in Late-Afternoon Light",
+        "model": "Qwen 3.8 27B",
+        "notes": "NTDLS gave Qwen 3.8 27B one prompt through a custom Electron harness and vLLM, with no further steering. The model wrote a layered renderer in NumPy and Pillow and iterated on its own output for 12 passes to produce this PNG. The author reports FP8 Marlin and xhigh. The Reddit post is dated November 23 in UTC and November 24 in Beijing. The generation time is undisclosed.",
+        "rights": "Author attribution, the Reddit post and its full publicly uploaded PNG are preserved. The post states no separate artwork license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://www.reddit.com/r/LocalLLM/comments/1y3pfai/the_resurrection_of_the_pelican_riding_a_bike_on/",
+        "https://www.reddit.com/r/LocalLLM/comments/1y3pfai/comment/19t2xjpl9hvuo/",
+        "https://www.reddit.com/r/LocalLLM/comments/1y3pfai/comment/19t2xl0ozkebk/",
+        "https://ntdls.com/vllm/Service%20vLLM%20Qwen3.8-27B.service.md",
+        "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1y3pfai",
+        "https://i.redd.it/g65bp96uie3i1.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen 3.8 27B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://www.reddit.com/r/LocalLLM/comments/1y3pfai/the_resurrection_of_the_pelican_riding_a_bike_on/",
+      "https://www.reddit.com/r/LocalLLM/comments/1y3pfai/comment/19t2xjpl9hvuo/",
+      "https://www.reddit.com/r/LocalLLM/comments/1y3pfai/comment/19t2xl0ozkebk/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen 3.8 27B",
+      "sourcePublicationTimestamp": "2026-11-23T18:07:29Z",
+      "reportedEffort": "xhigh",
+      "quantization": "FP8 Marlin",
+      "harness": "Custom (Electron), vLLM",
+      "context": "256K",
+      "toolCalls": 318,
+      "tokens": 334125,
+      "steering": "One user prompt; 12 agent-controlled render iterations"
+    },
+    "sourcePublicationDate": "2026-11-23"
+  },
+  {
+    "id": "github-aufkrawall-deepseek41-flash1017-night-ride-2026-11-21",
+    "originalId": "github-aufkrawall-deepseek41-flash1017-night-ride-2026-11-21",
+    "kind": "timeline",
+    "title": "DeepSeek 4.1 Flash 1017 · 海岸骑行",
+    "model": "DeepSeek 4.1 Flash 1017",
+    "author": "aufkrawall",
+    "date": "2026-11-21",
+    "month": "2026-11",
+    "notes": "aufkrawall 在仓库中以 DeepSeek 4.1 Flash 1017、max、Vibe 标注这一份独立 HTML 输出。原 SVG 的曲柄、车轮和鹈鹕双腿持续运动。公开日采用上传提交的 UTC 日期，北京时间为 11 月 22 日。生成日期未公开。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/aufkrawall/pelican/blob/2d58a9f2b5847384ca8392e6bd51d65563681fc0/deepseek41flash1017maxvibe.html",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "animated svg of a pelican riding a bicycle in a single html file",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/aufkrawall-deepseek41-flash1017-coastal-ride.png",
+        "source": "https://raw.githubusercontent.com/aufkrawall/pelican/2d58a9f2b5847384ca8392e6bd51d65563681fc0/deepseek41flash1017maxvibe.html",
+        "sha256": "bb169f529cc1770ff2a40134e4bee53606a4735ca5a1a271b37669ff148673c7",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "d17a98ed8876df27ec6a4fcb6fc0d7c738b484db7ed9716cb67486d9d5fdf3de",
+          "frameSha256": "bb169f529cc1770ff2a40134e4bee53606a4735ca5a1a271b37669ff148673c7",
+          "viewport": {
+            "width": 1200,
+            "height": 760
+          },
+          "method": "Playwright Chromium element screenshot of the SVG in the complete original HTML, with all traffic intercepted"
+        },
+        "caption": "隔离浏览器运行固定版本原 HTML 的实际画面",
+        "captionEn": "Actual frame of the complete pinned HTML running in an isolated browser",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/aufkrawall-deepseek41-flash1017-coastal-ride.png",
+    "demoUrl": "",
+    "externalUrl": "https://aufkrawall.github.io/pelican/deepseek41flash1017maxvibe.html",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/aufkrawall/pelican/2d58a9f2b5847384ca8392e6bd51d65563681fc0/deepseek41flash1017maxvibe.html",
+    "path": "/specimens/github-aufkrawall-deepseek41-flash1017-night-ride-2026-11-21/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-aufkrawall-deepseek41-flash1017-night-ride-2026-11-21/",
+    "markdown": "/specimens/github-aufkrawall-deepseek41-flash1017-night-ride-2026-11-21/index.md",
+    "updated": "2026-11-27",
+    "rights": "保留 aufkrawall 署名、固定提交与公开演示。原仓库未列单独许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek 4.1 Flash 1017 · Coastal Ride",
+        "model": "DeepSeek 4.1 Flash 1017",
+        "notes": "aufkrawall identifies this individual HTML output as DeepSeek 4.1 Flash 1017 with max effort in Vibe. The crank, wheels and the pelican’s legs animate in the original SVG. The upload commit is dated November 21 in UTC and November 22 in Beijing. The generation date is undisclosed.",
+        "rights": "Author attribution, the pinned commit and the public rendering are preserved. The repository states no separate license.",
+        "promptStatus": "animated svg of a pelican riding a bicycle in a single html file",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/aufkrawall/pelican/blob/2d58a9f2b5847384ca8392e6bd51d65563681fc0/deepseek41flash1017maxvibe.html",
+        "https://github.com/aufkrawall/pelican/blob/93aeeac97dd42daf5e43d090f72b993132d6eb25/README.md",
+        "https://github.com/aufkrawall/pelican/commit/2d58a9f2b5847384ca8392e6bd51d65563681fc0",
+        "https://raw.githubusercontent.com/aufkrawall/pelican/2d58a9f2b5847384ca8392e6bd51d65563681fc0/deepseek41flash1017maxvibe.html",
+        "https://aufkrawall.github.io/pelican/deepseek41flash1017maxvibe.html"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek 4.1 Flash 1017"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/aufkrawall/pelican/blob/93aeeac97dd42daf5e43d090f72b993132d6eb25/README.md",
+      "https://github.com/aufkrawall/pelican/blob/2d58a9f2b5847384ca8392e6bd51d65563681fc0/deepseek41flash1017maxvibe.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek 4.1 Flash 1017",
+      "sourcePublicationTimestamp": "2026-11-21T20:48:02Z",
+      "sourceRevision": "2d58a9f2b5847384ca8392e6bd51d65563681fc0",
+      "reportedEffort": "max",
+      "harness": "Vibe"
+    },
+    "sourcePublicationDate": "2026-11-21",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/aufkrawall/pelican/2d58a9f2b5847384ca8392e6bd51d65563681fc0/deepseek41flash1017maxvibe.html",
+      "sourceHtmlSha256": "d17a98ed8876df27ec6a4fcb6fc0d7c738b484db7ed9716cb67486d9d5fdf3de",
+      "frameSha256": "bb169f529cc1770ff2a40134e4bee53606a4735ca5a1a271b37669ff148673c7",
+      "viewport": {
+        "width": 1200,
+        "height": 760
+      },
+      "method": "Playwright Chromium element screenshot of the SVG in the complete original HTML, with all traffic intercepted"
+    }
+  },
+  {
+    "id": "github-unlinearity-glm54-pelican-3d-2026-11-23",
+    "originalId": "github-unlinearity-glm54-pelican-3d-2026-11-23",
+    "kind": "timeline",
+    "title": "GLM-5.4 · 八种画风的乡间骑行",
+    "model": "GLM-5.4",
+    "author": "UNLINEARITY",
+    "date": "2026-11-23",
+    "month": "2026-11",
+    "notes": "UNLINEARITY 说，GLM-5.4 在 pi 编码代理里写了三维场景、模型和物理代码，再通过浏览器截帧检查和修改。作者给出简短需求并在方案里选择。八种画风共用一套车与鹈鹕，可转向、加减速、跨越减速带或拖动视角。保留可离线运行的完整 HTML 和作者发布的八张预览。日期据 GitHub 的公开主分支创建事件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/UNLINEARITY/pelican-bike-3d",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup/unlinearity-glm54-toon.png",
+        "source": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E5%8D%A1%E9%80%9A.png",
+        "sha256": "1de6e161f541f9d090683c37a562489d90da34f355013964da5e3f58109c1567",
+        "caption": "作者预览 · 卡通",
+        "captionEn": "Author preview · Toon",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-11-27-catchup/unlinearity-glm54-low-poly.png",
+        "source": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E4%BD%8E%E5%A4%9A%E8%BE%B9%E5%BD%A2.png",
+        "sha256": "14972ad7250fa8b9771ee3c9df8826a3792e4a23fe3b52a189509ec4f624d3dd",
+        "detailOnly": true,
+        "caption": "作者预览 · 低多边形",
+        "captionEn": "Author preview · Low-poly",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-11-27-catchup/unlinearity-glm54-painterly.png",
+        "source": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E6%8F%92%E7%94%BB.png",
+        "sha256": "498097bf3fe0a7c800e893b8201b0044a6bcf5c6739f49675c36612718ba2ac3",
+        "detailOnly": true,
+        "caption": "作者预览 · 插画",
+        "captionEn": "Author preview · Painterly",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-11-27-catchup/unlinearity-glm54-neon.png",
+        "source": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E9%9C%93%E8%99%B9.png",
+        "sha256": "a970f3f83f4213fe583f8bc5e645cfd78e005beeb1ca64091e3e0c355284537b",
+        "detailOnly": true,
+        "caption": "作者预览 · 霓虹",
+        "captionEn": "Author preview · Neon",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-11-27-catchup/unlinearity-glm54-ink-wash.png",
+        "source": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E6%B0%B4%E5%A2%A8.png",
+        "sha256": "9707784dbbe2a444b730a4a84efde9cf7731ef118be164d8089f314264dbf3c7",
+        "detailOnly": true,
+        "caption": "作者预览 · 水墨",
+        "captionEn": "Author preview · Ink wash",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-11-27-catchup/unlinearity-glm54-pixel-retro.png",
+        "source": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E5%83%8F%E7%B4%A0%E5%A4%8D%E5%8F%A4.png",
+        "sha256": "834f705bdc4ffdb5f1d898a12676c64c427db8c3ca78acb30b2996cae92353dd",
+        "detailOnly": true,
+        "caption": "作者预览 · 像素复古",
+        "captionEn": "Author preview · Pixel retro",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-11-27-catchup/unlinearity-glm54-clay.png",
+        "source": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E7%B2%98%E5%9C%9F.png",
+        "sha256": "342ffe31c79476f9ad68f84e2a74e0083939cf35e7ede902f0a7cb705fd02a1a",
+        "detailOnly": true,
+        "caption": "作者预览 · 粘土",
+        "captionEn": "Author preview · Clay",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-11-27-catchup/unlinearity-glm54-noir.png",
+        "source": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E9%BB%91%E7%99%BD%E7%94%B5%E5%BD%B1.png",
+        "sha256": "5bff50aaa412accdcdaa3da4d494fb7d8e9e5ec95921dea3b43b0aa5e4c901ee",
+        "detailOnly": true,
+        "caption": "作者预览 · 黑白电影",
+        "captionEn": "Author preview · Noir",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-11-27-catchup/unlinearity-glm54-browser-frame.png",
+        "source": "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/index.html",
+        "sha256": "2cf442624102acd71787497478e22b0511c1b2586ef32b94f2aa6f19b8e21951",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "c7c958ce5a6924f145f45c7e261733b2edbd6f095cddfd76fde71a622b37565a",
+          "frameSha256": "2cf442624102acd71787497478e22b0511c1b2586ef32b94f2aa6f19b8e21951",
+          "viewport": {
+            "width": 1100,
+            "height": 730
+          },
+          "method": "Isolated headless Chrome canvas screenshot using SwiftShader with all external network denied, 1833 ms after navigation began."
+        },
+        "detailOnly": true,
+        "caption": "原 HTML 的实际运行截帧",
+        "captionEn": "Frame captured from the original HTML",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup/unlinearity-glm54-toon.png",
+    "demoUrl": "",
+    "externalUrl": "https://unlinearity.github.io/pelican-bike-3d/",
+    "sourceCodeUrl": "https://github.com/UNLINEARITY/pelican-bike-3d/blob/b94c9f74d3fe33b202db577b228f31e0c302905d/index.html",
+    "path": "/specimens/github-unlinearity-glm54-pelican-3d-2026-11-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-unlinearity-glm54-pelican-3d-2026-11-23/",
+    "markdown": "/specimens/github-unlinearity-glm54-pelican-3d-2026-11-23/index.md",
+    "updated": "2026-11-27",
+    "rights": "原作归 UNLINEARITY，仓库公开，未声明独立许可。本馆保留原署名及 HTML 随附的 Three.js MIT 许可原文。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.4 · A country ride in eight styles",
+        "model": "GLM-5.4",
+        "notes": "UNLINEARITY reports that GLM-5.4 wrote the scene, models and physics in the pi coding agent and iterated using browser screenshots. The author supplied short briefs and selected among the options. Eight styles share one bird and bicycle. Steer, change speed, jump road bumps, or drag to turn the camera. The complete offline HTML and eight author previews are preserved. The date follows the public GitHub main-branch creation event.",
+        "rights": "Public original by UNLINEARITY. The repository carries no separate license declaration. The original attribution and the Three.js MIT notice bundled in the HTML are retained.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/UNLINEARITY/pelican-bike-3d",
+        "https://github.com/UNLINEARITY/pelican-bike-3d/blob/b94c9f74d3fe33b202db577b228f31e0c302905d/README.md",
+        "https://github.com/UNLINEARITY/pelican-bike-3d/blob/b94c9f74d3fe33b202db577b228f31e0c302905d/index.html",
+        "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/index.html",
+        "https://unlinearity.github.io/pelican-bike-3d/",
+        "https://github.com/UNLINEARITY/pelican-bike-3d/commit/b94c9f74d3fe33b202db577b228f31e0c302905d",
+        "https://api.github.com/repos/UNLINEARITY/pelican-bike-3d/events",
+        "https://raw.githubusercontent.com/mrdoob/three.js/r187/LICENSE",
+        "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E5%8D%A1%E9%80%9A.png",
+        "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E4%BD%8E%E5%A4%9A%E8%BE%B9%E5%BD%A2.png",
+        "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E6%8F%92%E7%94%BB.png",
+        "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E9%9C%93%E8%99%B9.png",
+        "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E6%B0%B4%E5%A2%A8.png",
+        "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E5%83%8F%E7%B4%A0%E5%A4%8D%E5%8F%A4.png",
+        "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E7%B2%98%E5%9C%9F.png",
+        "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/%E9%A2%84%E8%A7%88/%E9%BB%91%E7%99%BD%E7%94%B5%E5%BD%B1.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/UNLINEARITY/pelican-bike-3d",
+      "https://github.com/UNLINEARITY/pelican-bike-3d/blob/b94c9f74d3fe33b202db577b228f31e0c302905d/README.md",
+      "https://github.com/UNLINEARITY/pelican-bike-3d/blob/b94c9f74d3fe33b202db577b228f31e0c302905d/index.html",
+      "https://raw.githubusercontent.com/UNLINEARITY/pelican-bike-3d/b94c9f74d3fe33b202db577b228f31e0c302905d/index.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GLM-5.4",
+      "sourcePublicationTimestamp": "2026-11-23T15:05:45Z",
+      "sourcePublicationTimezone": "Asia/Shanghai",
+      "sourceRevision": "b94c9f74d3fe33b202db577b228f31e0c302905d",
+      "sourceCodeAvailable": true,
+      "tool": "pi coding agent, Three.js, procedural models, custom road physics",
+      "promptStatus": "The repository describes natural-language briefs and author choices. Exact run transcript and reasoning setting were not disclosed."
+    },
+    "sourcePublicationDate": "2026-11-23"
+  },
+  {
+    "id": "x-leo-glm54-maxplus-svg-coastal-ride-2026-11-23",
+    "originalId": "x-leo-glm54-maxplus-svg-coastal-ride-2026-11-23",
+    "kind": "timeline",
+    "title": "GLM 5.4 Max+ · 鹈鹕海滨骑行",
+    "model": "GLM 5.4",
+    "author": "Leo (@leo114119)",
+    "date": "2026-11-23",
+    "month": "2026-11",
+    "notes": "Leo 用 ZCode 和原帖标注的 GLM 5.4 Max+ 生成 SVG 鹈鹕骑车动画。红围巾鹈鹕骑绿车沿海岸行进，录像展示昼夜切换和车铃效果。作者在回复里指出轮框跑歪。保留原帖完整录像，日期据首发。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/leo114119/status/2124730278992367846",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-27-catchup-supplement/leo-glm54-maxplus-svg-coastal-ride-original.mp4",
+        "source": "https://video.twimg.com/amplify_video/2124730209886994432/vid/avc1/1870x836/PjsBU1wm7IBYZoQZ.mp4?tag=29",
+        "sha256": "8b98cb037126aca41ccade3a14b2f5ab557576f31a79c53a2676f6a5c5a76a0f",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2124730209886994432/vid/avc1/1870x836/PjsBU1wm7IBYZoQZ.mp4?tag=29",
+          "sourceSha256": "8b98cb037126aca41ccade3a14b2f5ab557576f31a79c53a2676f6a5c5a76a0f",
+          "frameTime": 15,
+          "sha256": "a5e94e8b0b2380952d7ec3ed6d814b5650c018adb330d3d20d39e5bd2d114421"
+        },
+        "caption": "作者原帖的完整录像",
+        "captionEn": "Complete author-posted recording",
+        "poster": "/media/collected/2026-11-27-catchup-supplement/leo-glm54-maxplus-svg-coastal-ride-original-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-27-catchup-supplement/leo-glm54-maxplus-svg-coastal-ride-original-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-leo-glm54-maxplus-svg-coastal-ride-2026-11-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-leo-glm54-maxplus-svg-coastal-ride-2026-11-23/",
+    "markdown": "/specimens/x-leo-glm54-maxplus-svg-coastal-ride-2026-11-23/index.md",
+    "updated": "2026-11-27",
+    "rights": "原作和录像归作者，保留其原帖、视频水印和公开来源。",
+    "i18n": {
+      "en": {
+        "title": "GLM 5.4 Max+ · Pelican coastal ride",
+        "model": "GLM 5.4",
+        "notes": "Leo reports generating this cycling animation in SVG with ZCode and labels the run GLM 5.4 Max+. A red-scarfed pelican cycles along the coast on a green bike. The recording shows a day/night change and the bell effect. The author notes a misaligned wheel rim in the replies. The complete author-posted recording is preserved, dated by the post.",
+        "rights": "The work and recording belong to the creator. The original post, video watermark, and public media source are preserved.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/leo114119/status/2124730278992367846",
+        "https://x.com/leo114119/status/2124733032976482794",
+        "https://x.com/leo114119/status/2124734790369005623",
+        "https://video.twimg.com/amplify_video/2124730209886994432/vid/avc1/1870x836/PjsBU1wm7IBYZoQZ.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM 5.4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/leo114119/status/2124730278992367846"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GLM 5.4 Max+",
+      "effort": "Max+",
+      "sourcePublicationTimestamp": "2026-11-23T05:02:28Z",
+      "sourcePublicationTimezone": "Asia/Shanghai",
+      "sourceCodeAvailable": false,
+      "tool": "ZCode, SVG",
+      "promptStatus": "The exact prompt and complete generated SVG/HTML were not found in the author post or visible source replies.",
+      "sourceMetadata": {
+        "publicOriginalAssetId": "2124730209886994432",
+        "width": 1870,
+        "height": 836,
+        "videoDurationSeconds": 22.066667,
+        "audio": false,
+        "decodedFrames": 662
+      }
+    },
+    "sourcePublicationDate": "2026-11-23"
   }
 ]
