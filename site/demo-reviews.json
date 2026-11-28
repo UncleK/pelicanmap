@@ -161,5 +161,23 @@
       "Triggered pause and resume with P and switched the language with the author UI."
     ],
     "safety": "Pinned standalone HTML and author Pages response matched byte for byte. Original modules use procedural graphics, camera controls and one local language preference, with no external runtime dependencies. The archived HTML ran under a network-denied Chromium context with WebGL and no page errors. Two distinct in-motion canvas frames, style selection, steering input, pause/resume and language switch were observed. Three.js MIT notice is preserved within the source HTML."
+  },
+  "github-passerggg-deepseek-v41-flash-coastal-ride-2026-11-24": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/daily-2026-11-28/passerggg-deepseek-v41-flash/",
+    "controls": {
+      "zh": "拖动环视，滚轮缩放。拖动「巡游速度」滑块，点击「车铃」「入夜」或镜头按钮切换视角。车铃音效由原作合成。",
+      "en": "Drag to orbit and scroll to zoom. Adjust the riding-speed slider and use the bell, night lighting and camera buttons. The scene synthesizes its bell audio."
+    },
+    "reviewedAt": "2026-11-28",
+    "sourceUrl": "https://github.com/passerggg/test-demo-dsv41flash",
+    "sourceSha256": "3bf1f7a26140422856f12b3c67e991b5d19f6994b73cbb1174815a530f6f4247",
+    "license": "The repository states no separate license. Original Three.js 0.170.0 MIT notice is preserved.",
+    "verifiedActions": [
+      "Riding speed changed 12 → 23 km/h",
+      "Camera changed from cruise to close-up",
+      "Clicking night changed the visible label and lighting",
+      "Clicking the bell displayed 叮铃—— feedback"
+    ],
+    "safety": "Complete source inspected. The original HTML imports one versioned jsDelivr asset, Three.js 0.170.0, with no nested imports. The archive preserves the exact CDN bytes and its MIT notice. Source uses no storage, credential access, dynamic code evaluation, navigation, forms or permission requests. It generates WebGL graphics and synthesizes audio on user interaction. Existing isolated demo origin and detail sandbox were used in Chromium with every network request fulfilled from exact archived bytes or blocked. The unchanged production HTML still requests this exact versioned jsDelivr URL; no offline or production availability is claimed by the fixture."
   }
 }

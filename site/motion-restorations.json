@@ -1137,5 +1137,16 @@
     "fullDocument": true,
     "reviewEvidence": "2026-11-27-catchup/interactive/aufkrawall/browser-receipt.json",
     "safety": "Standalone HTML, inline CSS and native SMIL only. The commit and live author Pages bytes match. No scripts, dependencies or observed outbound requests. The browser measured the original crank transform changing and captured two distinct frames. Automatic playback is the only observed behavior."
+  },
+  "github-passerggg-deepseek-v41-flash-coastal-ride-2026-11-24": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/passerggg/test-demo-dsv41flash",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/passerggg/test-demo-dsv41flash/1cf81db057d0fb787d6ae928b6a20da6afae823f/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/daily-2026-11-28/passerggg-deepseek-v41-flash/",
+    "sha256": "3bf1f7a26140422856f12b3c67e991b5d19f6994b73cbb1174815a530f6f4247",
+    "sourceBytes": 114771,
+    "fullDocument": true,
+    "reviewEvidence": "2026-11-28-1500-daily/interactive/passerggg/review.json",
+    "safety": "Complete source inspected. The original HTML imports one versioned jsDelivr asset, Three.js 0.170.0, with no nested imports. The archive preserves the exact CDN bytes and its MIT notice. Source uses no storage, credential access, dynamic code evaluation, navigation, forms or permission requests. It generates WebGL graphics and synthesizes audio on user interaction. Existing isolated demo origin and detail sandbox were used in Chromium with every network request fulfilled from exact archived bytes or blocked. The unchanged production HTML still requests this exact versioned jsDelivr URL; no offline or production availability is claimed by the fixture."
   }
 }
