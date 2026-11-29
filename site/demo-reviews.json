@@ -179,5 +179,23 @@
       "Clicking the bell displayed 叮铃—— feedback"
     ],
     "safety": "Complete source inspected. The original HTML imports one versioned jsDelivr asset, Three.js 0.170.0, with no nested imports. The archive preserves the exact CDN bytes and its MIT notice. Source uses no storage, credential access, dynamic code evaluation, navigation, forms or permission requests. It generates WebGL graphics and synthesizes audio on user interaction. Existing isolated demo origin and detail sandbox were used in Chromium with every network request fulfilled from exact archived bytes or blocked. The unchanged production HTML still requests this exact versioned jsDelivr URL; no offline or production availability is claimed by the fixture."
+  },
+  "linuxdo-ycc38-opus56-island-ride-2026-11-24": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/daily-2026-11-29/ycc38-island-ride/",
+    "reviewedAt": "2026-11-29",
+    "sourceUrl": "https://linux.do/t/topic/3235763",
+    "sourceSha256": "bf0595242e61204078385e025f2a5524a9feeaa6a95ea0034c3fd10abcf73da5",
+    "controls": {
+      "zh": "拖动环视，滚轮缩放。用 W/S 调踏力，A/D 换车道，数字键 1–8 切换机位。可拖动时刻滑块并用「换漆」按钮改变车身配色。",
+      "en": "Drag to orbit or scroll to zoom. W/S change pedaling effort, A/D change lanes, and 1–8 select cameras. Use the time slider and bike paint button to change the lighting and bicycle color."
+    },
+    "license": "The author shared the public live page and downloadable archive for viewing. No separate work license was located. Inline Three.js r187 MIT attribution is preserved.",
+    "verifiedActions": [
+      "Raised pedal effort with the slider to 冲刺 (sprint)",
+      "Switched with key 3 from 侧拍 (side camera) to 尾随 (follow camera)",
+      "Moved the time slider from 17:11 to 00:00",
+      "Changed bicycle paint, receiving 海松绿 feedback"
+    ],
+    "safety": "Static review of the exact head and two inline scripts found no external URLs loaded by the document, storage, credential APIs, dynamic code execution, frame or top-level navigation, forms, worker creation or messaging. The app implements procedural WebGL, shader setup, DOM, pointer and keyboard controls, and opt-in synthesized WebAudio. The inlined Three.js r187 MIT attribution is retained. A production-shaped cross-origin sandbox in Chrome served only the archived exact HTML and the fixture parent, and recorded no requested or blocked external resource and no page error."
   }
 }

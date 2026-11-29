@@ -1148,5 +1148,16 @@
     "fullDocument": true,
     "reviewEvidence": "2026-11-28-1500-daily/interactive/passerggg/review.json",
     "safety": "Complete source inspected. The original HTML imports one versioned jsDelivr asset, Three.js 0.170.0, with no nested imports. The archive preserves the exact CDN bytes and its MIT notice. Source uses no storage, credential access, dynamic code evaluation, navigation, forms or permission requests. It generates WebGL graphics and synthesizes audio on user interaction. Existing isolated demo origin and detail sandbox were used in Chromium with every network request fulfilled from exact archived bytes or blocked. The unchanged production HTML still requests this exact versioned jsDelivr URL; no offline or production availability is claimed by the fixture."
+  },
+  "linuxdo-ycc38-opus56-island-ride-2026-11-24": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3235763",
+    "sourceCodeUrl": "https://zany-sunspot-5inqp.ship.place/",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/daily-2026-11-29/ycc38-island-ride/",
+    "sha256": "bf0595242e61204078385e025f2a5524a9feeaa6a95ea0034c3fd10abcf73da5",
+    "sourceBytes": 863103,
+    "fullDocument": true,
+    "reviewEvidence": "2026-11-29-1500-daily/interactive/ycc38/review.json",
+    "safety": "Static review of the exact head and two inline scripts found no external URLs loaded by the document, storage, credential APIs, dynamic code execution, frame or top-level navigation, forms, worker creation or messaging. The app implements procedural WebGL, shader setup, DOM, pointer and keyboard controls, and opt-in synthesized WebAudio. The inlined Three.js r187 MIT attribution is retained. A production-shaped cross-origin sandbox in Chrome served only the archived exact HTML and the fixture parent, and recorded no requested or blocked external resource and no page error."
   }
 }
