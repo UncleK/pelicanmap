@@ -1159,5 +1159,16 @@
     "fullDocument": true,
     "reviewEvidence": "2026-11-29-1500-daily/interactive/ycc38/review.json",
     "safety": "Static review of the exact head and two inline scripts found no external URLs loaded by the document, storage, credential APIs, dynamic code execution, frame or top-level navigation, forms, worker creation or messaging. The app implements procedural WebGL, shader setup, DOM, pointer and keyboard controls, and opt-in synthesized WebAudio. The inlined Three.js r187 MIT attribution is retained. A production-shaped cross-origin sandbox in Chrome served only the archived exact HTML and the fixture parent, and recorded no requested or blocked external resource and no page error."
+  },
+  "linuxdo-licoy-gemini4-neon-pelican-pedal-run-2026-11-30": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3271108",
+    "sourceCodeUrl": "https://github.com/Licoy/tihuqiche/tree/4799e11d804d81d89602f1c651a125fa1507343b",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/daily-2026-11-30/licoy-neon-pedal-run/",
+    "sha256": "974606d0995371a07583fb645b870013eeba35a35f2fb2cf48642ee212333056",
+    "sourceBytes": 1474335,
+    "fullDocument": true,
+    "reviewEvidence": "2026-11-30-1500-daily/interactive/licoy/review.json",
+    "safety": "Fixed source and exact GitHub Pages offline asset audited. The binary matches the GitHub Actions release artifact and embeds scripts, styles, images, and Three.js. Game-namespaced preferences, progress and appearance may be shared with the legacy mirror; seeded v3 progress and an unrelated key were preserved byte-for-byte through mount, actual gameplay and pause. The game can copy share text only after explicit interaction. Isolated Chromium denied clipboard, device permissions, workers, and external requests, and served only the fixture and original HTML with no outbound attempt or browser error."
   }
 }

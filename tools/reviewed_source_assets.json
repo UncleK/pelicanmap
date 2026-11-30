@@ -39442,5 +39442,81 @@
         "model": "Claude Fable 5.2"
       }
     ]
+  },
+  {
+    "url": "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+    "path": "pelican-archive/research/2026-11-30-1500-daily/svg/sulat-neon-panel-original.png",
+    "bytes": 499083,
+    "sha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+    "bindings": [
+      {
+        "sourceUrl": "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+        "model": "Kimi K3.1 Pro"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+        "model": "DeepSeek V4.1 Flash"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+        "model": "Claude Opus 5.5"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+        "model": "Gemini 4 Neon"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+        "model": "GPT-6.2 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://svg-animals-1f0k.zai.site/pelican-tandem.svg",
+    "path": "pelican-archive/research/2026-11-30-1500-daily/motion/czss/pelican-tandem.svg",
+    "sha256": "ca4557f7b37a571e32c957b4e629c723b07644a9d8bf21e91511511e39af2463",
+    "bytes": 24946,
+    "bindings": [
+      {
+        "sourceUrl": "https://www.nodeseek.com/post-1076585-1",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://svg-animals-1f0k.zai.site/1-pelican-tandem.gif",
+    "path": "pelican-archive/research/2026-11-30-1500-daily/motion/czss/1-pelican-tandem.gif",
+    "sha256": "2707fd430946bf1470d9002f514ee7af8d74c5e4815dc5eb26cdea787f508d80",
+    "bytes": 2379063,
+    "bindings": [
+      {
+        "sourceUrl": "https://www.nodeseek.com/post-1076585-1",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kevinshow0522/pelican-bike-test-claude/09c43c3dccbf510a4e888dfe4d8167472a1fad97/video/pelican-6000-years_720p.mp4",
+    "path": "pelican-archive/research/2026-11-30-1500-daily/motion/kevin/original.mp4",
+    "sha256": "6371be5b00a3ca14b92d030f46343926e2872a5438ecccd69d345c0315eae5b2",
+    "bytes": 92799505,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/kevinshow0522/pelican-bike-test-claude/commit/09c43c3dccbf510a4e888dfe4d8167472a1fad97",
+        "model": "Claude Opus 5.5"
+      }
+    ]
+  },
+  {
+    "url": "https://tihuqiche.com/offline.html",
+    "path": "pelican-archive/research/2026-11-30-1500-daily/interactive/licoy/offline.html",
+    "sha256": "974606d0995371a07583fb645b870013eeba35a35f2fb2cf48642ee212333056",
+    "bytes": 1474335,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3271108",
+        "model": "Gemini 4 Neon"
+      }
+    ]
   }
 ]

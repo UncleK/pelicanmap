@@ -401252,5 +401252,884 @@
       "sourcePublicationTimestampBeijing": "2026-11-23T00:37:40+08:00"
     },
     "sourcePublicationDate": "2026-11-22"
+  },
+  {
+    "id": "sulat-jpcaparas-kimi-k31-pro-pelican-svg-2026-11-29",
+    "originalId": "sulat-jpcaparas-kimi-k31-pro-pelican-svg-2026-11-29",
+    "kind": "timeline",
+    "title": "Kimi K3.1 Pro · Sulat 鹈鹕骑车 SVG 预览",
+    "model": "Kimi K3.1 Pro",
+    "author": "JP Caparas",
+    "date": "2026-11-29",
+    "month": "2026-11",
+    "notes": "JP Caparas 在 OpenCode 1.19.6 无界面模式中进行单次对比，用 Chromium 渲染各个 SVG。左上格的白鹈鹕带有淡蓝翅膀，骑一辆青色自行车，身后有太阳和云。馆藏保留作者公开的对照图和此格的原像素裁切。来源采用原文公开日，单次运行的生成时间与 SVG 源文件未公开。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-kimi-k31-pro.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "sha256": "f95c862e8faf97a2e2ee5da6a6896a491c74e4cfcf92acea0c524c5e9eda6c55",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+          "box": [
+            0,
+            40,
+            500,
+            415
+          ],
+          "pixelSha256": "8d3afea6cf4316b5fb1cfc84152fafe75e8e87967983707625d39a9b86f7b5a7"
+        },
+        "caption": "作者公开对照图中的原像素裁切",
+        "captionEn": "Pixel-identical crop from the author’s comparison",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-11-30-1500-daily/sulat-neon-astra-six-setup-comparison-original.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "sha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+        "detailOnly": true,
+        "caption": "作者公开的完整六组 PNG 对照图",
+        "captionEn": "Author’s complete six-setup PNG comparison",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-kimi-k31-pro.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-jpcaparas-kimi-k31-pro-pelican-svg-2026-11-29/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-jpcaparas-kimi-k31-pro-pelican-svg-2026-11-29/",
+    "markdown": "/specimens/sulat-jpcaparas-kimi-k31-pro-pelican-svg-2026-11-29/index.md",
+    "updated": "2026-11-30",
+    "rights": "保留作者 JP Caparas 与 Sulat 署名、原文和公开的完整对照图。来源未单列图像许可。",
+    "i18n": {
+      "en": {
+        "title": "Kimi K3.1 Pro · Sulat Pelican SVG Preview",
+        "model": "Kimi K3.1 Pro",
+        "notes": "JP Caparas used OpenCode 1.19.6 in headless mode for this single-run comparison. The author rendered the SVGs in headless Chromium. The top-left panel shows a white pelican with a pale blue wing on a teal bicycle, with a low sun and cloud. The archive preserves the published comparison image and the exact pixels of this panel. The date follows the article publication. The source does not provide the exact generation time or standalone SVG bytes.",
+        "rights": "The archive credits JP Caparas and Sulat and preserves their published comparison image and article link. The source gives no separate image license.",
+        "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+        "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "https://news.sulat.com/wp-json/wp/v2/media/13420"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Kimi K3.1 Pro"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/11/29/neon-steering-astra/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Kimi K3.1 Pro",
+      "sourcePanelLabel": "Kimi K3.1 Pro",
+      "sourcePanelPosition": "top-left",
+      "harness": "OpenCode 1.19.6",
+      "mode": "headless",
+      "sourceCodeAvailable": false,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-11-29",
+    "cropProvenance": {
+      "original": "/media/collected/2026-11-30-1500-daily/sulat-neon-astra-six-setup-comparison-original.png",
+      "crop": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-kimi-k31-pro.png",
+      "box": [
+        0,
+        40,
+        500,
+        415
+      ],
+      "sourceSha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+      "cropSha256": "f95c862e8faf97a2e2ee5da6a6896a491c74e4cfcf92acea0c524c5e9eda6c55",
+      "pixelSha256": "8d3afea6cf4316b5fb1cfc84152fafe75e8e87967983707625d39a9b86f7b5a7"
+    }
+  },
+  {
+    "id": "sulat-jpcaparas-deepseek-v41-flash-pelican-svg-2026-11-29",
+    "originalId": "sulat-jpcaparas-deepseek-v41-flash-pelican-svg-2026-11-29",
+    "kind": "timeline",
+    "title": "DeepSeek V4.1 Flash · Sulat 鹈鹕骑车 SVG 预览",
+    "model": "DeepSeek V4.1 Flash",
+    "author": "JP Caparas",
+    "date": "2026-11-29",
+    "month": "2026-11",
+    "notes": "JP Caparas 在 OpenCode 1.19.6 无界面模式中进行单次对比，用 Chromium 渲染各个 SVG。上中格的奶油色鹈鹕有圆润的翅膀，骑着深青色车架的自行车，身后有一轮浅色太阳。馆藏保留作者公开的对照图和此格的原像素裁切。来源采用原文公开日，单次运行的生成时间与 SVG 源文件未公开。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-deepseek-v41-flash.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "sha256": "c95dc9d2398c0a960e7d37fc1e7e3868448137274c2457f30e18664529544e7c",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+          "box": [
+            500,
+            40,
+            1000,
+            415
+          ],
+          "pixelSha256": "85bc0d582a112960bc944319dadcf211d7847a5b350c2b8d327ddb8ab12315a0"
+        },
+        "caption": "作者公开对照图中的原像素裁切",
+        "captionEn": "Pixel-identical crop from the author’s comparison",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-11-30-1500-daily/sulat-neon-astra-six-setup-comparison-original.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "sha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+        "detailOnly": true,
+        "caption": "作者公开的完整六组 PNG 对照图",
+        "captionEn": "Author’s complete six-setup PNG comparison",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-deepseek-v41-flash.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-jpcaparas-deepseek-v41-flash-pelican-svg-2026-11-29/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-jpcaparas-deepseek-v41-flash-pelican-svg-2026-11-29/",
+    "markdown": "/specimens/sulat-jpcaparas-deepseek-v41-flash-pelican-svg-2026-11-29/index.md",
+    "updated": "2026-11-30",
+    "rights": "保留作者 JP Caparas 与 Sulat 署名、原文和公开的完整对照图。来源未单列图像许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek V4.1 Flash · Sulat Pelican SVG Preview",
+        "model": "DeepSeek V4.1 Flash",
+        "notes": "JP Caparas used OpenCode 1.19.6 in headless mode for this single-run comparison. The author rendered the SVGs in headless Chromium. The top-center panel shows a cream pelican with a rounded wing, a dark teal frame and a pale sun. The archive preserves the published comparison image and the exact pixels of this panel. The date follows the article publication. The source does not provide the exact generation time or standalone SVG bytes.",
+        "rights": "The archive credits JP Caparas and Sulat and preserves their published comparison image and article link. The source gives no separate image license.",
+        "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+        "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "https://news.sulat.com/wp-json/wp/v2/media/13420"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek V4.1 Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/11/29/neon-steering-astra/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek V4.1 Flash",
+      "sourcePanelLabel": "DeepSeek V4.1 Flash",
+      "sourcePanelPosition": "top-center",
+      "harness": "OpenCode 1.19.6",
+      "mode": "headless",
+      "sourceCodeAvailable": false,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-11-29",
+    "cropProvenance": {
+      "original": "/media/collected/2026-11-30-1500-daily/sulat-neon-astra-six-setup-comparison-original.png",
+      "crop": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-deepseek-v41-flash.png",
+      "box": [
+        500,
+        40,
+        1000,
+        415
+      ],
+      "sourceSha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+      "cropSha256": "c95dc9d2398c0a960e7d37fc1e7e3868448137274c2457f30e18664529544e7c",
+      "pixelSha256": "85bc0d582a112960bc944319dadcf211d7847a5b350c2b8d327ddb8ab12315a0"
+    }
+  },
+  {
+    "id": "sulat-jpcaparas-claude-opus-55-pelican-svg-2026-11-29",
+    "originalId": "sulat-jpcaparas-claude-opus-55-pelican-svg-2026-11-29",
+    "kind": "timeline",
+    "title": "Claude Opus 5.5 · Sulat 鹈鹕骑车 SVG 预览",
+    "model": "Claude Opus 5.5",
+    "author": "JP Caparas",
+    "date": "2026-11-29",
+    "month": "2026-11",
+    "notes": "JP Caparas 在 OpenCode 1.19.6 无界面模式中进行单次对比，用 Chromium 渲染各个 SVG。右上格的长颈鹈鹕骑红色自行车，画面有草绿色地面和蓝色速度线。馆藏保留作者公开的对照图和此格的原像素裁切。来源采用原文公开日，单次运行的生成时间与 SVG 源文件未公开。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-claude-opus-55.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "sha256": "df7a9efc97ba42f799e0b6e111b490dcf1288b675f827fbcdfa701b86f655873",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+          "box": [
+            1000,
+            40,
+            1500,
+            415
+          ],
+          "pixelSha256": "6751599a96c0df927e5acaef6d00ff2a2a98dbb41de931a787668bbc9a2a4050"
+        },
+        "caption": "作者公开对照图中的原像素裁切",
+        "captionEn": "Pixel-identical crop from the author’s comparison",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-11-30-1500-daily/sulat-neon-astra-six-setup-comparison-original.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "sha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+        "detailOnly": true,
+        "caption": "作者公开的完整六组 PNG 对照图",
+        "captionEn": "Author’s complete six-setup PNG comparison",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-claude-opus-55.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-jpcaparas-claude-opus-55-pelican-svg-2026-11-29/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-jpcaparas-claude-opus-55-pelican-svg-2026-11-29/",
+    "markdown": "/specimens/sulat-jpcaparas-claude-opus-55-pelican-svg-2026-11-29/index.md",
+    "updated": "2026-11-30",
+    "rights": "保留作者 JP Caparas 与 Sulat 署名、原文和公开的完整对照图。来源未单列图像许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.5 · Sulat Pelican SVG Preview",
+        "model": "Claude Opus 5.5",
+        "notes": "JP Caparas used OpenCode 1.19.6 in headless mode for this single-run comparison. The author rendered the SVGs in headless Chromium. The top-right panel shows a long-necked pelican on a red bicycle over a grass-green band, with blue motion strokes. The archive preserves the published comparison image and the exact pixels of this panel. The date follows the article publication. The source does not provide the exact generation time or standalone SVG bytes.",
+        "rights": "The archive credits JP Caparas and Sulat and preserves their published comparison image and article link. The source gives no separate image license.",
+        "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+        "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "https://news.sulat.com/wp-json/wp/v2/media/13420"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/11/29/neon-steering-astra/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.5",
+      "sourcePanelLabel": "Claude Opus 5.5",
+      "sourcePanelPosition": "top-right",
+      "harness": "OpenCode 1.19.6",
+      "mode": "headless",
+      "sourceCodeAvailable": false,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-11-29",
+    "cropProvenance": {
+      "original": "/media/collected/2026-11-30-1500-daily/sulat-neon-astra-six-setup-comparison-original.png",
+      "crop": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-claude-opus-55.png",
+      "box": [
+        1000,
+        40,
+        1500,
+        415
+      ],
+      "sourceSha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+      "cropSha256": "df7a9efc97ba42f799e0b6e111b490dcf1288b675f827fbcdfa701b86f655873",
+      "pixelSha256": "6751599a96c0df927e5acaef6d00ff2a2a98dbb41de931a787668bbc9a2a4050"
+    }
+  },
+  {
+    "id": "sulat-jpcaparas-gemini-4-neon-pelican-svg-2026-11-29",
+    "originalId": "sulat-jpcaparas-gemini-4-neon-pelican-svg-2026-11-29",
+    "kind": "timeline",
+    "title": "Gemini 4 Neon · Sulat 鹈鹕骑车 SVG 预览",
+    "model": "Gemini 4 Neon",
+    "author": "JP Caparas",
+    "date": "2026-11-29",
+    "month": "2026-11",
+    "notes": "JP Caparas 在 OpenCode 1.19.6 无界面模式中进行单次对比，用 Chromium 渲染各个 SVG。作者记载 Neon 自定义模型的思考档位为 Low。左下格的鹈鹕骑红色自行车沿浅棕色道路前进，背景有蓝色地平线和白云。馆藏保留作者公开的对照图和此格的原像素裁切。来源采用原文公开日，单次运行的生成时间与 SVG 源文件未公开。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Low",
+    "promptCategory": "classic",
+    "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-gemini-4-neon.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "sha256": "ec8c04bbd9f3428f8c218c817709b78a5d15a9f91db1d77570dcf329cb800854",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+          "box": [
+            0,
+            455,
+            500,
+            830
+          ],
+          "pixelSha256": "0b3dcc702776496b821a276eb491deb32600ca64e7dbf5d7a2d96d5d134c02b3"
+        },
+        "caption": "作者公开对照图中的原像素裁切",
+        "captionEn": "Pixel-identical crop from the author’s comparison",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-11-30-1500-daily/sulat-neon-astra-six-setup-comparison-original.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "sha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+        "detailOnly": true,
+        "caption": "作者公开的完整六组 PNG 对照图",
+        "captionEn": "Author’s complete six-setup PNG comparison",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-gemini-4-neon.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-jpcaparas-gemini-4-neon-pelican-svg-2026-11-29/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-jpcaparas-gemini-4-neon-pelican-svg-2026-11-29/",
+    "markdown": "/specimens/sulat-jpcaparas-gemini-4-neon-pelican-svg-2026-11-29/index.md",
+    "updated": "2026-11-30",
+    "rights": "保留作者 JP Caparas 与 Sulat 署名、原文和公开的完整对照图。来源未单列图像许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Neon · Sulat Pelican SVG Preview",
+        "model": "Gemini 4 Neon",
+        "notes": "JP Caparas used OpenCode 1.19.6 in headless mode for this single-run comparison. The author configured Neon with the Low thinking setting. The author rendered the SVGs in headless Chromium. The bottom-left panel shows a pelican riding a red bicycle along a tan road, with a blue horizon and white clouds. The archive preserves the published comparison image and the exact pixels of this panel. The date follows the article publication. The source does not provide the exact generation time or standalone SVG bytes.",
+        "rights": "The archive credits JP Caparas and Sulat and preserves their published comparison image and article link. The source gives no separate image license.",
+        "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+        "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "https://news.sulat.com/wp-json/wp/v2/media/13420"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Neon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/11/29/neon-steering-astra/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini 4 Neon",
+      "sourcePanelLabel": "Gemini 4 Neon",
+      "sourcePanelPosition": "bottom-left",
+      "sourceModelId": "gemini-4-neon",
+      "sourceReasoningEffort": "low",
+      "harness": "OpenCode 1.19.6",
+      "mode": "headless",
+      "sourceCodeAvailable": false,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-11-29",
+    "cropProvenance": {
+      "original": "/media/collected/2026-11-30-1500-daily/sulat-neon-astra-six-setup-comparison-original.png",
+      "crop": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-gemini-4-neon.png",
+      "box": [
+        0,
+        455,
+        500,
+        830
+      ],
+      "sourceSha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+      "cropSha256": "ec8c04bbd9f3428f8c218c817709b78a5d15a9f91db1d77570dcf329cb800854",
+      "pixelSha256": "0b3dcc702776496b821a276eb491deb32600ca64e7dbf5d7a2d96d5d134c02b3"
+    }
+  },
+  {
+    "id": "sulat-jpcaparas-gpt-62-astra-pelican-svg-2026-11-29",
+    "originalId": "sulat-jpcaparas-gpt-62-astra-pelican-svg-2026-11-29",
+    "kind": "timeline",
+    "title": "GPT-6.2 Astra · Sulat 鹈鹕骑车 SVG 预览",
+    "model": "GPT-6.2 Astra",
+    "author": "JP Caparas",
+    "date": "2026-11-29",
+    "month": "2026-11",
+    "notes": "JP Caparas 在 OpenCode 1.19.6 无界面模式中进行单次对比，用 Chromium 渲染各个 SVG。下中格的深线描鹈鹕骑青色自行车，背景有一轮大太阳和浅色水面。馆藏保留作者公开的对照图和此格的原像素裁切。来源采用原文公开日，单次运行的生成时间与 SVG 源文件未公开。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-gpt-62-astra.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "sha256": "23ba626c7ce2ba2da9f06882b6ff1fbf7976b46330dddcb8fb1fe290477516ab",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+          "box": [
+            500,
+            455,
+            1000,
+            830
+          ],
+          "pixelSha256": "f14f67800c77e811caa9d3f44929677d11148af529e9ebf73b8c5f4f33d95e44"
+        },
+        "caption": "作者公开对照图中的原像素裁切",
+        "captionEn": "Pixel-identical crop from the author’s comparison",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-11-30-1500-daily/sulat-neon-astra-six-setup-comparison-original.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "sha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+        "detailOnly": true,
+        "caption": "作者公开的完整六组 PNG 对照图",
+        "captionEn": "Author’s complete six-setup PNG comparison",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-gpt-62-astra.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-jpcaparas-gpt-62-astra-pelican-svg-2026-11-29/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-jpcaparas-gpt-62-astra-pelican-svg-2026-11-29/",
+    "markdown": "/specimens/sulat-jpcaparas-gpt-62-astra-pelican-svg-2026-11-29/index.md",
+    "updated": "2026-11-30",
+    "rights": "保留作者 JP Caparas 与 Sulat 署名、原文和公开的完整对照图。来源未单列图像许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Astra · Sulat Pelican SVG Preview",
+        "model": "GPT-6.2 Astra",
+        "notes": "JP Caparas used OpenCode 1.19.6 in headless mode for this single-run comparison. The author rendered the SVGs in headless Chromium. The bottom-center panel shows a dark-outlined pelican on a teal bicycle against a large sun and pale water. The archive preserves the published comparison image and the exact pixels of this panel. The date follows the article publication. The source does not provide the exact generation time or standalone SVG bytes.",
+        "rights": "The archive credits JP Caparas and Sulat and preserves their published comparison image and article link. The source gives no separate image license.",
+        "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/11/29/neon-steering-astra/",
+        "https://news.sulat.com/wp-content/uploads/2026/11/pelican-on-bicycle-six-models-incl-neon-astra.png",
+        "https://news.sulat.com/wp-json/wp/v2/media/13420"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/11/29/neon-steering-astra/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.2 Astra",
+      "sourcePanelLabel": "GPT-6.2 Astra",
+      "sourcePanelPosition": "bottom-center",
+      "sourceModelId": "gpt-6.2-astra",
+      "harness": "OpenCode 1.19.6",
+      "mode": "headless",
+      "sourceCodeAvailable": false,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-11-29",
+    "cropProvenance": {
+      "original": "/media/collected/2026-11-30-1500-daily/sulat-neon-astra-six-setup-comparison-original.png",
+      "crop": "/media/collected/2026-11-30-1500-daily/sulat-neon-comparison-gpt-62-astra.png",
+      "box": [
+        500,
+        455,
+        1000,
+        830
+      ],
+      "sourceSha256": "4e3deca985b878897cd9d2057ef2d8ee5d2b9602ecd8370d6f33403c94c97aee",
+      "cropSha256": "23ba626c7ce2ba2da9f06882b6ff1fbf7976b46330dddcb8fb1fe290477516ab",
+      "pixelSha256": "f14f67800c77e811caa9d3f44929677d11148af529e9ebf73b8c5f4f33d95e44"
+    }
+  },
+  {
+    "id": "nodeseek-czss-glm54-pelican-tandem-smil-2026-11-24",
+    "originalId": "nodeseek-czss-glm54-pelican-tandem-smil-2026-11-24",
+    "kind": "timeline",
+    "title": "GLM-5.4 · 两只鹈鹕共骑双人车",
+    "model": "GLM-5.4",
+    "author": "czss",
+    "date": "2026-11-24",
+    "month": "2026-11",
+    "notes": "czss 用 GLM-5.4 生成纯 SMIL 动画。两只鹈鹕骑同一辆双人车翻过山坡，地形、双脚踏板、车轮和分层背景随时间变化。来源保留原 SVG 和作者的循环 GIF，未公布完整提示词、档位或迭代次数。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://www.nodeseek.com/post-1076585-1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-30-1500-daily/nodeseek-czss-glm54-pelican-tandem-smil-2026-11-24.svg",
+        "source": "https://svg-animals-1f0k.zai.site/pelican-tandem.svg",
+        "sha256": "ca4557f7b37a571e32c957b4e629c723b07644a9d8bf21e91511511e39af2463",
+        "caption": "作者发布的完整 SMIL SVG",
+        "captionEn": "Complete author-published SMIL SVG",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-11-30-1500-daily/nodeseek-czss-glm54-pelican-tandem-smil-2026-11-24-author-preview.gif",
+        "source": "https://svg-animals-1f0k.zai.site/1-pelican-tandem.gif",
+        "sha256": "2707fd430946bf1470d9002f514ee7af8d74c5e4815dc5eb26cdea787f508d80",
+        "detailOnly": true,
+        "caption": "作者展示页的 GIF",
+        "captionEn": "Animated GIF from the author’s showcase",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-30-1500-daily/nodeseek-czss-glm54-pelican-tandem-smil-2026-11-24.svg",
+    "demoUrl": "",
+    "externalUrl": "https://svg-animals-1f0k.zai.site/",
+    "sourceCodeUrl": "https://svg-animals-1f0k.zai.site/pelican-tandem.svg",
+    "path": "/specimens/nodeseek-czss-glm54-pelican-tandem-smil-2026-11-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/nodeseek-czss-glm54-pelican-tandem-smil-2026-11-24/",
+    "markdown": "/specimens/nodeseek-czss-glm54-pelican-tandem-smil-2026-11-24/index.md",
+    "updated": "2026-11-30",
+    "rights": "署名 czss。作者在原帖直接提供 SVG 并说明可另存；未见单独的再许可声明。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.4 · Two pelicans on a tandem bicycle",
+        "model": "GLM-5.4",
+        "notes": "czss used GLM-5.4 to generate a self-contained SMIL animation. Two pelicans share a tandem bicycle on rolling hills. Terrain, pedals, wheels and parallax layers move over time. The source supplies the original SVG and its looping GIF. The full prompt, effort and iteration count were not disclosed.",
+        "rights": "Credited to czss. The post offers the SVG for saving locally. No separate reuse license was stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://www.nodeseek.com/post-1076585-1",
+        "https://svg-animals-1f0k.zai.site/",
+        "https://svg-animals-1f0k.zai.site/pelican-tandem.svg",
+        "https://svg-animals-1f0k.zai.site/1-pelican-tandem.gif"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://www.nodeseek.com/post-1076585-1",
+      "https://svg-animals-1f0k.zai.site/pelican-tandem.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GLM-5.4",
+      "sourcePublicationTimestamp": "2026-11-24T06:49:27.000Z",
+      "sourceCodeAvailable": true,
+      "promptStatus": "The author did not publish the complete prompt or reasoning level."
+    },
+    "sourcePublicationDate": "2026-11-24"
+  },
+  {
+    "id": "github-kevinshow0522-claude-opus-55-pelican-six-thousand-years-2026-11-29",
+    "originalId": "github-kevinshow0522-claude-opus-55-pelican-six-thousand-years-2026-11-29",
+    "kind": "timeline",
+    "title": "鹈鹕骑车六千年 · 一条鱼的外卖",
+    "model": "Claude Opus 5.5",
+    "author": "kevinshow0522",
+    "date": "2026-11-29",
+    "month": "2026-11",
+    "notes": "一只送外卖的鹈鹕骑过 28 个艺术史时代，把一条鱼送成了化石。作者让 Claude 编剧、用 Canvas 2D 逐帧绘制，并用 Python 合成配乐和音效。多个 Agent 分工制作场景后统一整合和质检。首次代码提交及最终视频提交均标注 Claude Opus 5.5。归档的是作者公开的完整 720p 修订成片。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/kevinshow0522/pelican-bike-test-claude/commit/09c43c3dccbf510a4e888dfe4d8167472a1fad97",
+    "format": "video",
+    "formatLabel": "视频",
+    "originalForm": "video",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-commit",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-30-1500-daily/kevinshow0522-claude-opus-55-six-thousand-years-720p.mp4",
+        "source": "https://raw.githubusercontent.com/kevinshow0522/pelican-bike-test-claude/09c43c3dccbf510a4e888dfe4d8167472a1fad97/video/pelican-6000-years_720p.mp4",
+        "sha256": "6371be5b00a3ca14b92d030f46343926e2872a5438ecccd69d345c0315eae5b2",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://raw.githubusercontent.com/kevinshow0522/pelican-bike-test-claude/09c43c3dccbf510a4e888dfe4d8167472a1fad97/video/pelican-6000-years_720p.mp4",
+          "sourceSha256": "6371be5b00a3ca14b92d030f46343926e2872a5438ecccd69d345c0315eae5b2",
+          "frameTime": 25,
+          "sha256": "d89c6c94cefb547b883553e772697233ea7c39b8197165e6c7425db88e5e9906"
+        },
+        "caption": "作者公开的完整 720p 成片",
+        "captionEn": "Complete 720p film published by the author",
+        "poster": "/media/collected/2026-11-30-1500-daily/kevinshow0522-claude-opus-55-six-thousand-years-720p-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-30-1500-daily/kevinshow0522-claude-opus-55-six-thousand-years-720p-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/kevinshow0522/pelican-bike-test-claude/tree/09c43c3dccbf510a4e888dfe4d8167472a1fad97",
+    "path": "/specimens/github-kevinshow0522-claude-opus-55-pelican-six-thousand-years-2026-11-29/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-kevinshow0522-claude-opus-55-pelican-six-thousand-years-2026-11-29/",
+    "markdown": "/specimens/github-kevinshow0522-claude-opus-55-pelican-six-thousand-years-2026-11-29/index.md",
+    "updated": "2026-11-30",
+    "rights": "保留 kevinshow0522 署名、公开成片、制作说明和固定提交。原仓库未见独立许可证，制作说明列出的字体另循其 SIL OFL 许可。",
+    "i18n": {
+      "en": {
+        "title": "Six Thousand Years of Pelican Cycling · One Fish Delivery",
+        "model": "Claude Opus 5.5",
+        "notes": "A delivery pelican cycles through 28 art-historical eras, long enough for its fish to fossilize. Claude scripted the story, drew the frames in Canvas 2D, and synthesized music and sound in Python. Multiple agents produced the scenes, then integrated and reviewed them. Both the initial code commit and final film commit credit Claude Opus 5.5. This is the complete public 720p revised film.",
+        "rights": "Credits kevinshow0522 and preserves the public film, production notes and pinned commit. The project states no separate repository license. The documented fonts have their own SIL OFL terms.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/kevinshow0522/pelican-bike-test-claude/commit/09c43c3dccbf510a4e888dfe4d8167472a1fad97",
+        "https://github.com/kevinshow0522/pelican-bike-test-claude/commit/39ee6e766e6612c6221d8e2bc7fe51310f689446",
+        "https://github.com/kevinshow0522/pelican-bike-test-claude/blob/09c43c3dccbf510a4e888dfe4d8167472a1fad97/README.md",
+        "https://github.com/kevinshow0522/pelican-bike-test-claude/blob/09c43c3dccbf510a4e888dfe4d8167472a1fad97/docs/%E5%88%B6%E4%BD%9C%E8%AF%B4%E6%98%8E_MAKING_OF.md",
+        "https://github.com/kevinshow0522/pelican-bike-test-claude/tree/09c43c3dccbf510a4e888dfe4d8167472a1fad97",
+        "https://raw.githubusercontent.com/kevinshow0522/pelican-bike-test-claude/09c43c3dccbf510a4e888dfe4d8167472a1fad97/video/pelican-6000-years_720p.mp4",
+        "https://github.com/kevinshow0522/pelican-bike-test-claude/releases"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/kevinshow0522/pelican-bike-test-claude/commit/09c43c3dccbf510a4e888dfe4d8167472a1fad97",
+      "https://github.com/kevinshow0522/pelican-bike-test-claude/commit/39ee6e766e6612c6221d8e2bc7fe51310f689446",
+      "https://github.com/kevinshow0522/pelican-bike-test-claude/blob/09c43c3dccbf510a4e888dfe4d8167472a1fad97/README.md",
+      "https://github.com/kevinshow0522/pelican-bike-test-claude/blob/09c43c3dccbf510a4e888dfe4d8167472a1fad97/docs/%E5%88%B6%E4%BD%9C%E8%AF%B4%E6%98%8E_MAKING_OF.md"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.5",
+      "sourcePublicationTimestamp": "2026-11-29T07:26:13Z",
+      "tool": "Claude, HTML Canvas 2D, Python (NumPy/SciPy), FFmpeg",
+      "sourceCodeAvailable": true,
+      "promptStatus": "Complete author prompt and independent subagent configurations were not published. The source states multiple agents produced scenes before assembly."
+    },
+    "sourcePublicationDate": "2026-11-29"
+  },
+  {
+    "id": "linuxdo-licoy-gemini4-neon-pelican-pedal-run-2026-11-30",
+    "originalId": "linuxdo-licoy-gemini4-neon-pelican-pedal-run-2026-11-30",
+    "kind": "timeline",
+    "title": "鹈鹕骑车 · Gemini 4 Neon 重构版",
+    "model": "Gemini 4 Neon",
+    "author": "Licoy",
+    "date": "2026-11-30",
+    "month": "2026-11",
+    "notes": "Licoy 使用 Gemini 4 Neon 重构既有《鹈鹕骑车》小游戏，并说明上一版使用 GPT-6 Astra。这个版本延续原游戏与十二条路线，重做鹈鹕、自行车、各站场景及合成音乐，加入首页自由环绕和骑行中的五个机位。型号为作者自报。保留作者发布的完整离线 HTML，静态预览截自原件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3271108",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-11-30-1500-daily/licoy-neon-pedal-run-browser-frame.png",
+        "source": "https://tihuqiche.com/offline.html",
+        "sha256": "b1ee181667d656cf676763f754c4077d2ae3efa788356938799e58bd471f1d4f",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "974606d0995371a07583fb645b870013eeba35a35f2fb2cf48642ee212333056",
+          "frameSha256": "b1ee181667d656cf676763f754c4077d2ae3efa788356938799e58bd471f1d4f",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "method": "Chrome in-game screenshot from the exact creator-distributed HTML in a cross-origin sandbox with all unrelated requests denied."
+        },
+        "caption": "隔离浏览器实际运行作者原 HTML 的关卡截帧",
+        "captionEn": "In-game frame captured from the creator’s exact HTML in an isolated browser",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-11-30-1500-daily/licoy-neon-pedal-run-browser-frame.png",
+    "demoUrl": "",
+    "externalUrl": "https://tihuqiche.com/",
+    "sourceCodeUrl": "https://github.com/Licoy/tihuqiche/tree/4799e11d804d81d89602f1c651a125fa1507343b",
+    "path": "/specimens/linuxdo-licoy-gemini4-neon-pelican-pedal-run-2026-11-30/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-licoy-gemini4-neon-pelican-pedal-run-2026-11-30/",
+    "markdown": "/specimens/linuxdo-licoy-gemini4-neon-pelican-pedal-run-2026-11-30/index.md",
+    "updated": "2026-11-30",
+    "rights": "作品署名 Licoy，仓库以 MIT 许可发布。保留发布包的项目与 Three.js 完整许可声明。",
+    "i18n": {
+      "en": {
+        "title": "Pelican Pedal Run · Gemini 4 Neon revision",
+        "model": "Gemini 4 Neon",
+        "notes": "Licoy used Gemini 4 Neon to refactor Pelican Pedal Run and reports that the preceding version used GPT-6 Astra. This revision keeps the existing game and twelve routes. It reworks the rider, bicycle, landmarks and synthesized music, and adds a home orbit view and five ride cameras. Model attribution is creator-reported. The complete distributed offline HTML is preserved and the still is captured from it.",
+        "rights": "MIT. The complete project and Three.js notices from the published distribution are retained.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3271108",
+        "https://linux.do/t/topic/3271108/2",
+        "https://t.me/linux_do_channel/584466",
+        "https://github.com/Licoy/tihuqiche/tree/4799e11d804d81d89602f1c651a125fa1507343b",
+        "https://github.com/Licoy/tihuqiche/commit/4799e11d804d81d89602f1c651a125fa1507343b",
+        "https://github.com/Licoy/tihuqiche/actions/runs/46336753658",
+        "https://tihuqiche.com/offline.html",
+        "https://tihuqiche.com/",
+        "https://pelicanmap.aveniqa.com/specimens/tihuqiche-game-157f212e/"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Neon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3271108",
+      "https://linux.do/t/topic/3271108/2",
+      "https://github.com/Licoy/tihuqiche/commit/4799e11d804d81d89602f1c651a125fa1507343b"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini 4 Neon",
+      "sourceCodeAvailable": true,
+      "sourceArtifactRevision": "4799e11d804d81d89602f1c651a125fa1507343b",
+      "workflow": "AI-assisted refactor of Licoy’s existing Three.js game",
+      "priorArchiveId": "tihuqiche-game-157f212e",
+      "previousVersionModelClaim": "GPT-6 Astra, retrospective creator statement with no claim about exact archive byte revision"
+    },
+    "sourcePublicationDate": "2026-11-30",
+    "frameProvenance": {
+      "sourceHtml": "https://tihuqiche.com/offline.html",
+      "sourceHtmlSha256": "974606d0995371a07583fb645b870013eeba35a35f2fb2cf48642ee212333056",
+      "frameSha256": "b1ee181667d656cf676763f754c4077d2ae3efa788356938799e58bd471f1d4f",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "method": "Chrome in-game screenshot from the exact creator-distributed HTML in a cross-origin sandbox with all unrelated requests denied."
+    }
   }
 ]

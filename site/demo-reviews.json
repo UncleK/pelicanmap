@@ -197,5 +197,22 @@
       "Changed bicycle paint, receiving 海松绿 feedback"
     ],
     "safety": "Static review of the exact head and two inline scripts found no external URLs loaded by the document, storage, credential APIs, dynamic code execution, frame or top-level navigation, forms, worker creation or messaging. The app implements procedural WebGL, shader setup, DOM, pointer and keyboard controls, and opt-in synthesized WebAudio. The inlined Three.js r187 MIT attribution is retained. A production-shaped cross-origin sandbox in Chrome served only the archived exact HTML and the fixture parent, and recorded no requested or blocked external resource and no page error."
+  },
+  "linuxdo-licoy-gemini4-neon-pelican-pedal-run-2026-11-30": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/daily-2026-11-30/licoy-neon-pedal-run/",
+    "reviewedAt": "2026-11-30",
+    "sourceUrl": "https://linux.do/t/topic/3271108",
+    "sourceSha256": "974606d0995371a07583fb645b870013eeba35a35f2fb2cf48642ee212333056",
+    "controls": {
+      "zh": "点击「出发」。左右方向键换道，↑ / W 跳跃，↓ / S 低头，V 切换机位，P 暂停。",
+      "en": "Choose Start. Use Left/Right to change lanes, Up or W to jump, Down or S to duck, V to switch cameras and P to pause."
+    },
+    "license": "MIT. The complete project and Three.js notices from the published distribution are retained.",
+    "verifiedActions": [
+      "Started campaign and rode 0–4 meters; V changed chase to low sprint and P opened the pause overlay.",
+      "Home V changed from main rider view to orbit. Observed 12 route cards, five in-game cameras, and two local co-op configuration seats.",
+      "Existing v3 progress selected stage 02. Seeded game keys and an unrelated key remained byte-identical."
+    ],
+    "safety": "Fixed source and exact GitHub Pages offline asset audited. The binary matches the GitHub Actions release artifact and embeds scripts, styles, images, and Three.js. Game-namespaced preferences, progress and appearance may be shared with the legacy mirror; seeded v3 progress and an unrelated key were preserved byte-for-byte through mount, actual gameplay and pause. The game can copy share text only after explicit interaction. Isolated Chromium denied clipboard, device permissions, workers, and external requests, and served only the fixture and original HTML with no outbound attempt or browser error."
   }
 }
