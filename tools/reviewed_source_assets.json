@@ -39518,5 +39518,233 @@
         "model": "Gemini 4 Neon"
       }
     ]
+  },
+  {
+    "url": "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261113/01_pelican_sheet.png",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/independent/laojin-hydrogen-01_pelican_sheet.png",
+    "sha256": "ad4cecca921a145e625f86bc749fa6289c7f249de02510e620c582d001b24410",
+    "bytes": 1613666,
+    "bindings": [
+      {
+        "sourceUrl": "https://laojin.blog/blog/20261113_gemini_4_hydrogen_review",
+        "model": "Gemini 4 Hydrogen"
+      }
+    ]
+  },
+  {
+    "url": "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261113/02_pelican_legs.png",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/independent/laojin-hydrogen-02_pelican_legs.png",
+    "sha256": "01ea917a0d22b73e7de0481d22f0ea076550633c4707ccb991f2ffe4c2794e55",
+    "bytes": 476330,
+    "bindings": [
+      {
+        "sourceUrl": "https://laojin.blog/blog/20261113_gemini_4_hydrogen_review",
+        "model": "Gemini 4 Hydrogen"
+      }
+    ]
+  },
+  {
+    "url": "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261113/03_pelican_legs2.png",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/independent/laojin-hydrogen-03_pelican_legs2.png",
+    "sha256": "62750d1efcefafe6798fe2afd5406d147ea201f4b0338cbd54433dbd00ce32d8",
+    "bytes": 460748,
+    "bindings": [
+      {
+        "sourceUrl": "https://laojin.blog/blog/20261113_gemini_4_hydrogen_review",
+        "model": "Gemini 4 Hydrogen"
+      }
+    ]
+  },
+  {
+    "url": "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261119/01_pelican_sheet.png",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/independent/laojin-neon-01_pelican_sheet.png",
+    "sha256": "51e36e4dcd89c7f0f5c43d87185e6b7e914543e7f3b30957bcde605d3e17cb33",
+    "bytes": 764091,
+    "bindings": [
+      {
+        "sourceUrl": "https://laojin.blog/blog/20261119_gemini_4_neon_review",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261119/02_pelican_legs.png",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/independent/laojin-neon-02_pelican_legs.png",
+    "sha256": "1337d2fed159b9257f8b8f052db4c73a9312294677b0569a0415c212e2e80a0a",
+    "bytes": 590687,
+    "bindings": [
+      {
+        "sourceUrl": "https://laojin.blog/blog/20261119_gemini_4_neon_review",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261119/03_pelican_ik.png",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/independent/laojin-neon-03_pelican_ik.png",
+    "sha256": "3b0fe914b61d822c04946c23b7ba0303296d1dac73d7f36000e5af0d2af9288c",
+    "bytes": 624451,
+    "bindings": [
+      {
+        "sourceUrl": "https://laojin.blog/blog/20261119_gemini_4_neon_review",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2119922655793168385/vid/avc1/2880x2160/EMf6TcMw8H_-c1iE.mp4?tag=29",
+    "sha256": "8407bedb593569de488801dc733a3c0eea34af4a14686cc41165e3f2e0a02cba",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/interactive/siennatries/original.mp4",
+    "bytes": 36106766,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/siennatries/status/2119925951761101261",
+        "model": "Claude Fable 5.2"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2120346604242907136/vid/avc1/1922x856/kdiOsiouuvSJGGlj.mp4?tag=29",
+    "sha256": "ea461a794ed64189de63b898eb31b3324d321aaa8343e9caa7c68b977404fa08",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/interactive/xluchuan/original.mp4",
+    "bytes": 10095106,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/xluchuan/status/2120346964252667984",
+        "model": "Gemini 4 Carbon"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2120337405102460928/vid/avc1/1920x922/8vWLiITwYRnCU5if.mp4?tag=29",
+    "sha256": "269f5361f9ebd3e6be7704d24a6570b54c6741550c4845947b2a6f90003ebddb",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/interactive/xluchuan-animated/original.mp4",
+    "bytes": 5240834,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/xluchuan/status/2120337972524720227",
+        "model": "Gemini 4 Carbon"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2127573952516210688/vid/avc1/1730x800/glJwx9UI6MamC1k_.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/motion/leo/original.mp4",
+    "sha256": "40bc66c7072b702e3625f975f3dfe3d63c18846eb62ff84ed4b152ee4cdabeaa",
+    "bytes": 5611398,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/leo114119/status/2127574113799790852",
+        "model": "Step 5"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2126929771615727616/vid/avc1/884x1920/WNyor4EdOr6Se00B.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/motion/maimai/original.mp4",
+    "sha256": "a05197bedd4776f6166b3266e083abddd454126b670cc2c671b39ea710041084",
+    "bytes": 6081658,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/maimaikenk/status/2126929825944486301",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2127579689665560577/vid/avc1/1280x720/e7fzuGf8grh8iY0z.mp4?tag=14",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/motion/ceoneon/original.mp4",
+    "sha256": "8abe69f0b64813f63f2407958853f4bd20891363ba4d05f96d1f17dcc27ac35e",
+    "bytes": 962737,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/CeoSpaceY/status/2127579949548950015",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2127427803700432896/vid/avc1/2908x2160/PsrzBQeXsd1gTWi0.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/motion/helium/original.mp4",
+    "sha256": "ede37df1a7761010c92e4dcfc4ecb56a8a1377a1c6b7f9438586a5f4cedd2815",
+    "bytes": 69940002,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/ai_funss/status/2127428537737228616",
+        "model": "Gemini 4 Helium（灰度，来源标注）"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/4/1/1/4115054aa9f2c8af740e64e23e772020c51e9974.png",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/svg/raw/forgetful-fable-xh.png",
+    "bytes": 159139,
+    "sha256": "ed4f54f7befcfa2b41a34627e733cd799771319b3a30830d148ce468e46f49e2",
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3274065",
+        "model": "Claude Fable 5.2"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/8/d/2/8d27b1ceb9176f53d49c6ae269e42c14af6dab42.png",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/svg/raw/forgetful-fable-max.png",
+    "bytes": 133823,
+    "sha256": "9514a04e8c6b7bc3bb3ca5a09934479e0e35e445ab03f3b0a514b6b0d5a0f822",
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3274065",
+        "model": "Claude Fable 5.2"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/0/c/b/0cbea17121c1e37c266b70a9d33391ab3f8c64f3.jpeg",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/svg/raw/forgetful-neon-xh.jpeg",
+    "bytes": 345061,
+    "sha256": "e3cf3eec4368a2110456c324fb4c6364185748566a58441c08e7f979f27332d5",
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3274065",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/7/f/5/7f5c42658bbaf34702da0bb3b14bae6de588dd64.png",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/svg/raw/forgetful-opus-xh.png",
+    "bytes": 49635,
+    "sha256": "23edb95a234100fa42efd99300369aea85712e10288dd2de2d958559a1d2a569",
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3274065",
+        "model": "Claude Opus 5.5"
+      }
+    ]
+  },
+  {
+    "url": "https://ai.rackwarren.com/milestone/projects/bonsai_pelican-bicycle.html",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/svg/raw/rack-bonsai.html",
+    "bytes": 6143,
+    "sha256": "e1bec69403c54e918f6ce036238d4b01a9fa5ab768b22baf1106f820b84afe2f",
+    "bindings": [
+      {
+        "sourceUrl": "https://ai.rackwarren.com/milestone/projects/",
+        "model": "Bonsai 2.5 27B"
+      }
+    ]
+  },
+  {
+    "url": "https://ai.rackwarren.com/milestone/projects/inkling_pelican.html",
+    "path": "pelican-archive/research/2026-12-01-1500-daily/svg/raw/rack-inkling.html",
+    "bytes": 18013,
+    "sha256": "ff83b4e3e114ec3afcaa12b4e087cd87f4d42df7e298ea91e26f60ba1033e40d",
+    "bindings": [
+      {
+        "sourceUrl": "https://ai.rackwarren.com/milestone/projects/",
+        "model": "Inkling 2 Mini IQ3"
+      }
+    ]
   }
 ]

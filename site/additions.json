@@ -402131,5 +402131,2105 @@
       },
       "method": "Chrome in-game screenshot from the exact creator-distributed HTML in a cross-origin sandbox with all unrelated requests denied."
     }
+  },
+  {
+    "id": "laojin-gemini4-hydrogen-coastal-ride-2026-11-13",
+    "originalId": "laojin-gemini4-hydrogen-coastal-ride-2026-11-13",
+    "kind": "timeline",
+    "title": "海风轻骑 · 鹈鹕单车手",
+    "model": "Gemini 4 Hydrogen",
+    "author": "老金",
+    "date": "2026-11-13",
+    "month": "2026-11",
+    "notes": "老金用 Gemini 4 Hydrogen 高档生成了单文件 SVG 骑行动画网页。九格帧图和两张踏板特写来自同一次运行。卡片取日间场景忠实裁切。本馆保留完整公开帧图，未取得网页、SVG 源文件或录屏原件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://laojin.blog/blog/20261113_gemini_4_hydrogen_review",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "high",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑自行车的svg动画",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/laojin-gemini4-hydrogen-coastal-frame.png",
+        "source": "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261113/01_pelican_sheet.png",
+        "sha256": "a515b3508ad6b54cd0b40c3685bfdd67b713c3b84aefa7a1a99502ab0df8d9d3",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "ad4cecca921a145e625f86bc749fa6289c7f249de02510e620c582d001b24410",
+          "box": [
+            518,
+            2473,
+            925,
+            2729
+          ],
+          "pixelSha256": "2f4c64ca3229714c9e0ac09f8db4dfb487af5208b4a52da7d29cf99be4c24be9"
+        },
+        "caption": "从作者帧图忠实裁切的日间画面",
+        "captionEn": "Faithful crop of the daytime frame in the author’s sheet",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/laojin-hydrogen-whole-sheet.png",
+        "source": "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261113/01_pelican_sheet.png",
+        "sha256": "ad4cecca921a145e625f86bc749fa6289c7f249de02510e620c582d001b24410",
+        "detailOnly": true,
+        "caption": "作者发布的完整帧图",
+        "captionEn": "Complete frame sheet published by the author",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/laojin-hydrogen-pedal-closeup.png",
+        "source": "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261113/02_pelican_legs.png",
+        "sha256": "01ea917a0d22b73e7de0481d22f0ea076550633c4707ccb991f2ffe4c2794e55",
+        "detailOnly": true,
+        "caption": "作者发布的踏板结构特写",
+        "captionEn": "The author’s close-up of the pedals",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/laojin-hydrogen-extra-closeup.png",
+        "source": "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261113/03_pelican_legs2.png",
+        "sha256": "62750d1efcefafe6798fe2afd5406d147ea201f4b0338cbd54433dbd00ce32d8",
+        "detailOnly": true,
+        "caption": "作者发布的第二张特写",
+        "captionEn": "The author’s second close-up",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/laojin-gemini4-hydrogen-coastal-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/laojin-gemini4-hydrogen-coastal-ride-2026-11-13/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/laojin-gemini4-hydrogen-coastal-ride-2026-11-13/",
+    "markdown": "/specimens/laojin-gemini4-hydrogen-coastal-ride-2026-11-13/index.md",
+    "updated": "2026-12-01",
+    "rights": "保留作者老金署名、原文链接和完整公开图片；原文未单列图片许可。",
+    "i18n": {
+      "en": {
+        "title": "Coastal Breeze · Pelican Cyclist",
+        "model": "Gemini 4 Hydrogen",
+        "notes": "Lao Jin asked Gemini 4 Hydrogen at high effort for an SVG cycling animation and received a single-file interactive page. The nine-frame sheet and two close-ups document the same run. The card crops a daytime frame. The complete published images are preserved; the original HTML, SVG source and recording were not located.",
+        "rights": "The complete published images are preserved with credit to Lao Jin and a link to the original article. The article gives no separate image license.",
+        "promptStatus": "画一个鹈鹕骑自行车的svg动画",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://laojin.blog/blog/20261113_gemini_4_hydrogen_review",
+        "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261113/01_pelican_sheet.png",
+        "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261113/02_pelican_legs.png",
+        "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261113/03_pelican_legs2.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Hydrogen"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://laojin.blog/blog/20261113_gemini_4_hydrogen_review"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceModelLabel": "Gemini 4 Hydrogen",
+      "sourceReported": true,
+      "publishedRunCount": 1,
+      "previewOnly": true,
+      "sourceCodeAvailable": false,
+      "effort": "high"
+    },
+    "sourcePublicationDate": "2026-11-13",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-01-1500-daily/laojin-hydrogen-whole-sheet.png",
+      "crop": "/media/collected/2026-12-01-1500-daily/laojin-gemini4-hydrogen-coastal-frame.png",
+      "box": [
+        518,
+        2473,
+        925,
+        2729
+      ],
+      "sourceSha256": "ad4cecca921a145e625f86bc749fa6289c7f249de02510e620c582d001b24410",
+      "cropSha256": "a515b3508ad6b54cd0b40c3685bfdd67b713c3b84aefa7a1a99502ab0df8d9d3",
+      "pixelSha256": "2f4c64ca3229714c9e0ac09f8db4dfb487af5208b4a52da7d29cf99be4c24be9"
+    }
+  },
+  {
+    "id": "laojin-gemini4-neon-coastal-ride-2026-11-19",
+    "originalId": "laojin-gemini4-neon-coastal-ride-2026-11-19",
+    "kind": "timeline",
+    "title": "鹈鹕骑行记 · 海岸四景",
+    "model": "Gemini 4 Neon",
+    "author": "老金",
+    "date": "2026-11-19",
+    "month": "2026-11",
+    "notes": "老金用同一句题面重新测试 Gemini 4 Neon。四格为这一次 SVG 动画网页的昼夜与骨骼轨迹状态，作者另发布了两张传动结构特写，推理档位未记录。卡片取日间场景忠实裁切。本馆保留完整公开帧图，未取得网页、SVG 源文件或录屏原件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://laojin.blog/blog/20261119_gemini_4_neon_review",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑自行车的svg动画",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/laojin-gemini4-neon-coastal-frame.png",
+        "source": "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261119/01_pelican_sheet.png",
+        "sha256": "aefec288fcb9036096e62e5ea76597f8ee1fd5157e9b302f3590d6b88506d7d9",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "51e36e4dcd89c7f0f5c43d87185e6b7e914543e7f3b30957bcde605d3e17cb33",
+          "box": [
+            73,
+            62,
+            726,
+            429
+          ],
+          "pixelSha256": "776a43d62a78ff8a2097bb180cf4cd588a4370c55ce480da89e52fa88fe6bb94"
+        },
+        "caption": "从作者帧图忠实裁切的日间画面",
+        "captionEn": "Faithful crop of the daytime frame in the author’s sheet",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/laojin-neon-whole-sheet.png",
+        "source": "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261119/01_pelican_sheet.png",
+        "sha256": "51e36e4dcd89c7f0f5c43d87185e6b7e914543e7f3b30957bcde605d3e17cb33",
+        "detailOnly": true,
+        "caption": "作者发布的完整帧图",
+        "captionEn": "Complete frame sheet published by the author",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/laojin-neon-pedal-closeup.png",
+        "source": "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261119/02_pelican_legs.png",
+        "sha256": "1337d2fed159b9257f8b8f052db4c73a9312294677b0569a0415c212e2e80a0a",
+        "detailOnly": true,
+        "caption": "作者发布的踏板结构特写",
+        "captionEn": "The author’s close-up of the pedals",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/laojin-neon-extra-closeup.png",
+        "source": "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261119/03_pelican_ik.png",
+        "sha256": "3b0fe914b61d822c04946c23b7ba0303296d1dac73d7f36000e5af0d2af9288c",
+        "detailOnly": true,
+        "caption": "作者发布的第二张特写",
+        "captionEn": "The author’s second close-up",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/laojin-gemini4-neon-coastal-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/laojin-gemini4-neon-coastal-ride-2026-11-19/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/laojin-gemini4-neon-coastal-ride-2026-11-19/",
+    "markdown": "/specimens/laojin-gemini4-neon-coastal-ride-2026-11-19/index.md",
+    "updated": "2026-12-01",
+    "rights": "保留作者老金署名、原文链接和完整公开图片；原文未单列图片许可。",
+    "i18n": {
+      "en": {
+        "title": "Pelican Ride · Four Coastal Views",
+        "model": "Gemini 4 Neon",
+        "notes": "Lao Jin repeated the prompt with Gemini 4 Neon. The four-frame sheet documents one SVG animation output across lighting and skeleton-overlay states, supplemented by two close-ups. The effort setting was not stated. The card crops a daytime frame. The complete published images are preserved; the original HTML, SVG source and recording were not located.",
+        "rights": "The complete published images are preserved with credit to Lao Jin and a link to the original article. The article gives no separate image license.",
+        "promptStatus": "画一个鹈鹕骑自行车的svg动画",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://laojin.blog/blog/20261119_gemini_4_neon_review",
+        "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261119/01_pelican_sheet.png",
+        "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261119/02_pelican_legs.png",
+        "https://pic-1258874139.cos.ap-hongkong.myqcloud.com/laojinblog/posts/20261119/03_pelican_ik.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Neon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://laojin.blog/blog/20261119_gemini_4_neon_review"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceModelLabel": "Gemini 4 Neon",
+      "sourceReported": true,
+      "publishedRunCount": 1,
+      "previewOnly": true,
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-11-19",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-01-1500-daily/laojin-neon-whole-sheet.png",
+      "crop": "/media/collected/2026-12-01-1500-daily/laojin-gemini4-neon-coastal-frame.png",
+      "box": [
+        73,
+        62,
+        726,
+        429
+      ],
+      "sourceSha256": "51e36e4dcd89c7f0f5c43d87185e6b7e914543e7f3b30957bcde605d3e17cb33",
+      "cropSha256": "aefec288fcb9036096e62e5ea76597f8ee1fd5157e9b302f3590d6b88506d7d9",
+      "pixelSha256": "776a43d62a78ff8a2097bb180cf4cd588a4370c55ce480da89e52fa88fe6bb94"
+    }
+  },
+  {
+    "id": "github-jonyfong-glm54-procedural-pelican-ride-2026-11-30",
+    "originalId": "github-jonyfong-glm54-procedural-pelican-ride-2026-11-30",
+    "kind": "timeline",
+    "title": "GLM-5.4 · 海边公园鹈鹕骑行",
+    "model": "GLM-5.4",
+    "author": "jonyfong",
+    "date": "2026-11-30",
+    "month": "2026-11",
+    "notes": "jonyfong 在固定提交的 README 与 HTML 注释中标注 GLM-5.4 灰度版生成。鹈鹕骑一辆复古自行车沿海边公园环行，双腿踩踏与传动联动，可调骑行强度、光照时间和机位。馆藏展示作者原 PNG。原 HTML 全文与 Three.js 依赖已留档，页面加载器可能回退到未经指纹校验的第三方脚本，因此站内暂未启用动态演示。日期采用仓库首次公开证据的 UTC 日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/jonyfong/pelican-bicycle/tree/b1fc936cb2bf3624be2c8db88f8af82024ffa1a6",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/jonyfong-glm54-seaside-park-original-preview.png",
+        "source": "https://raw.githubusercontent.com/jonyfong/pelican-bicycle/b1fc936cb2bf3624be2c8db88f8af82024ffa1a6/screenshot.png",
+        "sha256": "8de0d1b5ecfdb4576adcd80def9166cb82e971bbfac181edc075fd852621d1b6",
+        "caption": "作者仓库原始截图 · 当前馆藏静态预览",
+        "captionEn": "Creator’s complete original screenshot · Previews the archived source",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/jonyfong-glm54-seaside-park-original-preview.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/jonyfong/pelican-bicycle/b1fc936cb2bf3624be2c8db88f8af82024ffa1a6/index.html",
+    "path": "/specimens/github-jonyfong-glm54-procedural-pelican-ride-2026-11-30/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-jonyfong-glm54-procedural-pelican-ride-2026-11-30/",
+    "markdown": "/specimens/github-jonyfong-glm54-procedural-pelican-ride-2026-11-30/index.md",
+    "updated": "2026-12-01",
+    "rights": "作品署名 jonyfong，项目与 Three.js 的 MIT 原许可完整留档。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.4 · Pelican Ride in a Seaside Park",
+        "model": "GLM-5.4",
+        "notes": "jonyfong credits the GLM-5.4 gray release in the pinned README and HTML. A pelican cycles around a seaside park on a vintage bicycle, with linked pedaling and drivetrain motion. The authored work lets viewers adjust effort, time of day and camera. This record displays the creator’s original PNG. The complete HTML and Three.js dependency are archived. The loader can fall back to third-party scripts without hash verification, so the museum’s playable mirror is pending. The date uses the first evidenced public repository date in UTC.",
+        "rights": "Credited to jonyfong. The original MIT notices for the project and Three.js are archived.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/jonyfong/pelican-bicycle/commit/b1fc936cb2bf3624be2c8db88f8af82024ffa1a6",
+        "https://github.com/jonyfong/pelican-bicycle/blob/b1fc936cb2bf3624be2c8db88f8af82024ffa1a6/README.md",
+        "https://github.com/jonyfong/pelican-bicycle/blob/b1fc936cb2bf3624be2c8db88f8af82024ffa1a6/index.html",
+        "https://github.com/jonyfong/pelican-bicycle/blob/b1fc936cb2bf3624be2c8db88f8af82024ffa1a6/LICENSE",
+        "https://api.github.com/repos/jonyfong/pelican-bicycle",
+        "https://raw.githubusercontent.com/jonyfong/pelican-bicycle/b1fc936cb2bf3624be2c8db88f8af82024ffa1a6/index.html",
+        "https://raw.githubusercontent.com/jonyfong/pelican-bicycle/b1fc936cb2bf3624be2c8db88f8af82024ffa1a6/screenshot.png",
+        "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js",
+        "https://cdn.jsdelivr.net/npm/three@0.160.0/LICENSE"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/jonyfong/pelican-bicycle/commit/b1fc936cb2bf3624be2c8db88f8af82024ffa1a6",
+      "https://github.com/jonyfong/pelican-bicycle/blob/b1fc936cb2bf3624be2c8db88f8af82024ffa1a6/README.md",
+      "https://github.com/jonyfong/pelican-bicycle/blob/b1fc936cb2bf3624be2c8db88f8af82024ffa1a6/index.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GLM-5.4（灰度版）",
+      "sourceRevision": "b1fc936cb2bf3624be2c8db88f8af82024ffa1a6",
+      "sourcePublicationTimestamp": "2026-11-30T15:52:09Z",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestampBeijing": "2026-11-30T23:52:09+08:00",
+      "sourceCodeAvailable": true,
+      "previewOnly": true,
+      "tool": "Three.js r160"
+    },
+    "sourcePublicationDate": "2026-11-30"
+  },
+  {
+    "id": "x-siennatries-fable52-pelican-ride-2026-11-09",
+    "originalId": "x-siennatries-fable52-pelican-ride-2026-11-09",
+    "kind": "timeline",
+    "title": "Sienna Blake · 海滨鹈鹕骑行",
+    "model": "Claude Fable 5.2",
+    "author": "Sienna Blake",
+    "date": "2026-11-09",
+    "month": "2026-11",
+    "notes": "Sienna Blake 表示，她用 Fable 5.2 把鹈鹕骑车题做成可操作的小作品。围围巾的鹈鹕骑红色自行车，录屏展示速度调整、昼夜切换、夜间车灯和车铃。完整录屏与原声保留。作者没有发布源码或可试玩链接。日期是原帖 UTC 日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/siennatries/status/2119925951761101261",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/siennatries-fable52-pelican-ride-original.mp4",
+        "source": "https://video.twimg.com/amplify_video/2119922655793168385/vid/avc1/2880x2160/EMf6TcMw8H_-c1iE.mp4?tag=29",
+        "sha256": "8407bedb593569de488801dc733a3c0eea34af4a14686cc41165e3f2e0a02cba",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2119922655793168385/vid/avc1/2880x2160/EMf6TcMw8H_-c1iE.mp4?tag=29",
+          "sourceSha256": "8407bedb593569de488801dc733a3c0eea34af4a14686cc41165e3f2e0a02cba",
+          "frameTime": 7,
+          "sha256": "80026e1350481114a0462ef109a6c6a92f6f4896c731c5fb58bc71fa93a5f590"
+        },
+        "caption": "作者原帖完整录屏 · 原声保留",
+        "captionEn": "Complete screen recording from the creator’s original post, with original audio",
+        "poster": "/media/collected/2026-12-01-1500-daily/siennatries-fable52-pelican-ride-original-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/siennatries-fable52-pelican-ride-original-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-siennatries-fable52-pelican-ride-2026-11-09/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-siennatries-fable52-pelican-ride-2026-11-09/",
+    "markdown": "/specimens/x-siennatries-fable52-pelican-ride-2026-11-09/index.md",
+    "updated": "2026-12-01",
+    "rights": "原作和录屏署名原帖作者。保留作者原帖；来源未声明独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Sienna Blake · Pelican Ride",
+        "model": "Claude Fable 5.2",
+        "author": "Sienna Blake",
+        "notes": "Sienna Blake credits Fable 5.2 for turning the pelican bicycle prompt into a small interactive scene. The recording shows a scarf-wearing pelican riding a red bicycle, with adjustable speed, day and night lighting, a headlight and a bell. The complete screen recording and original audio are preserved. No source download or public play link was found. The date is the original post’s UTC day.",
+        "rights": "The work and recording are credited to the original post’s creator. The post is preserved as the source, without a separate reuse license stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/siennatries/status/2119925951761101261",
+        "https://api.fxtwitter.com/siennatries/status/2119925951761101261",
+        "https://video.twimg.com/amplify_video/2119922655793168385/vid/avc1/2880x2160/EMf6TcMw8H_-c1iE.mp4?tag=29",
+        "https://pbs.twimg.com/amplify_video_thumb/2119922655793168385/img/DizYbo7MLPFlA1EZ.jpg",
+        "https://github.com/apimodels/claude-fable-5-2-prompts"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Fable 5.2"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/siennatries/status/2119925951761101261",
+      "https://api.fxtwitter.com/siennatries/status/2119925951761101261",
+      "https://github.com/apimodels/claude-fable-5-2-prompts"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Fable 5.2",
+      "sourcePublicationTimestamp": "2026-11-09T22:51:47Z",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestampBeijing": "2026-11-10T06:51:47+08:00",
+      "sourceCodeAvailable": false,
+      "sourceReportedRequest": "a pelican riding a bicycle",
+      "fullPromptPublished": false
+    },
+    "sourcePublicationDate": "2026-11-09"
+  },
+  {
+    "id": "github-mlaslie-gemini4-neon-pelican-surfer-2026-11-26",
+    "originalId": "github-mlaslie-gemini4-neon-pelican-surfer-2026-11-26",
+    "kind": "timeline",
+    "title": "Pelican Surfer · 鹈鹕环球自行车跑酷",
+    "model": "Gemini 4 Neon",
+    "author": "mlaslie",
+    "date": "2026-11-26",
+    "month": "2026-11",
+    "notes": "mlaslie 在固定版本注明使用 Google Antigravity 和 Gemini 4 Neon。会振翅的鹈鹕骑 GBike 在三个车道中跳跃和闪避障碍，经过六座校园与六项 Moonshot；加难模式另有三个关卡。保留首次公开日期与 11 月 30 日更新版本的完整代码。馆藏静态画面取自该确切版本，试玩链接指向作者 GitHub Pages。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/mlaslie/pelican-surfer/tree/067d7489d59d3f5c7650a8f338083390d402236b",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/mlaslie-neon-pelican-surfer-play-capture.png",
+        "source": "https://raw.githubusercontent.com/mlaslie/pelican-surfer/067d7489d59d3f5c7650a8f338083390d402236b/index.html",
+        "sha256": "a462334d7fed473c7c19b8d017e5f24796f89c684bb92cccf2cfd2ff7dd00017",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "73b2d2657f799bfc4f4491a8c8bda2f3fb3452dd0db947a478a49ce8a3d3d579",
+          "frameSha256": "a462334d7fed473c7c19b8d017e5f24796f89c684bb92cccf2cfd2ff7dd00017",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Sandboxed Chrome screen capture of the original site’s canvas from exact pinned HTML, CSS and all nine authored ES modules, with networking denied."
+        },
+        "caption": "固定版本原作运行时的隔离浏览器画面",
+        "captionEn": "Isolated browser capture of the pinned original running",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/mlaslie-neon-pelican-surfer-play-capture.png",
+    "demoUrl": "",
+    "externalUrl": "https://mlaslie.github.io/pelican-surfer/",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/mlaslie/pelican-surfer/067d7489d59d3f5c7650a8f338083390d402236b/index.html",
+    "path": "/specimens/github-mlaslie-gemini4-neon-pelican-surfer-2026-11-26/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-mlaslie-gemini4-neon-pelican-surfer-2026-11-26/",
+    "markdown": "/specimens/github-mlaslie-gemini4-neon-pelican-surfer-2026-11-26/index.md",
+    "updated": "2026-12-01",
+    "rights": "作品归 mlaslie；公开仓库未声明独立再发布许可。保留源码出处与作者站点，馆藏未镜像可执行代码。",
+    "i18n": {
+      "en": {
+        "title": "Pelican Surfer · GBike World & Moonshots Tour",
+        "model": "Gemini 4 Neon",
+        "notes": "mlaslie credits Google Antigravity and Gemini 4 Neon in the pinned source. A wing-flapping pelican rides a GBike in a three-lane runner across six campuses and six Moonshots. The harder tier adds three secret stages. The first public date and the complete revised November 30 source are recorded. The cover was captured from that exact build, and the play link opens the creator’s GitHub Pages.",
+        "rights": "Credited to mlaslie. The public repository does not specify a redistribution license. The pinned source and official site are linked, and the museum displays a capture.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/mlaslie/pelican-surfer/blob/067d7489d59d3f5c7650a8f338083390d402236b/README.md",
+        "https://github.com/mlaslie/pelican-surfer/commit/067d7489d59d3f5c7650a8f338083390d402236b",
+        "https://github.com/mlaslie/pelican-surfer/commit/649ac207eee3c184c76838b28c7b3a55d99119a3",
+        "https://github.com/mlaslie/pelican-surfer/actions/runs/45747281094",
+        "https://github.com/mlaslie/pelican-surfer/actions/runs/46459834842",
+        "https://raw.githubusercontent.com/mlaslie/pelican-surfer/067d7489d59d3f5c7650a8f338083390d402236b/index.html",
+        "https://mlaslie.github.io/pelican-surfer/"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Neon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/mlaslie/pelican-surfer/blob/067d7489d59d3f5c7650a8f338083390d402236b/README.md",
+      "https://github.com/mlaslie/pelican-surfer/commit/067d7489d59d3f5c7650a8f338083390d402236b"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini 4 Neon",
+      "sourceRevision": "067d7489d59d3f5c7650a8f338083390d402236b",
+      "sourceFirstRevision": "649ac207eee3c184c76838b28c7b3a55d99119a3",
+      "sourcePublicationTimestamp": "2026-11-26T03:11:51Z",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestampBeijing": "2026-11-26T11:11:51+08:00",
+      "sourceArtifactDeploymentTimestamp": "2026-11-30T16:16:29Z",
+      "sourceCodeAvailable": true,
+      "previewOnly": true,
+      "tool": "Google Antigravity",
+      "sourceRuntimeFileSha256": {
+        "index.html": "73b2d2657f799bfc4f4491a8c8bda2f3fb3452dd0db947a478a49ce8a3d3d579",
+        "styles.css": "4a42dcb63575076bfa883f57e5fac25b821760a8c85375b0be3a436f75a26bc7",
+        "src/audio.js": "62f75c9090ea8e8e2ff746368ebedf3192901ec22733125a0a00746e9a260457",
+        "src/campuses.js": "e582b469178eaedc290c142e92bcdfb99ef8ba6f04a9ec4bb364e1b2da0116c7",
+        "src/constants.js": "1b18eeed863cdbdbe361a365200af03a5766f8611365b1580b22c7a92a94f22b",
+        "src/hud.js": "48c239b9d3bbabd99d3d85c7bfdda008b0727bad885bd0ee56153a5b25b8ab04",
+        "src/main.js": "579220f97bca4152e4369713719e481ee2c8f523397980a3f925cdd1dcae8fe3",
+        "src/physics.js": "aa2eb2f8d2fa79513718904da2e70f5eebfae13a1a6f230bab8613896d39f6f4",
+        "src/renderer.js": "80ab1901c21d31594673e2b483ba9d91f3b875a477010e9cc09cfaa21cbbc0e4",
+        "src/spawner.js": "eb6234951382ff1ccfbe5e917bdfc962d400d737c14788792ebd7c57269c7327",
+        "src/state.js": "815ed5e03334e4c35df29fd4a53f3928a9ead4754e746c071033fa69e796cfeb"
+      }
+    },
+    "sourcePublicationDate": "2026-11-26",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/mlaslie/pelican-surfer/067d7489d59d3f5c7650a8f338083390d402236b/index.html",
+      "sourceHtmlSha256": "73b2d2657f799bfc4f4491a8c8bda2f3fb3452dd0db947a478a49ce8a3d3d579",
+      "frameSha256": "a462334d7fed473c7c19b8d017e5f24796f89c684bb92cccf2cfd2ff7dd00017",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Sandboxed Chrome screen capture of the original site’s canvas from exact pinned HTML, CSS and all nine authored ES modules, with networking denied."
+    }
+  },
+  {
+    "id": "x-xluchuan-carbon-pelican-bicycle-runner-2026-11-11",
+    "originalId": "x-xluchuan-carbon-pelican-bicycle-runner-2026-11-11",
+    "kind": "timeline",
+    "title": "鹿川 · 海滨鹈鹕自行车跑酷",
+    "model": "Gemini 4 Carbon",
+    "author": "鹿川 Luchuan",
+    "date": "2026-11-11",
+    "month": "2026-11",
+    "notes": "鹿川在原帖说用 Gemini 4 Carbon 将鹈鹕骑自行车测试做成游戏。作者录屏展示骑车鹈鹕在连续海滨车道躲避路障和车辆。保留完整录屏与原声。源码、实际运行工具和公开试玩链接未见。日期是原帖 UTC 日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/xluchuan/status/2120346964252667984",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/xluchuan-carbon-pelican-bike-runner-original.mp4",
+        "source": "https://video.twimg.com/amplify_video/2120346604242907136/vid/avc1/1922x856/kdiOsiouuvSJGGlj.mp4?tag=29",
+        "sha256": "ea461a794ed64189de63b898eb31b3324d321aaa8343e9caa7c68b977404fa08",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2120346604242907136/vid/avc1/1922x856/kdiOsiouuvSJGGlj.mp4?tag=29",
+          "sourceSha256": "ea461a794ed64189de63b898eb31b3324d321aaa8343e9caa7c68b977404fa08",
+          "frameTime": 2,
+          "sha256": "35c90047a7fa57c8007e925d6191fc352e114fc255c5d8eb8816ffcbc51bf802"
+        },
+        "caption": "作者原帖完整录屏 · 原声保留",
+        "captionEn": "Complete screen recording from the creator’s original post, with original audio",
+        "poster": "/media/collected/2026-12-01-1500-daily/xluchuan-carbon-pelican-bike-runner-original-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/xluchuan-carbon-pelican-bike-runner-original-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-xluchuan-carbon-pelican-bicycle-runner-2026-11-11/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-xluchuan-carbon-pelican-bicycle-runner-2026-11-11/",
+    "markdown": "/specimens/x-xluchuan-carbon-pelican-bicycle-runner-2026-11-11/index.md",
+    "updated": "2026-12-01",
+    "rights": "原作和录屏署名原帖作者。保留作者原帖；来源未声明独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Luchuan · Seaside Pelican Bicycle Runner",
+        "model": "Gemini 4 Carbon",
+        "author": "Luchuan",
+        "notes": "Luchuan says the pelican bicycle test became a game using Gemini 4 Carbon. The creator’s recording shows the cycling pelican changing lanes around vehicles and barriers on a seaside road. The full recording and original audio are preserved. No code download, named harness or public play link was found. The date is the original post’s UTC day.",
+        "rights": "The work and recording are credited to the original post’s creator. The post is preserved as the source, without a separate reuse license stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/xluchuan/status/2120346964252667984",
+        "https://api.fxtwitter.com/xluchuan/status/2120346964252667984",
+        "https://video.twimg.com/amplify_video/2120346604242907136/vid/avc1/1922x856/kdiOsiouuvSJGGlj.mp4?tag=29",
+        "https://pbs.twimg.com/amplify_video_thumb/2120346604242907136/img/uuJHfZliDgTK1uDP.jpg",
+        "https://apimodels.app/gemini-4-carbon-prompts/games"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Carbon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/xluchuan/status/2120346964252667984",
+      "https://api.fxtwitter.com/xluchuan/status/2120346964252667984",
+      "https://apimodels.app/gemini-4-carbon-prompts/games"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini 4 Carbon",
+      "sourcePublicationTimestamp": "2026-11-11T02:44:45Z",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestampBeijing": "2026-11-11T10:44:45+08:00",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-11-11"
+  },
+  {
+    "id": "x-xluchuan-carbon-pelican-bike-auto-demo-2026-11-11",
+    "originalId": "x-xluchuan-carbon-pelican-bike-auto-demo-2026-11-11",
+    "kind": "timeline",
+    "title": "鹿川 · 海滨鹈鹕骑车动画",
+    "model": "Gemini 4 Carbon",
+    "author": "鹿川 Luchuan",
+    "date": "2026-11-11",
+    "month": "2026-11",
+    "notes": "鹿川标注 Gemini 4 Carbon，并说明输出包含动画、自动点击演示与 MP4。作者的完整导出展示围红围巾的鹈鹕骑蓝色自行车，沿海路由白天切到夕阳和夜间。保留完整片段和原声；原帖未提供源文件、完整提示词或运行工具。日期是原帖 UTC 日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/xluchuan/status/2120337972524720227",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/xluchuan-carbon-pelican-bike-auto-demo-original.mp4",
+        "source": "https://video.twimg.com/amplify_video/2120337405102460928/vid/avc1/1920x922/8vWLiITwYRnCU5if.mp4?tag=29",
+        "sha256": "269f5361f9ebd3e6be7704d24a6570b54c6741550c4845947b2a6f90003ebddb",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2120337405102460928/vid/avc1/1920x922/8vWLiITwYRnCU5if.mp4?tag=29",
+          "sourceSha256": "269f5361f9ebd3e6be7704d24a6570b54c6741550c4845947b2a6f90003ebddb",
+          "frameTime": 1.4,
+          "sha256": "2f312101191704e8c83e0da2fe9fbac3d50480fc32753917dc76780022dbf26e"
+        },
+        "caption": "作者原帖完整 MP4 · 保留原声",
+        "captionEn": "Complete MP4 from the creator’s original post, with original audio",
+        "poster": "/media/collected/2026-12-01-1500-daily/xluchuan-carbon-pelican-bike-auto-demo-original-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/xluchuan-carbon-pelican-bike-auto-demo-original-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-xluchuan-carbon-pelican-bike-auto-demo-2026-11-11/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-xluchuan-carbon-pelican-bike-auto-demo-2026-11-11/",
+    "markdown": "/specimens/x-xluchuan-carbon-pelican-bike-auto-demo-2026-11-11/index.md",
+    "updated": "2026-12-01",
+    "rights": "原作和录屏署名原帖作者。保留作者原帖；来源未声明独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Luchuan · Seaside Pelican Bicycle Animation",
+        "model": "Gemini 4 Carbon",
+        "author": "Luchuan",
+        "notes": "Luchuan credits Gemini 4 Carbon and describes an animation, an automated click demonstration and an MP4 export. The complete export shows a red-scarfed pelican riding a blue bicycle along a seaside road as the scene changes from daylight to sunset to night. The source does not link the project files, full prompt or harness. The date is the original post’s UTC day.",
+        "rights": "The work and recording are credited to the original post’s creator. The post is preserved as the source, without a separate reuse license stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/xluchuan/status/2120337972524720227",
+        "https://api.fxtwitter.com/xluchuan/status/2120337972524720227",
+        "https://video.twimg.com/amplify_video/2120337405102460928/vid/avc1/1920x922/8vWLiITwYRnCU5if.mp4?tag=29",
+        "https://pbs.twimg.com/amplify_video_thumb/2120337405102460928/img/_Ghi8JKOA9Q7FdXI.jpg",
+        "https://github.com/apimodels/gemini-4-carbon-prompts/blob/main/cases/svg-2d/194-pelican-animation-with-auto-click-demo-exported-to-mp4.md"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Carbon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/xluchuan/status/2120337972524720227",
+      "https://api.fxtwitter.com/xluchuan/status/2120337972524720227",
+      "https://github.com/apimodels/gemini-4-carbon-prompts/blob/main/cases/svg-2d/194-pelican-animation-with-auto-click-demo-exported-to-mp4.md"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini 4 Carbon",
+      "sourcePublicationTimestamp": "2026-11-11T02:09:01Z",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestampBeijing": "2026-11-11T10:09:01+08:00",
+      "sourceCodeAvailable": false,
+      "sourceReportedWorkflow": "Animation, automated click demonstration, MP4 export"
+    },
+    "sourcePublicationDate": "2026-11-11"
+  },
+  {
+    "id": "x-leo114119-step5-qoder-night-ride-2026-12-01",
+    "originalId": "x-leo114119-step5-qoder-night-ride-2026-12-01",
+    "kind": "timeline",
+    "title": "Step 5 · 乘风，沿海岸",
+    "model": "Step 5",
+    "author": "Leo · Building w/ AI",
+    "date": "2026-12-01",
+    "month": "2026-12",
+    "notes": "Leo 发布 Step 5 正式版通过 Qoder 生成的骑行动画。单只鹈鹕在深色海岸场景中踩踏，车轮与腿持续运动。作者回应了观众对速度的评论。保存的是公开完整录屏，源码、原提示词和档位未见公开。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/leo114119/status/2127574113799790852",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/x-leo114119-step5-qoder-night-ride-2026-12-01.mp4",
+        "source": "https://video.twimg.com/amplify_video/2127573952516210688/vid/avc1/1730x800/glJwx9UI6MamC1k_.mp4?tag=29",
+        "sha256": "40bc66c7072b702e3625f975f3dfe3d63c18846eb62ff84ed4b152ee4cdabeaa",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2127573952516210688/vid/avc1/1730x800/glJwx9UI6MamC1k_.mp4?tag=29",
+          "sourceSha256": "40bc66c7072b702e3625f975f3dfe3d63c18846eb62ff84ed4b152ee4cdabeaa",
+          "frameTime": 5,
+          "sha256": "07493b05c1c61b6a7f91d846f6253425c296f5de4270c25597154848fb7aa3db"
+        },
+        "caption": "作者公开上传的完整 MP4",
+        "captionEn": "The complete public MP4 posted by the author",
+        "poster": "/media/collected/2026-12-01-1500-daily/x-leo114119-step5-qoder-night-ride-2026-12-01-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/x-leo114119-step5-qoder-night-ride-2026-12-01-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-leo114119-step5-qoder-night-ride-2026-12-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-leo114119-step5-qoder-night-ride-2026-12-01/",
+    "markdown": "/specimens/x-leo114119-step5-qoder-night-ride-2026-12-01/index.md",
+    "updated": "2026-12-01",
+    "rights": "保留 Leo · Building w/ AI 署名及作者公开上传的完整媒体。未见独立媒体许可证。",
+    "i18n": {
+      "en": {
+        "title": "Step 5 · Riding with the Wind",
+        "model": "Step 5",
+        "notes": "Leo credits the production release of Step 5 via Qoder. One pelican pedals along a dark coast as its legs and wheels keep moving. The author replied to a comment about the speed. The full public recording is preserved. The source does not supply the code, prompt, or effort.",
+        "rights": "Credits Leo · Building w/ AI and preserves the complete publicly posted media. No separate media license was stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/leo114119/status/2127574113799790852",
+        "https://x.com/leo114119/status/2127579195874443721",
+        "https://x.com/SeTi553191/status/2127579022347624955",
+        "https://video.twimg.com/amplify_video/2127573952516210688/vid/avc1/1730x800/glJwx9UI6MamC1k_.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Step 5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/leo114119/status/2127574113799790852"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Step 5 正式版",
+      "tool": "Qoder",
+      "sourcePublicationTimestamp": "2026-12-01T01:22:51.802000+00:00",
+      "sourceCodeAvailable": false,
+      "promptStatus": "The exact prompt and effort were not disclosed in the primary source inspected."
+    },
+    "sourcePublicationDate": "2026-12-01"
+  },
+  {
+    "id": "x-maimaikenk-glm54-blender-coastal-short-2026-11-29",
+    "originalId": "x-maimaikenk-glm54-blender-coastal-short-2026-11-29",
+    "kind": "timeline",
+    "title": "GLM-5.4 · 海岸公路短片",
+    "model": "GLM-5.4",
+    "author": "maimaikenk",
+    "date": "2026-11-29",
+    "month": "2026-11",
+    "notes": "作者以一句开放式提示让 GLM-5.4 制作骑行短片。据作者，模型调用 Blender 构建鹈鹕、单车和远山，查看画面调整运镜，再写脚本合成配乐并完成渲染。完整原片保留原始竖屏中的横画面、片头和原声。公开讨论具体关注自动运镜和配乐。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/maimaikenk/status/2126929825944486301",
+    "format": "video",
+    "formatLabel": "视频",
+    "originalForm": "video",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/x-maimaikenk-glm54-blender-coastal-short-2026-11-29.mp4",
+        "source": "https://video.twimg.com/amplify_video/2126929771615727616/vid/avc1/884x1920/WNyor4EdOr6Se00B.mp4?tag=29",
+        "sha256": "a05197bedd4776f6166b3266e083abddd454126b670cc2c671b39ea710041084",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2126929771615727616/vid/avc1/884x1920/WNyor4EdOr6Se00B.mp4?tag=29",
+          "sourceSha256": "a05197bedd4776f6166b3266e083abddd454126b670cc2c671b39ea710041084",
+          "frameTime": 11,
+          "sha256": "dc83b8c01ee7588eff5ded70b352573f6cb8e82134a48f176334461905a938f6"
+        },
+        "caption": "作者公开上传的完整 MP4",
+        "captionEn": "The complete public MP4 posted by the author",
+        "poster": "/media/collected/2026-12-01-1500-daily/x-maimaikenk-glm54-blender-coastal-short-2026-11-29-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/x-maimaikenk-glm54-blender-coastal-short-2026-11-29-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-maimaikenk-glm54-blender-coastal-short-2026-11-29/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-maimaikenk-glm54-blender-coastal-short-2026-11-29/",
+    "markdown": "/specimens/x-maimaikenk-glm54-blender-coastal-short-2026-11-29/index.md",
+    "updated": "2026-12-01",
+    "rights": "保留 maimaikenk 署名及作者公开上传的完整媒体。未见独立媒体许可证。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.4 · A Coastal Road Short",
+        "model": "GLM-5.4",
+        "notes": "The author used a short open-ended prompt. They report that GLM-5.4 called Blender to build the pelican, bicycle and coastal landscape, inspected frames to refine camera movement, and wrote music and rendering scripts. The original film is preserved with its portrait framing, opening and soundtrack. Public discussion specifically addressed camera direction and music.",
+        "rights": "Credits maimaikenk and preserves the complete publicly posted media. No separate media license was stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/maimaikenk/status/2126929825944486301",
+        "https://x.com/ChineseXAI/status/2127028792380301606",
+        "https://video.twimg.com/amplify_video/2126929771615727616/vid/avc1/884x1920/WNyor4EdOr6Se00B.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/maimaikenk/status/2126929825944486301"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GLM-5.4",
+      "tool": "Blender; model-generated rendering and music scripts (author-reported)",
+      "sourcePublicationTimestamp": "2026-11-29T06:42:41.607000+00:00",
+      "sourceCodeAvailable": false,
+      "prompt": "画一个最复杂精美的鹈鹕骑车动画"
+    },
+    "sourcePublicationDate": "2026-11-29"
+  },
+  {
+    "id": "x-ceospacey-gemini4-neon-coastal-svg-2026-12-01",
+    "originalId": "x-ceospacey-gemini4-neon-coastal-svg-2026-12-01",
+    "kind": "timeline",
+    "title": "Gemini 4 Neon · 红车海边骑行",
+    "model": "Gemini 4 Neon",
+    "author": "AImaster (@CeoSpaceY)",
+    "date": "2026-12-01",
+    "month": "2026-12",
+    "notes": "AImaster 公开用 Gemini 4 Neon 生成的 SVG 动画，画面为一只围绿围巾的鹈鹕骑红色自行车。作者另在原引用帖回复中给出了 SVG 提示与保存、浏览器查看方法。仅归档 AImaster 自己上传的完整 6 秒视频，不混入引用帖的星辰模型媒体。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/CeoSpaceY/status/2127579949548950015",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/x-ceospacey-gemini4-neon-coastal-svg-2026-12-01.mp4",
+        "source": "https://video.twimg.com/amplify_video/2127579689665560577/vid/avc1/1280x720/e7fzuGf8grh8iY0z.mp4?tag=14",
+        "sha256": "8abe69f0b64813f63f2407958853f4bd20891363ba4d05f96d1f17dcc27ac35e",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2127579689665560577/vid/avc1/1280x720/e7fzuGf8grh8iY0z.mp4?tag=14",
+          "sourceSha256": "8abe69f0b64813f63f2407958853f4bd20891363ba4d05f96d1f17dcc27ac35e",
+          "frameTime": 2,
+          "sha256": "4e88eda9cff11db50d6c208924ff6ae2756f3d133bf7db65c993af65d4aee958"
+        },
+        "caption": "作者公开上传的完整 MP4",
+        "captionEn": "The complete public MP4 posted by the author",
+        "poster": "/media/collected/2026-12-01-1500-daily/x-ceospacey-gemini4-neon-coastal-svg-2026-12-01-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/x-ceospacey-gemini4-neon-coastal-svg-2026-12-01-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-ceospacey-gemini4-neon-coastal-svg-2026-12-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-ceospacey-gemini4-neon-coastal-svg-2026-12-01/",
+    "markdown": "/specimens/x-ceospacey-gemini4-neon-coastal-svg-2026-12-01/index.md",
+    "updated": "2026-12-01",
+    "rights": "保留 AImaster (@CeoSpaceY) 署名及作者公开上传的完整媒体。未见独立媒体许可证。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Neon · Red Bicycle by the Sea",
+        "model": "Gemini 4 Neon",
+        "notes": "AImaster published an animated SVG made with Gemini 4 Neon. A green-scarfed pelican rides a red bicycle beside the sea. The author also described the SVG prompt and browser rendering workflow in a linked reply. This complete six-second recording is the one attached by AImaster.",
+        "rights": "Credits AImaster (@CeoSpaceY) and preserves the complete publicly posted media. No separate media license was stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/CeoSpaceY/status/2127579949548950015",
+        "https://x.com/CeoSpaceY/status/2127573268215546312",
+        "https://video.twimg.com/amplify_video/2127579689665560577/vid/avc1/1280x720/e7fzuGf8grh8iY0z.mp4?tag=14"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Neon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/CeoSpaceY/status/2127579949548950015",
+      "https://x.com/CeoSpaceY/status/2127573268215546312"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "gemini neon / NEON",
+      "tool": "SVG; rendered in a browser",
+      "sourcePublicationTimestamp": "2026-12-01T01:46:03.153000+00:00",
+      "sourceCodeAvailable": false,
+      "prompt": "Generate an SVG of a pelican riding a bicycle."
+    },
+    "sourcePublicationDate": "2026-12-01"
+  },
+  {
+    "id": "x-ai-funss-gemini4-helium-arena-riding-2026-11-30",
+    "originalId": "x-ai-funss-gemini4-helium-arena-riding-2026-11-30",
+    "kind": "timeline",
+    "title": "Gemini 4 Helium · 海岸单车与变光",
+    "model": "Gemini 4 Helium（灰度，来源标注）",
+    "author": "AI Fun (@ai_funss)",
+    "date": "2026-11-30",
+    "month": "2026-11",
+    "notes": "AI Fun 在原帖称为 Gemini 4 Helium 的一轮生成，并在自回复给出同一画面的 Code Arena 可运行原页。作品以 SVG 和 JavaScript 实现骑行、灯光及视角切换。完整公开录屏及原 HTML、依赖均保留。Helium 是作者对 Arena 灰度模型的标注，具体检查点和正式产品状态未独立核实。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/ai_funss/status/2127428537737228616",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/x-ai-funss-gemini4-helium-arena-riding-2026-11-30.mp4",
+        "source": "https://video.twimg.com/amplify_video/2127427803700432896/vid/avc1/2908x2160/PsrzBQeXsd1gTWi0.mp4?tag=29",
+        "sha256": "ede37df1a7761010c92e4dcfc4ecb56a8a1377a1c6b7f9438586a5f4cedd2815",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2127427803700432896/vid/avc1/2908x2160/PsrzBQeXsd1gTWi0.mp4?tag=29",
+          "sourceSha256": "ede37df1a7761010c92e4dcfc4ecb56a8a1377a1c6b7f9438586a5f4cedd2815",
+          "frameTime": 3,
+          "sha256": "2fa632e772e3ccbd294adfbcbbf20f43bd7f302dbe69b5368167f001db93cb2b"
+        },
+        "caption": "作者公开上传的完整 MP4",
+        "captionEn": "The complete public MP4 posted by the author",
+        "poster": "/media/collected/2026-12-01-1500-daily/x-ai-funss-gemini4-helium-arena-riding-2026-11-30-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/x-ai-funss-gemini4-helium-arena-riding-2026-11-30-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://01a22cf4-cbad-7eb6-8676-db25db3a8189.arena.site/",
+    "path": "/specimens/x-ai-funss-gemini4-helium-arena-riding-2026-11-30/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-ai-funss-gemini4-helium-arena-riding-2026-11-30/",
+    "markdown": "/specimens/x-ai-funss-gemini4-helium-arena-riding-2026-11-30/index.md",
+    "updated": "2026-12-01",
+    "rights": "保留 AI Fun (@ai_funss) 署名及作者公开上传的完整媒体。未见独立媒体许可证。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Helium · A Bicycle Against the Changing Light",
+        "model": "Gemini 4 Helium（灰度，来源标注）",
+        "notes": "AI Fun labels the result a one-shot Gemini 4 Helium run and links the matching interactive Code Arena page in a reply. SVG and JavaScript drive the riding motion, light and camera choices. The full public recording, source HTML and dependency are preserved. Helium is the author’s Arena preview label; the exact checkpoint and release status are unverified.",
+        "rights": "Credits AI Fun (@ai_funss) and preserves the complete publicly posted media. No separate media license was stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/ai_funss/status/2127428537737228616",
+        "https://x.com/ai_funss/status/2127432075850789004",
+        "https://x.com/ai_funss/status/2127440074979869122",
+        "https://01a22cf4-cbad-7eb6-8676-db25db3a8189.arena.site/",
+        "https://01a22cf4-cbad-7eb6-8676-db25db3a8189.arena.site/?embed=true",
+        "https://video.twimg.com/amplify_video/2127427803700432896/vid/avc1/2908x2160/PsrzBQeXsd1gTWi0.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Helium（灰度，来源标注）"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/ai_funss/status/2127428537737228616",
+      "https://x.com/ai_funss/status/2127432075850789004",
+      "https://01a22cf4-cbad-7eb6-8676-db25db3a8189.arena.site/?embed=true"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini 4 Helium",
+      "tool": "Arena Code; SVG and JavaScript",
+      "sourcePublicationTimestamp": "2026-11-30T15:44:23.764000+00:00",
+      "sourceCodeAvailable": true,
+      "promptStatus": "The exact prompt and effort were not disclosed in the primary source inspected.",
+      "sourceMetadata": {
+        "oneShot": true,
+        "modelIdentity": "author-reported Arena preview alias",
+        "arenaShareId": "01a22cf4-cbad-7eb6-8676-db25db3a8189",
+        "originalHtmlSha256": "b58043f9b772ef679c38ab7024c4178a6990df2b56fe97383864cd6cafb59409"
+      }
+    },
+    "sourcePublicationDate": "2026-11-30"
+  },
+  {
+    "id": "linuxdo-forgetful-fable52-xhigh-pelican-2026-11-30",
+    "originalId": "linuxdo-forgetful-fable52-xhigh-pelican-2026-11-30",
+    "kind": "timeline",
+    "title": "Claude Fable 5.2 XHigh · 鹈鹕骑车 SVG 预览",
+    "model": "Claude Fable 5.2",
+    "author": "forgetful",
+    "date": "2026-11-30",
+    "month": "2026-11",
+    "notes": "LINUX DO 用户 forgetful 展示了 fable5.2-xh 的鹈鹕骑车 SVG 测试结果。浅蓝海景中，白鹈鹕和亮橙色单车在公路上。作者在第 10 楼公开了 SVG 动画测试提示词。馆藏保留作者发布的完整截图及原像素作品裁切。目前未见可播放原件或完整 SVG 下载。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3274065",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "用svg画一只鹈鹕骑自行车动画，不要连接网络不要查询其他文件并且一次性画完",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-fable52-xhigh-pelican-2026-11-30-scene.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/4/1/1/4115054aa9f2c8af740e64e23e772020c51e9974.png",
+        "sha256": "e7ff8f6e55914e2045e0a51555727e9cae35e1432d6903dc8526058a03462bb6",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "ed4f54f7befcfa2b41a34627e733cd799771319b3a30830d148ce468e46f49e2",
+          "box": [
+            61,
+            87,
+            810,
+            571
+          ],
+          "pixelSha256": "5b561f93192b5684670d4795078afc49104b917ab8f0b84b125942e5af7f641d"
+        },
+        "caption": "作者完整截图中作品画面的原像素裁切",
+        "captionEn": "Unmodified scene pixels cropped from the author’s complete screenshot",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-fable52-xhigh-pelican-2026-11-30-original.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/4/1/1/4115054aa9f2c8af740e64e23e772020c51e9974.png",
+        "sha256": "ed4f54f7befcfa2b41a34627e733cd799771319b3a30830d148ce468e46f49e2",
+        "detailOnly": true,
+        "caption": "作者发布的完整截图",
+        "captionEn": "Complete screenshot as published by the contributor",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-fable52-xhigh-pelican-2026-11-30-scene.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-forgetful-fable52-xhigh-pelican-2026-11-30/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-forgetful-fable52-xhigh-pelican-2026-11-30/",
+    "markdown": "/specimens/linuxdo-forgetful-fable52-xhigh-pelican-2026-11-30/index.md",
+    "updated": "2026-12-01",
+    "rights": "原图公开发布于 LINUX DO，保留作者署名与原帖链接。来源未单列素材许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Fable 5.2 XHigh · Pelican SVG Preview",
+        "model": "Claude Fable 5.2",
+        "notes": "LINUX DO contributor forgetful shared this fable5.2-xh pelican cycling SVG preview. A white pelican rides a bright orange bike on a road beside a pale blue sea. The contributor supplied the SVG animation test prompt in reply 10. The archive preserves the complete published screenshot and a pixel-exact scene crop. No playable original or full SVG download surfaced in the checked thread.",
+        "rights": "The images were published by the contributor on LINUX DO. Credit and the original thread are preserved. The source gives no separate media license.",
+        "promptStatus": "用svg画一只鹈鹕骑自行车动画，不要连接网络不要查询其他文件并且一次性画完",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3274065",
+        "https://linux.do/t/topic/3274065/10",
+        "https://cdn3.ldstatic.com/original/4X/4/1/1/4115054aa9f2c8af740e64e23e772020c51e9974.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Fable 5.2"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3274065",
+      "https://linux.do/t/topic/3274065/10"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "fable5.2-xh",
+      "reasoningEffort": "xhigh",
+      "sourceCodeAvailable": false,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-11-30",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-fable52-xhigh-pelican-2026-11-30-original.png",
+      "crop": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-fable52-xhigh-pelican-2026-11-30-scene.png",
+      "box": [
+        61,
+        87,
+        810,
+        571
+      ],
+      "sourceSha256": "ed4f54f7befcfa2b41a34627e733cd799771319b3a30830d148ce468e46f49e2",
+      "cropSha256": "e7ff8f6e55914e2045e0a51555727e9cae35e1432d6903dc8526058a03462bb6",
+      "pixelSha256": "5b561f93192b5684670d4795078afc49104b917ab8f0b84b125942e5af7f641d"
+    }
+  },
+  {
+    "id": "linuxdo-forgetful-fable52-max-pelican-2026-11-30",
+    "originalId": "linuxdo-forgetful-fable52-max-pelican-2026-11-30",
+    "kind": "timeline",
+    "title": "Claude Fable 5.2 Max · 鹈鹕骑车 SVG 预览",
+    "model": "Claude Fable 5.2",
+    "author": "forgetful",
+    "date": "2026-11-30",
+    "month": "2026-11",
+    "notes": "LINUX DO 用户 forgetful 展示了 fable5.2-max 的鹈鹕骑车 SVG 测试结果。一只戴红围巾的鹈鹕骑青绿色单车，背后是绿色山丘。作者在第 10 楼公开了 SVG 动画测试提示词。馆藏保留作者发布的完整截图及原像素作品裁切。目前未见可播放原件或完整 SVG 下载。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3274065",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "用svg画一只鹈鹕骑自行车动画，不要连接网络不要查询其他文件并且一次性画完",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-fable52-max-pelican-2026-11-30-scene.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/8/d/2/8d27b1ceb9176f53d49c6ae269e42c14af6dab42.png",
+        "sha256": "f68114d6912e8b148dd56e3fcae5ed537f6802ed391a123051b8081e8abab81a",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9514a04e8c6b7bc3bb3ca5a09934479e0e35e445ab03f3b0a514b6b0d5a0f822",
+          "box": [
+            73,
+            148,
+            624,
+            488
+          ],
+          "pixelSha256": "268eb54764ec3896cc195440f5be4b9b864482e9bb79192724bd0110c07e0e87"
+        },
+        "caption": "作者完整截图中作品画面的原像素裁切",
+        "captionEn": "Unmodified scene pixels cropped from the author’s complete screenshot",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-fable52-max-pelican-2026-11-30-original.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/8/d/2/8d27b1ceb9176f53d49c6ae269e42c14af6dab42.png",
+        "sha256": "9514a04e8c6b7bc3bb3ca5a09934479e0e35e445ab03f3b0a514b6b0d5a0f822",
+        "detailOnly": true,
+        "caption": "作者发布的完整截图",
+        "captionEn": "Complete screenshot as published by the contributor",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-fable52-max-pelican-2026-11-30-scene.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-forgetful-fable52-max-pelican-2026-11-30/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-forgetful-fable52-max-pelican-2026-11-30/",
+    "markdown": "/specimens/linuxdo-forgetful-fable52-max-pelican-2026-11-30/index.md",
+    "updated": "2026-12-01",
+    "rights": "原图公开发布于 LINUX DO，保留作者署名与原帖链接。来源未单列素材许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Fable 5.2 Max · Pelican SVG Preview",
+        "model": "Claude Fable 5.2",
+        "notes": "LINUX DO contributor forgetful shared this fable5.2-max pelican cycling SVG preview. A pelican with a red scarf rides a teal bike past green hills. The contributor supplied the SVG animation test prompt in reply 10. The archive preserves the complete published screenshot and a pixel-exact scene crop. No playable original or full SVG download surfaced in the checked thread.",
+        "rights": "The images were published by the contributor on LINUX DO. Credit and the original thread are preserved. The source gives no separate media license.",
+        "promptStatus": "用svg画一只鹈鹕骑自行车动画，不要连接网络不要查询其他文件并且一次性画完",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3274065",
+        "https://linux.do/t/topic/3274065/10",
+        "https://cdn3.ldstatic.com/original/4X/8/d/2/8d27b1ceb9176f53d49c6ae269e42c14af6dab42.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Fable 5.2"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3274065",
+      "https://linux.do/t/topic/3274065/10"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "fable5.2-max",
+      "reasoningEffort": "max",
+      "sourceCodeAvailable": false,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-11-30",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-fable52-max-pelican-2026-11-30-original.png",
+      "crop": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-fable52-max-pelican-2026-11-30-scene.png",
+      "box": [
+        73,
+        148,
+        624,
+        488
+      ],
+      "sourceSha256": "9514a04e8c6b7bc3bb3ca5a09934479e0e35e445ab03f3b0a514b6b0d5a0f822",
+      "cropSha256": "f68114d6912e8b148dd56e3fcae5ed537f6802ed391a123051b8081e8abab81a",
+      "pixelSha256": "268eb54764ec3896cc195440f5be4b9b864482e9bb79192724bd0110c07e0e87"
+    }
+  },
+  {
+    "id": "linuxdo-forgetful-gemini4-neon-xhigh-pelican-2026-11-30",
+    "originalId": "linuxdo-forgetful-gemini4-neon-xhigh-pelican-2026-11-30",
+    "kind": "timeline",
+    "title": "Gemini 4 Neon XHigh · 鹈鹕骑车 SVG 预览",
+    "model": "Gemini 4 Neon",
+    "author": "forgetful",
+    "date": "2026-11-30",
+    "month": "2026-11",
+    "notes": "LINUX DO 用户 forgetful 展示了 gemini-neon-xh 的鹈鹕骑车 SVG 测试结果。鹈鹕骑带车篮的公路车经过有棕榈树的海岸。作者截图还显示了部分 SVG 源码。作者在第 10 楼公开了 SVG 动画测试提示词。馆藏保留作者发布的完整截图及原像素作品裁切。目前未见可播放原件或完整 SVG 下载。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3274065",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "用svg画一只鹈鹕骑自行车动画，不要连接网络不要查询其他文件并且一次性画完",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-gemini4-neon-xhigh-pelican-2026-11-30-scene.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/0/c/b/0cbea17121c1e37c266b70a9d33391ab3f8c64f3.jpeg",
+        "sha256": "9e4469270c40a676fdd3c408d61e8b6cc55e654cc4331db6bc2cd3b1b0a67cc9",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "e3cf3eec4368a2110456c324fb4c6364185748566a58441c08e7f979f27332d5",
+          "box": [
+            1020,
+            390,
+            1914,
+            927
+          ],
+          "pixelSha256": "b5c6bc24b2d1caa6a1d6b0c6a73c5c9bac8a9496652174ac2e30c7381a3d0d3d"
+        },
+        "caption": "作者完整截图中作品画面的原像素裁切",
+        "captionEn": "Unmodified scene pixels cropped from the author’s complete screenshot",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-gemini4-neon-xhigh-pelican-2026-11-30-original.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/0/c/b/0cbea17121c1e37c266b70a9d33391ab3f8c64f3.jpeg",
+        "sha256": "e3cf3eec4368a2110456c324fb4c6364185748566a58441c08e7f979f27332d5",
+        "detailOnly": true,
+        "caption": "作者发布的完整截图",
+        "captionEn": "Complete screenshot as published by the contributor",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-gemini4-neon-xhigh-pelican-2026-11-30-scene.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-forgetful-gemini4-neon-xhigh-pelican-2026-11-30/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-forgetful-gemini4-neon-xhigh-pelican-2026-11-30/",
+    "markdown": "/specimens/linuxdo-forgetful-gemini4-neon-xhigh-pelican-2026-11-30/index.md",
+    "updated": "2026-12-01",
+    "rights": "原图公开发布于 LINUX DO，保留作者署名与原帖链接。来源未单列素材许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Neon XHigh · Pelican SVG Preview",
+        "model": "Gemini 4 Neon",
+        "notes": "LINUX DO contributor forgetful shared this gemini-neon-xh pelican cycling SVG preview. A pelican rides a bicycle with a basket by a coast lined with palms. The source screenshot also shows part of the SVG code. The contributor supplied the SVG animation test prompt in reply 10. The archive preserves the complete published screenshot and a pixel-exact scene crop. No playable original or full SVG download surfaced in the checked thread.",
+        "rights": "The images were published by the contributor on LINUX DO. Credit and the original thread are preserved. The source gives no separate media license.",
+        "promptStatus": "用svg画一只鹈鹕骑自行车动画，不要连接网络不要查询其他文件并且一次性画完",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3274065",
+        "https://linux.do/t/topic/3274065/10",
+        "https://cdn3.ldstatic.com/original/4X/0/c/b/0cbea17121c1e37c266b70a9d33391ab3f8c64f3.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Neon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3274065",
+      "https://linux.do/t/topic/3274065/10"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "gemini-neon-xh",
+      "reasoningEffort": "xhigh",
+      "sourceCodeAvailable": false,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-11-30",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-gemini4-neon-xhigh-pelican-2026-11-30-original.jpeg",
+      "crop": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-gemini4-neon-xhigh-pelican-2026-11-30-scene.png",
+      "box": [
+        1020,
+        390,
+        1914,
+        927
+      ],
+      "sourceSha256": "e3cf3eec4368a2110456c324fb4c6364185748566a58441c08e7f979f27332d5",
+      "cropSha256": "9e4469270c40a676fdd3c408d61e8b6cc55e654cc4331db6bc2cd3b1b0a67cc9",
+      "pixelSha256": "b5c6bc24b2d1caa6a1d6b0c6a73c5c9bac8a9496652174ac2e30c7381a3d0d3d"
+    }
+  },
+  {
+    "id": "linuxdo-forgetful-opus55-xhigh-pelican-2026-11-30",
+    "originalId": "linuxdo-forgetful-opus55-xhigh-pelican-2026-11-30",
+    "kind": "timeline",
+    "title": "Claude Opus 5.5 XHigh · 鹈鹕骑车 SVG 预览",
+    "model": "Claude Opus 5.5",
+    "author": "forgetful",
+    "date": "2026-11-30",
+    "month": "2026-11",
+    "notes": "LINUX DO 用户 forgetful 展示了 opus5.5-xh 的鹈鹕骑车 SVG 测试结果。一只戴红帽的白鹈鹕在丘陵间骑青绿色自行车。作者在第 10 楼公开了 SVG 动画测试提示词。馆藏保留作者发布的完整预览。目前未见可播放原件或完整 SVG 下载。 作者在第 3 楼标注此图，未单独列出此档提示词。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3274065",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-opus55-xhigh-pelican-2026-11-30-original.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/7/f/5/7f5c42658bbaf34702da0bb3b14bae6de588dd64.png",
+        "sha256": "23edb95a234100fa42efd99300369aea85712e10288dd2de2d958559a1d2a569",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/linuxdo-forgetful-opus55-xhigh-pelican-2026-11-30-original.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-forgetful-opus55-xhigh-pelican-2026-11-30/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-forgetful-opus55-xhigh-pelican-2026-11-30/",
+    "markdown": "/specimens/linuxdo-forgetful-opus55-xhigh-pelican-2026-11-30/index.md",
+    "updated": "2026-12-01",
+    "rights": "原图公开发布于 LINUX DO，保留作者署名与原帖链接。来源未单列素材许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.5 XHigh · Pelican SVG Preview",
+        "model": "Claude Opus 5.5",
+        "notes": "LINUX DO contributor forgetful shared this opus5.5-xh pelican cycling SVG preview. A white pelican in a red cap rides a teal bicycle across a hilly landscape. The contributor supplied the SVG animation test prompt in reply 10. The archive preserves the complete published preview. No playable original or full SVG download surfaced in the checked thread. The creator labelled this image in reply 3 without specifying a separate prompt for this setting.",
+        "rights": "The images were published by the contributor on LINUX DO. Credit and the original thread are preserved. The source gives no separate media license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3274065",
+        "https://linux.do/t/topic/3274065/3",
+        "https://linux.do/t/topic/3274065/10",
+        "https://cdn3.ldstatic.com/original/4X/7/f/5/7f5c42658bbaf34702da0bb3b14bae6de588dd64.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3274065",
+      "https://linux.do/t/topic/3274065/10"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "opus5.5-xh",
+      "reasoningEffort": "xhigh",
+      "sourceCodeAvailable": false,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-11-30"
+  },
+  {
+    "id": "rackwarren-bonsai-25-27b-opencode-pelican-2026-11",
+    "originalId": "rackwarren-bonsai-25-27b-opencode-pelican-2026-11",
+    "kind": "timeline",
+    "title": "Bonsai 2.5 27B · 鹈鹕踏板俱乐部",
+    "model": "Bonsai 2.5 27B",
+    "author": "Joseph B. / Rackwarren",
+    "date": "2026-11",
+    "month": "2026-11",
+    "notes": "Joseph B.（Rackwarren）分享了 Bonsai 2.5 27B 在 RTX 4080 上通过 OpenCode 制作的《鹈鹕踏板俱乐部》。阳光下一只鹈鹕骑着菱形车架自行车。作者项目笔记记录了把车把从头管底端移到上端的修订。保留完整可下载 HTML 原件和离线截图。作品归入作者 2026 年 11 月里程碑，未公开具体制作日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://ai.rackwarren.com/milestone/projects/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "new project, single html file new, svg of a pelican riding a bicycle",
+    "dateBasis": "source-described-month",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/rackwarren-bonsai-25-27b-pelican-2026-11.png",
+        "source": "https://ai.rackwarren.com/milestone/projects/bonsai_pelican-bicycle.html",
+        "sha256": "655c6c0acadab57f61f477767ec997c574e7373a20bc990fb1068bbd362e4496",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "e1bec69403c54e918f6ce036238d4b01a9fa5ab768b22baf1106f820b84afe2f",
+          "frameSha256": "655c6c0acadab57f61f477767ec997c574e7373a20bc990fb1068bbd362e4496",
+          "viewport": {
+            "width": 1280,
+            "height": 840
+          },
+          "method": "Offline headless Chrome element screenshot of the exact standalone source HTML, blocked external requests, no additional artwork editing."
+        },
+        "caption": "浏览器运行作者完整 HTML 后截取的 SVG 画面",
+        "captionEn": "SVG scene captured from the creator’s complete HTML in Chromium",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/rackwarren-bonsai-25-27b-pelican-2026-11.png",
+    "demoUrl": "",
+    "externalUrl": "https://ai.rackwarren.com/milestone/projects/bonsai_pelican-bicycle.html",
+    "sourceCodeUrl": "https://ai.rackwarren.com/milestone/projects/bonsai_pelican-bicycle.html",
+    "path": "/specimens/rackwarren-bonsai-25-27b-opencode-pelican-2026-11/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/rackwarren-bonsai-25-27b-opencode-pelican-2026-11/",
+    "markdown": "/specimens/rackwarren-bonsai-25-27b-opencode-pelican-2026-11/index.md",
+    "updated": "2026-12-01",
+    "rights": "署名 Joseph B. / Rackwarren。作者公开完整 HTML，并提供下载和本地运行入口。来源未单列再发布许可。",
+    "i18n": {
+      "en": {
+        "title": "Bonsai 2.5 27B · Pelican Pedal Club",
+        "model": "Bonsai 2.5 27B",
+        "notes": "Joseph B. (Rackwarren) shared Pelican Pedal Club, made with Bonsai 2.5 27B in OpenCode on an RTX 4080. A pelican rides a diamond-frame bicycle in daylight. The project notes record moving the handlebar from the bottom to the top of the head tube. The complete downloadable HTML and an offline screenshot are archived. The author dates the associated milestone to November 2026 and does not give the work’s exact generation day.",
+        "rights": "Credit Joseph B. / Rackwarren. The author publishes the full HTML with explicit options to download and run it locally. The source does not state a separate redistribution license.",
+        "promptStatus": "new project, single html file new, svg of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://ai.rackwarren.com/milestone/projects/",
+        "https://ai.rackwarren.com/milestone/",
+        "https://ai.rackwarren.com/milestone/projects/bonsai_pelican-bicycle.html",
+        "https://ai.rackwarren.com/milestone/files/",
+        "https://ai.rackwarren.com/milestone/projects/bonsai_PROJECT_NOTES.md",
+        "https://ai.rackwarren.com/milestone/projects/bonsai_creation-prompts.txt"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Bonsai 2.5 27B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://ai.rackwarren.com/milestone/projects/",
+      "https://ai.rackwarren.com/milestone/projects/bonsai_pelican-bicycle.html",
+      "https://ai.rackwarren.com/milestone/projects/bonsai_creation-prompts.txt"
+    ],
+    "datePrecision": "month",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Bonsai 2.5 27B (RTX 4080)",
+      "harness": "OpenCode",
+      "sourceCodeAvailable": true,
+      "sourceArchiveOnly": true,
+      "sourceDateNote": "Source describes the parent milestone as November 2026. Artifact generation/publication day is not stated.",
+      "sourceDocumentedRevision": "The creator’s notes record moving the handlebar from the lower to the upper head tube."
+    },
+    "frameProvenance": {
+      "sourceHtml": "https://ai.rackwarren.com/milestone/projects/bonsai_pelican-bicycle.html",
+      "sourceHtmlSha256": "e1bec69403c54e918f6ce036238d4b01a9fa5ab768b22baf1106f820b84afe2f",
+      "frameSha256": "655c6c0acadab57f61f477767ec997c574e7373a20bc990fb1068bbd362e4496",
+      "viewport": {
+        "width": 1280,
+        "height": 840
+      },
+      "method": "Offline headless Chrome element screenshot of the exact standalone source HTML, blocked external requests, no additional artwork editing."
+    }
+  },
+  {
+    "id": "rackwarren-inkling-2-mini-iq3-opencode-pelican-2026-11",
+    "originalId": "rackwarren-inkling-2-mini-iq3-opencode-pelican-2026-11",
+    "kind": "timeline",
+    "title": "Inkling 2 Mini IQ3 · 蓝天下的鹈鹕骑车动画",
+    "model": "Inkling 2 Mini IQ3",
+    "author": "Joseph B. / Rackwarren",
+    "date": "2026-11",
+    "month": "2026-11",
+    "notes": "Joseph B.（Rackwarren）分享了 Inkling 2 Mini IQ3 在 RTX 5080 上通过 OpenCode 制作的单文件 SVG 动画。鸟的双腿随曲柄踩踏，轮辐转动，路面标线移动，页面按钮可暂停。保留作者完整可下载 HTML，并在隔离浏览器中验证了连续运动及暂停恢复。作品归入作者 2026 年 11 月里程碑，未公开具体制作日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://ai.rackwarren.com/milestone/projects/",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-described-month",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/rackwarren-inkling-2-mini-iq3-pelican-2026-11.png",
+        "source": "https://ai.rackwarren.com/milestone/projects/inkling_pelican.html",
+        "sha256": "3532506c3efe1c2f0d6f17784b9a248f92df11b0c3766c0d526174c19647daa7",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "ff83b4e3e114ec3afcaa12b4e087cd87f4d42df7e298ea91e26f60ba1033e40d",
+          "frameSha256": "3532506c3efe1c2f0d6f17784b9a248f92df11b0c3766c0d526174c19647daa7",
+          "viewport": {
+            "width": 1280,
+            "height": 840
+          },
+          "method": "Offline headless Chrome element screenshot of the exact standalone source HTML, blocked external requests, no additional artwork editing."
+        },
+        "caption": "浏览器运行作者完整 HTML 后截取的 SVG 画面",
+        "captionEn": "SVG scene captured from the creator’s complete HTML in Chromium",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/rackwarren-inkling-2-mini-iq3-pelican-2026-11.png",
+    "demoUrl": "",
+    "externalUrl": "https://ai.rackwarren.com/milestone/projects/inkling_pelican.html",
+    "sourceCodeUrl": "https://ai.rackwarren.com/milestone/projects/inkling_pelican.html",
+    "path": "/specimens/rackwarren-inkling-2-mini-iq3-opencode-pelican-2026-11/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/rackwarren-inkling-2-mini-iq3-opencode-pelican-2026-11/",
+    "markdown": "/specimens/rackwarren-inkling-2-mini-iq3-opencode-pelican-2026-11/index.md",
+    "updated": "2026-12-01",
+    "rights": "署名 Joseph B. / Rackwarren。作者公开完整 HTML，并提供下载和本地运行入口。来源未单列再发布许可。",
+    "i18n": {
+      "en": {
+        "title": "Inkling 2 Mini IQ3 · A pelican cycling under a blue sky",
+        "model": "Inkling 2 Mini IQ3",
+        "notes": "Joseph B. (Rackwarren) shared this single-file SVG animation, made with Inkling 2 Mini IQ3 in OpenCode on an RTX 5080. The pelican’s legs follow the crank, wheel spokes rotate, road markings move, and a button pauses the scene. The full downloadable HTML is preserved. Offline Chromium confirmed the motion and pause/resume. The author dates the associated milestone to November 2026 and does not give the work’s exact generation day.",
+        "rights": "Credit Joseph B. / Rackwarren. The author publishes the full HTML with explicit options to download and run it locally. The source does not state a separate redistribution license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://ai.rackwarren.com/milestone/projects/",
+        "https://ai.rackwarren.com/milestone/",
+        "https://ai.rackwarren.com/milestone/projects/inkling_pelican.html",
+        "https://ai.rackwarren.com/milestone/files/"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Inkling 2 Mini IQ3"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://ai.rackwarren.com/milestone/projects/",
+      "https://ai.rackwarren.com/milestone/projects/inkling_pelican.html"
+    ],
+    "datePrecision": "month",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Inkling 2 Mini IQ3 (RTX 5080)",
+      "harness": "OpenCode",
+      "sourceCodeAvailable": true,
+      "sourceArchiveOnly": false,
+      "sourceDateNote": "Source describes the parent milestone as November 2026. Artifact generation/publication day is not stated."
+    },
+    "frameProvenance": {
+      "sourceHtml": "https://ai.rackwarren.com/milestone/projects/inkling_pelican.html",
+      "sourceHtmlSha256": "ff83b4e3e114ec3afcaa12b4e087cd87f4d42df7e298ea91e26f60ba1033e40d",
+      "frameSha256": "3532506c3efe1c2f0d6f17784b9a248f92df11b0c3766c0d526174c19647daa7",
+      "viewport": {
+        "width": 1280,
+        "height": 840
+      },
+      "method": "Offline headless Chrome element screenshot of the exact standalone source HTML, blocked external requests, no additional artwork editing."
+    }
+  },
+  {
+    "id": "x-awe0-gemini4-hydron-high-cyberpunk-2026-11-30",
+    "originalId": "x-awe0-gemini4-hydron-high-cyberpunk-2026-11-30",
+    "kind": "timeline",
+    "title": "Gemini 4 Hydron High · 赛博朋克鹈鹕骑车预览",
+    "model": "Gemini 4 Hydron",
+    "author": "阿零 (@awe0_io)",
+    "date": "2026-11-30",
+    "month": "2026-11",
+    "notes": "阿零用同一提示词让三个 Gemini 4 档位制作赛博朋克风格的单文件 HTML/SVG 鹈鹕骑车动画。原帖按顺序发布了三张结果图，此为第 1 张，画面有霓虹青红色自行车、深色天际线与橙色日落。保存作者发布的完整静态预览。公开原帖和已查回复未附 HTML 或可播放原件。原帖第一档写作 Hydron，未另行确认其是否指 Hydrogen。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/awe0_io/status/2127251167159955630",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "创建一个 HTML 单文件 xxx-pelican-cyberpunk.html，内容是 SVG 鹈鹕骑车动画，赛博朋克风格，不要进行任何测试。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/x-awe0-gemini4-hydron-high-cyberpunk-preview-2026-11-30.jpg",
+        "source": "https://pbs.twimg.com/media/HYWDqB-aIAABPOv?format=jpg&name=orig",
+        "sha256": "f93026b0a9738d320cd5568f4f43f92de49a95c10fda2714615bb8ea40921f87",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/x-awe0-gemini4-hydron-high-cyberpunk-preview-2026-11-30.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-awe0-gemini4-hydron-high-cyberpunk-2026-11-30/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-awe0-gemini4-hydron-high-cyberpunk-2026-11-30/",
+    "markdown": "/specimens/x-awe0-gemini4-hydron-high-cyberpunk-2026-11-30/index.md",
+    "updated": "2026-12-01",
+    "rights": "保留作者公开在 X 的完整图片、署名与原帖。原帖未提供单独素材许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Hydron High · Cyberpunk Pelican Cycling Preview",
+        "model": "Gemini 4 Hydron",
+        "notes": "Awe0 gave three Gemini 4 variants the same prompt for a single-file HTML/SVG cyberpunk cycling animation. The author posted the results in order. This is image 1, showing a cyan and red neon bicycle, a dark skyline and orange sunset. The archive preserves the full published still. The checked post and replies did not include HTML or playable media. The source spells this variant Hydron. Its equivalence to Hydrogen has not been confirmed.",
+        "rights": "The archive preserves the complete image as published on X, with author credit and the original post. The post does not specify a separate media license.",
+        "promptStatus": "创建一个 HTML 单文件 xxx-pelican-cyberpunk.html，内容是 SVG 鹈鹕骑车动画，赛博朋克风格，不要进行任何测试。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/awe0_io/status/2127251167159955630",
+        "https://x.com/awe0_io/status/2127251167159955630/photo/1",
+        "https://pbs.twimg.com/media/HYWDqB-aIAABPOv?format=jpg&name=orig"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Hydron"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/awe0_io/status/2127251167159955630"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Hydron-High",
+      "reasoningEffort": "high",
+      "sourceImageIndex": 1,
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceArtifactFormat": "HTML/SVG animation",
+      "sourceModelLabelUnresolved": true
+    },
+    "sourcePublicationDate": "2026-11-30"
+  },
+  {
+    "id": "x-awe0-gemini4-neon-high-cyberpunk-2026-11-30",
+    "originalId": "x-awe0-gemini4-neon-high-cyberpunk-2026-11-30",
+    "kind": "timeline",
+    "title": "Gemini 4 Neon High · 赛博朋克鹈鹕骑车预览",
+    "model": "Gemini 4 Neon",
+    "author": "阿零 (@awe0_io)",
+    "date": "2026-11-30",
+    "month": "2026-11",
+    "notes": "阿零用同一提示词让三个 Gemini 4 档位制作赛博朋克风格的单文件 HTML/SVG 鹈鹕骑车动画。原帖按顺序发布了三张结果图，此为第 2 张，画面有白紫色机械鹈鹕、绿色车架与面板控件。保存作者发布的完整静态预览。公开原帖和已查回复未附 HTML 或可播放原件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/awe0_io/status/2127251167159955630",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "创建一个 HTML 单文件 xxx-pelican-cyberpunk.html，内容是 SVG 鹈鹕骑车动画，赛博朋克风格，不要进行任何测试。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/x-awe0-gemini4-neon-high-cyberpunk-preview-2026-11-30.jpg",
+        "source": "https://pbs.twimg.com/media/HYWDqCAaIAAT-_l?format=jpg&name=orig",
+        "sha256": "be11dbeae829dc6fd3bf3fbd2810879c6e8f74d515803a05b4b99c918fbef5d0",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/x-awe0-gemini4-neon-high-cyberpunk-preview-2026-11-30.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-awe0-gemini4-neon-high-cyberpunk-2026-11-30/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-awe0-gemini4-neon-high-cyberpunk-2026-11-30/",
+    "markdown": "/specimens/x-awe0-gemini4-neon-high-cyberpunk-2026-11-30/index.md",
+    "updated": "2026-12-01",
+    "rights": "保留作者公开在 X 的完整图片、署名与原帖。原帖未提供单独素材许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Neon High · Cyberpunk Pelican Cycling Preview",
+        "model": "Gemini 4 Neon",
+        "notes": "Awe0 gave three Gemini 4 variants the same prompt for a single-file HTML/SVG cyberpunk cycling animation. The author posted the results in order. This is image 2, showing a white and violet mechanical pelican, a green frame and in-scene control panel. The archive preserves the full published still. The checked post and replies did not include HTML or playable media.",
+        "rights": "The archive preserves the complete image as published on X, with author credit and the original post. The post does not specify a separate media license.",
+        "promptStatus": "创建一个 HTML 单文件 xxx-pelican-cyberpunk.html，内容是 SVG 鹈鹕骑车动画，赛博朋克风格，不要进行任何测试。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/awe0_io/status/2127251167159955630",
+        "https://x.com/awe0_io/status/2127251167159955630/photo/2",
+        "https://pbs.twimg.com/media/HYWDqCAaIAAT-_l?format=jpg&name=orig"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Neon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/awe0_io/status/2127251167159955630"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Neon-high",
+      "reasoningEffort": "high",
+      "sourceImageIndex": 2,
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceArtifactFormat": "HTML/SVG animation"
+    },
+    "sourcePublicationDate": "2026-11-30"
+  },
+  {
+    "id": "x-awe0-gemini4-argon-high-cyberpunk-2026-11-30",
+    "originalId": "x-awe0-gemini4-argon-high-cyberpunk-2026-11-30",
+    "kind": "timeline",
+    "title": "Gemini 4 Argon High · 赛博朋克鹈鹕骑车预览",
+    "model": "Gemini 4 Argon",
+    "author": "阿零 (@awe0_io)",
+    "date": "2026-11-30",
+    "month": "2026-11",
+    "notes": "阿零用同一提示词让三个 Gemini 4 档位制作赛博朋克风格的单文件 HTML/SVG 鹈鹕骑车动画。原帖按顺序发布了三张结果图，此为第 3 张，画面有青蓝色发光鹈鹕、洋红色车灯与城市 HUD。保存作者发布的完整静态预览。公开原帖和已查回复未附 HTML 或可播放原件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/awe0_io/status/2127251167159955630",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "创建一个 HTML 单文件 xxx-pelican-cyberpunk.html，内容是 SVG 鹈鹕骑车动画，赛博朋克风格，不要进行任何测试。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/x-awe0-gemini4-argon-high-cyberpunk-preview-2026-11-30.jpg",
+        "source": "https://pbs.twimg.com/media/HYWDqB-bEAAN-m2?format=jpg&name=orig",
+        "sha256": "91a39dad58beb03d476dc16bcec14dc16eb66f765557fac5de82f089c91defc0",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/x-awe0-gemini4-argon-high-cyberpunk-preview-2026-11-30.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-awe0-gemini4-argon-high-cyberpunk-2026-11-30/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-awe0-gemini4-argon-high-cyberpunk-2026-11-30/",
+    "markdown": "/specimens/x-awe0-gemini4-argon-high-cyberpunk-2026-11-30/index.md",
+    "updated": "2026-12-01",
+    "rights": "保留作者公开在 X 的完整图片、署名与原帖。原帖未提供单独素材许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Argon High · Cyberpunk Pelican Cycling Preview",
+        "model": "Gemini 4 Argon",
+        "notes": "Awe0 gave three Gemini 4 variants the same prompt for a single-file HTML/SVG cyberpunk cycling animation. The author posted the results in order. This is image 3, showing a cyan glowing pelican, a magenta bike light and a city dashboard. The archive preserves the full published still. The checked post and replies did not include HTML or playable media.",
+        "rights": "The archive preserves the complete image as published on X, with author credit and the original post. The post does not specify a separate media license.",
+        "promptStatus": "创建一个 HTML 单文件 xxx-pelican-cyberpunk.html，内容是 SVG 鹈鹕骑车动画，赛博朋克风格，不要进行任何测试。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/awe0_io/status/2127251167159955630",
+        "https://x.com/awe0_io/status/2127251167159955630/photo/3",
+        "https://pbs.twimg.com/media/HYWDqB-bEAAN-m2?format=jpg&name=orig"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Argon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/awe0_io/status/2127251167159955630"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Argon-high",
+      "reasoningEffort": "high",
+      "sourceImageIndex": 3,
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceArtifactFormat": "HTML/SVG animation"
+    },
+    "sourcePublicationDate": "2026-11-30"
+  },
+  {
+    "id": "x-simonko912-qwen38-flash-next-nvfp4-high-pelican-2026-11-29",
+    "originalId": "x-simonko912-qwen38-flash-next-nvfp4-high-pelican-2026-11-29",
+    "kind": "timeline",
+    "title": "Qwen 3.8 Flash Next Gen NVFP4 High · 鹈鹕骑车两次迭代",
+    "model": "Qwen 3.8 Flash Next Gen Uncensored NVFP4",
+    "author": "Simonko912 (@simonko912)",
+    "date": "2026-11-29",
+    "month": "2026-11",
+    "notes": "Simonko912 标注使用 Qwen 3.8 Flash Next Gen Uncensored NVFP4 的 High 档生成鹈鹕骑车 SVG。第一张图是初次输出，第二张出自同一作者为了补充细节进行的第二次尝试。第二张加了羽毛和传动结构，作为同件作品的过程附件保留。原帖未公开 SVG 源文件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/simonko912/status/2127056572111356023",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/x-simonko912-qwen38-flash-next-nvfp4-2026-11-29-attempt-1.jpg",
+        "source": "https://pbs.twimg.com/media/HYTSqRXWMAAKgyC?format=jpg&name=orig",
+        "sha256": "707e63df89b02e75c60a77bc5739d3341e9068e660fa6c1910ca9dd12e5a63a6",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-01-1500-daily/x-simonko912-qwen38-flash-next-nvfp4-2026-11-29-attempt-2.jpg",
+        "source": "https://pbs.twimg.com/media/HYTSqMTWwAAyJqa?format=jpg&name=orig",
+        "sha256": "e07c1f07edd47791502dd7eb9a9fdc8b75eaaa0af76d3eff7c89741d25e38e68",
+        "detailOnly": true,
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-01-1500-daily/x-simonko912-qwen38-flash-next-nvfp4-2026-11-29-attempt-1.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-simonko912-qwen38-flash-next-nvfp4-high-pelican-2026-11-29/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-simonko912-qwen38-flash-next-nvfp4-high-pelican-2026-11-29/",
+    "markdown": "/specimens/x-simonko912-qwen38-flash-next-nvfp4-high-pelican-2026-11-29/index.md",
+    "updated": "2026-12-01",
+    "rights": "保留作者公开在 X 的完整图片、署名与原帖。原帖未提供单独素材许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen 3.8 Flash Next Gen NVFP4 High · Two Pelican SVG Attempts",
+        "model": "Qwen 3.8 Flash Next Gen Uncensored NVFP4",
+        "notes": "Simonko912 reports using Qwen 3.8 Flash Next Gen Uncensored NVFP4 at high effort to generate a pelican cycling SVG. The first image shows the original attempt. The second adds feather and drivetrain detail and is preserved as an iteration attachment within one work. The author did not link the SVG source.",
+        "rights": "The archive preserves the complete image as published on X, with author credit and the original post. The post does not specify a separate media license.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/simonko912/status/2127056572111356023",
+        "https://x.com/simonko912/status/2127056572111356023/photo/1",
+        "https://x.com/simonko912/status/2127056572111356023/photo/2",
+        "https://pbs.twimg.com/media/HYTSqRXWMAAKgyC?format=jpg&name=orig",
+        "https://pbs.twimg.com/media/HYTSqMTWwAAyJqa?format=jpg&name=orig"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen 3.8 Flash Next Gen Uncensored NVFP4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/simonko912/status/2127056572111356023"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen 3.8 flash next gen uncensored nvfp4",
+      "reasoningEffort": "high",
+      "quantization": "NVFP4",
+      "attemptCount": 2,
+      "sourceCodeAvailable": false,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-11-29"
   }
 ]

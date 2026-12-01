@@ -1170,5 +1170,16 @@
     "fullDocument": true,
     "reviewEvidence": "2026-11-30-1500-daily/interactive/licoy/review.json",
     "safety": "Fixed source and exact GitHub Pages offline asset audited. The binary matches the GitHub Actions release artifact and embeds scripts, styles, images, and Three.js. Game-namespaced preferences, progress and appearance may be shared with the legacy mirror; seeded v3 progress and an unrelated key were preserved byte-for-byte through mount, actual gameplay and pause. The game can copy share text only after explicit interaction. Isolated Chromium denied clipboard, device permissions, workers, and external requests, and served only the fixture and original HTML with no outbound attempt or browser error."
+  },
+  "rackwarren-inkling-2-mini-iq3-opencode-pelican-2026-11": {
+    "reviewed": true,
+    "sourceUrl": "https://ai.rackwarren.com/milestone/projects/",
+    "sourceCodeUrl": "https://ai.rackwarren.com/milestone/projects/inkling_pelican.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/daily-2026-12-01/rackwarren-inkling-pelican/",
+    "sha256": "ff83b4e3e114ec3afcaa12b4e087cd87f4d42df7e298ea91e26f60ba1033e40d",
+    "sourceBytes": 18013,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-01-1500-daily/svg/rack-review.json",
+    "safety": "Reviewed the complete standalone HTML and inline script. Document has no external files or links, network calls, storage, dynamic execution, forms, navigation, workers or messaging. The script updates SVG attributes and one pause button. In sandboxed Chrome the exact source animated, paused and resumed with no page errors or outside requests."
   }
 }
