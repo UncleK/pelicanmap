@@ -242,6 +242,8 @@ def build(output,cache=None):
         write(f'{lang}/llms.txt',guide)
         feed=(output/'en/feed.xml').read_text(encoding='utf8').replace(BASE+'/en/',BASE+f'/{lang}/')
         write(f'{lang}/feed.xml',feed)
+    import subprocess
+    subprocess.run(['node', str(ROOT/'tools/build_browse_indexes.mjs'), str(output)], check=True)
     # All editions have reciprocal alternates. Existing dates and canonical URLs remain stable.
     ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9','x':'http://www.w3.org/1999/xhtml'}
     tree=ET.fromstring((output/'sitemap.xml').read_text(encoding='utf8'))

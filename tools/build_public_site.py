@@ -188,6 +188,7 @@ def page(path, title, description, body, nav='', schema=None, markdown=None, noi
         if schema.get('@type') != 'CreativeWork':schema['dateModified'] = modified
     social_image=schema.get('image') if schema.get('image','').lower().endswith(('.png','.jpg','.jpeg','.webp')) else BASE+'/assets/og-cover.png'
     social_type='article' if schema['@type']=='CreativeWork' else 'website'
+    browse_script = f'<script type="module" src="/assets/browse.js?v={ASSET_VERSION}"></script>' if path != '/' else ''
     serialized = json.dumps(schema, ensure_ascii=False).replace('<','\\u003c')
     alternate = f'<link rel="alternate" type="text/markdown" href="{e(markdown)}">' if markdown else ''
     robots = 'noindex,follow' if noindex else 'index,follow,max-image-preview:large'
@@ -198,7 +199,7 @@ def page(path, title, description, body, nav='', schema=None, markdown=None, noi
 <meta property="og:type" content="{social_type}"><meta property="og:locale" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:site_name" content="{SITE}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(description[:180])}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{e(social_image)}"><meta property="og:image:alt" content="{e(title)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(description[:180])}"><meta name="twitter:image" content="{e(social_image)}"><meta name="twitter:image:alt" content="{e(title)}">
 <link rel="stylesheet" href="/assets/site.css?v={ASSET_VERSION}">{social_style}{alternate}<link rel="describedby" href="/llms.txt"><link rel="alternate" type="application/rss+xml" title="馆藏更新" href="/feed.xml">
-<script type="application/ld+json">{serialized}</script><script src="/assets/site.js?v={ASSET_VERSION}" defer></script><script type="module" src="/assets/browse.js?v={ASSET_VERSION}"></script><script type="module" src="/assets/motion.js?v={ASSET_VERSION}"></script></head>
+<script type="application/ld+json">{serialized}</script><script src="/assets/site.js?v={ASSET_VERSION}" defer></script>{browse_script}<script type="module" src="/assets/motion.js?v={ASSET_VERSION}"></script></head>
 <body id="top"><a class="skip" href="#main">跳到正文</a><header class="site-head"><div class="wrap head-inner"><a class="brand" href="/"><img src="/assets/logo-a.png" width="56" height="56" alt=""><span><strong>{SITE}</strong><small>PELICAN BICYCLE ARCHIVE</small></span></a><nav class="nav" aria-label="主导航">{navigation}</nav>{social_link}</div></header>
 <main id="main" class="wrap">{body}</main><footer class="site-footer"><div class="wrap"><div class="footer-top"><div class="footer-brand">一只鸟，一辆车，一段 AI 小史。</div><div class="footer-links"><a href="/about/">关于与收录方法</a><a href="/rights/">来源与使用说明</a><a href="/developers/">数据与 Agent</a><a href="/feed.xml">RSS</a><a href="#top">回到顶部 ↑</a></div></div><div class="footer-bottom"><p class="small">{SITE}</p><p class="copyright">作品归原作者 · 模型标注未独立认证</p></div></div></footer></body></html>'''
     dest = OUT / path.strip('/') / 'index.html' if path.endswith('/') else OUT / path.lstrip('/')

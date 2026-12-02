@@ -2,7 +2,7 @@ const demoOrigin = 'https://pelicanmap-demos.aveniqa.com/demos/';
 export function catalogHref(english, version) {
   const prefix=typeof english==='string'?({'en':'/en','ru':'/ru','pt-BR':'/pt-BR'}[english]||''):(english?'/en':'');
   const base=prefix+'/data/catalog.json';
-  return /^[a-f0-9]{20}$/.test(version||'') ? base+'?collection='+version : base;
+  return /^[a-f0-9]{20}$/.test(version||'') ? base+'?collection='+version+'&v='+version.slice(0,12) : base;
 }
 export const isCase = x => !x.referenceOnly && x.caseVisible !== false;
 export const inTimeline = x => isCase(x) && (x.timelineVisible ?? x.kind === 'timeline');
@@ -222,11 +222,12 @@ export function modelGroupMembers(group) {
 }
 
 export function renderModelCard(group, {view='standard',english=false,index=0}={}) {
-  const members=modelGroupMembers(group),primary=members[0];
-  const label=(english?(globalThis.PelicanI18n?.text(`View all ${members.length} works of this version`)||`View all ${members.length} works of this version`):`查看该型号的全部 ${members.length} 件作品`)+' · '+primary.model;
+  const members=group.modelMembers ? modelGroupMembers(group) : [group],primary=members[0];
+  const memberCount=group.modelMemberCount ?? members.length;
+  const label=(english?(globalThis.PelicanI18n?.text(`View all ${memberCount} works of this version`)||`View all ${memberCount} works of this version`):`查看该型号的全部 ${memberCount} 件作品`)+' · '+primary.model;
   const button=`<button type="button" class="model-more" data-model-more="${index}" aria-haspopup="dialog" aria-label="${esc(label)}" title="${esc(label)}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`;
   return renderCard(primary,{view,english,timeline:true})
-    .replace('<article class="','<article data-model-group="'+esc(modelKey(group))+'" class="model-more-card ')
+    .replace('<article class="','<article data-model-group="'+esc(group.groupKey || modelKey(group))+'" class="model-more-card ')
     .replace('</article>',button+'</article>');
 }
 
@@ -316,10 +317,27 @@ function bootBrowser(root) {
   const values = () => ({...Object.fromEntries(new FormData(form)), view});
   const showModelWorks=root.dataset.scope==='timeline'?modelWorksDialog(root,t):null;
   let shownGroups=[];
-  results.addEventListener('click',event=>{
+  const loadCatalog = () => {
+    catalogPromise ||= fetch(catalogHref(document.documentElement.lang,root.dataset.catalogVersion))
+      .then(r => {if (!r.ok) throw Error('catalog'); return r.json();})
+      .catch(error => {catalogPromise = undefined; throw error;});
+    return catalogPromise;
+  };
+  results.addEventListener('click',async event=>{
     const button=event.target.closest('[data-model-more]');
-    if(!button||!shownGroups[Number(button.dataset.modelMore)])return;
-    showModelWorks(shownGroups[Number(button.dataset.modelMore)],{view,english},button);
+    let group=button && shownGroups[Number(button.dataset.modelMore)];
+    if(!group)return;
+    if(!group.modelMembers){
+      button.disabled=true;
+      try {
+        const {items}=await loadCatalog();
+        group=groupModelRecords(groupRecords(selectRecords(items,{scope:'timeline'})))
+          .find(x=>modelKey(x)===(group.groupKey||modelKey(group)));
+      } catch {
+        count.textContent=t('暂时无法加载作品。','Could not load works.');
+      } finally {button.disabled=false;}
+    }
+    if(group?.modelMembers&&button.isConnected)showModelWorks(group,{view,english},button);
   });
   async function render(requested = 1, updateUrl = true) {
     const turn = ++revision;
@@ -343,14 +361,17 @@ function bootBrowser(root) {
     root.querySelectorAll('[data-family]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.family===filters.family)));
     sortButton.textContent = filters.sort === 'oldest' ? '↑ '+t('最早在前','Oldest first') : '↓ '+t('最新在前','Newest first');
     try {
-      catalogPromise ||= fetch(catalogHref(document.documentElement.lang,root.dataset.catalogVersion), {cache:'no-cache'})
-        .then(r => {if (!r.ok) throw Error('catalog'); return r.json();})
-        .catch(error => {catalogPromise = undefined; throw error;});
-      const catalog = await catalogPromise;
-      if (turn !== revision) return;
-      const selected=groupRecords(selectRecords(catalog.items,{scope:root.dataset.scope,...filters}),root.dataset.scope==='play');
       const folded=root.dataset.scope==='timeline'&&filters.collapse==='1';
-      const page = paginate(folded?groupModelRecords(selected):selected, requested, view, innerWidth);
+      const indexUrl = turn===1 && Number(requested)===1 && !searchActive && filters.sort==='newest' &&
+        (root.dataset.scope!=='timeline'||folded) ? root.dataset.browseIndex : '';
+      const index = indexUrl ? await fetch(indexUrl).then(r=>r.ok?r.json():null).catch(()=>null) : null;
+      const catalog = index ? null : await loadCatalog();
+      if (turn !== revision) return;
+      const selected=index?null:groupRecords(selectRecords(catalog.items,{scope:root.dataset.scope,...filters}),root.dataset.scope==='play');
+      const size=viewPageSize(view,innerWidth);
+      const page=index?{items:index.cards.slice(0,size),page:1,pages:Math.max(1,Math.ceil(index.total/size)),total:index.total,size}
+        :paginate(folded?groupModelRecords(selected):selected, requested, view, innerWidth);
+      const caseCount=index?.cases ?? selected.length;
       shownGroups=folded?page.items:[];
       currentPage = page.page;
       renderedSize = page.size;
@@ -365,7 +386,7 @@ function bootBrowser(root) {
             content += `<section data-release-month="${esc(next)}"><div class="month-title"><h2>${esc(label)}</h2></div><div class="grid">`;
             month = next;
           }
-          if(folded&&item.modelMembers.length>1){
+          if(folded&&(item.modelMemberCount ?? item.modelMembers.length)>1){
             content+=renderModelCard(item,{view,english,index});
           }else content += card(item);
         }
@@ -373,7 +394,7 @@ function bootBrowser(root) {
       } else content = '<div class="grid">'+page.items.map(card).join('')+'</div>';
       results.innerHTML = page.total ? content : `<p class="result-empty">${t('没有找到相关标本。试试其他年份或减少筛选条件。','No matching records. Try another year or fewer filters.')}</p>`;
       const samplesOnly = page.total && page.items.every(x=>x.batch && !x.isBatch);
-      count.textContent = folded?t(`${selected.length} 个案例 · ${page.total} 个型号 · 第 ${page.page} / ${page.pages} 页`,`${selected.length} cases · ${page.total} model versions · Page ${page.page} / ${page.pages}`):samplesOnly ? t(`${page.total} 个匹配样本 · 第 ${page.page} / ${page.pages} 页`,`${page.total} matching samples · Page ${page.page} / ${page.pages}`) : t(`${page.total} 个案例 · 第 ${page.page} / ${page.pages} 页`,`${page.total} cases · Page ${page.page} / ${page.pages}`);
+      count.textContent = folded?t(`${caseCount} 个案例 · ${page.total} 个型号 · 第 ${page.page} / ${page.pages} 页`,`${caseCount} cases · ${page.total} model versions · Page ${page.page} / ${page.pages}`):samplesOnly ? t(`${page.total} 个匹配样本 · 第 ${page.page} / ${page.pages} 页`,`${page.total} matching samples · Page ${page.page} / ${page.pages}`) : t(`${page.total} 个案例 · 第 ${page.page} / ${page.pages} 页`,`${page.total} cases · Page ${page.page} / ${page.pages}`);
       const pageLink = (number, text, rel) => `<a href="${esc(pageHref(root.dataset.base,number,filters))}" data-page="${number}" rel="${rel}">${text}</a>`;
       pager.innerHTML = (page.page > 1 ? pageLink(page.page-1,'← '+t('上一页','Previous'),'prev') : `<span aria-disabled="true">← ${t('上一页','Previous')}</span>`)
         + `<span data-page-summary>${t(`第 ${page.page} / ${page.pages} 页`,`Page ${page.page} / ${page.pages}`)}</span>`

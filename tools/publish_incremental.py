@@ -31,7 +31,7 @@ class Connection:
         if not re.fullmatch(r'[A-Za-z0-9.-]+', host) or not Path(key).is_file():
             raise ValueError('Valid SSH host and existing key are required')
         self.target = 'root@' + host
-        self.options = ['-i', str(Path(key).resolve()), '-o', 'BatchMode=yes',
+        self.options = ['-C', '-i', str(Path(key).resolve()), '-o', 'BatchMode=yes',
                         '-o', 'StrictHostKeyChecking=yes', '-o', 'ConnectTimeout=15',
                         '-o', 'ServerAliveInterval=15', '-o', 'ServerAliveCountMax=3']
 
@@ -89,7 +89,8 @@ with (root/'state/publish.lock').open('a') as lock:
         'serverPending':[p.name for p in (root/'state/pending').iterdir() if p.is_file()],
         'serverSubmissions':[json.loads((root/'state/jobs'/(p.stem+'.json')).read_text()) for p in (root/'state/pending').iterdir() if p.is_file() and re.fullmatch(r'[a-f0-9]{24}\\.job',p.name)]}))
 '''.replace('STAGE', repr(stage)).replace('NAMES', repr(names))
-    snapshot = connection.python(script)
+    # The locked snapshot includes the catalog, inventory and additions.
+    snapshot = connection.python(script, timeout=600)
     write_json(batch/'baseline.json', snapshot['baseline'])
     write_json(batch/'catalog-before.json', snapshot['catalog'])
     write_json(batch/'additions-server-before.json', snapshot['additions'])
@@ -120,7 +121,7 @@ with (root/'state/publish.lock').open('a') as lock:
             'additions': len(merged), 'inventorySeeded': snapshot['inventorySeeded'], 'stage': stage}
 
 
-def reuse_published_bytes(batch, baseline, reviewed):
+def reuse_published_bytes(batch, baseline, reviewed, *, shared_code=False):
     """Keep untouched web derivatives and byte-equivalent assets on migration."""
     ids = {x['id'] for x in reviewed['cases']}
     catalog = json.loads((ROOT/'site/catalog.json').read_text(encoding='utf8'))
@@ -131,6 +132,8 @@ def reuse_published_bytes(batch, baseline, reviewed):
             allowed.update('site'+path for path in record.get('licenseFiles', []))
     reused = []
     for name, expected in baseline['files'].items():
+        if shared_code and name.startswith('site/assets/'):
+            continue
         if name in allowed or not (name.startswith('site/media/') or name in
                 {'site/assets/site.css', 'site/assets/site.js', 'site/assets/browse.js', 'site/assets/motion.js'}):
             continue
@@ -150,7 +153,10 @@ def reuse_published_bytes(batch, baseline, reviewed):
     return reused
 
 
-def build(batch, include_runtime=False):
+def build(batch, include_runtime=False, *, shared_code=False, built_tree=None):
+    if built_tree and (not shared_code or include_runtime):
+        raise ValueError('A scoped build requires a website-only shared code release')
+    site_tree = Path(built_tree).resolve() if built_tree else ROOT
     prepared = json.loads((batch/'prepare.json').read_text(encoding='utf8'))
     baseline = json.loads((batch/'baseline.json').read_text(encoding='utf8'))
     reviewed = json.loads((batch/'reviewed-manifest.json').read_text(encoding='utf8'))
@@ -159,32 +165,45 @@ def build(batch, include_runtime=False):
         raise ValueError('Reviewed source manifest and successful affected gates are required')
     for name, expected in prepared['assetSemanticHashes'].items():
         actual = hashlib.sha256((ROOT/'site/assets'/name).read_bytes().replace(b'\r\n',b'\n')).hexdigest()
-        if actual != expected:
+        if actual != expected and not shared_code:
             raise ValueError('Shared website assets changed; use the shared-code release gates: '+name)
     if not re.fullmatch('[a-f0-9]{12}', prepared['assetVersion']):
         raise ValueError('The verified asset version is invalid')
-    with cached_hashes(ROOT/'deploy-build/local-file-hashes.json'):
-        reuse_published_bytes(batch, baseline, reviewed)
+    if shared_code and reviewed['cases']:
+        raise ValueError('Shared code releases must not mix in artwork changes')
+    if not built_tree:
+        with cached_hashes(ROOT/'deploy-build/local-file-hashes.json'):
+            reuse_published_bytes(batch, baseline, reviewed, shared_code=shared_code)
     compiled = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date().isoformat()
     entry = ("import sys,json;from pathlib import Path;sys.path.insert(0,sys.argv[2]);"
              "import build_public_site as zh;import build_english as en;from incremental_site import build;"
              "zh.ASSET_VERSION=en.ASSET_VERSION=sys.argv[1];"
              "previous=json.loads(Path(sys.argv[4]).read_text(encoding='utf8'));"
              "print(json.dumps(build(sys.argv[3],prior_catalog=previous)))")
-    result = subprocess.run([sys.executable, '-B', '-c', entry, prepared['assetVersion'], str(ROOT/'tools'), compiled,
-                             str(batch/'catalog-before.json')],
-                            cwd=ROOT, capture_output=True, text=True, timeout=600)
-    (batch/'build.log').write_text(result.stdout+'\n'+result.stderr, encoding='utf8')
-    if result.returncode:
-        raise RuntimeError('Build failed; see the batch build.log')
+    if shared_code:
+        for name in prepared['assetSemanticHashes']:
+            published = site_tree/'public-site/assets'/name
+            if built_tree and not published.exists():
+                continue
+            if (ROOT/'site/assets'/name).read_bytes().replace(b'\r\n', b'\n') != published.read_bytes().replace(b'\r\n', b'\n'):
+                raise ValueError('Tested site build is stale for '+name)
+    else:
+        result = subprocess.run([sys.executable, '-B', '-c', entry, prepared['assetVersion'], str(ROOT/'tools'), compiled,
+                                 str(batch/'catalog-before.json')],
+                                cwd=ROOT, capture_output=True, text=True, timeout=600)
+        (batch/'build.log').write_text(result.stdout+'\n'+result.stderr, encoding='utf8')
+        if result.returncode:
+            raise RuntimeError('Build failed; see the batch build.log')
     if include_runtime:
         subprocess.run(['node', str(ROOT/'tools/bundle_server.mjs')], cwd=ROOT, check=True)
     archive = batch/'pelicanmap-update.tar.gz'
-    packaged = package(ROOT, baseline, archive, include_runtime=include_runtime)
-    checked = check(archive)
+    packaged = package(site_tree, baseline, archive, include_runtime=include_runtime)
+    checked = check(archive, root=site_tree)
+    if shared_code and checked['affectedRecords']:
+        raise ValueError('Tested website build changes reviewed artwork records')
     write_json(batch/'delta-package.json', packaged)
     write_json(batch/'delta-local-check.json', checked)
-    if not checked['affectedRecords'] and not include_runtime:
+    if not checked['affectedRecords'] and not include_runtime and not shared_code:
         status = {'status': 'no-content-changes', 'reason': 'No reviewed artwork or media changed; compilation timestamps alone do not justify publication'}
         write_json(batch/'build-status.json', status)
         return status
@@ -287,13 +306,15 @@ if __name__ == '__main__':
     parser.add_argument('--host', default='65.21.248.102')
     parser.add_argument('--ssh-key', type=Path, default=Path.home()/'.ssh/polybtc_vps')
     parser.add_argument('--include-runtime', action='store_true')
+    parser.add_argument('--shared-code', action='store_true', help='Package a locally built and tested website-only code release')
+    parser.add_argument('--built-tree', type=Path, help='Scoped local site build over the verified inventory')
     args = parser.parse_args()
     batch = args.batch.resolve()
     if not batch.is_relative_to((ROOT/'pelican-archive/research').resolve()):
         raise ValueError('Batch evidence must be inside pelican-archive/research')
     connection = Connection(args.host, args.ssh_key)
     if args.mode == 'prepare':result = prepare(batch, connection)
-    elif args.mode == 'build':result = build(batch, args.include_runtime)
+    elif args.mode == 'build':result = build(batch, args.include_runtime, shared_code=args.shared_code, built_tree=args.built_tree)
     elif args.mode == 'publish':result = publish(batch, connection)
     else:result = verify(batch)
     print(json.dumps(result, ensure_ascii=False, indent=2))

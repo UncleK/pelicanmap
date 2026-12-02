@@ -61,8 +61,8 @@ test('folded model card preserves the original preview and links without adding 
 
 test('browsing pins the catalog to the rendered collection version in both languages', () => {
   const version='a'.repeat(20);
-  assert.equal(browse.catalogHref(false,version),'/data/catalog.json?collection='+version);
-  assert.equal(browse.catalogHref(true,version),'/en/data/catalog.json?collection='+version);
+  assert.equal(browse.catalogHref(false,version),'/data/catalog.json?collection='+version+'&v='+version.slice(0,12));
+  assert.equal(browse.catalogHref(true,version),'/en/data/catalog.json?collection='+version+'&v='+version.slice(0,12));
   assert.equal(browse.catalogHref(false,'javascript:alert(1)'),'/data/catalog.json');
   assert.equal(browse.catalogHref(true,''),'/en/data/catalog.json');
 });
