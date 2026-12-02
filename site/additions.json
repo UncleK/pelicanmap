@@ -404231,5 +404231,1730 @@
       "previewOnly": true
     },
     "sourcePublicationDate": "2026-11-29"
+  },
+  {
+    "id": "simon-amazon-ergo-1-0-low-2026-12-01",
+    "originalId": "simon-amazon-ergo-1-0-low-2026-12-01",
+    "kind": "timeline",
+    "title": "Amazon Ergo 1.0 · low 档鹈鹕骑车",
+    "model": "Amazon Ergo 1.0",
+    "author": "Simon Willison",
+    "date": "2026-12-01",
+    "month": "2026-12",
+    "notes": "Simon Willison 通过 OpenRouter 向 Amazon Ergo 1.0 提交经典 SVG 题面。这是公开日志中请求使用 low 档的独立输出。档位是请求参数，实际生效情况未独立核实。作品日期采用日志首次公开的 UTC 日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "low",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/simon-amazon-ergo-1-0-low-2026-12-01.svg",
+        "source": "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+        "sha256": "e545e5c722f3b4115355ca117b0ee16dc383bc120f18a80b69a1b86e0beabc9f",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "343b15b8ce71b67b9fc6ce3d5923badf171783984eff219eeeec805b66d22c5d",
+          "responseIndex": 0,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/simon-amazon-ergo-1-0-low-2026-12-01.svg",
+    "demoUrl": "",
+    "externalUrl": "https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "sourceCodeUrl": "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "path": "/specimens/simon-amazon-ergo-1-0-low-2026-12-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-amazon-ergo-1-0-low-2026-12-01/",
+    "markdown": "/specimens/simon-amazon-ergo-1-0-low-2026-12-01/index.md",
+    "updated": "2026-12-02",
+    "rights": "原日志公开于 Simon Willison 的 GitHub Gist，保留作者署名及原帖。原日志未列出作品的单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Amazon Ergo 1.0 · Pelican on a Bicycle (low)",
+        "model": "Amazon Ergo 1.0",
+        "notes": "Simon Willison used the classic SVG prompt with Amazon Ergo 1.0 through OpenRouter. This response is the separate run with requested low effort in the public transcript. Effort is the requested setting, and its effect was not independently verified. The date is the UTC publication day of the transcript.",
+        "rights": "The archive preserves Simon Willison’s credit and public Gist. The transcript does not specify a separate open license for the output.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+        "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+        "https://news.ycombinator.com/item?id=50721512"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Amazon Ergo 1.0"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+      "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+      "https://news.ycombinator.com/item?id=50721512"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "openrouter/amazon/ergo-1.0",
+      "requestedReasoningEffort": "low",
+      "sourceRunTimestamp": "2026-12-01T21:30:30",
+      "sourceReportedDurationMs": 43159,
+      "sourcePublicationTimestamp": "2026-12-01T21:44:28Z",
+      "modelRunGroup": "simon-amazon-ergo-1-0-2026-12-01"
+    },
+    "modelRunGroup": "simon-amazon-ergo-1-0-2026-12-01",
+    "sourcePublicationDate": "2026-12-01"
+  },
+  {
+    "id": "simon-amazon-ergo-1-0-medium-2026-12-01",
+    "originalId": "simon-amazon-ergo-1-0-medium-2026-12-01",
+    "kind": "timeline",
+    "title": "Amazon Ergo 1.0 · medium 档鹈鹕骑车",
+    "model": "Amazon Ergo 1.0",
+    "author": "Simon Willison",
+    "date": "2026-12-01",
+    "month": "2026-12",
+    "notes": "Simon Willison 通过 OpenRouter 向 Amazon Ergo 1.0 提交经典 SVG 题面。这是公开日志中请求使用 medium 档的独立输出。档位是请求参数，实际生效情况未独立核实。作品日期采用日志首次公开的 UTC 日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "medium",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/simon-amazon-ergo-1-0-medium-2026-12-01.svg",
+        "source": "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+        "sha256": "df98ed725bc2c07b1bf8ac2ecb3630d03cf2d4bd58de2847bb07b64d6d8c688b",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "343b15b8ce71b67b9fc6ce3d5923badf171783984eff219eeeec805b66d22c5d",
+          "responseIndex": 1,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/simon-amazon-ergo-1-0-medium-2026-12-01.svg",
+    "demoUrl": "",
+    "externalUrl": "https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "sourceCodeUrl": "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "path": "/specimens/simon-amazon-ergo-1-0-medium-2026-12-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-amazon-ergo-1-0-medium-2026-12-01/",
+    "markdown": "/specimens/simon-amazon-ergo-1-0-medium-2026-12-01/index.md",
+    "updated": "2026-12-02",
+    "rights": "原日志公开于 Simon Willison 的 GitHub Gist，保留作者署名及原帖。原日志未列出作品的单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Amazon Ergo 1.0 · Pelican on a Bicycle (medium)",
+        "model": "Amazon Ergo 1.0",
+        "notes": "Simon Willison used the classic SVG prompt with Amazon Ergo 1.0 through OpenRouter. This response is the separate run with requested medium effort in the public transcript. Effort is the requested setting, and its effect was not independently verified. The date is the UTC publication day of the transcript.",
+        "rights": "The archive preserves Simon Willison’s credit and public Gist. The transcript does not specify a separate open license for the output.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+        "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+        "https://news.ycombinator.com/item?id=50721512"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Amazon Ergo 1.0"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+      "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+      "https://news.ycombinator.com/item?id=50721512"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "openrouter/amazon/ergo-1.0",
+      "requestedReasoningEffort": "medium",
+      "sourceRunTimestamp": "2026-12-01T21:31:15",
+      "sourceReportedDurationMs": 98542,
+      "sourcePublicationTimestamp": "2026-12-01T21:44:28Z",
+      "modelRunGroup": "simon-amazon-ergo-1-0-2026-12-01"
+    },
+    "modelRunGroup": "simon-amazon-ergo-1-0-2026-12-01",
+    "sourcePublicationDate": "2026-12-01"
+  },
+  {
+    "id": "simon-amazon-ergo-1-0-high-2026-12-01",
+    "originalId": "simon-amazon-ergo-1-0-high-2026-12-01",
+    "kind": "timeline",
+    "title": "Amazon Ergo 1.0 · high 档鹈鹕骑车",
+    "model": "Amazon Ergo 1.0",
+    "author": "Simon Willison",
+    "date": "2026-12-01",
+    "month": "2026-12",
+    "notes": "Simon Willison 通过 OpenRouter 向 Amazon Ergo 1.0 提交经典 SVG 题面。这是公开日志中请求使用 high 档的独立输出。档位是请求参数，实际生效情况未独立核实。作品日期采用日志首次公开的 UTC 日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "high",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/simon-amazon-ergo-1-0-high-2026-12-01.svg",
+        "source": "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+        "sha256": "4224085832f8a6bfabc960fe2d12290ad965810cc4dc04f7a86ef071ffcd0182",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "343b15b8ce71b67b9fc6ce3d5923badf171783984eff219eeeec805b66d22c5d",
+          "responseIndex": 2,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/simon-amazon-ergo-1-0-high-2026-12-01.svg",
+    "demoUrl": "",
+    "externalUrl": "https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "sourceCodeUrl": "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "path": "/specimens/simon-amazon-ergo-1-0-high-2026-12-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-amazon-ergo-1-0-high-2026-12-01/",
+    "markdown": "/specimens/simon-amazon-ergo-1-0-high-2026-12-01/index.md",
+    "updated": "2026-12-02",
+    "rights": "原日志公开于 Simon Willison 的 GitHub Gist，保留作者署名及原帖。原日志未列出作品的单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Amazon Ergo 1.0 · Pelican on a Bicycle (high)",
+        "model": "Amazon Ergo 1.0",
+        "notes": "Simon Willison used the classic SVG prompt with Amazon Ergo 1.0 through OpenRouter. This response is the separate run with requested high effort in the public transcript. Effort is the requested setting, and its effect was not independently verified. The date is the UTC publication day of the transcript.",
+        "rights": "The archive preserves Simon Willison’s credit and public Gist. The transcript does not specify a separate open license for the output.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+        "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+        "https://news.ycombinator.com/item?id=50721512"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Amazon Ergo 1.0"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+      "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+      "https://news.ycombinator.com/item?id=50721512"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "openrouter/amazon/ergo-1.0",
+      "requestedReasoningEffort": "high",
+      "sourceRunTimestamp": "2026-12-01T21:32:55",
+      "sourceReportedDurationMs": 79016,
+      "sourcePublicationTimestamp": "2026-12-01T21:44:28Z",
+      "modelRunGroup": "simon-amazon-ergo-1-0-2026-12-01"
+    },
+    "modelRunGroup": "simon-amazon-ergo-1-0-2026-12-01",
+    "sourcePublicationDate": "2026-12-01"
+  },
+  {
+    "id": "simon-amazon-ergo-1-0-xhigh-2026-12-01",
+    "originalId": "simon-amazon-ergo-1-0-xhigh-2026-12-01",
+    "kind": "timeline",
+    "title": "Amazon Ergo 1.0 · xhigh 档鹈鹕骑车",
+    "model": "Amazon Ergo 1.0",
+    "author": "Simon Willison",
+    "date": "2026-12-01",
+    "month": "2026-12",
+    "notes": "Simon Willison 通过 OpenRouter 向 Amazon Ergo 1.0 提交经典 SVG 题面。这是公开日志中请求使用 xhigh 档的独立输出。档位是请求参数，实际生效情况未独立核实。作品日期采用日志首次公开的 UTC 日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "xhigh",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/simon-amazon-ergo-1-0-xhigh-2026-12-01.svg",
+        "source": "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+        "sha256": "b6d64bb8b99c0528a90b6bf0e50e60ab3d5ffc3b6019ccb35d2b38e302cacda1",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "343b15b8ce71b67b9fc6ce3d5923badf171783984eff219eeeec805b66d22c5d",
+          "responseIndex": 3,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/simon-amazon-ergo-1-0-xhigh-2026-12-01.svg",
+    "demoUrl": "",
+    "externalUrl": "https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "sourceCodeUrl": "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "path": "/specimens/simon-amazon-ergo-1-0-xhigh-2026-12-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-amazon-ergo-1-0-xhigh-2026-12-01/",
+    "markdown": "/specimens/simon-amazon-ergo-1-0-xhigh-2026-12-01/index.md",
+    "updated": "2026-12-02",
+    "rights": "原日志公开于 Simon Willison 的 GitHub Gist，保留作者署名及原帖。原日志未列出作品的单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Amazon Ergo 1.0 · Pelican on a Bicycle (xhigh)",
+        "model": "Amazon Ergo 1.0",
+        "notes": "Simon Willison used the classic SVG prompt with Amazon Ergo 1.0 through OpenRouter. This response is the separate run with requested xhigh effort in the public transcript. Effort is the requested setting, and its effect was not independently verified. The date is the UTC publication day of the transcript.",
+        "rights": "The archive preserves Simon Willison’s credit and public Gist. The transcript does not specify a separate open license for the output.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+        "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+        "https://news.ycombinator.com/item?id=50721512"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Amazon Ergo 1.0"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+      "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+      "https://news.ycombinator.com/item?id=50721512"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "openrouter/amazon/ergo-1.0",
+      "requestedReasoningEffort": "xhigh",
+      "sourceRunTimestamp": "2026-12-01T21:34:16",
+      "sourceReportedDurationMs": 65618,
+      "sourcePublicationTimestamp": "2026-12-01T21:44:28Z",
+      "modelRunGroup": "simon-amazon-ergo-1-0-2026-12-01"
+    },
+    "modelRunGroup": "simon-amazon-ergo-1-0-2026-12-01",
+    "sourcePublicationDate": "2026-12-01"
+  },
+  {
+    "id": "simon-amazon-ergo-1-0-max-2026-12-01",
+    "originalId": "simon-amazon-ergo-1-0-max-2026-12-01",
+    "kind": "timeline",
+    "title": "Amazon Ergo 1.0 · max 档鹈鹕骑车",
+    "model": "Amazon Ergo 1.0",
+    "author": "Simon Willison",
+    "date": "2026-12-01",
+    "month": "2026-12",
+    "notes": "Simon Willison 通过 OpenRouter 向 Amazon Ergo 1.0 提交经典 SVG 题面。这是公开日志中请求使用 max 档的独立输出。档位是请求参数，实际生效情况未独立核实。作品日期采用日志首次公开的 UTC 日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "max",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/simon-amazon-ergo-1-0-max-2026-12-01.svg",
+        "source": "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+        "sha256": "94c976145ca88fb41d6442419abe776e2d5441986990f37d51931eb0ae9aa8a9",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "343b15b8ce71b67b9fc6ce3d5923badf171783984eff219eeeec805b66d22c5d",
+          "responseIndex": 4,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/simon-amazon-ergo-1-0-max-2026-12-01.svg",
+    "demoUrl": "",
+    "externalUrl": "https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "sourceCodeUrl": "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+    "path": "/specimens/simon-amazon-ergo-1-0-max-2026-12-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-amazon-ergo-1-0-max-2026-12-01/",
+    "markdown": "/specimens/simon-amazon-ergo-1-0-max-2026-12-01/index.md",
+    "updated": "2026-12-02",
+    "rights": "原日志公开于 Simon Willison 的 GitHub Gist，保留作者署名及原帖。原日志未列出作品的单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Amazon Ergo 1.0 · Pelican on a Bicycle (max)",
+        "model": "Amazon Ergo 1.0",
+        "notes": "Simon Willison used the classic SVG prompt with Amazon Ergo 1.0 through OpenRouter. This response is the separate run with requested max effort in the public transcript. Effort is the requested setting, and its effect was not independently verified. The date is the UTC publication day of the transcript.",
+        "rights": "The archive preserves Simon Willison’s credit and public Gist. The transcript does not specify a separate open license for the output.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+        "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+        "https://news.ycombinator.com/item?id=50721512"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Amazon Ergo 1.0"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f",
+      "https://gist.githubusercontent.com/simonw/4e8ec697c7c0f88a809d8e3f74ae2a6f/raw/b5fabcdb06fc7b59f8c96a31ba9c642bf2022b6f/ergo.md",
+      "https://news.ycombinator.com/item?id=50721512"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "openrouter/amazon/ergo-1.0",
+      "requestedReasoningEffort": "max",
+      "sourceRunTimestamp": "2026-12-01T21:35:23",
+      "sourceReportedDurationMs": 59656,
+      "sourcePublicationTimestamp": "2026-12-01T21:44:28Z",
+      "modelRunGroup": "simon-amazon-ergo-1-0-2026-12-01"
+    },
+    "modelRunGroup": "simon-amazon-ergo-1-0-2026-12-01",
+    "sourcePublicationDate": "2026-12-01"
+  },
+  {
+    "id": "sulat-amazon-ergo-1-0-pelican-2026-12-02",
+    "originalId": "sulat-amazon-ergo-1-0-pelican-2026-12-02",
+    "kind": "timeline",
+    "title": "Amazon Ergo · Sulat 鹈鹕骑车测试",
+    "model": "Amazon Ergo 1.0",
+    "author": "JP Caparas",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "JP Caparas 请求模型返回完整 SVG，并在 Sulat 文章中发布六格结果图。此件保留对应画格，同时附完整对照原图。已查公开文章只提供 JPEG 对照。发布日期沿用原文显示的新西兰本地日期。作者报告初次运行耗完 12,000 token 上限，图中作品出自将上限提高至 32,000 后的重跑。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/02/amazon-ergo/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the complete SVG code, 800x600 viewBox, no commentary.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/sulat-amazon-ergo-1-0-pelican-2026-12-02.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg",
+        "sha256": "b8c07fb03332ffe4439546ef744501c7286b274aa69aac7daaa838acb234718a",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+          "box": [
+            23,
+            83,
+            737,
+            618
+          ],
+          "pixelSha256": "ae58bccfc71f1b78a2b7003c5599e87eac5070e02e75743774b7b31793591337"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/sulat-ergo-launch-original-amazon-ergo-1-0-2026-12-02.jpg",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg",
+        "sha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+        "detailOnly": true,
+        "caption": "作者发布的完整六格对照图",
+        "captionEn": "Complete six-panel comparison as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/sulat-amazon-ergo-1-0-pelican-2026-12-02.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-amazon-ergo-1-0-pelican-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-amazon-ergo-1-0-pelican-2026-12-02/",
+    "markdown": "/specimens/sulat-amazon-ergo-1-0-pelican-2026-12-02/index.md",
+    "updated": "2026-12-02",
+    "rights": "保留作者发布的完整图、署名与原文，画格为原图裁切。已查原文未列出素材单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Amazon Ergo · Sulat Pelican Test",
+        "model": "Amazon Ergo 1.0",
+        "notes": "JP Caparas asked the models for complete SVG and published a six-panel result image on Sulat. This entry preserves the corresponding panel and the complete published comparison. The checked article provides the JPEG comparison. The date follows the article’s New Zealand local publication date. The author reports the first run used up the 12,000-token cap. The pictured SVG is the rerun with a 32,000-token cap.",
+        "rights": "Preserves the author’s complete published image, credit, and article. The gallery panel is a faithful crop. The checked article does not specify a separate open license for the output.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the complete SVG code, 800x600 viewBox, no commentary.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/02/amazon-ergo/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Amazon Ergo 1.0"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/02/amazon-ergo/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Amazon Ergo",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceArtifactFormat": "static SVG",
+      "sourcePublicationTimestamp": "2026-12-02T08:30:00+13:00",
+      "sourceGroup": "sulat-ergo-launch-svg-2026-12-02",
+      "maxOutputTokens": 32000,
+      "authorReportedRerun": true
+    },
+    "sourcePublicationDate": "2026-12-02",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-02-1500-daily/sulat-ergo-launch-original-amazon-ergo-1-0-2026-12-02.jpg",
+      "crop": "/media/collected/2026-12-02-1500-daily/sulat-amazon-ergo-1-0-pelican-2026-12-02.png",
+      "box": [
+        23,
+        83,
+        737,
+        618
+      ],
+      "sourceSha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+      "cropSha256": "b8c07fb03332ffe4439546ef744501c7286b274aa69aac7daaa838acb234718a",
+      "pixelSha256": "ae58bccfc71f1b78a2b7003c5599e87eac5070e02e75743774b7b31793591337"
+    }
+  },
+  {
+    "id": "sulat-kimi-k3-1-pro-pelican-2026-12-02",
+    "originalId": "sulat-kimi-k3-1-pro-pelican-2026-12-02",
+    "kind": "timeline",
+    "title": "Kimi K3.1 Pro · Sulat 鹈鹕骑车测试",
+    "model": "Kimi K3.1 Pro",
+    "author": "JP Caparas",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "JP Caparas 请求模型返回完整 SVG，并在 Sulat 文章中发布六格结果图。此件保留对应画格，同时附完整对照原图。已查公开文章只提供 JPEG 对照。发布日期沿用原文显示的新西兰本地日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/02/amazon-ergo/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the complete SVG code, 800x600 viewBox, no commentary.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/sulat-kimi-k3-1-pro-pelican-2026-12-02.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg",
+        "sha256": "3008100380910521d9f39e1a1cc926f6472350a49569c3e7b730f56f47b06005",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+          "box": [
+            763,
+            83,
+            1477,
+            618
+          ],
+          "pixelSha256": "e09213425ca1815ada68c94c4c7a318489ebc29b40bd8aa2074aa27d541d9ea8"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/sulat-ergo-launch-original-kimi-k3-1-pro-2026-12-02.jpg",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg",
+        "sha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+        "detailOnly": true,
+        "caption": "作者发布的完整六格对照图",
+        "captionEn": "Complete six-panel comparison as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/sulat-kimi-k3-1-pro-pelican-2026-12-02.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-kimi-k3-1-pro-pelican-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-kimi-k3-1-pro-pelican-2026-12-02/",
+    "markdown": "/specimens/sulat-kimi-k3-1-pro-pelican-2026-12-02/index.md",
+    "updated": "2026-12-02",
+    "rights": "保留作者发布的完整图、署名与原文，画格为原图裁切。已查原文未列出素材单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Kimi K3.1 Pro · Sulat Pelican Test",
+        "model": "Kimi K3.1 Pro",
+        "notes": "JP Caparas asked the models for complete SVG and published a six-panel result image on Sulat. This entry preserves the corresponding panel and the complete published comparison. The checked article provides the JPEG comparison. The date follows the article’s New Zealand local publication date.",
+        "rights": "Preserves the author’s complete published image, credit, and article. The gallery panel is a faithful crop. The checked article does not specify a separate open license for the output.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the complete SVG code, 800x600 viewBox, no commentary.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/02/amazon-ergo/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Kimi K3.1 Pro"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/02/amazon-ergo/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Kimi K3.1 Pro",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceArtifactFormat": "static SVG",
+      "sourcePublicationTimestamp": "2026-12-02T08:30:00+13:00",
+      "sourceGroup": "sulat-ergo-launch-svg-2026-12-02",
+      "maxOutputTokens": 12000
+    },
+    "sourcePublicationDate": "2026-12-02",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-02-1500-daily/sulat-ergo-launch-original-kimi-k3-1-pro-2026-12-02.jpg",
+      "crop": "/media/collected/2026-12-02-1500-daily/sulat-kimi-k3-1-pro-pelican-2026-12-02.png",
+      "box": [
+        763,
+        83,
+        1477,
+        618
+      ],
+      "sourceSha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+      "cropSha256": "3008100380910521d9f39e1a1cc926f6472350a49569c3e7b730f56f47b06005",
+      "pixelSha256": "e09213425ca1815ada68c94c4c7a318489ebc29b40bd8aa2074aa27d541d9ea8"
+    }
+  },
+  {
+    "id": "sulat-deepseek-v4-1-flash-pelican-2026-12-02",
+    "originalId": "sulat-deepseek-v4-1-flash-pelican-2026-12-02",
+    "kind": "timeline",
+    "title": "DeepSeek V4.1 Flash · Sulat 鹈鹕骑车测试",
+    "model": "DeepSeek V4.1 Flash",
+    "author": "JP Caparas",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "JP Caparas 请求模型返回完整 SVG，并在 Sulat 文章中发布六格结果图。此件保留对应画格，同时附完整对照原图。已查公开文章只提供 JPEG 对照。发布日期沿用原文显示的新西兰本地日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/02/amazon-ergo/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the complete SVG code, 800x600 viewBox, no commentary.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/sulat-deepseek-v4-1-flash-pelican-2026-12-02.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg",
+        "sha256": "27d692636364aba6a3c9b9e84408e13787ee8abd7bf464f4d6da62e3772c76de",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+          "box": [
+            23,
+            704,
+            737,
+            1238
+          ],
+          "pixelSha256": "88ae7e79e1874f0720b587cbf1aa0142bb0acaa21778f62e766d38a6f6201280"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/sulat-ergo-launch-original-deepseek-v4-1-flash-2026-12-02.jpg",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg",
+        "sha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+        "detailOnly": true,
+        "caption": "作者发布的完整六格对照图",
+        "captionEn": "Complete six-panel comparison as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/sulat-deepseek-v4-1-flash-pelican-2026-12-02.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-deepseek-v4-1-flash-pelican-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-deepseek-v4-1-flash-pelican-2026-12-02/",
+    "markdown": "/specimens/sulat-deepseek-v4-1-flash-pelican-2026-12-02/index.md",
+    "updated": "2026-12-02",
+    "rights": "保留作者发布的完整图、署名与原文，画格为原图裁切。已查原文未列出素材单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek V4.1 Flash · Sulat Pelican Test",
+        "model": "DeepSeek V4.1 Flash",
+        "notes": "JP Caparas asked the models for complete SVG and published a six-panel result image on Sulat. This entry preserves the corresponding panel and the complete published comparison. The checked article provides the JPEG comparison. The date follows the article’s New Zealand local publication date.",
+        "rights": "Preserves the author’s complete published image, credit, and article. The gallery panel is a faithful crop. The checked article does not specify a separate open license for the output.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the complete SVG code, 800x600 viewBox, no commentary.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/02/amazon-ergo/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek V4.1 Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/02/amazon-ergo/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek V4.1 Flash",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceArtifactFormat": "static SVG",
+      "sourcePublicationTimestamp": "2026-12-02T08:30:00+13:00",
+      "sourceGroup": "sulat-ergo-launch-svg-2026-12-02",
+      "maxOutputTokens": 12000
+    },
+    "sourcePublicationDate": "2026-12-02",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-02-1500-daily/sulat-ergo-launch-original-deepseek-v4-1-flash-2026-12-02.jpg",
+      "crop": "/media/collected/2026-12-02-1500-daily/sulat-deepseek-v4-1-flash-pelican-2026-12-02.png",
+      "box": [
+        23,
+        704,
+        737,
+        1238
+      ],
+      "sourceSha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+      "cropSha256": "27d692636364aba6a3c9b9e84408e13787ee8abd7bf464f4d6da62e3772c76de",
+      "pixelSha256": "88ae7e79e1874f0720b587cbf1aa0142bb0acaa21778f62e766d38a6f6201280"
+    }
+  },
+  {
+    "id": "sulat-claude-haiku-5-5-pelican-2026-12-02",
+    "originalId": "sulat-claude-haiku-5-5-pelican-2026-12-02",
+    "kind": "timeline",
+    "title": "Claude Haiku 5.5 · Sulat 鹈鹕骑车测试",
+    "model": "Claude Haiku 5.5",
+    "author": "JP Caparas",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "JP Caparas 请求模型返回完整 SVG，并在 Sulat 文章中发布六格结果图。此件保留对应画格，同时附完整对照原图。已查公开文章只提供 JPEG 对照。发布日期沿用原文显示的新西兰本地日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/02/amazon-ergo/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the complete SVG code, 800x600 viewBox, no commentary.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/sulat-claude-haiku-5-5-pelican-2026-12-02.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg",
+        "sha256": "88e19982c2e4fd77d52e523412594a5026a042ec822d66b6c0663dad4e883750",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+          "box": [
+            763,
+            704,
+            1477,
+            1238
+          ],
+          "pixelSha256": "8d5c7418dda1030e09fbdfbc37561fa9835b1c3ed4925a2b4eeb1ffd749c17e5"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/sulat-ergo-launch-original-claude-haiku-5-5-2026-12-02.jpg",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg",
+        "sha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+        "detailOnly": true,
+        "caption": "作者发布的完整六格对照图",
+        "captionEn": "Complete six-panel comparison as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/sulat-claude-haiku-5-5-pelican-2026-12-02.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-claude-haiku-5-5-pelican-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-claude-haiku-5-5-pelican-2026-12-02/",
+    "markdown": "/specimens/sulat-claude-haiku-5-5-pelican-2026-12-02/index.md",
+    "updated": "2026-12-02",
+    "rights": "保留作者发布的完整图、署名与原文，画格为原图裁切。已查原文未列出素材单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Haiku 5.5 · Sulat Pelican Test",
+        "model": "Claude Haiku 5.5",
+        "notes": "JP Caparas asked the models for complete SVG and published a six-panel result image on Sulat. This entry preserves the corresponding panel and the complete published comparison. The checked article provides the JPEG comparison. The date follows the article’s New Zealand local publication date.",
+        "rights": "Preserves the author’s complete published image, credit, and article. The gallery panel is a faithful crop. The checked article does not specify a separate open license for the output.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the complete SVG code, 800x600 viewBox, no commentary.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/02/amazon-ergo/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Haiku 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/02/amazon-ergo/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Haiku 5.5",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceArtifactFormat": "static SVG",
+      "sourcePublicationTimestamp": "2026-12-02T08:30:00+13:00",
+      "sourceGroup": "sulat-ergo-launch-svg-2026-12-02",
+      "maxOutputTokens": 12000
+    },
+    "sourcePublicationDate": "2026-12-02",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-02-1500-daily/sulat-ergo-launch-original-claude-haiku-5-5-2026-12-02.jpg",
+      "crop": "/media/collected/2026-12-02-1500-daily/sulat-claude-haiku-5-5-pelican-2026-12-02.png",
+      "box": [
+        763,
+        704,
+        1477,
+        1238
+      ],
+      "sourceSha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+      "cropSha256": "88e19982c2e4fd77d52e523412594a5026a042ec822d66b6c0663dad4e883750",
+      "pixelSha256": "8d5c7418dda1030e09fbdfbc37561fa9835b1c3ed4925a2b4eeb1ffd749c17e5"
+    }
+  },
+  {
+    "id": "sulat-gpt-6-1-terra-pelican-2026-12-02",
+    "originalId": "sulat-gpt-6-1-terra-pelican-2026-12-02",
+    "kind": "timeline",
+    "title": "GPT-6.1 Terra · Sulat 鹈鹕骑车测试",
+    "model": "GPT-6.1 Terra",
+    "author": "JP Caparas",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "JP Caparas 请求模型返回完整 SVG，并在 Sulat 文章中发布六格结果图。此件保留对应画格，同时附完整对照原图。已查公开文章只提供 JPEG 对照。发布日期沿用原文显示的新西兰本地日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/02/amazon-ergo/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the complete SVG code, 800x600 viewBox, no commentary.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/sulat-gpt-6-1-terra-pelican-2026-12-02.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg",
+        "sha256": "fcbe73654814d2403892465337b499f593cdf1e352199abf7f8548c3b4cbb375",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+          "box": [
+            23,
+            1324,
+            737,
+            1859
+          ],
+          "pixelSha256": "e8d31f1cd1ed10de8ac90fd0c4f08cff03d04c7ec4b1ef41c82a7243b9cd919f"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/sulat-ergo-launch-original-gpt-6-1-terra-2026-12-02.jpg",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg",
+        "sha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+        "detailOnly": true,
+        "caption": "作者发布的完整六格对照图",
+        "captionEn": "Complete six-panel comparison as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/sulat-gpt-6-1-terra-pelican-2026-12-02.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-gpt-6-1-terra-pelican-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-gpt-6-1-terra-pelican-2026-12-02/",
+    "markdown": "/specimens/sulat-gpt-6-1-terra-pelican-2026-12-02/index.md",
+    "updated": "2026-12-02",
+    "rights": "保留作者发布的完整图、署名与原文，画格为原图裁切。已查原文未列出素材单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.1 Terra · Sulat Pelican Test",
+        "model": "GPT-6.1 Terra",
+        "notes": "JP Caparas asked the models for complete SVG and published a six-panel result image on Sulat. This entry preserves the corresponding panel and the complete published comparison. The checked article provides the JPEG comparison. The date follows the article’s New Zealand local publication date.",
+        "rights": "Preserves the author’s complete published image, credit, and article. The gallery panel is a faithful crop. The checked article does not specify a separate open license for the output.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the complete SVG code, 800x600 viewBox, no commentary.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/02/amazon-ergo/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.1 Terra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/02/amazon-ergo/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.1 Terra",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceArtifactFormat": "static SVG",
+      "sourcePublicationTimestamp": "2026-12-02T08:30:00+13:00",
+      "sourceGroup": "sulat-ergo-launch-svg-2026-12-02",
+      "maxOutputTokens": 12000
+    },
+    "sourcePublicationDate": "2026-12-02",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-02-1500-daily/sulat-ergo-launch-original-gpt-6-1-terra-2026-12-02.jpg",
+      "crop": "/media/collected/2026-12-02-1500-daily/sulat-gpt-6-1-terra-pelican-2026-12-02.png",
+      "box": [
+        23,
+        1324,
+        737,
+        1859
+      ],
+      "sourceSha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+      "cropSha256": "fcbe73654814d2403892465337b499f593cdf1e352199abf7f8548c3b4cbb375",
+      "pixelSha256": "e8d31f1cd1ed10de8ac90fd0c4f08cff03d04c7ec4b1ef41c82a7243b9cd919f"
+    }
+  },
+  {
+    "id": "sulat-gemini-4-hydrogen-pelican-2026-12-02",
+    "originalId": "sulat-gemini-4-hydrogen-pelican-2026-12-02",
+    "kind": "timeline",
+    "title": "Gemini 4 Hydrogen · Sulat 鹈鹕骑车测试",
+    "model": "Gemini 4 Hydrogen",
+    "author": "JP Caparas",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "JP Caparas 请求模型返回完整 SVG，并在 Sulat 文章中发布六格结果图。此件保留对应画格，同时附完整对照原图。已查公开文章只提供 JPEG 对照。发布日期沿用原文显示的新西兰本地日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/02/amazon-ergo/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the complete SVG code, 800x600 viewBox, no commentary.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/sulat-gemini-4-hydrogen-pelican-2026-12-02.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg",
+        "sha256": "98a5faa0950128ef9a4a851fd85f03741870c0ee2c1b887968c9d622da589053",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+          "box": [
+            763,
+            1324,
+            1477,
+            1859
+          ],
+          "pixelSha256": "e3fa250a5dce2c3775671e8d9267e13da993da4885b628069670261edb6c95e5"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/sulat-ergo-launch-original-gemini-4-hydrogen-2026-12-02.jpg",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg",
+        "sha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+        "detailOnly": true,
+        "caption": "作者发布的完整六格对照图",
+        "captionEn": "Complete six-panel comparison as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/sulat-gemini-4-hydrogen-pelican-2026-12-02.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-gemini-4-hydrogen-pelican-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-gemini-4-hydrogen-pelican-2026-12-02/",
+    "markdown": "/specimens/sulat-gemini-4-hydrogen-pelican-2026-12-02/index.md",
+    "updated": "2026-12-02",
+    "rights": "保留作者发布的完整图、署名与原文，画格为原图裁切。已查原文未列出素材单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Hydrogen · Sulat Pelican Test",
+        "model": "Gemini 4 Hydrogen",
+        "notes": "JP Caparas asked the models for complete SVG and published a six-panel result image on Sulat. This entry preserves the corresponding panel and the complete published comparison. The checked article provides the JPEG comparison. The date follows the article’s New Zealand local publication date.",
+        "rights": "Preserves the author’s complete published image, credit, and article. The gallery panel is a faithful crop. The checked article does not specify a separate open license for the output.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the complete SVG code, 800x600 viewBox, no commentary.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/02/amazon-ergo/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Hydrogen"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/02/amazon-ergo/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini 4 Hydrogen",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceArtifactFormat": "static SVG",
+      "sourcePublicationTimestamp": "2026-12-02T08:30:00+13:00",
+      "sourceGroup": "sulat-ergo-launch-svg-2026-12-02",
+      "maxOutputTokens": 12000
+    },
+    "sourcePublicationDate": "2026-12-02",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-02-1500-daily/sulat-ergo-launch-original-gemini-4-hydrogen-2026-12-02.jpg",
+      "crop": "/media/collected/2026-12-02-1500-daily/sulat-gemini-4-hydrogen-pelican-2026-12-02.png",
+      "box": [
+        763,
+        1324,
+        1477,
+        1859
+      ],
+      "sourceSha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+      "cropSha256": "98a5faa0950128ef9a4a851fd85f03741870c0ee2c1b887968c9d622da589053",
+      "pixelSha256": "e3fa250a5dce2c3775671e8d9267e13da993da4885b628069670261edb6c95e5"
+    }
+  },
+  {
+    "id": "x-fufudabaozi-gemini4-neon-6000-years-art-history-2026-11-24",
+    "originalId": "x-fufudabaozi-gemini4-neon-6000-years-art-history-2026-11-24",
+    "kind": "timeline",
+    "title": "Gemini 4 Neon · 骑过六千年艺术史",
+    "model": "Gemini 4 Neon",
+    "author": "FuFu (@fufudabaozi)",
+    "date": "2026-11-24",
+    "month": "2026-11",
+    "notes": "FuFu 使用 Google Antigravity 中的 Gemini 4 Neon 制作横向展开的骑行动画。单只鹈鹕从撒哈拉岩画进入二十种艺术时期，终点是实时 SVG。按扩展叙事收为衍生作品。原样保存作者公开发布的 136 秒完整影片；公开出处未附完整源码、确切提示词或档位。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/fufudabaozi/status/2125220806515159140",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/fufudabaozi-neon-6000-years-original.mp4",
+        "source": "https://video.twimg.com/amplify_video/2125194659358183424/vid/avc1/1280x720/wUe4unqg0EV0pIAC.mp4?tag=14",
+        "sha256": "3141d9c1117f503d907f57019230affdc32f0d3c1ca2f919275d69f499cfe616",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2125194659358183424/vid/avc1/1280x720/wUe4unqg0EV0pIAC.mp4?tag=14",
+          "sourceSha256": "3141d9c1117f503d907f57019230affdc32f0d3c1ca2f919275d69f499cfe616",
+          "frameTime": 29,
+          "sha256": "ab9480ef27942a9383a65a469790d719999a72f49445df4d786352c05496ac34"
+        },
+        "caption": "作者公开上传的完整 60 fps MP4",
+        "captionEn": "The complete 60 fps MP4 posted publicly by the author",
+        "poster": "/media/collected/2026-12-02-1500-daily/fufudabaozi-neon-6000-years-original-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/fufudabaozi-neon-6000-years-original-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-fufudabaozi-gemini4-neon-6000-years-art-history-2026-11-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-fufudabaozi-gemini4-neon-6000-years-art-history-2026-11-24/",
+    "markdown": "/specimens/x-fufudabaozi-gemini4-neon-6000-years-art-history-2026-11-24/index.md",
+    "updated": "2026-12-02",
+    "rights": "保留 FuFu 原署名，存档作者公开上传的完整影片。公开帖未附单独媒体许可证。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Neon · Cycling Through 6,000 Years of Art History",
+        "model": "Gemini 4 Neon",
+        "notes": "FuFu credits Gemini 4 Neon in Google Antigravity for a continuous side-scrolling ride. One pelican travels through twenty periods from Saharan rock art to live SVG. The extended narrative is filed as a derivative work. The complete 136-second public film is preserved. The post does not supply the full code, exact prompt or effort setting.",
+        "rights": "Credits FuFu and preserves the complete film publicly posted by the author. No separate media license was stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/fufudabaozi/status/2125220806515159140",
+        "https://video.twimg.com/amplify_video/2125194659358183424/vid/avc1/1280x720/wUe4unqg0EV0pIAC.mp4?tag=14"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Neon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/fufudabaozi/status/2125220806515159140"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini 4 Neon",
+      "tool": "Google Antigravity",
+      "sourcePublicationTimestamp": "2026-11-24T13:31:39.623Z",
+      "sourceCodeAvailable": false,
+      "promptStatus": "The author describes the task but does not quote its exact wording."
+    },
+    "sourcePublicationDate": "2026-11-24"
+  },
+  {
+    "id": "linuxdo-langanpaibian-step5-cyberpunk-pelican-2026-12-01",
+    "originalId": "linuxdo-langanpaibian-step5-cyberpunk-pelican-2026-12-01",
+    "kind": "timeline",
+    "title": "Step 5 · 赛博夜行",
+    "model": "Step 5",
+    "author": "栏杆拍遍 (Langanpaibian)",
+    "date": "2026-12-01",
+    "month": "2026-12",
+    "notes": "栏杆拍遍让 Step 5 正式版生成赛博朋克风格的单文件 HTML／SVG 骑行动画。提示词见作者自回复，作者指出脚部运动存在问题。保留论坛公开的完整原始截图。公开出处未见可下载的 HTML 或视频。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3283822",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/langanpaibian-step5-cyberpunk-original.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/0/9/b/09bd257883b2c15006b5b5fae6d9de62fddbc245.jpeg",
+        "sha256": "494f9ee94439f3091a869e13fd0910a85c37c9aa9e66746205253200f3713bd4",
+        "caption": "作者公开上传的完整静态预览",
+        "captionEn": "Complete static preview uploaded by the author",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/langanpaibian-step5-cyberpunk-original.jpeg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-langanpaibian-step5-cyberpunk-pelican-2026-12-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-langanpaibian-step5-cyberpunk-pelican-2026-12-01/",
+    "markdown": "/specimens/linuxdo-langanpaibian-step5-cyberpunk-pelican-2026-12-01/index.md",
+    "updated": "2026-12-02",
+    "rights": "保留栏杆拍遍署名及作者公开上传的完整截图。未见独立媒体许可证。",
+    "i18n": {
+      "en": {
+        "title": "Step 5 · Cyberpunk Night Ride",
+        "model": "Step 5",
+        "notes": "Langanpaibian prompted the production release of Step 5 for a single-file HTML and SVG cycling animation in cyberpunk style. The author posted the exact prompt in a follow-up and identified an issue with the feet. This is the complete original screenshot uploaded to the forum. The public thread supplies no downloadable HTML or video.",
+        "rights": "Credits Langanpaibian and preserves the complete public screenshot posted by the author. No separate media license was stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3283822",
+        "https://linux.do/t/topic/3283822/2",
+        "https://cdn3.ldstatic.com/original/4X/0/9/b/09bd257883b2c15006b5b5fae6d9de62fddbc245.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Step 5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3283822",
+      "https://linux.do/t/topic/3283822/2"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Step5 正式版",
+      "tool": "Step Pro",
+      "previewOnly": true,
+      "sourceCodeAvailable": false,
+      "prompt": "创建一个HTML单文件xxx-pelican-cyberpunk.html，内容是SVG鹈鹕骑车动画，赛博朋克风格，不要进行任何测试。"
+    },
+    "sourcePublicationDate": "2026-12-01"
+  },
+  {
+    "id": "x-doe-naps-knight-code-arena-ride-2026-12-01",
+    "originalId": "x-doe-naps-knight-code-arena-ride-2026-12-01",
+    "kind": "timeline",
+    "title": "knight · 红车骑过青山",
+    "model": "knight",
+    "author": "Doe (@doe_naps)",
+    "date": "2026-12-01",
+    "month": "2026-12",
+    "notes": "Doe 在 Code Arena 用当时显示为 knight 的匿名模型测试鹈鹕骑车题。白鹈鹕骑红色自行车，腿和背景持续运动。作者回应说这一版没有昼夜等额外模式。保留完整公开录屏，尚无可证厂商、档位、确切提示词或源码。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/doe_naps/status/2127755046876221604",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/doe-naps-knight-original.mp4",
+        "source": "https://video.twimg.com/amplify_video/2127750951431962624/vid/avc1/1920x1080/KSpQXml3lX5E-gRo.mp4?tag=29",
+        "sha256": "6998188d3792af719f4855eab1f26d7ac99da0df3cadf7576c060cba3a27d807",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2127750951431962624/vid/avc1/1920x1080/KSpQXml3lX5E-gRo.mp4?tag=29",
+          "sourceSha256": "6998188d3792af719f4855eab1f26d7ac99da0df3cadf7576c060cba3a27d807",
+          "frameTime": 4,
+          "sha256": "f050ffa39a8b346b77d5b02ae3f3b7ffefdab23a2699d3f058d0e3f6c0354e94"
+        },
+        "caption": "作者公开上传的完整 MP4 录屏",
+        "captionEn": "Complete public MP4 recording posted by the author",
+        "poster": "/media/collected/2026-12-02-1500-daily/doe-naps-knight-original-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/doe-naps-knight-original-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-doe-naps-knight-code-arena-ride-2026-12-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-doe-naps-knight-code-arena-ride-2026-12-01/",
+    "markdown": "/specimens/x-doe-naps-knight-code-arena-ride-2026-12-01/index.md",
+    "updated": "2026-12-02",
+    "rights": "保留 Doe 原署名，存档作者公开上传的完整录屏。未见独立媒体许可证。",
+    "i18n": {
+      "en": {
+        "title": "knight · Red Bicycle Past Green Hills",
+        "model": "knight",
+        "notes": "Doe tested the pelican prompt in Code Arena under the anonymous model label knight. A white pelican rides a red bicycle as its legs and the background keep moving. In a follow-up, Doe noted the absence of extra modes such as day and night. The complete public recording is preserved. The developer, effort, exact prompt and code remain undisclosed.",
+        "rights": "Credits Doe and preserves the complete recording publicly posted by the author. No separate media license was stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/doe_naps/status/2127755046876221604",
+        "https://x.com/doe_naps/status/2127807914702442507",
+        "https://x.com/doe_naps/status/2127954483871404294",
+        "https://video.twimg.com/amplify_video/2127750951431962624/vid/avc1/1920x1080/KSpQXml3lX5E-gRo.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "knight"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/doe_naps/status/2127755046876221604",
+      "https://x.com/doe_naps/status/2127807914702442507"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "knight",
+      "labDisclosure": "Undisclosed by the author; archive uses the displayed Arena model label",
+      "tool": "Code Arena",
+      "sourcePublicationTimestamp": "2026-12-01T13:21:49Z",
+      "sourceCodeAvailable": false,
+      "promptStatus": "The author describes the pelican-on-a-bicycle test, without the exact wording."
+    },
+    "sourcePublicationDate": "2026-12-01"
+  },
+  {
+    "id": "x-doe-naps-kirsa-code-arena-ride-control-console-2026-11-27",
+    "originalId": "x-doe-naps-kirsa-code-arena-ride-control-console-2026-11-27",
+    "kind": "timeline",
+    "title": "Kirsa · 骑行控制台",
+    "model": "Kirsa",
+    "author": "Doe (@doe_naps)",
+    "date": "2026-11-27",
+    "month": "2026-11",
+    "notes": "Doe 使用 Arena 中显示为 Kirsa 的匿名模型测试鹈鹕骑车题。作者自回复点出冲刺和逆风选项，与此录屏中的骑行控制台相符。单只鹈鹕骑行是主画面，控件可以改变环境和骑行动作。保存这段完整的公开录屏。作者在另一条回复中说厂商只是猜测，确切提示词、档位和源码未见公开。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/doe_naps/status/2126246949758325064",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/doe-naps-kirsa-control-console-original.mp4",
+        "source": "https://video.twimg.com/amplify_video/2126244406793822208/vid/avc1/1920x1080/zjVjWyGjtSlO7URg.mp4?tag=29",
+        "sha256": "578daa0441b2dcfd86e48c391588f4d244a64d3aef0983c5b41c2a2bd324b0e6",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2126244406793822208/vid/avc1/1920x1080/zjVjWyGjtSlO7URg.mp4?tag=29",
+          "sourceSha256": "578daa0441b2dcfd86e48c391588f4d244a64d3aef0983c5b41c2a2bd324b0e6",
+          "frameTime": 12,
+          "sha256": "d01752e8d9ba9837736dddd27954cef34ff3fa2c1d4883081896d98768b977b8"
+        },
+        "caption": "作者公开上传的完整 MP4 录屏",
+        "captionEn": "Complete public MP4 recording posted by the author",
+        "poster": "/media/collected/2026-12-02-1500-daily/doe-naps-kirsa-control-console-original-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/doe-naps-kirsa-control-console-original-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-doe-naps-kirsa-code-arena-ride-control-console-2026-11-27/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-doe-naps-kirsa-code-arena-ride-control-console-2026-11-27/",
+    "markdown": "/specimens/x-doe-naps-kirsa-code-arena-ride-control-console-2026-11-27/index.md",
+    "updated": "2026-12-02",
+    "rights": "保留 Doe 原署名，存档作者公开上传的完整录屏。未见独立媒体许可证。",
+    "i18n": {
+      "en": {
+        "title": "Kirsa · Cycling Control Console",
+        "model": "Kirsa",
+        "notes": "Doe tested the pelican prompt in Arena with a model labeled Kirsa. The author’s follow-up specifically identifies sprint and headwind options, matching the controls in this recording. One pelican rides as the controls change the environment and motion. The complete public recording is preserved. The author described the lab attribution as speculation, and did not publish the exact prompt, effort or code.",
+        "rights": "Credits Doe and preserves the complete recording publicly posted by the author. No separate media license was stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/doe_naps/status/2126246949758325064",
+        "https://x.com/doe_naps/status/2126248929247580666",
+        "https://x.com/doe_naps/status/2126249314066510188",
+        "https://x.com/doe_naps/status/2126220813636632839",
+        "https://video.twimg.com/amplify_video/2126244406793822208/vid/avc1/1920x1080/zjVjWyGjtSlO7URg.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Kirsa"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/doe_naps/status/2126246949758325064",
+      "https://x.com/doe_naps/status/2126248929247580666"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Kirsa",
+      "labDisclosure": "Undisclosed by the author; archive uses the displayed Arena model label",
+      "tool": "Code Arena",
+      "sourcePublicationTimestamp": "2026-11-27T09:29:11Z",
+      "sourceCodeAvailable": false,
+      "promptStatus": "The author describes the pelican-on-a-bicycle test, without the exact wording."
+    },
+    "sourcePublicationDate": "2026-11-27"
+  },
+  {
+    "id": "silicogrove-gemini4-hydrogen-pelican-exploded-view-2026-11-20",
+    "originalId": "silicogrove-gemini4-hydrogen-pelican-exploded-view-2026-11-20",
+    "kind": "timeline",
+    "title": "可拆解的鹈鹕自行车",
+    "model": "Gemini 4 Hydrogen",
+    "author": "silicogrove",
+    "date": "2026-11-20",
+    "month": "2026-11",
+    "notes": "silicogrove 先让 Gemini 4 Hydrogen 生成鹈鹕骑车 SVG，再要求做成动画并可拆解零件。车轮和腿部持续运动，暂停后仍可切换拆解，通过按钮或滑杆展开零件、标签和引导线。原文标注模型 ID 为 gemini-4-hydrogen。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "生成一个骑自行车的鹈鹕的SVG。\n帮我将这个做成动图、最终实现各零件拆分",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/silicogrove-gemini4-hydrogen-pelican-exploded-view-2026-11-20-browser.png",
+        "source": "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike/pelican-bike-c50c1dd8.html",
+        "sha256": "655b271a11d6a98149f737225fe9aebff67d45eee5b25363866a2b693f64e70a",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "fb782ad58f4cbb001f6c03b6af9bd9da5f3d498744cec8f7bf8b62f44932fd04",
+          "frameSha256": "655b271a11d6a98149f737225fe9aebff67d45eee5b25363866a2b693f64e70a",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Sandboxed Chromium SVG element capture of the exact creator HTML at 1200×800. Third-party analytics was blocked by the isolation policy; wheel motion and teardown/reassembly controls were verified."
+        },
+        "caption": "作者原作在隔离浏览器中的运行截帧",
+        "captionEn": "Browser capture of the creator's original running in isolation",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/silicogrove-gemini4-hydrogen-pelican-exploded-view-2026-11-20-author-preview.jpg",
+        "source": "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike/preview-cbff56a0.jpg",
+        "sha256": "cbff56a08a938eb89c3360e83dfc0461c4b3ea9a4f2f50ecb0df3a3e396afc71",
+        "detailOnly": true,
+        "caption": "作者文章附带的原版预览",
+        "captionEn": "Original preview supplied in the creator’s article",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/silicogrove-gemini4-hydrogen-pelican-exploded-view-2026-11-20-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike/pelican-bike-c50c1dd8.html",
+    "sourceCodeUrl": "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike/pelican-bike-c50c1dd8.html",
+    "path": "/specimens/silicogrove-gemini4-hydrogen-pelican-exploded-view-2026-11-20/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/silicogrove-gemini4-hydrogen-pelican-exploded-view-2026-11-20/",
+    "markdown": "/specimens/silicogrove-gemini4-hydrogen-pelican-exploded-view-2026-11-20/index.md",
+    "updated": "2026-12-02",
+    "rights": "署名 silicogrove。作者公开了预览和可在本地打开的 HTML，演示链接指向作者网站。未找到独立的执行文件再发布许可。",
+    "i18n": {
+      "en": {
+        "title": "Pelican bicycle with an exploded view",
+        "model": "Gemini 4 Hydrogen",
+        "notes": "Silicogrove asked Gemini 4 Hydrogen for a pelican cycling SVG, then a moving version with separable parts. The wheels and legs animate, and the controls expose labeled parts or reassemble them even while riding motion is paused. The author gives the model ID as gemini-4-hydrogen.",
+        "rights": "Credited to silicogrove. The creator supplies a preview and an HTML file that can be opened locally. The live demo links to the creator’s site, and an executable redistribution license was not located.",
+        "promptStatus": "生成一个骑自行车的鹈鹕的SVG。\n帮我将这个做成动图、最终实现各零件拆分",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike",
+        "https://docs.chongplus.plus/assets/gemini-4-hydrogen-pelican-bike-DUCJe8Q9",
+        "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike/pelican-bike-c50c1dd8.html",
+        "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike/pelican-bike-c50c1dd8",
+        "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike/preview-cbff56a0.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Hydrogen"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "gemini-4-hydrogen",
+      "sourceCodeAvailable": true,
+      "previewOnly": true,
+      "sourcePrompt": "生成一个骑自行车的鹈鹕的SVG。\n帮我将这个做成动图、最终实现各零件拆分",
+      "sourceRuntimeFileSha256": {
+        "pelican-bike-c50c1dd8.html": "fb782ad58f4cbb001f6c03b6af9bd9da5f3d498744cec8f7bf8b62f44932fd04"
+      }
+    },
+    "sourcePublicationDate": "2026-11-20",
+    "frameProvenance": {
+      "sourceHtml": "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike/pelican-bike-c50c1dd8.html",
+      "sourceHtmlSha256": "fb782ad58f4cbb001f6c03b6af9bd9da5f3d498744cec8f7bf8b62f44932fd04",
+      "frameSha256": "655b271a11d6a98149f737225fe9aebff67d45eee5b25363866a2b693f64e70a",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Sandboxed Chromium SVG element capture of the exact creator HTML at 1200×800. Third-party analytics was blocked by the isolation policy; wheel motion and teardown/reassembly controls were verified."
+    }
+  },
+  {
+    "id": "github-huiyu-claude-opus-55-pelican-riding-2026-12-02",
+    "originalId": "github-huiyu-claude-opus-55-pelican-riding-2026-12-02",
+    "kind": "timeline",
+    "title": "鹈鹕骑行记",
+    "model": "Claude Opus 5.5",
+    "author": "huiyu08589366-gif",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "作者的首次公开提交注明 Claude Opus 5.5 为代码共同作者。一只戴头盔的鹈鹕骑行穿越十个 Three.js 场景，可转向、切换路线和打开地图。游戏模式另有换道、跳跃和冲刺。馆藏图取自该固定版本实际运行的画面，试玩链接指向作者网站。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/huiyu08589366-gif/huiyu-pelican/tree/81ccd07731985787d913b6dab6aec490e1d4a7a2",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-02-1500-daily/github-huiyu-claude-opus-55-pelican-riding-2026-12-02-browser.png",
+        "source": "https://raw.githubusercontent.com/huiyu08589366-gif/huiyu-pelican/81ccd07731985787d913b6dab6aec490e1d4a7a2/index.html",
+        "sha256": "a965afa1c8733eaddecc81b4cc9792fc728cd95f83f3dc42163b2e0b8a53de68",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "660d9954b05673e7cca70af34ef7a491359df13be07cdee50b8361f6ca69353d",
+          "frameSha256": "a965afa1c8733eaddecc81b4cc9792fc728cd95f83f3dc42163b2e0b8a53de68",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Sandboxed Chromium canvas capture from the exact pinned original index.html and local Three.js module at 1200×800, with networking denied. Scene, map and game actions were checked."
+        },
+        "caption": "作者原作在隔离浏览器中的运行截帧",
+        "captionEn": "Browser capture of the creator's original running in isolation",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-02-1500-daily/github-huiyu-claude-opus-55-pelican-riding-2026-12-02-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://huiyu08589366-gif.github.io/huiyu-pelican/",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/huiyu08589366-gif/huiyu-pelican/81ccd07731985787d913b6dab6aec490e1d4a7a2/index.html",
+    "path": "/specimens/github-huiyu-claude-opus-55-pelican-riding-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-huiyu-claude-opus-55-pelican-riding-2026-12-02/",
+    "markdown": "/specimens/github-huiyu-claude-opus-55-pelican-riding-2026-12-02/index.md",
+    "updated": "2026-12-02",
+    "rights": "署名 huiyu08589366-gif，Claude Opus 5.5 为公开提交所列的代码共同作者。公开仓库未声明作品的独立再发布许可；Three.js 随附其自身许可。试玩链接指向作者 GitHub Pages。",
+    "i18n": {
+      "en": {
+        "title": "Pelican on a Bike · Ten-scene cycling tour",
+        "model": "Claude Opus 5.5",
+        "notes": "The creator’s first public commit names Claude Opus 5.5 as a code co-author. A helmeted pelican rides through ten Three.js scenes with steering, scene selection and a map. Its game mode adds lane changes, jumping and sprinting. The cover comes from the pinned build running, and the play link opens the creator’s site.",
+        "rights": "Credited to huiyu08589366-gif, whose public commit names Claude Opus 5.5 as a code co-author. The repository does not specify a redistribution license for the artwork, and the bundled Three.js has its own license. The play link opens the creator’s GitHub Pages.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/huiyu08589366-gif/huiyu-pelican/tree/81ccd07731985787d913b6dab6aec490e1d4a7a2",
+        "https://github.com/huiyu08589366-gif/huiyu-pelican/commit/81ccd07731985787d913b6dab6aec490e1d4a7a2",
+        "https://github.com/huiyu08589366-gif/huiyu-pelican/blob/81ccd07731985787d913b6dab6aec490e1d4a7a2/README.md",
+        "https://raw.githubusercontent.com/huiyu08589366-gif/huiyu-pelican/81ccd07731985787d913b6dab6aec490e1d4a7a2/index.html",
+        "https://raw.githubusercontent.com/huiyu08589366-gif/huiyu-pelican/81ccd07731985787d913b6dab6aec490e1d4a7a2/three.bundle.js",
+        "https://huiyu08589366-gif.github.io/huiyu-pelican/",
+        "https://github.com/huiyu08589366-gif/huiyu-pelican/actions/runs/46826513763"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/huiyu08589366-gif/huiyu-pelican/commit/81ccd07731985787d913b6dab6aec490e1d4a7a2"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.5",
+      "sourceRevision": "81ccd07731985787d913b6dab6aec490e1d4a7a2",
+      "sourceFirstRevision": "81ccd07731985787d913b6dab6aec490e1d4a7a2",
+      "sourcePublicationTimestamp": "2026-12-02T06:39:38Z",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestampBeijing": "2026-12-02T14:39:38+08:00",
+      "sourceArtifactDeploymentTimestamp": "2026-12-02T06:41:12Z",
+      "sourceCodeAvailable": true,
+      "previewOnly": true,
+      "sourceRuntimeFileSha256": {
+        "index.html": "660d9954b05673e7cca70af34ef7a491359df13be07cdee50b8361f6ca69353d",
+        "three.bundle.js": "50d2d2e6e06c51bb21d0e5e9b65c9a4525d02305e4d1d31aa4cff9b0166eaa0d"
+      }
+    },
+    "sourcePublicationDate": "2026-12-02",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/huiyu08589366-gif/huiyu-pelican/81ccd07731985787d913b6dab6aec490e1d4a7a2/index.html",
+      "sourceHtmlSha256": "660d9954b05673e7cca70af34ef7a491359df13be07cdee50b8361f6ca69353d",
+      "frameSha256": "a965afa1c8733eaddecc81b4cc9792fc728cd95f83f3dc42163b2e0b8a53de68",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Sandboxed Chromium canvas capture from the exact pinned original index.html and local Three.js module at 1200×800, with networking denied. Scene, map and game actions were checked."
+    }
   }
 ]

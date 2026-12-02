@@ -39746,5 +39746,109 @@
         "model": "Inkling 2 Mini IQ3"
       }
     ]
+  },
+  {
+    "url": "https://news.sulat.com/wp-content/uploads/2026/12/ergo-pelican-six-models.jpg",
+    "path": "pelican-archive/research/2026-12-02-1500-daily/svg/raw/sulat-ergo-original.jpg",
+    "sha256": "69c3bbf5278f8a45d5d6a5b93f1e709b6cfea3c8c890e3b3569226cabf31dc00",
+    "bytes": 355133,
+    "bindings": [
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/02/amazon-ergo/",
+        "model": "Amazon Ergo 1.0"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/02/amazon-ergo/",
+        "model": "Kimi K3.1 Pro"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/02/amazon-ergo/",
+        "model": "DeepSeek V4.1 Flash"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/02/amazon-ergo/",
+        "model": "Claude Haiku 5.5"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/02/amazon-ergo/",
+        "model": "GPT-6.1 Terra"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/02/amazon-ergo/",
+        "model": "Gemini 4 Hydrogen"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2125194659358183424/vid/avc1/1280x720/wUe4unqg0EV0pIAC.mp4?tag=14",
+    "path": "pelican-archive/research/2026-12-02-1500-daily/motion/fufudabaozi/original.mp4",
+    "sha256": "3141d9c1117f503d907f57019230affdc32f0d3c1ca2f919275d69f499cfe616",
+    "bytes": 24502019,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/fufudabaozi/status/2125220806515159140",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/0/9/b/09bd257883b2c15006b5b5fae6d9de62fddbc245.jpeg",
+    "path": "pelican-archive/research/2026-12-02-1500-daily/motion/step-pro-cyberpunk/original.jpeg",
+    "sha256": "494f9ee94439f3091a869e13fd0910a85c37c9aa9e66746205253200f3713bd4",
+    "bytes": 476171,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3283822",
+        "model": "Step 5"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2127750951431962624/vid/avc1/1920x1080/KSpQXml3lX5E-gRo.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-02-1500-daily/motion/knight/2127750951431962624.mp4",
+    "sha256": "6998188d3792af719f4855eab1f26d7ac99da0df3cadf7576c060cba3a27d807",
+    "bytes": 4970425,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/doe_naps/status/2127755046876221604",
+        "model": "knight"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2126244406793822208/vid/avc1/1920x1080/zjVjWyGjtSlO7URg.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-02-1500-daily/motion/kirsa/2126244406793822208.mp4",
+    "sha256": "578daa0441b2dcfd86e48c391588f4d244a64d3aef0983c5b41c2a2bd324b0e6",
+    "bytes": 17924565,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/doe_naps/status/2126246949758325064",
+        "model": "Kirsa"
+      }
+    ]
+  },
+  {
+    "url": "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike/pelican-bike-c50c1dd8.html",
+    "sha256": "fb782ad58f4cbb001f6c03b6af9bd9da5f3d498744cec8f7bf8b62f44932fd04",
+    "path": "pelican-archive/research/2026-12-02-1500-daily/interactive/hydrogen-mechanical/pelican-bike-c50c1dd8.html",
+    "bytes": 26406,
+    "bindings": [
+      {
+        "sourceUrl": "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike",
+        "model": "Gemini 4 Hydrogen"
+      }
+    ]
+  },
+  {
+    "url": "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike/preview-cbff56a0.jpg",
+    "sha256": "cbff56a08a938eb89c3360e83dfc0461c4b3ea9a4f2f50ecb0df3a3e396afc71",
+    "path": "pelican-archive/research/2026-12-02-1500-daily/interactive/hydrogen-mechanical/preview-cbff56a0.jpg",
+    "bytes": 47061,
+    "bindings": [
+      {
+        "sourceUrl": "https://docs.chongplus.plus/blog/gemini-4-hydrogen-pelican-bike",
+        "model": "Gemini 4 Hydrogen"
+      }
+    ]
   }
 ]
