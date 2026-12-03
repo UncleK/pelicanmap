@@ -39850,5 +39850,101 @@
         "model": "Gemini 4 Hydrogen"
       }
     ]
+  },
+  {
+    "url": "https://adam.holter.com/tests/runs/2026-12-01-ergo-1-0-7dd8ee54-9371-4e2e-890d-cd05d53d9ee6/pelican-bicycle-svg/result.svg",
+    "path": "pelican-archive/research/2026-12-03-1500-daily/svg/adam-holter-amazon-ergo-original.svg",
+    "sha256": "0b4dfe0b8478f76e98fef65e19cbd5c710f2f32812ca1e7258c3fedaa70c20aa",
+    "bytes": 2229,
+    "bindings": [
+      {
+        "sourceUrl": "https://adam.holter.com/tests/model/ergo-1-0/",
+        "model": "Amazon Ergo 1.0"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/7/4/e/74e4442f782fcce0e3dadae1b0bb0853d3a7bf5f.svg",
+    "path": "pelican-archive/research/2026-12-03-1500-daily/svg/doctor-fff-gpt6-astra.svg",
+    "sha256": "4e815b92cae28158ff8e89b7ed295b1cb97d2e4df3fe2907d882beb21648345d",
+    "bytes": 17901,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3289066",
+        "model": "GPT-6 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/4/3/c/43cd49c2750ebc4fb5518a40441b09fdec40c41f.svg",
+    "path": "pelican-archive/research/2026-12-03-1500-daily/svg/doctor-fff-gpt61-sol.svg",
+    "sha256": "867349f0f70ee0f3172aaeb6a48848face630e8fbdfb8fc85fd0fdc8b9ba70e2",
+    "bytes": 18127,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3289066",
+        "model": "GPT-6.1 Sol"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/5/8/2/582842a4d41f1deb5b7ea8e7b6409defefdbb0ed.svg",
+    "path": "pelican-archive/research/2026-12-03-1500-daily/svg/doctor-fff-gpt62-sol.svg",
+    "sha256": "d85a95862b9990c311f05bdb1112a8dde17f6ea532e95179745a5b400c4178ec",
+    "bytes": 29655,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3289066",
+        "model": "GPT-6.2 Sol"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/f/a/2/fa24ffaf417fda02771a34da5c4cfd13372ada83.svg",
+    "path": "pelican-archive/research/2026-12-03-1500-daily/svg/doctor-fff-gpt62-astra.svg",
+    "sha256": "f4660bd7437e245a3af7980163be608a861a865dd86b9dd9b7992146a45bbcc7",
+    "bytes": 44201,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3289066",
+        "model": "GPT-6.2 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/0/6/0/06031d86de28e20ea94517ebb5313355bd319ebc.svg",
+    "path": "pelican-archive/research/2026-12-03-1500-daily/svg/doctor-fff-opus55.svg",
+    "sha256": "122e68a1b21028381e07fa7288badef1308265cc161d41988818c066e7ea075c",
+    "bytes": 77224,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3289066",
+        "model": "Claude Opus 5.5"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/8/2/6/826024ed18cda74b1e49b9d3adce0fff22046c94.svg",
+    "path": "pelican-archive/research/2026-12-03-1500-daily/svg/doctor-fff-carbon.svg",
+    "sha256": "eb6bf0d20dc18681fed52768ba0ee7f6b448189004be8e5ba1435c8d411d27a8",
+    "bytes": 39747,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3289066",
+        "model": "Gemini 4 Carbon"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/2/2/2/222e44bd635c3a71d3aa2aae1075015cb228a54a.jpeg",
+    "path": "pelican-archive/research/2026-12-03-1500-daily/svg/doctor-fff-carbon-author-preview.jpeg",
+    "sha256": "9d655bd9cd49466c71f4cde3b68af0a2791df6d3dc3391551f44eba3a76a1686",
+    "bytes": 247457,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3289066",
+        "model": "Gemini 4 Carbon"
+      }
+    ]
   }
 ]

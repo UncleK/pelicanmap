@@ -405956,5 +405956,846 @@
       },
       "method": "Sandboxed Chromium canvas capture from the exact pinned original index.html and local Three.js module at 1200×800, with networking denied. Scene, map and game actions were checked."
     }
+  },
+  {
+    "id": "adam-holter-amazon-ergo-svg-2026-12-01",
+    "originalId": "adam-holter-amazon-ergo-svg-2026-12-01",
+    "kind": "timeline",
+    "title": "Amazon Ergo 1.0 · Adam Holter 鹈鹕骑车",
+    "model": "Amazon Ergo 1.0",
+    "author": "Adam Holter",
+    "date": "2026-12-01",
+    "month": "2026-12",
+    "notes": "Adam Holter 的模型档案将这件静态 SVG 标为通过 OpenRouter API 使用 Amazon Ergo 1.0 的 medium 档生成。档案附原 SVG 与渲染图，测试页记录共用题面。作品采用档案所示日期，未核实精确生成时刻。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://adam.holter.com/tests/model/ergo-1-0/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "medium",
+    "promptCategory": "classic",
+    "promptStatus": "a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-03-1500-daily/adam-holter-amazon-ergo-svg-2026-12-01.svg",
+        "source": "https://adam.holter.com/tests/runs/2026-12-01-ergo-1-0-7dd8ee54-9371-4e2e-890d-cd05d53d9ee6/pelican-bicycle-svg/result.svg",
+        "sha256": "0b4dfe0b8478f76e98fef65e19cbd5c710f2f32812ca1e7258c3fedaa70c20aa",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-03-1500-daily/adam-holter-amazon-ergo-svg-2026-12-01.svg",
+    "demoUrl": "",
+    "externalUrl": "https://adam.holter.com/tests/pelican-bicycle-svg/",
+    "sourceCodeUrl": "https://adam.holter.com/tests/runs/2026-12-01-ergo-1-0-7dd8ee54-9371-4e2e-890d-cd05d53d9ee6/pelican-bicycle-svg/result.svg",
+    "path": "/specimens/adam-holter-amazon-ergo-svg-2026-12-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/adam-holter-amazon-ergo-svg-2026-12-01/",
+    "markdown": "/specimens/adam-holter-amazon-ergo-svg-2026-12-01/index.md",
+    "updated": "2026-12-03",
+    "rights": "保留 Adam Holter 署名及作者公开的输出原件。作者网站载有通用版权声明，未发现这幅原件的单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Amazon Ergo 1.0 · Adam Holter’s Pelican on a Bicycle",
+        "model": "Amazon Ergo 1.0",
+        "notes": "Adam Holter’s model archive credits Amazon Ergo 1.0 via the OpenRouter API at medium effort for this static SVG. The archive links the original SVG and preview, and the test page records the shared prompt. The date comes from the archive; the exact generation time has not been verified.",
+        "rights": "Credits Adam Holter and preserves the original output he published. The website carries a general copyright notice. A separate open license for this work was not found.",
+        "promptStatus": "a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://adam.holter.com/tests/model/ergo-1-0/",
+        "https://adam.holter.com/tests/pelican-bicycle-svg/",
+        "https://adam.holter.com/tests/runs/2026-12-01-ergo-1-0-7dd8ee54-9371-4e2e-890d-cd05d53d9ee6/pelican-bicycle-svg/result.svg",
+        "https://adam.holter.com/tests/runs/2026-12-01-ergo-1-0-7dd8ee54-9371-4e2e-890d-cd05d53d9ee6/pelican-bicycle-svg/result.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Amazon Ergo 1.0"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://adam.holter.com/tests/model/ergo-1-0/",
+      "https://adam.holter.com/tests/pelican-bicycle-svg/",
+      "https://adam.holter.com/tests/runs/2026-12-01-ergo-1-0-7dd8ee54-9371-4e2e-890d-cd05d53d9ee6/pelican-bicycle-svg/result.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "amazon/ergo-1.0",
+      "tool": "OpenRouter API",
+      "requestedReasoningEffort": "medium",
+      "sourceArtifactFormat": "Static SVG"
+    },
+    "sourcePublicationDate": "2026-12-01"
+  },
+  {
+    "id": "linuxdo-doctor-fff-gpt6-astra-coastal-svg-2026-12-02",
+    "originalId": "linuxdo-doctor-fff-gpt6-astra-coastal-svg-2026-12-02",
+    "kind": "timeline",
+    "title": "GPT-6 Astra · 方博士的海边鹈鹕",
+    "model": "GPT-6 Astra",
+    "author": "方博士（Doctor_FFF）",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "方博士用 ChatGPT 网页端，Pro 100 比较模型的单只鹈鹕骑车输出。此项保留帖子映射到 GPT-6 Astra 的原始 SVG。题面要求动画，作者提供的这份 SVG 没有动画声明。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3289066",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Pro-fast",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑车的精美svg动画",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-03-1500-daily/linuxdo-doctor-fff-gpt6-astra-coastal-svg-2026-12-02.svg",
+        "source": "https://cdn3.ldstatic.com/original/4X/7/4/e/74e4442f782fcce0e3dadae1b0bb0853d3a7bf5f.svg",
+        "sha256": "4e815b92cae28158ff8e89b7ed295b1cb97d2e4df3fe2907d882beb21648345d",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-03-1500-daily/linuxdo-doctor-fff-gpt6-astra-coastal-svg-2026-12-02.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://cdn3.ldstatic.com/original/4X/7/4/e/74e4442f782fcce0e3dadae1b0bb0853d3a7bf5f.svg",
+    "path": "/specimens/linuxdo-doctor-fff-gpt6-astra-coastal-svg-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-doctor-fff-gpt6-astra-coastal-svg-2026-12-02/",
+    "markdown": "/specimens/linuxdo-doctor-fff-gpt6-astra-coastal-svg-2026-12-02/index.md",
+    "updated": "2026-12-03",
+    "rights": "保留方博士署名、论坛原帖和公开上传的原始附件。未发现附件的独立开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6 Astra · Doctor_FFF’s Coastal Pelican",
+        "model": "GPT-6 Astra",
+        "author": "Doctor_FFF",
+        "notes": "Doctor_FFF compared pelican outputs using ChatGPT web, Pro 100. This record preserves the exact SVG attached to the GPT-6 Astra entry. The prompt requested motion; the supplied SVG does not define animation.",
+        "rights": "Credits Doctor_FFF and preserves the forum source and original public attachments. A separate open license for the attachments was not found.",
+        "promptStatus": "画一个鹈鹕骑车的精美svg动画",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3289066",
+        "https://cdn3.ldstatic.com/original/4X/7/4/e/74e4442f782fcce0e3dadae1b0bb0853d3a7bf5f.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3289066"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gpt-6-Astra(Pro-fast)(网页端合并)",
+      "tool": "ChatGPT web, Pro 100",
+      "sourceSetting": "Pro-fast",
+      "sourcePublicationTimestamp": "2026-12-02T13:27:55Z",
+      "sourceArtifactFormat": "Static SVG"
+    },
+    "sourcePublicationDate": "2026-12-02"
+  },
+  {
+    "id": "linuxdo-doctor-fff-gpt61-sol-coastal-svg-2026-12-02",
+    "originalId": "linuxdo-doctor-fff-gpt61-sol-coastal-svg-2026-12-02",
+    "kind": "timeline",
+    "title": "GPT-6.1 Sol · 方博士的海边鹈鹕",
+    "model": "GPT-6.1 Sol",
+    "author": "方博士（Doctor_FFF）",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "方博士用 ChatGPT 网页端，Pro 100 比较模型的单只鹈鹕骑车输出。此项保留帖子映射到 GPT-6.1 Sol 的原始 SVG。题面要求动画，作者提供的这份 SVG 没有动画声明。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3289066",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Pro-fast",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑车的精美svg动画",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-03-1500-daily/linuxdo-doctor-fff-gpt61-sol-coastal-svg-2026-12-02.svg",
+        "source": "https://cdn3.ldstatic.com/original/4X/4/3/c/43cd49c2750ebc4fb5518a40441b09fdec40c41f.svg",
+        "sha256": "867349f0f70ee0f3172aaeb6a48848face630e8fbdfb8fc85fd0fdc8b9ba70e2",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-03-1500-daily/linuxdo-doctor-fff-gpt61-sol-coastal-svg-2026-12-02.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://cdn3.ldstatic.com/original/4X/4/3/c/43cd49c2750ebc4fb5518a40441b09fdec40c41f.svg",
+    "path": "/specimens/linuxdo-doctor-fff-gpt61-sol-coastal-svg-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-doctor-fff-gpt61-sol-coastal-svg-2026-12-02/",
+    "markdown": "/specimens/linuxdo-doctor-fff-gpt61-sol-coastal-svg-2026-12-02/index.md",
+    "updated": "2026-12-03",
+    "rights": "保留方博士署名、论坛原帖和公开上传的原始附件。未发现附件的独立开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.1 Sol · Doctor_FFF’s Coastal Pelican",
+        "model": "GPT-6.1 Sol",
+        "author": "Doctor_FFF",
+        "notes": "Doctor_FFF compared pelican outputs using ChatGPT web, Pro 100. This record preserves the exact SVG attached to the GPT-6.1 Sol entry. The prompt requested motion; the supplied SVG does not define animation.",
+        "rights": "Credits Doctor_FFF and preserves the forum source and original public attachments. A separate open license for the attachments was not found.",
+        "promptStatus": "画一个鹈鹕骑车的精美svg动画",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3289066",
+        "https://cdn3.ldstatic.com/original/4X/4/3/c/43cd49c2750ebc4fb5518a40441b09fdec40c41f.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.1 Sol"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3289066"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gpt-6.1-Sol(Pro-fast)(网页端合并)",
+      "tool": "ChatGPT web, Pro 100",
+      "sourceSetting": "Pro-fast",
+      "sourcePublicationTimestamp": "2026-12-02T13:27:55Z",
+      "sourceArtifactFormat": "Static SVG"
+    },
+    "sourcePublicationDate": "2026-12-02"
+  },
+  {
+    "id": "linuxdo-doctor-fff-gpt62-sol-coastal-svg-2026-12-02",
+    "originalId": "linuxdo-doctor-fff-gpt62-sol-coastal-svg-2026-12-02",
+    "kind": "timeline",
+    "title": "GPT-6.2 Sol · 方博士的海边鹈鹕",
+    "model": "GPT-6.2 Sol",
+    "author": "方博士（Doctor_FFF）",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "方博士用 ChatGPT 网页端，Pro 100 比较模型的单只鹈鹕骑车输出。此项保留帖子映射到 GPT-6.2 Sol 的原始 SVG。题面要求动画，作者提供的这份 SVG 没有动画声明。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3289066",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Pro-fast",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑车的精美svg动画",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-03-1500-daily/linuxdo-doctor-fff-gpt62-sol-coastal-svg-2026-12-02.svg",
+        "source": "https://cdn3.ldstatic.com/original/4X/5/8/2/582842a4d41f1deb5b7ea8e7b6409defefdbb0ed.svg",
+        "sha256": "d85a95862b9990c311f05bdb1112a8dde17f6ea532e95179745a5b400c4178ec",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-03-1500-daily/linuxdo-doctor-fff-gpt62-sol-coastal-svg-2026-12-02.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://cdn3.ldstatic.com/original/4X/5/8/2/582842a4d41f1deb5b7ea8e7b6409defefdbb0ed.svg",
+    "path": "/specimens/linuxdo-doctor-fff-gpt62-sol-coastal-svg-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-doctor-fff-gpt62-sol-coastal-svg-2026-12-02/",
+    "markdown": "/specimens/linuxdo-doctor-fff-gpt62-sol-coastal-svg-2026-12-02/index.md",
+    "updated": "2026-12-03",
+    "rights": "保留方博士署名、论坛原帖和公开上传的原始附件。未发现附件的独立开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Sol · Doctor_FFF’s Coastal Pelican",
+        "model": "GPT-6.2 Sol",
+        "author": "Doctor_FFF",
+        "notes": "Doctor_FFF compared pelican outputs using ChatGPT web, Pro 100. This record preserves the exact SVG attached to the GPT-6.2 Sol entry. The prompt requested motion; the supplied SVG does not define animation.",
+        "rights": "Credits Doctor_FFF and preserves the forum source and original public attachments. A separate open license for the attachments was not found.",
+        "promptStatus": "画一个鹈鹕骑车的精美svg动画",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3289066",
+        "https://cdn3.ldstatic.com/original/4X/5/8/2/582842a4d41f1deb5b7ea8e7b6409defefdbb0ed.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Sol"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3289066"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gpt-6.2-Sol(Pro-fast)(网页端合并)",
+      "tool": "ChatGPT web, Pro 100",
+      "sourceSetting": "Pro-fast",
+      "sourcePublicationTimestamp": "2026-12-02T13:27:55Z",
+      "sourceArtifactFormat": "Static SVG"
+    },
+    "sourcePublicationDate": "2026-12-02"
+  },
+  {
+    "id": "linuxdo-doctor-fff-gpt62-astra-coastal-svg-2026-12-02",
+    "originalId": "linuxdo-doctor-fff-gpt62-astra-coastal-svg-2026-12-02",
+    "kind": "timeline",
+    "title": "GPT-6.2 Astra · 方博士的海边鹈鹕",
+    "model": "GPT-6.2 Astra",
+    "author": "方博士（Doctor_FFF）",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "方博士用 ChatGPT 网页端，Pro 100 比较模型的单只鹈鹕骑车输出。此项保留帖子映射到 GPT-6.2 Astra 的原始 SVG。题面要求动画，作者提供的这份 SVG 没有动画声明。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3289066",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Pro-fast",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑车的精美svg动画",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-03-1500-daily/linuxdo-doctor-fff-gpt62-astra-coastal-svg-2026-12-02.svg",
+        "source": "https://cdn3.ldstatic.com/original/4X/f/a/2/fa24ffaf417fda02771a34da5c4cfd13372ada83.svg",
+        "sha256": "f4660bd7437e245a3af7980163be608a861a865dd86b9dd9b7992146a45bbcc7",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-03-1500-daily/linuxdo-doctor-fff-gpt62-astra-coastal-svg-2026-12-02.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://cdn3.ldstatic.com/original/4X/f/a/2/fa24ffaf417fda02771a34da5c4cfd13372ada83.svg",
+    "path": "/specimens/linuxdo-doctor-fff-gpt62-astra-coastal-svg-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-doctor-fff-gpt62-astra-coastal-svg-2026-12-02/",
+    "markdown": "/specimens/linuxdo-doctor-fff-gpt62-astra-coastal-svg-2026-12-02/index.md",
+    "updated": "2026-12-03",
+    "rights": "保留方博士署名、论坛原帖和公开上传的原始附件。未发现附件的独立开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Astra · Doctor_FFF’s Coastal Pelican",
+        "model": "GPT-6.2 Astra",
+        "author": "Doctor_FFF",
+        "notes": "Doctor_FFF compared pelican outputs using ChatGPT web, Pro 100. This record preserves the exact SVG attached to the GPT-6.2 Astra entry. The prompt requested motion; the supplied SVG does not define animation.",
+        "rights": "Credits Doctor_FFF and preserves the forum source and original public attachments. A separate open license for the attachments was not found.",
+        "promptStatus": "画一个鹈鹕骑车的精美svg动画",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3289066",
+        "https://cdn3.ldstatic.com/original/4X/f/a/2/fa24ffaf417fda02771a34da5c4cfd13372ada83.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3289066"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gpt-6.2-Astra(Pro-fast)(网页端合并)",
+      "tool": "ChatGPT web, Pro 100",
+      "sourceSetting": "Pro-fast",
+      "sourcePublicationTimestamp": "2026-12-02T13:27:55Z",
+      "sourceArtifactFormat": "Static SVG"
+    },
+    "sourcePublicationDate": "2026-12-02"
+  },
+  {
+    "id": "linuxdo-doctor-fff-opus55-coastal-svg-2026-12-02",
+    "originalId": "linuxdo-doctor-fff-opus55-coastal-svg-2026-12-02",
+    "kind": "timeline",
+    "title": "Claude Opus 5.5 · 方博士的海边鹈鹕",
+    "model": "Claude Opus 5.5",
+    "author": "方博士（Doctor_FFF）",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "方博士用 Claude Code，Pro 比较模型的单只鹈鹕骑车输出。此项保留帖子映射到 Claude Opus 5.5 的原始 SVG。题面要求动画，作者提供的这份 SVG 没有动画声明。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3289066",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "max",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑车svg动画",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-03-1500-daily/linuxdo-doctor-fff-opus55-coastal-svg-2026-12-02.svg",
+        "source": "https://cdn3.ldstatic.com/original/4X/0/6/0/06031d86de28e20ea94517ebb5313355bd319ebc.svg",
+        "sha256": "122e68a1b21028381e07fa7288badef1308265cc161d41988818c066e7ea075c",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-03-1500-daily/linuxdo-doctor-fff-opus55-coastal-svg-2026-12-02.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://cdn3.ldstatic.com/original/4X/0/6/0/06031d86de28e20ea94517ebb5313355bd319ebc.svg",
+    "path": "/specimens/linuxdo-doctor-fff-opus55-coastal-svg-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-doctor-fff-opus55-coastal-svg-2026-12-02/",
+    "markdown": "/specimens/linuxdo-doctor-fff-opus55-coastal-svg-2026-12-02/index.md",
+    "updated": "2026-12-03",
+    "rights": "保留方博士署名、论坛原帖和公开上传的原始附件。未发现附件的独立开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.5 · Doctor_FFF’s Coastal Pelican",
+        "model": "Claude Opus 5.5",
+        "author": "Doctor_FFF",
+        "notes": "Doctor_FFF compared pelican outputs using Claude Code, Pro. This record preserves the exact SVG attached to the Claude Opus 5.5 entry. The prompt requested motion; the supplied SVG does not define animation.",
+        "rights": "Credits Doctor_FFF and preserves the forum source and original public attachments. A separate open license for the attachments was not found.",
+        "promptStatus": "画一个鹈鹕骑车svg动画",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3289066",
+        "https://cdn3.ldstatic.com/original/4X/0/6/0/06031d86de28e20ea94517ebb5313355bd319ebc.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3289066"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "opus5.5(max未降智版本)",
+      "tool": "Claude Code, Pro",
+      "sourceSetting": "max",
+      "sourcePublicationTimestamp": "2026-12-02T13:27:55Z",
+      "sourceArtifactFormat": "Static SVG"
+    },
+    "sourcePublicationDate": "2026-12-02"
+  },
+  {
+    "id": "linuxdo-doctor-fff-carbon-coastal-svg-2026-12-02",
+    "originalId": "linuxdo-doctor-fff-carbon-coastal-svg-2026-12-02",
+    "kind": "timeline",
+    "title": "Gemini 4 Carbon · 方博士的海边鹈鹕",
+    "model": "Gemini 4 Carbon",
+    "author": "方博士（Doctor_FFF）",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "方博士用 Gemini 网页端，Ultra 20x 比较模型的单只鹈鹕骑车输出。此项保留帖子映射到 Gemini 4 Carbon 的原始 SVG。题面要求动画，作者提供的这份 SVG 没有动画声明。原帖写作 Caron，公开回复确认是 Carbon 的拼写误差。另附作者公开的完整预览图。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3289066",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "high",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑车svg动画",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-03-1500-daily/linuxdo-doctor-fff-carbon-coastal-svg-2026-12-02.svg",
+        "source": "https://cdn3.ldstatic.com/original/4X/8/2/6/826024ed18cda74b1e49b9d3adce0fff22046c94.svg",
+        "sha256": "eb6bf0d20dc18681fed52768ba0ee7f6b448189004be8e5ba1435c8d411d27a8",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-03-1500-daily/linuxdo-doctor-fff-carbon-coastal-svg-2026-12-02-author-preview.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/2/2/2/222e44bd635c3a71d3aa2aae1075015cb228a54a.jpeg",
+        "sha256": "9d655bd9cd49466c71f4cde3b68af0a2791df6d3dc3391551f44eba3a76a1686",
+        "detailOnly": true,
+        "caption": "作者上传的完整预览图",
+        "captionEn": "Complete preview uploaded by the author",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-03-1500-daily/linuxdo-doctor-fff-carbon-coastal-svg-2026-12-02.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://cdn3.ldstatic.com/original/4X/8/2/6/826024ed18cda74b1e49b9d3adce0fff22046c94.svg",
+    "path": "/specimens/linuxdo-doctor-fff-carbon-coastal-svg-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-doctor-fff-carbon-coastal-svg-2026-12-02/",
+    "markdown": "/specimens/linuxdo-doctor-fff-carbon-coastal-svg-2026-12-02/index.md",
+    "updated": "2026-12-03",
+    "rights": "保留方博士署名、论坛原帖和公开上传的原始附件。未发现附件的独立开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Carbon · Doctor_FFF’s Coastal Pelican",
+        "model": "Gemini 4 Carbon",
+        "author": "Doctor_FFF",
+        "notes": "Doctor_FFF compared pelican outputs using Gemini web, Ultra 20x. This record preserves the exact SVG attached to the Gemini 4 Carbon entry. The prompt requested motion; the supplied SVG does not define animation. The post spells the model “Caron”; the public reply identifies this as a typo for Carbon. The complete author preview is included.",
+        "rights": "Credits Doctor_FFF and preserves the forum source and original public attachments. A separate open license for the attachments was not found.",
+        "promptStatus": "画一个鹈鹕骑车svg动画",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3289066",
+        "https://cdn3.ldstatic.com/original/4X/8/2/6/826024ed18cda74b1e49b9d3adce0fff22046c94.svg",
+        "https://linux.do/t/topic/3289066/2",
+        "https://cdn3.ldstatic.com/original/4X/2/2/2/222e44bd635c3a71d3aa2aae1075015cb228a54a.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Carbon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3289066"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini Caron(high)",
+      "tool": "Gemini web, Ultra 20x",
+      "sourceSetting": "high",
+      "sourcePublicationTimestamp": "2026-12-02T13:27:55Z",
+      "sourceArtifactFormat": "Static SVG"
+    },
+    "sourcePublicationDate": "2026-12-02"
+  },
+  {
+    "id": "github-znculee-inkling-2-mini-nvfp4-cycling-2026-12-02",
+    "originalId": "github-znculee-inkling-2-mini-nvfp4-cycling-2026-12-02",
+    "kind": "timeline",
+    "title": "Inkling 2 Mini NVFP4 · 可切换机位的 3D 鹈鹕骑车",
+    "model": "Inkling 2 Mini",
+    "author": "znculee",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "znculee 使用 Ollama 的 inkling-2-mini:26b-a5b-nvfp4 生成了单文件 Three.js 场景，记录耗时约 25 分钟。原件通过双骨逆向运动学协调蹬踏，可切换五个机位、调速、暂停或触发拍翅。馆藏图取自固定原件，另保留作者原图及源代码。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/znculee/pelican-ride-inkling-2-mini-20261202/commit/ecd6d6f16c841f76930d36ba341dd4605df7f748",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "使用 Three.js 创建一个精致、可交互的 3D 网页场景：一只鹈鹕正在骑自行车。鹈鹕、自行车、环境、动画、灯光、摄像机和交互均通过程序实现。鹈鹕需要真实地骑自行车，并具有协调的腿部、脚踏、车轮和身体运动。不要使用 SVG、2D Canvas、外部 3D 模型或预渲染动画。最终输出一个可以直接在现代浏览器中运行的完整 HTML 文件 [0.6.5]。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-03-1500-daily/github-znculee-inkling-2-mini-nvfp4-cycling-2026-12-02-browser.png",
+        "source": "https://raw.githubusercontent.com/znculee/pelican-ride-inkling-2-mini-20261202/ecd6d6f16c841f76930d36ba341dd4605df7f748/pelican-ride.html",
+        "sha256": "37d9ec18de1ed1b3b116815df47cda4cb708702c2db89d96b51a9de73859a6d5",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "5e5225922feafd5ae6e7a22527733b0b968ff4ba388d98b1cce15e8535b3275a",
+          "frameSha256": "37d9ec18de1ed1b3b116815df47cda4cb708702c2db89d96b51a9de73859a6d5",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Sandboxed Chromium WebGL2 canvas capture from the exact published self-contained HTML. Recorded crank/wheel motion, pause, side/front view switching, speed input and wing-flap input without external networking."
+        },
+        "caption": "作者原件实际运行的截帧",
+        "captionEn": "Browser capture of the creator’s original running in isolation",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-03-1500-daily/github-znculee-inkling-2-mini-nvfp4-cycling-2026-12-02-creator.png",
+        "source": "https://raw.githubusercontent.com/znculee/pelican-ride-inkling-2-mini-20261202/ecd6d6f16c841f76930d36ba341dd4605df7f748/assets/screenshot.png",
+        "sha256": "edc42497ab8ad1588f48dfd0983b01dde38df9476a49d9bfa811fa9efa79f0f2",
+        "detailOnly": true,
+        "caption": "作者公开的原始截图",
+        "captionEn": "Original still published by the creator",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-03-1500-daily/github-znculee-inkling-2-mini-nvfp4-cycling-2026-12-02-browser.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/znculee/pelican-ride-inkling-2-mini-20261202/ecd6d6f16c841f76930d36ba341dd4605df7f748/pelican-ride.html",
+    "path": "/specimens/github-znculee-inkling-2-mini-nvfp4-cycling-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-znculee-inkling-2-mini-nvfp4-cycling-2026-12-02/",
+    "markdown": "/specimens/github-znculee-inkling-2-mini-nvfp4-cycling-2026-12-02/index.md",
+    "updated": "2026-12-03",
+    "rights": "署名 znculee。固定提交的源码与截图公开，仓库未声明原作的公开转载许可。内嵌 Three.js 自带许可标识。",
+    "i18n": {
+      "en": {
+        "title": "Inkling 2 Mini NVFP4 · 3D Pelican Cycling",
+        "model": "Inkling 2 Mini",
+        "notes": "Znculee reports generating this self-contained Three.js scene with inkling-2-mini:26b-a5b-nvfp4 in Ollama in about 25 minutes. Two-bone inverse kinematics drives pedaling. The original offers five camera positions, speed controls, pause and a wing-flap action. The archive preserves a rendered frame, the creator’s still, and the original source.",
+        "rights": "Credited to znculee. The pinned source and still are public. The repository does not specify a redistribution license for the original work. The embedded Three.js build retains its own license notices.",
+        "promptStatus": "使用 Three.js 创建一个精致、可交互的 3D 网页场景：一只鹈鹕正在骑自行车。鹈鹕、自行车、环境、动画、灯光、摄像机和交互均通过程序实现。鹈鹕需要真实地骑自行车，并具有协调的腿部、脚踏、车轮和身体运动。不要使用 SVG、2D Canvas、外部 3D 模型或预渲染动画。最终输出一个可以直接在现代浏览器中运行的完整 HTML 文件 [0.6.5]。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/znculee/pelican-ride-inkling-2-mini-20261202/commit/ecd6d6f16c841f76930d36ba341dd4605df7f748",
+        "https://github.com/znculee/pelican-ride-inkling-2-mini-20261202/blob/ecd6d6f16c841f76930d36ba341dd4605df7f748/README.md",
+        "https://github.com/znculee/pelican-ride-inkling-2-mini-20261202/blob/ecd6d6f16c841f76930d36ba341dd4605df7f748/pelican-ride.html",
+        "https://raw.githubusercontent.com/znculee/pelican-ride-inkling-2-mini-20261202/ecd6d6f16c841f76930d36ba341dd4605df7f748/pelican-ride.html",
+        "https://raw.githubusercontent.com/znculee/pelican-ride-inkling-2-mini-20261202/ecd6d6f16c841f76930d36ba341dd4605df7f748/assets/screenshot.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Inkling 2 Mini"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/znculee/pelican-ride-inkling-2-mini-20261202/blob/ecd6d6f16c841f76930d36ba341dd4605df7f748/README.md",
+      "https://github.com/znculee/pelican-ride-inkling-2-mini-20261202/blob/ecd6d6f16c841f76930d36ba341dd4605df7f748/pelican-ride.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceRevision": "ecd6d6f16c841f76930d36ba341dd4605df7f748",
+      "sourcePublicationTimestamp": "2026-12-02T22:18:14Z",
+      "sourcePublicationTimezone": "UTC",
+      "sourceCodeAvailable": true,
+      "previewOnly": true,
+      "sourceRuntimeFileSha256": {
+        "pelican-ride.html": "5e5225922feafd5ae6e7a22527733b0b968ff4ba388d98b1cce15e8535b3275a"
+      },
+      "sourceModelLabel": "(ollama) inkling-2-mini:26b-a5b-nvfp4",
+      "modelRuntime": "Ollama",
+      "quantization": "NVFP4",
+      "modelVariant": "26b-a5b-nvfp4",
+      "sourceElapsedTime": "about 25 minutes",
+      "sourceFirstCommitTimestamp": "2026-12-02T20:37:40Z",
+      "sourceLibrary": "Three.js 0.187.0 (bundled)",
+      "sourceBuildFileSha256": {
+        "_build/build.js": "8e87f3100574c3bcefc971d391479a2843fabf50f4704150e8c7521f2504db61",
+        "_build/package-lock.json": "b6922938085e4fcc1696bb7e8043244d7e4ce3ee4fff6069966937288e0c98c8",
+        "_build/package.json": "10baff6e2a3de0d8b89a18a5c34d6ff6147f664023fb6e7d940617853e94d765",
+        "_build/scene.js": "e5308445342e2996498b587c2ce914a6040cd2718f56f0b6d56ef43e6490063a",
+        "_build/template.html": "816070eaa23c4b603d89b6657e42e1c6ee761e72c6c0356a8addb4d3a3165e79",
+        "_build/three.bundle.js": "b8e0d09e1809aa95bec43a5d56e38e374e0031bfdcba7108e6e5cb91f223c0de"
+      }
+    },
+    "sourcePublicationDate": "2026-12-02",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/znculee/pelican-ride-inkling-2-mini-20261202/ecd6d6f16c841f76930d36ba341dd4605df7f748/pelican-ride.html",
+      "sourceHtmlSha256": "5e5225922feafd5ae6e7a22527733b0b968ff4ba388d98b1cce15e8535b3275a",
+      "frameSha256": "37d9ec18de1ed1b3b116815df47cda4cb708702c2db89d96b51a9de73859a6d5",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Sandboxed Chromium WebGL2 canvas capture from the exact published self-contained HTML. Recorded crank/wheel motion, pause, side/front view switching, speed input and wing-flap input without external networking."
+    }
+  },
+  {
+    "id": "github-liangruibupt-kimi-k3-pelican-tracking-2026-12-03",
+    "originalId": "github-liangruibupt-kimi-k3-pelican-tracking-2026-12-03",
+    "kind": "timeline",
+    "title": "Kimi K3 · 侧面跟拍与正面 S 形骑行",
+    "model": "Kimi K3",
+    "author": "liangruibupt",
+    "date": "2026-12-03",
+    "month": "2026-12",
+    "notes": "liangruibupt 记录用 Kiro CLI 运行 Kimi K3，一次生成包含 SVG 与 JavaScript 的单文件。10 秒循环从侧面跟拍切到正面 S 形路线。保留完整 HTML、两张作者截图及原始提示词，馆藏预览取自原件实际运行。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/liangruibupt/aws-is-how/commit/d087709d9e2a3fe872454719f1f289af356625cb",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "生成一段 10 秒短视频，一只鹈鹕正在骑自行车向前行进，持续蹬踏，前后车轮同步旋转，双脚自然踩踏踏板，身体随骑行轻微晃动。开场为侧面镜头，鹈鹕稳定骑车前进，镜头平滑跟随；随后镜头自然切换到前视角，鹈鹕沿 S 形路线骑行，车把明显左右转向，前轮随方向自然偏转，能清楚看出车头变化。鹈鹕双脚始终连续踩踏板，动作流畅连贯，前后车轮持续旋转，画面清晰，真实有趣的短视频风格。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-03-1500-daily/github-liangruibupt-kimi-k3-pelican-tracking-2026-12-03-browser.png",
+        "source": "https://raw.githubusercontent.com/liangruibupt/aws-is-how/d087709d9e2a3fe872454719f1f289af356625cb/ai-ml/chatgpt/OpenWeights/Kimi/pelican_bicycle.html",
+        "sha256": "f9c65663050771990054ea373ff48441070c44884de65781976a7626cac77bb0",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "593aefbdbfcf180384e8d96de0f2f1f67a33ed7a3658d18850c103920f4fff3e",
+          "frameSha256": "f9c65663050771990054ea373ff48441070c44884de65781976a7626cac77bb0",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Sandboxed Chromium capture from the exact published self-contained SVG/JavaScript HTML. Verified advancing wheel states, pause and resume, and distinct side and front camera frames without external networking."
+        },
+        "caption": "作者原件实际运行的截帧",
+        "captionEn": "Browser capture of the creator’s original running in isolation",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-03-1500-daily/github-liangruibupt-kimi-k3-pelican-tracking-2026-12-03-creator-side.png",
+        "source": "https://raw.githubusercontent.com/liangruibupt/aws-is-how/d087709d9e2a3fe872454719f1f289af356625cb/ai-ml/chatgpt/OpenWeights/Kimi/media/pelican-bicycle-side.png",
+        "sha256": "1cfd14a58cf19eb3f27b268afe19aa8626fda2316c835c8034125e7b2448128d",
+        "detailOnly": true,
+        "caption": "作者公开的原始截图",
+        "captionEn": "Original still published by the creator",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-03-1500-daily/github-liangruibupt-kimi-k3-pelican-tracking-2026-12-03-creator-front.png",
+        "source": "https://raw.githubusercontent.com/liangruibupt/aws-is-how/d087709d9e2a3fe872454719f1f289af356625cb/ai-ml/chatgpt/OpenWeights/Kimi/media/pelican-bicycle-front.png",
+        "sha256": "ad4e592df4122b77a497e75aecb5ebe82ffd03a60cd7ef1cb77326a327893857",
+        "detailOnly": true,
+        "caption": "作者公开的原始截图",
+        "captionEn": "Original still published by the creator",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-03-1500-daily/github-liangruibupt-kimi-k3-pelican-tracking-2026-12-03-browser.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/liangruibupt/aws-is-how/d087709d9e2a3fe872454719f1f289af356625cb/ai-ml/chatgpt/OpenWeights/Kimi/pelican_bicycle.html",
+    "path": "/specimens/github-liangruibupt-kimi-k3-pelican-tracking-2026-12-03/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-liangruibupt-kimi-k3-pelican-tracking-2026-12-03/",
+    "markdown": "/specimens/github-liangruibupt-kimi-k3-pelican-tracking-2026-12-03/index.md",
+    "updated": "2026-12-03",
+    "rights": "署名 liangruibupt。公开提交包含完整源文件及截图，未声明此作品的公开转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Kimi K3 · Side Tracking and Front S-turn",
+        "model": "Kimi K3",
+        "notes": "Liangruibupt reports using Kimi K3 via Kiro CLI to generate this self-contained SVG and JavaScript animation in one run. The 10-second loop changes from a side tracking shot to a head-on S-turn. The complete HTML, two creator stills, prompt and rendered archive preview are preserved.",
+        "rights": "Credited to liangruibupt. The public commit contains the original HTML and stills. No redistribution license for this work was identified.",
+        "promptStatus": "生成一段 10 秒短视频，一只鹈鹕正在骑自行车向前行进，持续蹬踏，前后车轮同步旋转，双脚自然踩踏踏板，身体随骑行轻微晃动。开场为侧面镜头，鹈鹕稳定骑车前进，镜头平滑跟随；随后镜头自然切换到前视角，鹈鹕沿 S 形路线骑行，车把明显左右转向，前轮随方向自然偏转，能清楚看出车头变化。鹈鹕双脚始终连续踩踏板，动作流畅连贯，前后车轮持续旋转，画面清晰，真实有趣的短视频风格。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/liangruibupt/aws-is-how/commit/d087709d9e2a3fe872454719f1f289af356625cb",
+        "https://github.com/liangruibupt/aws-is-how/blob/d087709d9e2a3fe872454719f1f289af356625cb/README.md",
+        "https://github.com/liangruibupt/aws-is-how/blob/d087709d9e2a3fe872454719f1f289af356625cb/ai-ml/chatgpt/OpenWeights/Kimi/pelican_bicycle.html",
+        "https://raw.githubusercontent.com/liangruibupt/aws-is-how/d087709d9e2a3fe872454719f1f289af356625cb/ai-ml/chatgpt/OpenWeights/Kimi/pelican_bicycle.html",
+        "https://raw.githubusercontent.com/liangruibupt/aws-is-how/d087709d9e2a3fe872454719f1f289af356625cb/ai-ml/chatgpt/OpenWeights/Kimi/media/pelican-bicycle-side.png",
+        "https://raw.githubusercontent.com/liangruibupt/aws-is-how/d087709d9e2a3fe872454719f1f289af356625cb/ai-ml/chatgpt/OpenWeights/Kimi/media/pelican-bicycle-front.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Kimi K3"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/liangruibupt/aws-is-how/blob/d087709d9e2a3fe872454719f1f289af356625cb/README.md",
+      "https://github.com/liangruibupt/aws-is-how/blob/d087709d9e2a3fe872454719f1f289af356625cb/ai-ml/chatgpt/OpenWeights/Kimi/pelican_bicycle.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceRevision": "d087709d9e2a3fe872454719f1f289af356625cb",
+      "sourcePublicationTimestamp": "2026-12-03T00:21:12Z",
+      "sourcePublicationTimezone": "UTC",
+      "sourceCodeAvailable": true,
+      "previewOnly": true,
+      "sourceRuntimeFileSha256": {
+        "ai-ml/chatgpt/OpenWeights/Kimi/pelican_bicycle.html": "593aefbdbfcf180384e8d96de0f2f1f67a33ed7a3658d18850c103920f4fff3e"
+      },
+      "sourceModelLabel": "Kimi K3",
+      "tool": "Kiro CLI",
+      "sourceIterations": "one run",
+      "sourceAnimationSeconds": 10
+    },
+    "sourcePublicationDate": "2026-12-03",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/liangruibupt/aws-is-how/d087709d9e2a3fe872454719f1f289af356625cb/ai-ml/chatgpt/OpenWeights/Kimi/pelican_bicycle.html",
+      "sourceHtmlSha256": "593aefbdbfcf180384e8d96de0f2f1f67a33ed7a3658d18850c103920f4fff3e",
+      "frameSha256": "f9c65663050771990054ea373ff48441070c44884de65781976a7626cac77bb0",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Sandboxed Chromium capture from the exact published self-contained SVG/JavaScript HTML. Verified advancing wheel states, pause and resume, and distinct side and front camera frames without external networking."
+    }
   }
 ]
