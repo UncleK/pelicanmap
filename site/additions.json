@@ -406797,5 +406797,3158 @@
       },
       "method": "Sandboxed Chromium capture from the exact published self-contained SVG/JavaScript HTML. Verified advancing wheel states, pause and resume, and distinct side and front camera frames without external networking."
     }
+  },
+  {
+    "id": "github-earthking11-gpt56-sol-max-pelican-2026-07-24",
+    "originalId": "github-earthking11-gpt56-sol-max-pelican-2026-07-24",
+    "kind": "timeline",
+    "title": "GPT-5.6 Sol · 夜骑",
+    "model": "GPT-5.6 Sol",
+    "author": "earthking11",
+    "date": "2026-07-24",
+    "month": "2026-07",
+    "notes": "earthking11 在原仓库注明由 GPT-5.6-sol（Max） 生成这件骑行动画。保留对应固定版本的完整 SVG，已检查连续播放。日期取所收文件版本的提交。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/earthking11/pelican-cycling/blob/d18b1b1347e07e30110fdaf25d2ea3867cb3c9dc/outputs/pelican-cycling-exquisite.svg",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Max",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/github-earthking11-gpt56-sol-max-pelican-2026-07-24.svg",
+        "source": "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-exquisite.svg",
+        "sha256": "c31d5e9c5b65136ccb174593365cbc143bcc57e4f3a2fd86e398a8064b9ca4a7",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/github-earthking11-gpt56-sol-max-pelican-2026-07-24.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-exquisite.svg",
+    "path": "/specimens/github-earthking11-gpt56-sol-max-pelican-2026-07-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-earthking11-gpt56-sol-max-pelican-2026-07-24/",
+    "markdown": "/specimens/github-earthking11-gpt56-sol-max-pelican-2026-07-24/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留 earthking11 署名、固定提交和公开上传的原件。未见独立开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-5.6 Sol · Night Ride",
+        "model": "GPT-5.6 Sol",
+        "notes": "In the original repository, earthking11 attributes this cycling animation to GPT-5.6-sol（Max）. The complete SVG from the pinned version is preserved and was checked for continuous playback. The date follows the recorded commit for this file version.",
+        "rights": "Credits earthking11 and preserves the public original and pinned commit. No separate open license was found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/earthking11/pelican-cycling/blob/d18b1b1347e07e30110fdaf25d2ea3867cb3c9dc/outputs/pelican-cycling-exquisite.svg",
+        "https://github.com/earthking11/pelican-cycling/blob/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/README.md",
+        "https://github.com/earthking11/pelican-cycling/commit/d18b1b1347e07e30110fdaf25d2ea3867cb3c9dc",
+        "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-exquisite.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-5.6 Sol"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/earthking11/pelican-cycling/blob/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/README.md",
+      "https://github.com/earthking11/pelican-cycling/blob/d18b1b1347e07e30110fdaf25d2ea3867cb3c9dc/outputs/pelican-cycling-exquisite.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-5.6-sol（Max）",
+      "sourceVersionCommit": "d18b1b1347e07e30110fdaf25d2ea3867cb3c9dc",
+      "sourceAssetCommit": "6d5e59aa3d1776b5c92284c281cdd0d733969dc7",
+      "sourcePublicationTimestamp": "2026-07-24T09:50:37Z",
+      "sourceArtifactFormat": "Animated SVG"
+    },
+    "sourcePublicationDate": "2026-07-24"
+  },
+  {
+    "id": "github-earthking11-glm53-pelican-2026-08-16",
+    "originalId": "github-earthking11-glm53-pelican-2026-08-16",
+    "kind": "timeline",
+    "title": "GLM-5.3 · 乡间公路",
+    "model": "GLM-5.3",
+    "author": "earthking11",
+    "date": "2026-08-16",
+    "month": "2026-08",
+    "notes": "earthking11 在原仓库注明由 GLM5.3 生成这件骑行动画。保留对应固定版本的完整 SVG，已检查连续播放。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/earthking11/pelican-cycling/blob/2cf5febeb3605ac6f7004cb1b8f277de62c9dff1/outputs/pelican-cycling-glm5.3-2026-08-16.svg",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/github-earthking11-glm53-pelican-2026-08-16.svg",
+        "source": "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-glm5.3-2026-08-16.svg",
+        "sha256": "476314ecf0901a607af3773f3dd29abd9145fbc75125327a441d485db9ada3b3",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/github-earthking11-glm53-pelican-2026-08-16.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-glm5.3-2026-08-16.svg",
+    "path": "/specimens/github-earthking11-glm53-pelican-2026-08-16/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-earthking11-glm53-pelican-2026-08-16/",
+    "markdown": "/specimens/github-earthking11-glm53-pelican-2026-08-16/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留 earthking11 署名、固定提交和公开上传的原件。未见独立开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.3 · Country Road",
+        "model": "GLM-5.3",
+        "notes": "In the original repository, earthking11 attributes this cycling animation to GLM5.3. The complete SVG from the pinned version is preserved and was checked for continuous playback.",
+        "rights": "Credits earthking11 and preserves the public original and pinned commit. No separate open license was found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/earthking11/pelican-cycling/blob/2cf5febeb3605ac6f7004cb1b8f277de62c9dff1/outputs/pelican-cycling-glm5.3-2026-08-16.svg",
+        "https://github.com/earthking11/pelican-cycling/blob/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/README.md",
+        "https://github.com/earthking11/pelican-cycling/commit/2cf5febeb3605ac6f7004cb1b8f277de62c9dff1",
+        "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-glm5.3-2026-08-16.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.3"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/earthking11/pelican-cycling/blob/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/README.md",
+      "https://github.com/earthking11/pelican-cycling/blob/2cf5febeb3605ac6f7004cb1b8f277de62c9dff1/outputs/pelican-cycling-glm5.3-2026-08-16.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GLM5.3",
+      "sourceVersionCommit": "2cf5febeb3605ac6f7004cb1b8f277de62c9dff1",
+      "sourceAssetCommit": "6d5e59aa3d1776b5c92284c281cdd0d733969dc7",
+      "sourcePublicationTimestamp": "2026-08-16T14:24:22Z",
+      "sourceArtifactFormat": "Animated SVG",
+      "tool": "ZCode"
+    },
+    "sourcePublicationDate": "2026-08-16"
+  },
+  {
+    "id": "github-earthking11-gpt61-sol-pelican-2026-09-30",
+    "originalId": "github-earthking11-gpt61-sol-pelican-2026-09-30",
+    "kind": "timeline",
+    "title": "GPT-6.1 Sol · 海边顺风",
+    "model": "GPT-6.1 Sol",
+    "author": "earthking11",
+    "date": "2026-09-30",
+    "month": "2026-09",
+    "notes": "earthking11 在原仓库注明由 GPT-6.1-sol 生成这件骑行动画。保留对应固定版本的完整 SVG，已检查连续播放。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/earthking11/pelican-cycling/blob/c336cb67c95aa0e0b0766fc655a9783216b2e0f4/outputs/pelican-cycling-gpt-6.1-sol-2026-09-30.svg",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/github-earthking11-gpt61-sol-pelican-2026-09-30.svg",
+        "source": "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-gpt-6.1-sol-2026-09-30.svg",
+        "sha256": "97d779acc61e8a8a8974899711359a464b73122f93dbf8ea7f8059975491ce85",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/github-earthking11-gpt61-sol-pelican-2026-09-30.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-gpt-6.1-sol-2026-09-30.svg",
+    "path": "/specimens/github-earthking11-gpt61-sol-pelican-2026-09-30/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-earthking11-gpt61-sol-pelican-2026-09-30/",
+    "markdown": "/specimens/github-earthking11-gpt61-sol-pelican-2026-09-30/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留 earthking11 署名、固定提交和公开上传的原件。未见独立开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.1 Sol · A Little Tailwind",
+        "model": "GPT-6.1 Sol",
+        "notes": "In the original repository, earthking11 attributes this cycling animation to GPT-6.1-sol. The complete SVG from the pinned version is preserved and was checked for continuous playback.",
+        "rights": "Credits earthking11 and preserves the public original and pinned commit. No separate open license was found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/earthking11/pelican-cycling/blob/c336cb67c95aa0e0b0766fc655a9783216b2e0f4/outputs/pelican-cycling-gpt-6.1-sol-2026-09-30.svg",
+        "https://github.com/earthking11/pelican-cycling/blob/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/README.md",
+        "https://github.com/earthking11/pelican-cycling/commit/c336cb67c95aa0e0b0766fc655a9783216b2e0f4",
+        "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-gpt-6.1-sol-2026-09-30.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.1 Sol"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/earthking11/pelican-cycling/blob/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/README.md",
+      "https://github.com/earthking11/pelican-cycling/blob/c336cb67c95aa0e0b0766fc655a9783216b2e0f4/outputs/pelican-cycling-gpt-6.1-sol-2026-09-30.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.1-sol",
+      "sourceVersionCommit": "c336cb67c95aa0e0b0766fc655a9783216b2e0f4",
+      "sourceAssetCommit": "6d5e59aa3d1776b5c92284c281cdd0d733969dc7",
+      "sourcePublicationTimestamp": "2026-09-30T00:56:27Z",
+      "sourceArtifactFormat": "Animated SVG"
+    },
+    "sourcePublicationDate": "2026-09-30"
+  },
+  {
+    "id": "github-earthking11-qwen38-27b-8bit-pelican-2026-08-15",
+    "originalId": "github-earthking11-qwen38-27b-8bit-pelican-2026-08-15",
+    "kind": "timeline",
+    "title": "Qwen3.8-27B-8bit · 围栏旁骑行",
+    "model": "Qwen3.8-27B-8bit",
+    "author": "earthking11",
+    "date": "2026-08-15",
+    "month": "2026-08",
+    "notes": "earthking11 在原仓库注明由 Qwen3.8-27B-8bit 生成这件骑行动画。保留对应固定版本的完整 SVG，已检查连续播放。日期取所收文件版本的提交。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/earthking11/pelican-cycling/blob/72d09e7d185d37444f52f8ac9ef0d6e9165a210d/outputs/pelican-cycling-qwen3.8-27b-8bit-2026-08-15.svg",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "8-bit",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/github-earthking11-qwen38-27b-8bit-pelican-2026-08-15.svg",
+        "source": "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-qwen3.8-27b-8bit-2026-08-15.svg",
+        "sha256": "1793d316293e7334ad51e7569892555a56bcef6676461bd139220a0bc0eb659a",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/github-earthking11-qwen38-27b-8bit-pelican-2026-08-15.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-qwen3.8-27b-8bit-2026-08-15.svg",
+    "path": "/specimens/github-earthking11-qwen38-27b-8bit-pelican-2026-08-15/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-earthking11-qwen38-27b-8bit-pelican-2026-08-15/",
+    "markdown": "/specimens/github-earthking11-qwen38-27b-8bit-pelican-2026-08-15/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留 earthking11 署名、固定提交和公开上传的原件。未见独立开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen3.8-27B-8bit · Past the Fence",
+        "model": "Qwen3.8-27B-8bit",
+        "notes": "In the original repository, earthking11 attributes this cycling animation to Qwen3.8-27B-8bit. The complete SVG from the pinned version is preserved and was checked for continuous playback. The date follows the recorded commit for this file version.",
+        "rights": "Credits earthking11 and preserves the public original and pinned commit. No separate open license was found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/earthking11/pelican-cycling/blob/72d09e7d185d37444f52f8ac9ef0d6e9165a210d/outputs/pelican-cycling-qwen3.8-27b-8bit-2026-08-15.svg",
+        "https://github.com/earthking11/pelican-cycling/blob/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/README.md",
+        "https://github.com/earthking11/pelican-cycling/commit/72d09e7d185d37444f52f8ac9ef0d6e9165a210d",
+        "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-qwen3.8-27b-8bit-2026-08-15.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen3.8-27B-8bit"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/earthking11/pelican-cycling/blob/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/README.md",
+      "https://github.com/earthking11/pelican-cycling/blob/72d09e7d185d37444f52f8ac9ef0d6e9165a210d/outputs/pelican-cycling-qwen3.8-27b-8bit-2026-08-15.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen3.8-27B-8bit",
+      "sourceVersionCommit": "72d09e7d185d37444f52f8ac9ef0d6e9165a210d",
+      "sourceAssetCommit": "6d5e59aa3d1776b5c92284c281cdd0d733969dc7",
+      "sourcePublicationTimestamp": "2026-08-15T14:46:13Z",
+      "sourceArtifactFormat": "Animated SVG"
+    },
+    "sourcePublicationDate": "2026-08-15"
+  },
+  {
+    "id": "github-earthking11-qwen38-flash-pelican-2026-08-29",
+    "originalId": "github-earthking11-qwen38-flash-pelican-2026-08-29",
+    "kind": "timeline",
+    "title": "Qwen3.8-Flash · 双腿逆向运动学骑行",
+    "model": "Qwen3.8-Flash",
+    "author": "earthking11",
+    "date": "2026-08-29",
+    "month": "2026-08",
+    "notes": "earthking11 在原仓库注明由 Qwen3.8-Flash 生成这件骑行动画。保留对应固定版本的完整 SVG，已检查连续播放。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/earthking11/pelican-cycling/blob/dd223d6000c8b48cdd1d363ace7513693ddbf04d/outputs/pelican-cycling-qwen3.8-flash-2026-08-29.svg",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/github-earthking11-qwen38-flash-pelican-2026-08-29.svg",
+        "source": "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-qwen3.8-flash-2026-08-29.svg",
+        "sha256": "a0a7f94a2e419d42fd0472481aa347ee3918ae2ac283bd9fabb210c9bdbc2d79",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/github-earthking11-qwen38-flash-pelican-2026-08-29.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-qwen3.8-flash-2026-08-29.svg",
+    "path": "/specimens/github-earthking11-qwen38-flash-pelican-2026-08-29/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-earthking11-qwen38-flash-pelican-2026-08-29/",
+    "markdown": "/specimens/github-earthking11-qwen38-flash-pelican-2026-08-29/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留 earthking11 署名、固定提交和公开上传的原件。未见独立开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen3.8-Flash · Cycling With Inverse Kinematics",
+        "model": "Qwen3.8-Flash",
+        "notes": "In the original repository, earthking11 attributes this cycling animation to Qwen3.8-Flash. The complete SVG from the pinned version is preserved and was checked for continuous playback.",
+        "rights": "Credits earthking11 and preserves the public original and pinned commit. No separate open license was found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/earthking11/pelican-cycling/blob/dd223d6000c8b48cdd1d363ace7513693ddbf04d/outputs/pelican-cycling-qwen3.8-flash-2026-08-29.svg",
+        "https://github.com/earthking11/pelican-cycling/blob/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/README.md",
+        "https://github.com/earthking11/pelican-cycling/commit/dd223d6000c8b48cdd1d363ace7513693ddbf04d",
+        "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-qwen3.8-flash-2026-08-29.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen3.8-Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/earthking11/pelican-cycling/blob/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/README.md",
+      "https://github.com/earthking11/pelican-cycling/blob/dd223d6000c8b48cdd1d363ace7513693ddbf04d/outputs/pelican-cycling-qwen3.8-flash-2026-08-29.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen3.8-Flash",
+      "sourceVersionCommit": "dd223d6000c8b48cdd1d363ace7513693ddbf04d",
+      "sourceAssetCommit": "6d5e59aa3d1776b5c92284c281cdd0d733969dc7",
+      "sourcePublicationTimestamp": "2026-08-29T10:50:43Z",
+      "sourceArtifactFormat": "Animated SVG",
+      "tool": "ZCode"
+    },
+    "sourcePublicationDate": "2026-08-29"
+  },
+  {
+    "id": "github-earthking11-qwen38-max-pelican-2026-08-03",
+    "originalId": "github-earthking11-qwen38-max-pelican-2026-08-03",
+    "kind": "timeline",
+    "title": "Qwen3.8-Max · 草地骑行",
+    "model": "Qwen3.8-Max",
+    "author": "earthking11",
+    "date": "2026-08-03",
+    "month": "2026-08",
+    "notes": "earthking11 在原仓库注明由 Qwen3.8-Max 生成这件骑行动画。保留对应固定版本的完整 SVG，已检查连续播放。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/earthking11/pelican-cycling/blob/7c26019db203fa64a03d8300fb1937e67b8af54e/outputs/pelican-cycling-qwen3.8-max-2026-08-03.svg",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "创建一个可播放的动态 SVG 动画：一只鹈鹕正在骑自行车。要求达到极致细节水准，细节准确、完整，动画自然流畅，整体完成度和视觉质量极高。最终结果必须是真正会动的 SVG 动画，而不是仅具有运动感的静态图。\n\n请自主完成任务，并将最终 SVG 保存为文件。生成后，实际打开并播放该 SVG，使用你的视觉能力检查动画效果。不要只看单张截图，请结合实际播放，并在多个不同时间点观察或抽样检查画面，确认整个循环过程中都没有明显错误。\n\n重点查看是否存在解剖、结构、比例、连接关系、图层遮挡、动作衔接、动画循环、部件同步或细节方面的问题。发现问题后，请继续修改、播放并检查，必要时重复多次，直到动画自然、协调、可信，没有明显错误。不要在仅仅生成了语法正确的 SVG 代码后就停止，最终实际播放效果才是目标。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/github-earthking11-qwen38-max-pelican-2026-08-03.svg",
+        "source": "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-qwen3.8-max-2026-08-03.svg",
+        "sha256": "d08d98796a38cd61f590cea15eeeb60ef860d504cd189d99f4a90c9a05a18c76",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/github-earthking11-qwen38-max-pelican-2026-08-03.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-qwen3.8-max-2026-08-03.svg",
+    "path": "/specimens/github-earthking11-qwen38-max-pelican-2026-08-03/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-earthking11-qwen38-max-pelican-2026-08-03/",
+    "markdown": "/specimens/github-earthking11-qwen38-max-pelican-2026-08-03/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留 earthking11 署名、固定提交和公开上传的原件。未见独立开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen3.8-Max · Open Field Ride",
+        "model": "Qwen3.8-Max",
+        "notes": "In the original repository, earthking11 attributes this cycling animation to Qwen3.8-Max. The complete SVG from the pinned version is preserved and was checked for continuous playback.",
+        "rights": "Credits earthking11 and preserves the public original and pinned commit. No separate open license was found.",
+        "promptStatus": "创建一个可播放的动态 SVG 动画：一只鹈鹕正在骑自行车。要求达到极致细节水准，细节准确、完整，动画自然流畅，整体完成度和视觉质量极高。最终结果必须是真正会动的 SVG 动画，而不是仅具有运动感的静态图。\n\n请自主完成任务，并将最终 SVG 保存为文件。生成后，实际打开并播放该 SVG，使用你的视觉能力检查动画效果。不要只看单张截图，请结合实际播放，并在多个不同时间点观察或抽样检查画面，确认整个循环过程中都没有明显错误。\n\n重点查看是否存在解剖、结构、比例、连接关系、图层遮挡、动作衔接、动画循环、部件同步或细节方面的问题。发现问题后，请继续修改、播放并检查，必要时重复多次，直到动画自然、协调、可信，没有明显错误。不要在仅仅生成了语法正确的 SVG 代码后就停止，最终实际播放效果才是目标。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/earthking11/pelican-cycling/blob/7c26019db203fa64a03d8300fb1937e67b8af54e/outputs/pelican-cycling-qwen3.8-max-2026-08-03.svg",
+        "https://github.com/earthking11/pelican-cycling/blob/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/README.md",
+        "https://github.com/earthking11/pelican-cycling/commit/7c26019db203fa64a03d8300fb1937e67b8af54e",
+        "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-qwen3.8-max-2026-08-03.svg",
+        "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/prompts/qwen3.8-max.md"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen3.8-Max"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/earthking11/pelican-cycling/blob/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/README.md",
+      "https://github.com/earthking11/pelican-cycling/blob/7c26019db203fa64a03d8300fb1937e67b8af54e/outputs/pelican-cycling-qwen3.8-max-2026-08-03.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen3.8-Max",
+      "sourceVersionCommit": "7c26019db203fa64a03d8300fb1937e67b8af54e",
+      "sourceAssetCommit": "6d5e59aa3d1776b5c92284c281cdd0d733969dc7",
+      "sourcePublicationTimestamp": "2026-08-03T03:06:38Z",
+      "sourceArtifactFormat": "Animated SVG"
+    },
+    "sourcePublicationDate": "2026-08-03"
+  },
+  {
+    "id": "github-earthking11-step-5-preview-pelican-2026-09-20",
+    "originalId": "github-earthking11-step-5-preview-pelican-2026-09-20",
+    "kind": "timeline",
+    "title": "Step 5 Preview · 乡道骑行",
+    "model": "Step 5 Preview",
+    "author": "earthking11",
+    "date": "2026-09-20",
+    "month": "2026-09",
+    "notes": "earthking11 在原仓库注明由 step-5-preview 生成这件骑行动画。保留对应固定版本的完整 SVG，已检查连续播放。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/earthking11/pelican-cycling/blob/e04e3263b2b67c5c3d244e326c5f6e0fd678fc7f/outputs/pelican-cycling-step-5-preview-2026-09-20.svg",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/github-earthking11-step-5-preview-pelican-2026-09-20.svg",
+        "source": "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-step-5-preview-2026-09-20.svg",
+        "sha256": "51c69a9b9beffd22902ae856f5bd34be40a8531a55c72bf53a7571fda251c60f",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/github-earthking11-step-5-preview-pelican-2026-09-20.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-step-5-preview-2026-09-20.svg",
+    "path": "/specimens/github-earthking11-step-5-preview-pelican-2026-09-20/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-earthking11-step-5-preview-pelican-2026-09-20/",
+    "markdown": "/specimens/github-earthking11-step-5-preview-pelican-2026-09-20/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留 earthking11 署名、固定提交和公开上传的原件。未见独立开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Step 5 Preview · Rural Road Ride",
+        "model": "Step 5 Preview",
+        "notes": "In the original repository, earthking11 attributes this cycling animation to step-5-preview. The complete SVG from the pinned version is preserved and was checked for continuous playback.",
+        "rights": "Credits earthking11 and preserves the public original and pinned commit. No separate open license was found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/earthking11/pelican-cycling/blob/e04e3263b2b67c5c3d244e326c5f6e0fd678fc7f/outputs/pelican-cycling-step-5-preview-2026-09-20.svg",
+        "https://github.com/earthking11/pelican-cycling/blob/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/README.md",
+        "https://github.com/earthking11/pelican-cycling/commit/e04e3263b2b67c5c3d244e326c5f6e0fd678fc7f",
+        "https://raw.githubusercontent.com/earthking11/pelican-cycling/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/outputs/pelican-cycling-step-5-preview-2026-09-20.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Step 5 Preview"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/earthking11/pelican-cycling/blob/6d5e59aa3d1776b5c92284c281cdd0d733969dc7/README.md",
+      "https://github.com/earthking11/pelican-cycling/blob/e04e3263b2b67c5c3d244e326c5f6e0fd678fc7f/outputs/pelican-cycling-step-5-preview-2026-09-20.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "step-5-preview",
+      "sourceVersionCommit": "e04e3263b2b67c5c3d244e326c5f6e0fd678fc7f",
+      "sourceAssetCommit": "6d5e59aa3d1776b5c92284c281cdd0d733969dc7",
+      "sourcePublicationTimestamp": "2026-09-20T08:32:11Z",
+      "sourceArtifactFormat": "Animated SVG",
+      "tool": "ZCode"
+    },
+    "sourcePublicationDate": "2026-09-20"
+  },
+  {
+    "id": "linuxdo-jyj-minimax-m4-max-pelican-2026-12-04",
+    "originalId": "linuxdo-jyj-minimax-m4-max-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "MiniMax M4 MAX · 绿野公路",
+    "model": "MiniMax M4",
+    "author": "jyj（江雨衿）",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "江雨衿在 LINUX DO 记录用 MiniMax Code 的 MAX 思考强度生成 HTML 和 SVG 动画。保留作者公开的完整动态 WebP 和提示词，作者未附 HTML 源文件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3298078",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "MAX",
+    "promptCategory": "classic",
+    "promptStatus": "创建一个HTML，内容是SVG绘制一个鹈鹕骑自行车的2D动画，你不需要任何测试，只靠你自己完成，不要使用任何skill，不要依赖我本地的AGENTS.md",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/linuxdo-jyj-minimax-m4-max-pelican-2026-12-04.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/d/d/0/dd0733306c07eb54640489b12a5ea9ba1e3f078a.webp",
+        "sha256": "47bcae20f884f5f2b89bb175d6063ca870121461c88003e340511d7cc36722f3",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/linuxdo-jyj-minimax-m4-max-pelican-2026-12-04.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-jyj-minimax-m4-max-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-jyj-minimax-m4-max-pelican-2026-12-04/",
+    "markdown": "/specimens/linuxdo-jyj-minimax-m4-max-pelican-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留发帖者署名及其在原帖公开的动态原件。未找到该作品的独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "MiniMax M4 MAX · Country Road",
+        "model": "MiniMax M4",
+        "notes": "On LINUX DO, Jiang Yujin reports generating the HTML and SVG animation in MiniMax Code at MAX effort. The complete animated WebP posted by the author and the original prompt are archived. The post did not attach the HTML file.",
+        "rights": "Credits the author and preserves the original animation made public in the post. A separate redistribution license for this work was not found.",
+        "promptStatus": "创建一个HTML，内容是SVG绘制一个鹈鹕骑自行车的2D动画，你不需要任何测试，只靠你自己完成，不要使用任何skill，不要依赖我本地的AGENTS.md",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3298078",
+        "https://cdn3.ldstatic.com/original/4X/d/d/0/dd0733306c07eb54640489b12a5ea9ba1e3f078a.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "MiniMax M4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3298078"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "MiniMax M4",
+      "requestedReasoningEffort": "MAX",
+      "sourcePublicationTimestamp": "2026-12-04T01:45:00Z",
+      "sourcePublicationTimestampPrecision": "minute",
+      "sourceArtifactFormat": "Animated WebP of HTML/SVG animation",
+      "sourceMediaFrameCount": 90,
+      "sourceMediaDurationMs": 5400,
+      "sourceCodeAvailable": false,
+      "tool": "MiniMax Code"
+    },
+    "sourcePublicationDate": "2026-12-04"
+  },
+  {
+    "id": "linuxdo-zzkfx-minimax-m4-high-pelican-2026-12-03",
+    "originalId": "linuxdo-zzkfx-minimax-m4-high-pelican-2026-12-03",
+    "kind": "timeline",
+    "title": "MiniMax M4 High · 沙滩骑行",
+    "model": "MiniMax M4",
+    "author": "zzkfx",
+    "date": "2026-12-03",
+    "month": "2026-12",
+    "notes": "zzkfx 在 LINUX DO 记录以 MiniMax M4 的 High 推理强度生成写实风格的 HTML 和 SVG 动画。保留 49 帧原始动态 WebP，作者未附 HTML 源文件。用时约 15 分钟是作者记录。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3293820",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "High",
+    "promptCategory": "classic",
+    "promptStatus": "不读取本地文件和skills，生成一个html，内容是鹈鹕骑自行车的2d svg动画，尽可能精致生动，写实画风",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/linuxdo-zzkfx-minimax-m4-high-pelican-2026-12-03.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/0/6/4/064cb761062d80531b27983eb6ee28d56fe02807.webp",
+        "sha256": "fc42280294ccd6175987478ce0b69b87ec60cab3bcd2543f2fa230e1be963bed",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/linuxdo-zzkfx-minimax-m4-high-pelican-2026-12-03.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-zzkfx-minimax-m4-high-pelican-2026-12-03/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-zzkfx-minimax-m4-high-pelican-2026-12-03/",
+    "markdown": "/specimens/linuxdo-zzkfx-minimax-m4-high-pelican-2026-12-03/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留发帖者署名及其在原帖公开的动态原件。未找到该作品的独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "MiniMax M4 High · Beach Ride",
+        "model": "MiniMax M4",
+        "notes": "zzkfx reports generating a realistic-looking HTML and SVG animation with MiniMax M4 at High effort on LINUX DO. The archive preserves the original 49-frame animated WebP. The post did not attach the HTML file. The reported runtime was around 15 minutes.",
+        "rights": "Credits the author and preserves the original animation made public in the post. A separate redistribution license for this work was not found.",
+        "promptStatus": "不读取本地文件和skills，生成一个html，内容是鹈鹕骑自行车的2d svg动画，尽可能精致生动，写实画风",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3293820",
+        "https://cdn3.ldstatic.com/original/4X/0/6/4/064cb761062d80531b27983eb6ee28d56fe02807.webp",
+        "https://linux.do/t/topic/3293820?tl=en%EF%BC%8C%E7%81%B5%E6%84%9F%E4%B8%80%E9%97%AA%EF%BC%8C%E8%BF%98%E6%84%A3%E7%9D%80%E5%B9%B2%E5%98%9B%EF%BC%8C%E6%88%91%E6%90%9Ewindsurf"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "MiniMax M4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3293820"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "MiniMax M4",
+      "requestedReasoningEffort": "High",
+      "sourcePublicationTimestamp": "2026-12-03T08:06:00Z",
+      "sourcePublicationTimestampPrecision": "minute",
+      "sourceArtifactFormat": "Animated WebP of HTML/SVG animation",
+      "sourceMediaFrameCount": 49,
+      "sourceMediaDurationMs": 3570,
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-03"
+  },
+  {
+    "id": "sulat-minimax-m4-pelican-2026-12-04",
+    "originalId": "sulat-minimax-m4-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "MiniMax M4 · Sulat 鹈鹕骑车测试",
+    "model": "MiniMax M4",
+    "author": "JP Caparas",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "JP Caparas 以同一道题测试八个模型，要求生成独立 SVG。此件对应原文标注的单次结果，画格为完整 JPEG 对照图的原像素裁切。文章未附 SVG，原图完整随附。 作者记录，默认 MAX 档的首次运行耗尽 32,000 token 上限，未写出 SVG。图中为提高到 64,000 token 后成功的重跑。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/04/minimax-m4/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Max",
+    "promptCategory": "classic",
+    "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-minimax-m4-pelican-2026-12-04.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "188a398509f2234030f9489d558f0f32feff9d4e1b71c5ee0bfe376e05a9019d",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+          "box": [
+            6,
+            33,
+            498,
+            402
+          ],
+          "pixelSha256": "d16799a0147076faf166ca4cb563c63571583b640b5a5e4fd156c082f53c8acc"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-minimax-m4-pelican-2026-12-04-published-comparison.jpg",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+        "detailOnly": true,
+        "caption": "作者发布的完整八格对照图",
+        "captionEn": "Complete eight-panel comparison as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/sulat-minimax-m4-pelican-2026-12-04.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-minimax-m4-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-minimax-m4-pelican-2026-12-04/",
+    "markdown": "/specimens/sulat-minimax-m4-pelican-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留作者署名、原文及完整对照图，画格为原图裁切。未查到此作品单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "MiniMax M4 · Sulat Pelican Test",
+        "model": "MiniMax M4",
+        "notes": "JP Caparas asked eight models to write stand-alone SVG files with the same prompt. This is the labelled output of a single test run, shown as a pixel-faithful panel from the complete JPEG comparison. The article did not attach the SVG. The full published image is included. The first default-MAX run exhausted the 32,000-token cap without writing an SVG. This panel is from the successful 64,000-token rerun.",
+        "rights": "Preserves the author’s credit, article and complete comparison. The panel is a faithful crop. No separate open license for this output was found.",
+        "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/04/minimax-m4/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "MiniMax M4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/04/minimax-m4/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "MiniMax M4",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceGroup": "sulat-minimax-m4-eight-model-svg-2026-12-04",
+      "sourceArtifactFormat": "Static SVG",
+      "sourcePublicationTimestamp": "2026-12-04T09:24:13+13:00",
+      "tool": "opencode",
+      "requestedReasoningEffort": "Max (default)",
+      "maxOutputTokens": 64000,
+      "authorReportedRerun": true
+    },
+    "sourcePublicationDate": "2026-12-04",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-04-1500-daily/sulat-minimax-m4-pelican-2026-12-04-published-comparison.jpg",
+      "crop": "/media/collected/2026-12-04-1500-daily/sulat-minimax-m4-pelican-2026-12-04.png",
+      "box": [
+        6,
+        33,
+        498,
+        402
+      ],
+      "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+      "cropSha256": "188a398509f2234030f9489d558f0f32feff9d4e1b71c5ee0bfe376e05a9019d",
+      "pixelSha256": "d16799a0147076faf166ca4cb563c63571583b640b5a5e4fd156c082f53c8acc"
+    }
+  },
+  {
+    "id": "sulat-minimax-m3-pelican-2026-12-04",
+    "originalId": "sulat-minimax-m3-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "MiniMax M3 · Sulat 鹈鹕骑车测试",
+    "model": "MiniMax M3",
+    "author": "JP Caparas",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "JP Caparas 以同一道题测试八个模型，要求生成独立 SVG。此件对应原文标注的单次结果，画格为完整 JPEG 对照图的原像素裁切。文章未附 SVG，原图完整随附。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/04/minimax-m4/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-minimax-m3-pelican-2026-12-04.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "9a21a0e137c959f16120af44e9d0a1dceb8985e80a1f0bcf05be86db2d7c5217",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+          "box": [
+            505,
+            33,
+            996,
+            402
+          ],
+          "pixelSha256": "7d38d3d4b493877f2946fe70a3282ec20f56adb9b9a9e082f844db2afa7e2f3e"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-minimax-m3-pelican-2026-12-04-published-comparison.jpg",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+        "detailOnly": true,
+        "caption": "作者发布的完整八格对照图",
+        "captionEn": "Complete eight-panel comparison as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/sulat-minimax-m3-pelican-2026-12-04.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-minimax-m3-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-minimax-m3-pelican-2026-12-04/",
+    "markdown": "/specimens/sulat-minimax-m3-pelican-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留作者署名、原文及完整对照图，画格为原图裁切。未查到此作品单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "MiniMax M3 · Sulat Pelican Test",
+        "model": "MiniMax M3",
+        "notes": "JP Caparas asked eight models to write stand-alone SVG files with the same prompt. This is the labelled output of a single test run, shown as a pixel-faithful panel from the complete JPEG comparison. The article did not attach the SVG. The full published image is included.",
+        "rights": "Preserves the author’s credit, article and complete comparison. The panel is a faithful crop. No separate open license for this output was found.",
+        "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/04/minimax-m4/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "MiniMax M3"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/04/minimax-m4/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "MiniMax M3",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceGroup": "sulat-minimax-m4-eight-model-svg-2026-12-04",
+      "sourceArtifactFormat": "Static SVG",
+      "sourcePublicationTimestamp": "2026-12-04T09:24:13+13:00",
+      "tool": "opencode",
+      "sourceProviderRoute": "MiniMax own API"
+    },
+    "sourcePublicationDate": "2026-12-04",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-04-1500-daily/sulat-minimax-m3-pelican-2026-12-04-published-comparison.jpg",
+      "crop": "/media/collected/2026-12-04-1500-daily/sulat-minimax-m3-pelican-2026-12-04.png",
+      "box": [
+        505,
+        33,
+        996,
+        402
+      ],
+      "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+      "cropSha256": "9a21a0e137c959f16120af44e9d0a1dceb8985e80a1f0bcf05be86db2d7c5217",
+      "pixelSha256": "7d38d3d4b493877f2946fe70a3282ec20f56adb9b9a9e082f844db2afa7e2f3e"
+    }
+  },
+  {
+    "id": "sulat-kimi-k3-1-pro-pelican-2026-12-04",
+    "originalId": "sulat-kimi-k3-1-pro-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "Kimi K3.1 Pro · Sulat 鹈鹕骑车测试",
+    "model": "Kimi K3.1 Pro",
+    "author": "JP Caparas",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "JP Caparas 以同一道题测试八个模型，要求生成独立 SVG。此件对应原文标注的单次结果，画格为完整 JPEG 对照图的原像素裁切。文章未附 SVG，原图完整随附。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/04/minimax-m4/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-kimi-k3-1-pro-pelican-2026-12-04.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "7633564280350fd911bb7a1fabc44f3d127618dfb18c612e5930e60efa0417a3",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+          "box": [
+            1003,
+            33,
+            1495,
+            402
+          ],
+          "pixelSha256": "d5b47122b89787896f5c61ae20d736314cd52a12bf830ba6fccc827f8ba289b2"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-kimi-k3-1-pro-pelican-2026-12-04-published-comparison.jpg",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+        "detailOnly": true,
+        "caption": "作者发布的完整八格对照图",
+        "captionEn": "Complete eight-panel comparison as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/sulat-kimi-k3-1-pro-pelican-2026-12-04.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-kimi-k3-1-pro-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-kimi-k3-1-pro-pelican-2026-12-04/",
+    "markdown": "/specimens/sulat-kimi-k3-1-pro-pelican-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留作者署名、原文及完整对照图，画格为原图裁切。未查到此作品单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Kimi K3.1 Pro · Sulat Pelican Test",
+        "model": "Kimi K3.1 Pro",
+        "notes": "JP Caparas asked eight models to write stand-alone SVG files with the same prompt. This is the labelled output of a single test run, shown as a pixel-faithful panel from the complete JPEG comparison. The article did not attach the SVG. The full published image is included.",
+        "rights": "Preserves the author’s credit, article and complete comparison. The panel is a faithful crop. No separate open license for this output was found.",
+        "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/04/minimax-m4/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Kimi K3.1 Pro"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/04/minimax-m4/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Kimi K3.1 Pro",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceGroup": "sulat-minimax-m4-eight-model-svg-2026-12-04",
+      "sourceArtifactFormat": "Static SVG",
+      "sourcePublicationTimestamp": "2026-12-04T09:24:13+13:00",
+      "tool": "opencode",
+      "sourceProviderRoute": "Synthetic"
+    },
+    "sourcePublicationDate": "2026-12-04",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-04-1500-daily/sulat-kimi-k3-1-pro-pelican-2026-12-04-published-comparison.jpg",
+      "crop": "/media/collected/2026-12-04-1500-daily/sulat-kimi-k3-1-pro-pelican-2026-12-04.png",
+      "box": [
+        1003,
+        33,
+        1495,
+        402
+      ],
+      "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+      "cropSha256": "7633564280350fd911bb7a1fabc44f3d127618dfb18c612e5930e60efa0417a3",
+      "pixelSha256": "d5b47122b89787896f5c61ae20d736314cd52a12bf830ba6fccc827f8ba289b2"
+    }
+  },
+  {
+    "id": "sulat-deepseek-v4-1-flash-pelican-2026-12-04",
+    "originalId": "sulat-deepseek-v4-1-flash-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "DeepSeek V4.1 Flash · Sulat 鹈鹕骑车测试",
+    "model": "DeepSeek V4.1 Flash",
+    "author": "JP Caparas",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "JP Caparas 以同一道题测试八个模型，要求生成独立 SVG。此件对应原文标注的单次结果，画格为完整 JPEG 对照图的原像素裁切。文章未附 SVG，原图完整随附。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/04/minimax-m4/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-deepseek-v4-1-flash-pelican-2026-12-04.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "07ee19d54b7044dc8b139b944af8fa699fe7947533193828aff80b71db341594",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+          "box": [
+            1502,
+            33,
+            1994,
+            402
+          ],
+          "pixelSha256": "6cdb2ef15181b17a5e623c594ba3309ab95459d688c7536d364b09306c020aeb"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-deepseek-v4-1-flash-pelican-2026-12-04-published-comparison.jpg",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+        "detailOnly": true,
+        "caption": "作者发布的完整八格对照图",
+        "captionEn": "Complete eight-panel comparison as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/sulat-deepseek-v4-1-flash-pelican-2026-12-04.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-deepseek-v4-1-flash-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-deepseek-v4-1-flash-pelican-2026-12-04/",
+    "markdown": "/specimens/sulat-deepseek-v4-1-flash-pelican-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留作者署名、原文及完整对照图，画格为原图裁切。未查到此作品单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek V4.1 Flash · Sulat Pelican Test",
+        "model": "DeepSeek V4.1 Flash",
+        "notes": "JP Caparas asked eight models to write stand-alone SVG files with the same prompt. This is the labelled output of a single test run, shown as a pixel-faithful panel from the complete JPEG comparison. The article did not attach the SVG. The full published image is included.",
+        "rights": "Preserves the author’s credit, article and complete comparison. The panel is a faithful crop. No separate open license for this output was found.",
+        "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/04/minimax-m4/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek V4.1 Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/04/minimax-m4/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek V4.1 Flash",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceGroup": "sulat-minimax-m4-eight-model-svg-2026-12-04",
+      "sourceArtifactFormat": "Static SVG",
+      "sourcePublicationTimestamp": "2026-12-04T09:24:13+13:00",
+      "tool": "opencode",
+      "sourceProviderRoute": "Morph"
+    },
+    "sourcePublicationDate": "2026-12-04",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-04-1500-daily/sulat-deepseek-v4-1-flash-pelican-2026-12-04-published-comparison.jpg",
+      "crop": "/media/collected/2026-12-04-1500-daily/sulat-deepseek-v4-1-flash-pelican-2026-12-04.png",
+      "box": [
+        1502,
+        33,
+        1994,
+        402
+      ],
+      "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+      "cropSha256": "07ee19d54b7044dc8b139b944af8fa699fe7947533193828aff80b71db341594",
+      "pixelSha256": "6cdb2ef15181b17a5e623c594ba3309ab95459d688c7536d364b09306c020aeb"
+    }
+  },
+  {
+    "id": "sulat-glm-5-3-pelican-2026-12-04",
+    "originalId": "sulat-glm-5-3-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "GLM-5.3 · Sulat 鹈鹕骑车测试",
+    "model": "GLM-5.3",
+    "author": "JP Caparas",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "JP Caparas 以同一道题测试八个模型，要求生成独立 SVG。此件对应原文标注的单次结果，画格为完整 JPEG 对照图的原像素裁切。文章未附 SVG，原图完整随附。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/04/minimax-m4/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-glm-5-3-pelican-2026-12-04.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "f5fbbf147abc19117195b53041afac45a5f42ba24ad3ec93e628bcd9f44e6f0f",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+          "box": [
+            6,
+            435,
+            498,
+            804
+          ],
+          "pixelSha256": "deb96240b76d727502c44b53aab7affdffee942b93b8b643531a684ff576404d"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-glm-5-3-pelican-2026-12-04-published-comparison.jpg",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+        "detailOnly": true,
+        "caption": "作者发布的完整八格对照图",
+        "captionEn": "Complete eight-panel comparison as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/sulat-glm-5-3-pelican-2026-12-04.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-glm-5-3-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-glm-5-3-pelican-2026-12-04/",
+    "markdown": "/specimens/sulat-glm-5-3-pelican-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留作者署名、原文及完整对照图，画格为原图裁切。未查到此作品单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.3 · Sulat Pelican Test",
+        "model": "GLM-5.3",
+        "notes": "JP Caparas asked eight models to write stand-alone SVG files with the same prompt. This is the labelled output of a single test run, shown as a pixel-faithful panel from the complete JPEG comparison. The article did not attach the SVG. The full published image is included.",
+        "rights": "Preserves the author’s credit, article and complete comparison. The panel is a faithful crop. No separate open license for this output was found.",
+        "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/04/minimax-m4/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.3"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/04/minimax-m4/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GLM-5.3",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceGroup": "sulat-minimax-m4-eight-model-svg-2026-12-04",
+      "sourceArtifactFormat": "Static SVG",
+      "sourcePublicationTimestamp": "2026-12-04T09:24:13+13:00",
+      "tool": "opencode",
+      "sourceProviderRoute": "Synthetic"
+    },
+    "sourcePublicationDate": "2026-12-04",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-04-1500-daily/sulat-glm-5-3-pelican-2026-12-04-published-comparison.jpg",
+      "crop": "/media/collected/2026-12-04-1500-daily/sulat-glm-5-3-pelican-2026-12-04.png",
+      "box": [
+        6,
+        435,
+        498,
+        804
+      ],
+      "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+      "cropSha256": "f5fbbf147abc19117195b53041afac45a5f42ba24ad3ec93e628bcd9f44e6f0f",
+      "pixelSha256": "deb96240b76d727502c44b53aab7affdffee942b93b8b643531a684ff576404d"
+    }
+  },
+  {
+    "id": "sulat-claude-opus-5-5-pelican-2026-12-04",
+    "originalId": "sulat-claude-opus-5-5-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "Claude Opus 5.5 · Sulat 鹈鹕骑车测试",
+    "model": "Claude Opus 5.5",
+    "author": "JP Caparas",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "JP Caparas 以同一道题测试八个模型，要求生成独立 SVG。此件对应原文标注的单次结果，画格为完整 JPEG 对照图的原像素裁切。文章未附 SVG，原图完整随附。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/04/minimax-m4/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-claude-opus-5-5-pelican-2026-12-04.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "f4060ba949fbf0f246e113a6b4ce2ace6beba54089ee21ac6c1007336ef074c6",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+          "box": [
+            505,
+            435,
+            996,
+            804
+          ],
+          "pixelSha256": "14a69ceddb614213764c9f5426c444d5c53baf0a1082a3b00ac72f5c1877f60b"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-claude-opus-5-5-pelican-2026-12-04-published-comparison.jpg",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+        "detailOnly": true,
+        "caption": "作者发布的完整八格对照图",
+        "captionEn": "Complete eight-panel comparison as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/sulat-claude-opus-5-5-pelican-2026-12-04.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-claude-opus-5-5-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-claude-opus-5-5-pelican-2026-12-04/",
+    "markdown": "/specimens/sulat-claude-opus-5-5-pelican-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留作者署名、原文及完整对照图，画格为原图裁切。未查到此作品单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.5 · Sulat Pelican Test",
+        "model": "Claude Opus 5.5",
+        "notes": "JP Caparas asked eight models to write stand-alone SVG files with the same prompt. This is the labelled output of a single test run, shown as a pixel-faithful panel from the complete JPEG comparison. The article did not attach the SVG. The full published image is included.",
+        "rights": "Preserves the author’s credit, article and complete comparison. The panel is a faithful crop. No separate open license for this output was found.",
+        "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/04/minimax-m4/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/04/minimax-m4/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.5",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceGroup": "sulat-minimax-m4-eight-model-svg-2026-12-04",
+      "sourceArtifactFormat": "Static SVG",
+      "sourcePublicationTimestamp": "2026-12-04T09:24:13+13:00",
+      "tool": "opencode",
+      "sourceProviderRoute": "Anthropic API"
+    },
+    "sourcePublicationDate": "2026-12-04",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-04-1500-daily/sulat-claude-opus-5-5-pelican-2026-12-04-published-comparison.jpg",
+      "crop": "/media/collected/2026-12-04-1500-daily/sulat-claude-opus-5-5-pelican-2026-12-04.png",
+      "box": [
+        505,
+        435,
+        996,
+        804
+      ],
+      "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+      "cropSha256": "f4060ba949fbf0f246e113a6b4ce2ace6beba54089ee21ac6c1007336ef074c6",
+      "pixelSha256": "14a69ceddb614213764c9f5426c444d5c53baf0a1082a3b00ac72f5c1877f60b"
+    }
+  },
+  {
+    "id": "sulat-gpt-6-2-sol-pelican-2026-12-04",
+    "originalId": "sulat-gpt-6-2-sol-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "GPT-6.2 Sol · Sulat 鹈鹕骑车测试",
+    "model": "GPT-6.2 Sol",
+    "author": "JP Caparas",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "JP Caparas 以同一道题测试八个模型，要求生成独立 SVG。此件对应原文标注的单次结果，画格为完整 JPEG 对照图的原像素裁切。文章未附 SVG，原图完整随附。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/04/minimax-m4/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-gpt-6-2-sol-pelican-2026-12-04.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "a930b6e449d2e5c97213a23b56ad58eccc95bf88b0f6002104099af20f6a1966",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+          "box": [
+            1003,
+            435,
+            1495,
+            804
+          ],
+          "pixelSha256": "54cba409adc0e754d4809f01adb72dec8b85d419b4efc0ec293c54650fa1228c"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-gpt-6-2-sol-pelican-2026-12-04-published-comparison.jpg",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+        "detailOnly": true,
+        "caption": "作者发布的完整八格对照图",
+        "captionEn": "Complete eight-panel comparison as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/sulat-gpt-6-2-sol-pelican-2026-12-04.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-gpt-6-2-sol-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-gpt-6-2-sol-pelican-2026-12-04/",
+    "markdown": "/specimens/sulat-gpt-6-2-sol-pelican-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留作者署名、原文及完整对照图，画格为原图裁切。未查到此作品单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Sol · Sulat Pelican Test",
+        "model": "GPT-6.2 Sol",
+        "notes": "JP Caparas asked eight models to write stand-alone SVG files with the same prompt. This is the labelled output of a single test run, shown as a pixel-faithful panel from the complete JPEG comparison. The article did not attach the SVG. The full published image is included.",
+        "rights": "Preserves the author’s credit, article and complete comparison. The panel is a faithful crop. No separate open license for this output was found.",
+        "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/04/minimax-m4/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Sol"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/04/minimax-m4/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.2 Sol",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceGroup": "sulat-minimax-m4-eight-model-svg-2026-12-04",
+      "sourceArtifactFormat": "Static SVG",
+      "sourcePublicationTimestamp": "2026-12-04T09:24:13+13:00",
+      "tool": "opencode",
+      "sourceProviderRoute": "OpenAI API"
+    },
+    "sourcePublicationDate": "2026-12-04",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-04-1500-daily/sulat-gpt-6-2-sol-pelican-2026-12-04-published-comparison.jpg",
+      "crop": "/media/collected/2026-12-04-1500-daily/sulat-gpt-6-2-sol-pelican-2026-12-04.png",
+      "box": [
+        1003,
+        435,
+        1495,
+        804
+      ],
+      "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+      "cropSha256": "a930b6e449d2e5c97213a23b56ad58eccc95bf88b0f6002104099af20f6a1966",
+      "pixelSha256": "54cba409adc0e754d4809f01adb72dec8b85d419b4efc0ec293c54650fa1228c"
+    }
+  },
+  {
+    "id": "sulat-gemini-4-neon-pelican-2026-12-04",
+    "originalId": "sulat-gemini-4-neon-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "Gemini 4 Neon · Sulat 鹈鹕骑车测试",
+    "model": "Gemini 4 Neon",
+    "author": "JP Caparas",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "JP Caparas 以同一道题测试八个模型，要求生成独立 SVG。此件对应原文标注的单次结果，画格为完整 JPEG 对照图的原像素裁切。文章未附 SVG，原图完整随附。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/04/minimax-m4/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-gemini-4-neon-pelican-2026-12-04.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "ed3071666dd0b4a69b684a51d624a782c35657e40d59a084d8999a513260ce13",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+          "box": [
+            1502,
+            435,
+            1994,
+            804
+          ],
+          "pixelSha256": "f82f6e4205e7eb6ff0ef1eb1a31f547bd2c2064cf2dd47e8e1b6967d8c27a4e5"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/sulat-gemini-4-neon-pelican-2026-12-04-published-comparison.jpg",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg",
+        "sha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+        "detailOnly": true,
+        "caption": "作者发布的完整八格对照图",
+        "captionEn": "Complete eight-panel comparison as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/sulat-gemini-4-neon-pelican-2026-12-04.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-gemini-4-neon-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-gemini-4-neon-pelican-2026-12-04/",
+    "markdown": "/specimens/sulat-gemini-4-neon-pelican-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留作者署名、原文及完整对照图，画格为原图裁切。未查到此作品单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Neon · Sulat Pelican Test",
+        "model": "Gemini 4 Neon",
+        "notes": "JP Caparas asked eight models to write stand-alone SVG files with the same prompt. This is the labelled output of a single test run, shown as a pixel-faithful panel from the complete JPEG comparison. The article did not attach the SVG. The full published image is included.",
+        "rights": "Preserves the author’s credit, article and complete comparison. The panel is a faithful crop. No separate open license for this output was found.",
+        "promptStatus": "Write a single SVG file named pelican.svg containing a pelican riding a bicycle. Use viewBox 0 0 800 600, no external resources and no scripts. The pelican must be recognisable (large bill with a throat pouch) and the bicycle must have two wheels, a frame, pedals and handlebars. Only write the file. Do not render or open it.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/04/minimax-m4/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/minimax-m4-pelican-eight-models.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Neon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/04/minimax-m4/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini 4 Neon",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceGroup": "sulat-minimax-m4-eight-model-svg-2026-12-04",
+      "sourceArtifactFormat": "Static SVG",
+      "sourcePublicationTimestamp": "2026-12-04T09:24:13+13:00",
+      "tool": "opencode",
+      "sourceProviderRoute": "Gemini API"
+    },
+    "sourcePublicationDate": "2026-12-04",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-04-1500-daily/sulat-gemini-4-neon-pelican-2026-12-04-published-comparison.jpg",
+      "crop": "/media/collected/2026-12-04-1500-daily/sulat-gemini-4-neon-pelican-2026-12-04.png",
+      "box": [
+        1502,
+        435,
+        1994,
+        804
+      ],
+      "sourceSha256": "9c64647249580c322cfe6a2c00c292d13ab9f51fd023f04a08c2dce735c1e5d0",
+      "cropSha256": "ed3071666dd0b4a69b684a51d624a782c35657e40d59a084d8999a513260ce13",
+      "pixelSha256": "f82f6e4205e7eb6ff0ef1eb1a31f547bd2c2064cf2dd47e8e1b6967d8c27a4e5"
+    }
+  },
+  {
+    "id": "x-legit-opus-next-dec02-checkpoint-pelican-2026-12-02",
+    "originalId": "x-legit-opus-next-dec02-checkpoint-pelican-2026-12-02",
+    "kind": "timeline",
+    "title": "Opus Next · 日落海滨骑行",
+    "model": "Opus Next",
+    "author": "Legit (@legit_api)",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "notes": "Legit 在 X 上并列展示三个 Opus Next 检查点，并在回复里公开第一张图的原 SVG。馆藏采用作者图注「Opus Next Latest (dec 02)」，并保存其最初发布的标注图。检查点未获正式型号确认。原帖显示 UTC 日期 12 月 2 日，北京时间为 12 月 3 日。原提示词未公开。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/legit_api/status/2128276389430243745",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Latest (Dec 02 checkpoint)",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/x-legit-opus-next-dec02-checkpoint-pelican-2026-12-02.svg",
+        "source": "https://www.nudgehost.com/hbwt6n2c",
+        "sha256": "0d3442507e3e3510337aff99b417093470c8d3c20e4565a5f281a7f1a29f471e",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/x-legit-opus-next-dec02-checkpoint-pelican-2026-12-02-author.jpg",
+        "source": "https://pbs.twimg.com/media/HYkoFFIWEAAP2ZC.jpg?name=orig",
+        "sha256": "9c6996c6e44f8bbca4653dca5a4aba9c3c06f0704044a8ef51c486021f71fbae",
+        "detailOnly": true,
+        "caption": "作者公开的第一张图，含检查点标签",
+        "captionEn": "First image from the author’s post, with the checkpoint label",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/x-legit-opus-next-dec02-checkpoint-pelican-2026-12-02.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://www.nudgehost.com/hbwt6n2c",
+    "path": "/specimens/x-legit-opus-next-dec02-checkpoint-pelican-2026-12-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-legit-opus-next-dec02-checkpoint-pelican-2026-12-02/",
+    "markdown": "/specimens/x-legit-opus-next-dec02-checkpoint-pelican-2026-12-02/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留 Legit 署名及主动公开的 SVG 与原图，未找到此作品独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Opus Next · Seaside Ride at Golden Hour",
+        "model": "Opus Next",
+        "notes": "Legit compared three Opus Next checkpoints on X and shared the first image’s original SVG in a reply. The collection uses the creator’s label “Opus Next Latest (dec 02)” and preserves the labelled image from that first post. The public product identity of this checkpoint is unconfirmed. The post is dated December 2 in UTC and December 3 in Beijing. The original prompt was not made public.",
+        "rights": "Credits Legit and preserves the SVG and image they shared publicly. A separate redistribution license was not identified.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/legit_api/status/2128276389430243745",
+        "https://x.com/thgisorp/status/2128287000662827307",
+        "https://x.com/legit_api/status/2128295708071522589",
+        "https://x.com/legit_api/status/2128314863512657954",
+        "https://www.nudgehost.com/hbwt6n2c",
+        "https://pbs.twimg.com/media/HYkoFFIWEAAP2ZC.jpg?name=orig",
+        "https://x.com/legit_api/status/2128314412138189308",
+        "https://x.com/legit_api/status/2128403765241803222",
+        "https://linux.do/t/topic/3292368",
+        "https://www.reddit.com/r/accelerate/comments/1ybgtdc/a_new_checkpoint_of_opus_next_generating_an_svg/"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Opus Next"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/legit_api/status/2128276389430243745",
+      "https://x.com/legit_api/status/2128295708071522589",
+      "https://x.com/legit_api/status/2128314863512657954",
+      "https://www.nudgehost.com/hbwt6n2c"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Opus Next Latest (dec 02)",
+      "sourcePublicationTimestamp": "2026-12-02T23:53:27Z",
+      "sourcePublicationTimezone": "UTC",
+      "sourceCodeAvailable": true,
+      "sourceArtifactFormat": "Static SVG",
+      "sourceFormatVerification": "Direct author's SVG, 1600x1200, 5396 path elements"
+    },
+    "sourcePublicationDate": "2026-12-02"
+  },
+  {
+    "id": "simonw-qwen4-35b-a3b-ud-q4-k-s-none-pelican-2026-12-04",
+    "originalId": "simonw-qwen4-35b-a3b-ud-q4-k-s-none-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · Willison 的 none 档鹈鹕",
+    "model": "Qwen4-35B-A3B",
+    "author": "Simon Willison",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "Simon Willison 在 HN 说明，他用 M5 MacBook Pro 运行 llama-server，加载 Unsloth 的 UD-Q4_K_S 量化版，并通过 LLM 命令行记录四个推理档。此件保留同一提示词下 none 档的原 SVG；完整的四次对话见固定版本的 Gist。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "UD-Q4_K_S · none",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/simonw-qwen4-35b-a3b-ud-q4-k-s-none-pelican-2026-12-04.svg",
+        "source": "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md",
+        "sha256": "df72ab7a63950344aa2f01ce9b6f9768500c8c6f6c8082ca2ae0a6794aeb8125",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "6f52792545390b9bca9e86c0698d3964fb25c59877237f2fbb4821978d8acaac",
+          "responseIndex": 0,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/simonw-qwen4-35b-a3b-ud-q4-k-s-none-pelican-2026-12-04.svg",
+    "demoUrl": "",
+    "externalUrl": "https://news.ycombinator.com/item?id=50756539",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md",
+    "path": "/specimens/simonw-qwen4-35b-a3b-ud-q4-k-s-none-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simonw-qwen4-35b-a3b-ud-q4-k-s-none-pelican-2026-12-04/",
+    "markdown": "/specimens/simonw-qwen4-35b-a3b-ud-q4-k-s-none-pelican-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留 Simon Willison 署名及其从公开 Gist 分享的 SVG，没有找到作品的独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · Willison’s none Effort Pelican",
+        "model": "Qwen4-35B-A3B",
+        "notes": "Simon Willison reports running the Unsloth UD-Q4_K_S quantization through llama-server on an M5 MacBook Pro and logging four reasoning settings with the LLM command-line tool. This is the original SVG from the none run. The pinned Gist contains all four transcripts.",
+        "rights": "Credits Simon Willison and preserves the SVG he shared in a public Gist. A separate redistribution license was not found.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5",
+        "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/fca8a6983753faa0b40c6aebbbb82ab1df4b6a48",
+        "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md",
+        "https://news.ycombinator.com/item?id=50756539",
+        "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.ycombinator.com/item?id=50756539",
+      "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/fca8a6983753faa0b40c6aebbbb82ab1df4b6a48",
+      "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B",
+      "sourceModelAlias": "q4-35b",
+      "sourceQuantization": "Unsloth UD-Q4_K_S",
+      "requestedReasoningEffort": "none",
+      "tool": "LLM CLI + llama-server b12973",
+      "sourceHardware": "M5 MacBook Pro",
+      "sourcePublicationTimestamp": "2026-12-04T04:40:14Z",
+      "sourceCodeAvailable": true,
+      "sourceArtifactFormat": "Static SVG",
+      "sourceRevision": "fca8a6983753faa0b40c6aebbbb82ab1df4b6a48",
+      "sourceGroup": "simonw-qwen4-35b-a3b-ud-q4-k-s-2026-12-04",
+      "sourceTranscriptSha256": "6f52792545390b9bca9e86c0698d3964fb25c59877237f2fbb4821978d8acaac"
+    },
+    "sourcePublicationDate": "2026-12-04"
+  },
+  {
+    "id": "simonw-qwen4-35b-a3b-ud-q4-k-s-low-pelican-2026-12-04",
+    "originalId": "simonw-qwen4-35b-a3b-ud-q4-k-s-low-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · Willison 的 low 档鹈鹕",
+    "model": "Qwen4-35B-A3B",
+    "author": "Simon Willison",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "Simon Willison 在 HN 说明，他用 M5 MacBook Pro 运行 llama-server，加载 Unsloth 的 UD-Q4_K_S 量化版，并通过 LLM 命令行记录四个推理档。此件保留同一提示词下 low 档的原 SVG；完整的四次对话见固定版本的 Gist。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "UD-Q4_K_S · low",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/simonw-qwen4-35b-a3b-ud-q4-k-s-low-pelican-2026-12-04.svg",
+        "source": "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md",
+        "sha256": "c9f36020efd8a0cea2b1db5a066dc46578eda053996fced8656d2b69fb3961c8",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "6f52792545390b9bca9e86c0698d3964fb25c59877237f2fbb4821978d8acaac",
+          "responseIndex": 1,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/simonw-qwen4-35b-a3b-ud-q4-k-s-low-pelican-2026-12-04.svg",
+    "demoUrl": "",
+    "externalUrl": "https://news.ycombinator.com/item?id=50756539",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md",
+    "path": "/specimens/simonw-qwen4-35b-a3b-ud-q4-k-s-low-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simonw-qwen4-35b-a3b-ud-q4-k-s-low-pelican-2026-12-04/",
+    "markdown": "/specimens/simonw-qwen4-35b-a3b-ud-q4-k-s-low-pelican-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留 Simon Willison 署名及其从公开 Gist 分享的 SVG，没有找到作品的独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · Willison’s low Effort Pelican",
+        "model": "Qwen4-35B-A3B",
+        "notes": "Simon Willison reports running the Unsloth UD-Q4_K_S quantization through llama-server on an M5 MacBook Pro and logging four reasoning settings with the LLM command-line tool. This is the original SVG from the low run. The pinned Gist contains all four transcripts.",
+        "rights": "Credits Simon Willison and preserves the SVG he shared in a public Gist. A separate redistribution license was not found.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5",
+        "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/fca8a6983753faa0b40c6aebbbb82ab1df4b6a48",
+        "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md",
+        "https://news.ycombinator.com/item?id=50756539",
+        "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.ycombinator.com/item?id=50756539",
+      "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/fca8a6983753faa0b40c6aebbbb82ab1df4b6a48",
+      "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B",
+      "sourceModelAlias": "q4-35b",
+      "sourceQuantization": "Unsloth UD-Q4_K_S",
+      "requestedReasoningEffort": "low",
+      "tool": "LLM CLI + llama-server b12973",
+      "sourceHardware": "M5 MacBook Pro",
+      "sourcePublicationTimestamp": "2026-12-04T04:40:14Z",
+      "sourceCodeAvailable": true,
+      "sourceArtifactFormat": "Static SVG",
+      "sourceRevision": "fca8a6983753faa0b40c6aebbbb82ab1df4b6a48",
+      "sourceGroup": "simonw-qwen4-35b-a3b-ud-q4-k-s-2026-12-04",
+      "sourceTranscriptSha256": "6f52792545390b9bca9e86c0698d3964fb25c59877237f2fbb4821978d8acaac"
+    },
+    "sourcePublicationDate": "2026-12-04"
+  },
+  {
+    "id": "simonw-qwen4-35b-a3b-ud-q4-k-s-high-pelican-2026-12-04",
+    "originalId": "simonw-qwen4-35b-a3b-ud-q4-k-s-high-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · Willison 的 high 档鹈鹕",
+    "model": "Qwen4-35B-A3B",
+    "author": "Simon Willison",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "Simon Willison 在 HN 说明，他用 M5 MacBook Pro 运行 llama-server，加载 Unsloth 的 UD-Q4_K_S 量化版，并通过 LLM 命令行记录四个推理档。此件保留同一提示词下 high 档的原 SVG；完整的四次对话见固定版本的 Gist。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "UD-Q4_K_S · high",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/simonw-qwen4-35b-a3b-ud-q4-k-s-high-pelican-2026-12-04.svg",
+        "source": "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md",
+        "sha256": "e9e8a8a54eb74754175859cfd806517aa11d7cbba7f51213293bc36b7fa194e0",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "6f52792545390b9bca9e86c0698d3964fb25c59877237f2fbb4821978d8acaac",
+          "responseIndex": 2,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/simonw-qwen4-35b-a3b-ud-q4-k-s-high-pelican-2026-12-04.svg",
+    "demoUrl": "",
+    "externalUrl": "https://news.ycombinator.com/item?id=50756539",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md",
+    "path": "/specimens/simonw-qwen4-35b-a3b-ud-q4-k-s-high-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simonw-qwen4-35b-a3b-ud-q4-k-s-high-pelican-2026-12-04/",
+    "markdown": "/specimens/simonw-qwen4-35b-a3b-ud-q4-k-s-high-pelican-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留 Simon Willison 署名及其从公开 Gist 分享的 SVG，没有找到作品的独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · Willison’s high Effort Pelican",
+        "model": "Qwen4-35B-A3B",
+        "notes": "Simon Willison reports running the Unsloth UD-Q4_K_S quantization through llama-server on an M5 MacBook Pro and logging four reasoning settings with the LLM command-line tool. This is the original SVG from the high run. The pinned Gist contains all four transcripts.",
+        "rights": "Credits Simon Willison and preserves the SVG he shared in a public Gist. A separate redistribution license was not found.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5",
+        "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/fca8a6983753faa0b40c6aebbbb82ab1df4b6a48",
+        "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md",
+        "https://news.ycombinator.com/item?id=50756539",
+        "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.ycombinator.com/item?id=50756539",
+      "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/fca8a6983753faa0b40c6aebbbb82ab1df4b6a48",
+      "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B",
+      "sourceModelAlias": "q4-35b",
+      "sourceQuantization": "Unsloth UD-Q4_K_S",
+      "requestedReasoningEffort": "high",
+      "tool": "LLM CLI + llama-server b12973",
+      "sourceHardware": "M5 MacBook Pro",
+      "sourcePublicationTimestamp": "2026-12-04T04:40:14Z",
+      "sourceCodeAvailable": true,
+      "sourceArtifactFormat": "Static SVG",
+      "sourceRevision": "fca8a6983753faa0b40c6aebbbb82ab1df4b6a48",
+      "sourceGroup": "simonw-qwen4-35b-a3b-ud-q4-k-s-2026-12-04",
+      "sourceTranscriptSha256": "6f52792545390b9bca9e86c0698d3964fb25c59877237f2fbb4821978d8acaac"
+    },
+    "sourcePublicationDate": "2026-12-04"
+  },
+  {
+    "id": "simonw-qwen4-35b-a3b-ud-q4-k-s-xhigh-pelican-2026-12-04",
+    "originalId": "simonw-qwen4-35b-a3b-ud-q4-k-s-xhigh-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · Willison 的 xhigh 档鹈鹕",
+    "model": "Qwen4-35B-A3B",
+    "author": "Simon Willison",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "Simon Willison 在 HN 说明，他用 M5 MacBook Pro 运行 llama-server，加载 Unsloth 的 UD-Q4_K_S 量化版，并通过 LLM 命令行记录四个推理档。此件保留同一提示词下 xhigh 档的原 SVG；完整的四次对话见固定版本的 Gist。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "UD-Q4_K_S · xhigh",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/simonw-qwen4-35b-a3b-ud-q4-k-s-xhigh-pelican-2026-12-04.svg",
+        "source": "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md",
+        "sha256": "3a945704033e4a90985dff20b6cea859d67ef10184bb54b823149447a3f496b0",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "6f52792545390b9bca9e86c0698d3964fb25c59877237f2fbb4821978d8acaac",
+          "responseIndex": 3,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/simonw-qwen4-35b-a3b-ud-q4-k-s-xhigh-pelican-2026-12-04.svg",
+    "demoUrl": "",
+    "externalUrl": "https://news.ycombinator.com/item?id=50756539",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md",
+    "path": "/specimens/simonw-qwen4-35b-a3b-ud-q4-k-s-xhigh-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simonw-qwen4-35b-a3b-ud-q4-k-s-xhigh-pelican-2026-12-04/",
+    "markdown": "/specimens/simonw-qwen4-35b-a3b-ud-q4-k-s-xhigh-pelican-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留 Simon Willison 署名及其从公开 Gist 分享的 SVG，没有找到作品的独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · Willison’s xhigh Effort Pelican",
+        "model": "Qwen4-35B-A3B",
+        "notes": "Simon Willison reports running the Unsloth UD-Q4_K_S quantization through llama-server on an M5 MacBook Pro and logging four reasoning settings with the LLM command-line tool. This is the original SVG from the xhigh run. The pinned Gist contains all four transcripts.",
+        "rights": "Credits Simon Willison and preserves the SVG he shared in a public Gist. A separate redistribution license was not found.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5",
+        "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/fca8a6983753faa0b40c6aebbbb82ab1df4b6a48",
+        "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md",
+        "https://news.ycombinator.com/item?id=50756539",
+        "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.ycombinator.com/item?id=50756539",
+      "https://gist.github.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/fca8a6983753faa0b40c6aebbbb82ab1df4b6a48",
+      "https://gist.githubusercontent.com/simonw/f0dcb7c72a2431f44cd544005423b2c5/raw/cb3a098cfcd17f06482c834e6275f49ce6cf0060/q4-35b.md"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B",
+      "sourceModelAlias": "q4-35b",
+      "sourceQuantization": "Unsloth UD-Q4_K_S",
+      "requestedReasoningEffort": "xhigh",
+      "tool": "LLM CLI + llama-server b12973",
+      "sourceHardware": "M5 MacBook Pro",
+      "sourcePublicationTimestamp": "2026-12-04T04:40:14Z",
+      "sourceCodeAvailable": true,
+      "sourceArtifactFormat": "Static SVG",
+      "sourceRevision": "fca8a6983753faa0b40c6aebbbb82ab1df4b6a48",
+      "sourceGroup": "simonw-qwen4-35b-a3b-ud-q4-k-s-2026-12-04",
+      "sourceTranscriptSha256": "6f52792545390b9bca9e86c0698d3964fb25c59877237f2fbb4821978d8acaac"
+    },
+    "sourcePublicationDate": "2026-12-04"
+  },
+  {
+    "id": "linuxdo-3296754-4-ecochforrest-minimax-m4-max-cycling",
+    "originalId": "linuxdo-3296754-4-ecochforrest-minimax-m4-max-cycling",
+    "kind": "timeline",
+    "title": "MiniMax M4 Max · 鹈鹕骑行记",
+    "model": "MiniMax M4",
+    "author": "EcochForrest",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "EcochForrest 在 MiniMax M4 试作讨论中发布的 3D 鹈鹕骑行，原帖标注 Max。画面是一只鹈鹕沿海骑行，可换机位、调速、暂停、调整时段和触发车铃。作者报告该次与另一题各耗时一小时多。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3296754/4",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "Max",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/linuxdo-3296754-4-ecochforrest-minimax-m4-max-cycling-browser.png",
+        "source": "https://ky9a412jgkg7r.space.mcode.cn/",
+        "sha256": "1bccd89f26d770c2b40c715822aec4169f92506e55786c1f29fc77402298a230",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "f9c1e093fb6fa418eaf57c8d06f6076896cbdddd7315a1131b08c471c358b1ed",
+          "frameSha256": "1bccd89f26d770c2b40c715822aec4169f92506e55786c1f29fc77402298a230",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Sandboxed Chromium view of the byte-identical creator HTML. CSS or WebGL frame changes were observed. External requests were blocked."
+        },
+        "caption": "作者原件在隔离浏览器中运行的截帧",
+        "captionEn": "Frame from the original running in an isolated browser",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/linuxdo-3296754-4-ecochforrest-minimax-m4-max-cycling-creator.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/3/5/e/35ef95cdb6c19ee52be24b375ebca44454b3b46c.jpeg",
+        "sha256": "8fb50e4ddc9f7c2659cf7925785e6ede4b26fbcb9b190a84f12f3dc2df26b338",
+        "detailOnly": true,
+        "caption": "作者随帖发布的原始截图",
+        "captionEn": "Original still attached by the creator",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/linuxdo-3296754-4-ecochforrest-minimax-m4-max-cycling-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://ky9a412jgkg7r.space.mcode.cn/",
+    "sourceCodeUrl": "https://ky9a412jgkg7r.space.mcode.cn/",
+    "path": "/specimens/linuxdo-3296754-4-ecochforrest-minimax-m4-max-cycling/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-3296754-4-ecochforrest-minimax-m4-max-cycling/",
+    "markdown": "/specimens/linuxdo-3296754-4-ecochforrest-minimax-m4-max-cycling/index.md",
+    "updated": "2026-12-04",
+    "rights": "署名 EcochForrest。原帖及作者演示公开，来源未声明作品转载许可。馆藏附画面与原地址。",
+    "i18n": {
+      "en": {
+        "title": "MiniMax M4 Max · Pelican Cycling Log",
+        "model": "MiniMax M4",
+        "notes": "EcochForrest published this 3D coastal ride in a MiniMax M4 test thread, labeling the result Max. One pelican rides along the waterfront with camera, speed, pause, time-of-day and bell controls. The author reported that this run and a separate test each took over an hour.",
+        "rights": "Credited to EcochForrest. The post and demo are public. The source does not specify a redistribution license for the work. The collection includes a preview and the creator’s original URL.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3296754/4",
+        "https://ky9a412jgkg7r.space.mcode.cn/",
+        "https://cdn3.ldstatic.com/original/4X/3/5/e/35ef95cdb6c19ee52be24b375ebca44454b3b46c.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "MiniMax M4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3296754/4",
+      "https://ky9a412jgkg7r.space.mcode.cn/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceDisplayTime": "2026-12-04 01:35",
+      "sourceModelLabel": "MiniMax M4 · Max",
+      "sourceCodeAvailable": true,
+      "previewOnly": true,
+      "sourceRuntimeFileSha256": {
+        "index.html": "f9c1e093fb6fa418eaf57c8d06f6076896cbdddd7315a1131b08c471c358b1ed"
+      },
+      "sourceElapsedTime": "over an hour, author-reported",
+      "sourcePlatform": "MiniMax Space",
+      "localTestBlockedHostTelemetry": true
+    },
+    "sourcePublicationDate": "2026-12-04",
+    "frameProvenance": {
+      "sourceHtml": "https://ky9a412jgkg7r.space.mcode.cn/",
+      "sourceHtmlSha256": "f9c1e093fb6fa418eaf57c8d06f6076896cbdddd7315a1131b08c471c358b1ed",
+      "frameSha256": "1bccd89f26d770c2b40c715822aec4169f92506e55786c1f29fc77402298a230",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Sandboxed Chromium view of the byte-identical creator HTML. CSS or WebGL frame changes were observed. External requests were blocked."
+    }
+  },
+  {
+    "id": "linuxdo-3296754-9-huhumyh-minimax-m4-max-cycling",
+    "originalId": "linuxdo-3296754-9-huhumyh-minimax-m4-max-cycling",
+    "kind": "timeline",
+    "title": "MiniMax M4 Max · 鹈鹕沿海骑车",
+    "model": "MiniMax M4",
+    "author": "huhumyh",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "huhumyh 在 MiniMax M4 试作讨论中发布的约一个半小时 Max 档 Three.js 作品。鹈鹕沿海骑行，可投喂小鱼、按车铃、调速、跳跃和切换自动运镜。原 HTML 内嵌 Three.js，隔离检查中关闭平台工具栏脚本。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3296754/9",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "Max",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/linuxdo-3296754-9-huhumyh-minimax-m4-max-cycling-browser.png",
+        "source": "https://htmlhoster.com/u/rrrtx8sv/",
+        "sha256": "f17852c6fe405629e9ee224f7350534be3a2b99bc8f6c57edf7349f856942dca",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "1ec7e871d471dffba6caf3bd44c7bdcc856c616ca2296fa7c7a88233fa3b8e94",
+          "frameSha256": "f17852c6fe405629e9ee224f7350534be3a2b99bc8f6c57edf7349f856942dca",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Sandboxed Chromium view of the byte-identical creator HTML. CSS or WebGL frame changes were observed. External requests were blocked."
+        },
+        "caption": "作者原件在隔离浏览器中运行的截帧",
+        "captionEn": "Frame from the original running in an isolated browser",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/linuxdo-3296754-9-huhumyh-minimax-m4-max-cycling-creator.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/6/3/e/63ee89517a1e72974b01aa356f2e9dcff1077fac.jpeg",
+        "sha256": "321b7af87e97b02a8ad363aabe4a956036e5416155a716f0025f98db44bc0452",
+        "detailOnly": true,
+        "caption": "作者随帖发布的原始截图",
+        "captionEn": "Original still attached by the creator",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/linuxdo-3296754-9-huhumyh-minimax-m4-max-cycling-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://htmlhoster.com/u/rrrtx8sv/",
+    "sourceCodeUrl": "https://htmlhoster.com/u/rrrtx8sv/",
+    "path": "/specimens/linuxdo-3296754-9-huhumyh-minimax-m4-max-cycling/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-3296754-9-huhumyh-minimax-m4-max-cycling/",
+    "markdown": "/specimens/linuxdo-3296754-9-huhumyh-minimax-m4-max-cycling/index.md",
+    "updated": "2026-12-04",
+    "rights": "署名 huhumyh。原帖及作者演示公开，来源未声明作品转载许可。馆藏附画面与原地址。",
+    "i18n": {
+      "en": {
+        "title": "MiniMax M4 Max · A Pelican Rides the Coastal Road",
+        "model": "MiniMax M4",
+        "notes": "Huhumyh posted this roughly 90-minute Max-effort Three.js scene in a MiniMax M4 test thread. One pelican rides along the coast with feeding, bell, speed, jump and automatic camera controls. The page embeds Three.js. The isolated check blocked the hosting toolbar script.",
+        "rights": "Credited to huhumyh. The post and demo are public. The source does not specify a redistribution license for the work. The collection includes a preview and the creator’s original URL.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3296754/9",
+        "https://htmlhoster.com/u/rrrtx8sv/",
+        "https://cdn3.ldstatic.com/original/4X/6/3/e/63ee89517a1e72974b01aa356f2e9dcff1077fac.jpeg",
+        "https://cdn3.ldstatic.com/original/4X/b/7/3/b73af5564c82c19d2e24360cfb0c7a00b9331062.jpeg",
+        "https://cdn3.ldstatic.com/original/4X/e/1/3/e13fd4d32836818068b6a97fb36b96cb347e3820.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "MiniMax M4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3296754/9",
+      "https://htmlhoster.com/u/rrrtx8sv/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceDisplayTime": "2026-12-04 01:53",
+      "sourceModelLabel": "MiniMax M4 · Max",
+      "sourceCodeAvailable": true,
+      "previewOnly": true,
+      "sourceRuntimeFileSha256": {
+        "index.html": "1ec7e871d471dffba6caf3bd44c7bdcc856c616ca2296fa7c7a88233fa3b8e94"
+      },
+      "sourceElapsedTime": "about 90 minutes, author-reported",
+      "sourcePlatform": "HTML Hoster",
+      "sourceNonRuntimeHostScript": "https://htmlhoster.com/assets/hostbar.js"
+    },
+    "sourcePublicationDate": "2026-12-04",
+    "frameProvenance": {
+      "sourceHtml": "https://htmlhoster.com/u/rrrtx8sv/",
+      "sourceHtmlSha256": "1ec7e871d471dffba6caf3bd44c7bdcc856c616ca2296fa7c7a88233fa3b8e94",
+      "frameSha256": "f17852c6fe405629e9ee224f7350534be3a2b99bc8f6c57edf7349f856942dca",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Sandboxed Chromium view of the byte-identical creator HTML. CSS or WebGL frame changes were observed. External requests were blocked."
+    }
+  },
+  {
+    "id": "linuxdo-3297218-aliesz-minimax-m4-css-svg",
+    "originalId": "linuxdo-3297218-aliesz-minimax-m4-css-svg",
+    "kind": "timeline",
+    "title": "MiniMax M4 · 乡间骑车 CSS 动画",
+    "model": "MiniMax M4",
+    "author": "Aliesz",
+    "date": "2026-12-03",
+    "month": "2026-12",
+    "notes": "Aliesz 在 TRAE 内用 MiniMax M4 极高思考挡位一次生成的 2D 版本。乡间小路、鹈鹕、自行车都画在内嵌 SVG 上，CSS 关键帧驱动车轮、骑行和场景。作者与另一件 3D 输出一起发布。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3297218",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "极高思考",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/linuxdo-3297218-aliesz-minimax-m4-css-svg-creator.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/2/4/2/242039cc630253c1efedfd2f2cb7c4ca93c23d29.webp",
+        "sha256": "0e7cdadbc3c0e25d845291a4a95a550339791605855d889499a2c330ec4d5f23",
+        "caption": "作者随帖发布的原始动图",
+        "captionEn": "Original animated image attached by the creator",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/linuxdo-3297218-aliesz-minimax-m4-css-svg-browser.png",
+        "source": "https://37njj71bjhkxn0hnqk8.traesite.cn/",
+        "sha256": "76937aad78d3961215aaf7fb0ba6836f6757427b93db69c2fb59d6d61f41d3bd",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "fb680cbbc8f45f191e4655f067c713924fcc35e9ea771d8ffece1e6a96871424",
+          "frameSha256": "76937aad78d3961215aaf7fb0ba6836f6757427b93db69c2fb59d6d61f41d3bd",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Sandboxed Chromium view of the byte-identical creator HTML. CSS or WebGL frame changes were observed. External requests were blocked."
+        },
+        "detailOnly": true,
+        "caption": "作者原件在隔离浏览器中运行的截帧",
+        "captionEn": "Frame from the original running in an isolated browser",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/linuxdo-3297218-aliesz-minimax-m4-css-svg-creator.webp",
+    "demoUrl": "",
+    "externalUrl": "https://37njj71bjhkxn0hnqk8.traesite.cn/",
+    "sourceCodeUrl": "https://37njj71bjhkxn0hnqk8.traesite.cn/",
+    "path": "/specimens/linuxdo-3297218-aliesz-minimax-m4-css-svg/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-3297218-aliesz-minimax-m4-css-svg/",
+    "markdown": "/specimens/linuxdo-3297218-aliesz-minimax-m4-css-svg/index.md",
+    "updated": "2026-12-04",
+    "rights": "署名 Aliesz。原帖及作者演示公开，来源未声明作品转载许可。馆藏附画面与原地址。",
+    "i18n": {
+      "en": {
+        "title": "MiniMax M4 · Country Ride, CSS Animation",
+        "model": "MiniMax M4",
+        "notes": "Aliesz reports a single MiniMax M4 generation in TRAE at the highest thinking setting for this 2D variant. Inline SVG draws the country road, pelican and bicycle, with CSS keyframes driving the cycling and scenery. The author published it alongside a separate 3D output.",
+        "rights": "Credited to Aliesz. The post and demo are public. The source does not specify a redistribution license for the work. The collection includes a preview and the creator’s original URL.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3297218",
+        "https://37njj71bjhkxn0hnqk8.traesite.cn/",
+        "https://cdn3.ldstatic.com/original/4X/2/4/2/242039cc630253c1efedfd2f2cb7c4ca93c23d29.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "MiniMax M4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3297218",
+      "https://37njj71bjhkxn0hnqk8.traesite.cn/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceDisplayTime": "2026-12-03 17:30",
+      "sourceModelLabel": "MiniMax M4 · 极高思考",
+      "sourceCodeAvailable": true,
+      "previewOnly": true,
+      "sourceRuntimeFileSha256": {
+        "index.html": "fb680cbbc8f45f191e4655f067c713924fcc35e9ea771d8ffece1e6a96871424"
+      },
+      "sourceHarness": "TRAE",
+      "sourceEffortLabel": "极高思考挡位",
+      "sourceSampling": "single pass",
+      "sourceLibrary": "inline SVG and CSS keyframes"
+    },
+    "sourcePublicationDate": "2026-12-03"
+  },
+  {
+    "id": "linuxdo-3297218-aliesz-minimax-m4-threejs",
+    "originalId": "linuxdo-3297218-aliesz-minimax-m4-threejs",
+    "kind": "timeline",
+    "title": "MiniMax M4 · 乡间骑车 Three.js 动画",
+    "model": "MiniMax M4",
+    "author": "Aliesz",
+    "date": "2026-12-03",
+    "month": "2026-12",
+    "notes": "Aliesz 在 TRAE 内用 MiniMax M4 极高思考挡位一次生成的 3D 版本。内嵌 Three.js 以程序化几何体搭建鹈鹕和自行车，原件无需下载模型或贴图，运镜围绕乡间骑行场景。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3297218",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "极高思考",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/linuxdo-3297218-aliesz-minimax-m4-threejs-creator.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/c/a/2/ca2b2dec3580b755d8821f3bf0ec05f36684e8a2.webp",
+        "sha256": "b79341b4f0b4a3dc45f22b551c8ef7a69f6d6b2b1cbc272c8142fb738c7392a9",
+        "caption": "作者随帖发布的原始动图",
+        "captionEn": "Original animated image attached by the creator",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/linuxdo-3297218-aliesz-minimax-m4-threejs-browser.png",
+        "source": "https://37njja03klk56wpmr2x.traesite.cn/",
+        "sha256": "c0a354b44d8f4273e41a429aa3487bb87ac2c5d0dd11779a33a18a603b78ece8",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "74725607510d82c5931dfa26003b8daa8af68c4bf6cd373cb9b41f357a9d847a",
+          "frameSha256": "c0a354b44d8f4273e41a429aa3487bb87ac2c5d0dd11779a33a18a603b78ece8",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Sandboxed Chromium view of the byte-identical creator HTML. CSS or WebGL frame changes were observed. External requests were blocked."
+        },
+        "detailOnly": true,
+        "caption": "作者原件在隔离浏览器中运行的截帧",
+        "captionEn": "Frame from the original running in an isolated browser",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/linuxdo-3297218-aliesz-minimax-m4-threejs-creator.webp",
+    "demoUrl": "",
+    "externalUrl": "https://37njja03klk56wpmr2x.traesite.cn/",
+    "sourceCodeUrl": "https://37njja03klk56wpmr2x.traesite.cn/",
+    "path": "/specimens/linuxdo-3297218-aliesz-minimax-m4-threejs/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-3297218-aliesz-minimax-m4-threejs/",
+    "markdown": "/specimens/linuxdo-3297218-aliesz-minimax-m4-threejs/index.md",
+    "updated": "2026-12-04",
+    "rights": "署名 Aliesz。原帖及作者演示公开，来源未声明作品转载许可。馆藏附画面与原地址。",
+    "i18n": {
+      "en": {
+        "title": "MiniMax M4 · Country Ride, Three.js Animation",
+        "model": "MiniMax M4",
+        "notes": "Aliesz reports a single MiniMax M4 generation in TRAE at the highest thinking setting for this 3D variant. Embedded Three.js builds the pelican and bicycle from procedural geometry, and the camera follows the ride. No model or texture downloads are required.",
+        "rights": "Credited to Aliesz. The post and demo are public. The source does not specify a redistribution license for the work. The collection includes a preview and the creator’s original URL.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3297218",
+        "https://37njja03klk56wpmr2x.traesite.cn/",
+        "https://cdn3.ldstatic.com/original/4X/c/a/2/ca2b2dec3580b755d8821f3bf0ec05f36684e8a2.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "MiniMax M4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3297218",
+      "https://37njja03klk56wpmr2x.traesite.cn/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceDisplayTime": "2026-12-03 17:30",
+      "sourceModelLabel": "MiniMax M4 · 极高思考",
+      "sourceCodeAvailable": true,
+      "previewOnly": true,
+      "sourceRuntimeFileSha256": {
+        "index.html": "74725607510d82c5931dfa26003b8daa8af68c4bf6cd373cb9b41f357a9d847a"
+      },
+      "sourceHarness": "TRAE",
+      "sourceEffortLabel": "极高思考挡位",
+      "sourceSampling": "single pass",
+      "sourceLibrary": "Three.js r187 (embedded)"
+    },
+    "sourcePublicationDate": "2026-12-03"
+  },
+  {
+    "id": "github-avaterxxx-pelican-ride-3d-minimax-m4-2026-12-04",
+    "originalId": "github-avaterxxx-pelican-ride-3d-minimax-m4-2026-12-04",
+    "kind": "timeline",
+    "title": "MiniMax M4 · 鹈鹕：公路之王",
+    "model": "MiniMax M4",
+    "author": "AvaterXXX",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "AvaterXXX 用 MiniMax Code 和 MiniMax M4 制作这件 Three.js 互动网页。原始题面包含鹈鹕从自行车换乘汽车，作品提供电影镜头、车内外视角和人工接管。作者记录有效生成约 2 小时 11 分钟，包含多次续跑。馆藏日期以公开仓库时间为准。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/AvaterXXX/pelican-ride-3d-minimaxM4/commit/a491c68f9574d4413936b3f849718b19f97844d7",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "你给我做一个网页 3D展示的鹈鹕骑自行车 注意镜头应该可以移动，且整体感觉要类似好莱坞大片 背景等内容你自行创造 功能以及自行车动作等应该有多种选项\n同时应该存在骑车按钮，点击后鹈鹕从自行车上下来进入骑车驾驶位开始开汽车 这里应该有车内视角和车外视角多种可选 也可以自动驾驶以及人工手动接管驾驶\n禁止读取项目内的其他代码 你自己从头做",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/github-avaterxxx-pelican-ride-3d-minimax-m4-2026-12-04-browser.png",
+        "source": "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-minimaxM4/a491c68f9574d4413936b3f849718b19f97844d7/index.html",
+        "sha256": "128e22ba6bdf2f04b461ffe4f338860f980c83a714bddfb692353cdc88ae58a1",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "a0b10c6e491a383ce5217b41a88002e7bbc9d6806b39e4d1d26c59cadeb0ed8b",
+          "frameSha256": "128e22ba6bdf2f04b461ffe4f338860f980c83a714bddfb692353cdc88ae58a1",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Chromium WebGL2 frame from the exact pinned HTML, run with external network requests blocked."
+        },
+        "caption": "作者原件实际运行的截帧",
+        "captionEn": "Frame from the creator’s original running in isolation",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/github-avaterxxx-pelican-ride-3d-minimax-m4-2026-12-04-creator.png",
+        "source": "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-minimaxM4/a491c68f9574d4413936b3f849718b19f97844d7/preview.png",
+        "sha256": "12c09f4446bac793381243edd12151aff24f40a0b4670c8f821742972ffaa4f7",
+        "detailOnly": true,
+        "caption": "作者发布的原始预览图",
+        "captionEn": "Original preview published by the creator",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/github-avaterxxx-pelican-ride-3d-minimax-m4-2026-12-04-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://avaterxxx.github.io/pelican-ride-3d-minimaxM4/",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-minimaxM4/a491c68f9574d4413936b3f849718b19f97844d7/index.html",
+    "path": "/specimens/github-avaterxxx-pelican-ride-3d-minimax-m4-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-avaterxxx-pelican-ride-3d-minimax-m4-2026-12-04/",
+    "markdown": "/specimens/github-avaterxxx-pelican-ride-3d-minimax-m4-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "署名 AvaterXXX。仓库和试玩页公开，未查到作品再分发许可。内嵌库保留原许可。馆藏提供画面与作者演示地址。",
+    "i18n": {
+      "en": {
+        "title": "MiniMax M4 · Pelican: King of the Road",
+        "model": "MiniMax M4",
+        "notes": "AvaterXXX used MiniMax Code with MiniMax M4 for this interactive Three.js work. Its prompt calls for the pelican to move from a bicycle to a car. The scene offers cinematic cameras, views inside and outside the car, and manual driving. The author reports about 2 hours 11 minutes of active generation across resumptions. The archive date follows the public repository.",
+        "rights": "Credited to AvaterXXX. The repository and demo are public. No work redistribution license was found. Embedded libraries retain their license notices. The archive links to the creator’s demo and provides previews.",
+        "promptStatus": "你给我做一个网页 3D展示的鹈鹕骑自行车 注意镜头应该可以移动，且整体感觉要类似好莱坞大片 背景等内容你自行创造 功能以及自行车动作等应该有多种选项\n同时应该存在骑车按钮，点击后鹈鹕从自行车上下来进入骑车驾驶位开始开汽车 这里应该有车内视角和车外视角多种可选 也可以自动驾驶以及人工手动接管驾驶\n禁止读取项目内的其他代码 你自己从头做",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/AvaterXXX/pelican-ride-3d-minimaxM4/commit/a491c68f9574d4413936b3f849718b19f97844d7",
+        "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-minimaxM4/a491c68f9574d4413936b3f849718b19f97844d7/README.md",
+        "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-minimaxM4/a491c68f9574d4413936b3f849718b19f97844d7/preview.png",
+        "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-minimaxM4/a491c68f9574d4413936b3f849718b19f97844d7/index.html",
+        "https://avaterxxx.github.io/pelican-ride-3d-minimaxM4/",
+        "https://github.com/AvaterXXX/pelican-ride-3d-hub",
+        "https://codeload.github.com/AvaterXXX/pelican-ride-3d-minimaxM4/tar.gz/a491c68f9574d4413936b3f849718b19f97844d7"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "MiniMax M4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/AvaterXXX/pelican-ride-3d-minimaxM4/commit/a491c68f9574d4413936b3f849718b19f97844d7",
+      "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-minimaxM4/a491c68f9574d4413936b3f849718b19f97844d7/README.md"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "MiniMax M4",
+      "sourceHarness": "MiniMax Code Desktop",
+      "sourceRevision": "a491c68f9574d4413936b3f849718b19f97844d7",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-04T02:38:01Z",
+      "sourceGenerationWindowReported": "2026-12-03 21:33–2026-12-04 09:42 as reported in author local time",
+      "sourceElapsedTime": "about 2 hours 11 minutes active generation, across five segments with follow-up prompts and resumptions",
+      "sourceCodeAvailable": true,
+      "previewOnly": true,
+      "sourceRuntimeFileSha256": {
+        "index.html": "a0b10c6e491a383ce5217b41a88002e7bbc9d6806b39e4d1d26c59cadeb0ed8b"
+      },
+      "sourceRepositoryArchiveSha256": "c3cf50dbaa3e054edd7c77cbb1b0c0ff9dc3e265df2312af9f0dce2ee667b7a2"
+    },
+    "sourcePublicationDate": "2026-12-04",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-minimaxM4/a491c68f9574d4413936b3f849718b19f97844d7/index.html",
+      "sourceHtmlSha256": "a0b10c6e491a383ce5217b41a88002e7bbc9d6806b39e4d1d26c59cadeb0ed8b",
+      "frameSha256": "128e22ba6bdf2f04b461ffe4f338860f980c83a714bddfb692353cdc88ae58a1",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Chromium WebGL2 frame from the exact pinned HTML, run with external network requests blocked."
+    }
+  },
+  {
+    "id": "github-avaterxxx-pelican-ride-3d-glm-5-4-2026-12-04",
+    "originalId": "github-avaterxxx-pelican-ride-3d-glm-5-4-2026-12-04",
+    "kind": "timeline",
+    "title": "GLM-5.4 · 鹈鹕海岸狂飙",
+    "model": "GLM-5.4",
+    "author": "AvaterXXX",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "AvaterXXX 在 ZCode 用 GLM-5.4 生成的 Three.js 海岸骑行。鹈鹕骑自行车后可换开鸥翼门超跑，支持可切换的机位、人工接管和骑行特技。作者记载 12 月 1 日完成生成，馆藏日期以 12 月 4 日可核的公开仓库时间为准。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/AvaterXXX/pelican-ride-3d-glm-5.4/commit/cbcb4784bd6814be94c2c09190655df223d77e71",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "你给我做一个网页 3D展示的鹈鹕骑自行车 注意镜头应该可以移动，且整体感觉要类似好莱坞大片 背景等内容你自行创造 功能以及自行车动作等应该有多种选项\n同时应该存在骑车按钮，点击后鹈鹕从自行车上下来进入骑车驾驶位开始开汽车 这里应该有车内视角和车外视角多种可选 也可以自动驾驶以及人工手动接管驾驶\n放到glm5.4目录中",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/github-avaterxxx-pelican-ride-3d-glm-5-4-2026-12-04-browser.png",
+        "source": "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-glm-5.4/cbcb4784bd6814be94c2c09190655df223d77e71/index.html",
+        "sha256": "f69f062485f438282b7e5b8827c4d35dac30cc99152ddede2e68fb268c5e235a",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "8361b207b777c33b1dc7e5d88692465666096bfe4acbee3bc029a2516cf70e20",
+          "frameSha256": "f69f062485f438282b7e5b8827c4d35dac30cc99152ddede2e68fb268c5e235a",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Chromium WebGL2 frame from the exact pinned HTML, run with external network requests blocked."
+        },
+        "caption": "作者原件实际运行的截帧",
+        "captionEn": "Frame from the creator’s original running in isolation",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/github-avaterxxx-pelican-ride-3d-glm-5-4-2026-12-04-creator.png",
+        "source": "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-glm-5.4/cbcb4784bd6814be94c2c09190655df223d77e71/preview.png",
+        "sha256": "338f21edb174c1e07b114d3cee6f843e7141784044efb1e9a5fbd5d9ee0ca2df",
+        "detailOnly": true,
+        "caption": "作者发布的原始预览图",
+        "captionEn": "Original preview published by the creator",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/github-avaterxxx-pelican-ride-3d-glm-5-4-2026-12-04-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://avaterxxx.github.io/pelican-ride-3d-glm-5.4/",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-glm-5.4/cbcb4784bd6814be94c2c09190655df223d77e71/index.html",
+    "path": "/specimens/github-avaterxxx-pelican-ride-3d-glm-5-4-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-avaterxxx-pelican-ride-3d-glm-5-4-2026-12-04/",
+    "markdown": "/specimens/github-avaterxxx-pelican-ride-3d-glm-5-4-2026-12-04/index.md",
+    "updated": "2026-12-04",
+    "rights": "署名 AvaterXXX。仓库和试玩页公开，未查到作品再分发许可。内嵌库保留原许可。馆藏提供画面与作者演示地址。",
+    "i18n": {
+      "en": {
+        "title": "GLM-5.4 · Pelecanus: Coastal Escape",
+        "model": "GLM-5.4",
+        "notes": "AvaterXXX used GLM-5.4 in ZCode for this Three.js coastal ride. The pelican can switch from its bicycle to a gull-wing sports car, with selectable cameras, manual driving and cycling stunts. The author reports generating it on December 1. The archive date follows the verifiable December 4 public repository.",
+        "rights": "Credited to AvaterXXX. The repository and demo are public. No work redistribution license was found. Embedded libraries retain their license notices. The archive links to the creator’s demo and provides previews.",
+        "promptStatus": "你给我做一个网页 3D展示的鹈鹕骑自行车 注意镜头应该可以移动，且整体感觉要类似好莱坞大片 背景等内容你自行创造 功能以及自行车动作等应该有多种选项\n同时应该存在骑车按钮，点击后鹈鹕从自行车上下来进入骑车驾驶位开始开汽车 这里应该有车内视角和车外视角多种可选 也可以自动驾驶以及人工手动接管驾驶\n放到glm5.4目录中",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/AvaterXXX/pelican-ride-3d-glm-5.4/commit/cbcb4784bd6814be94c2c09190655df223d77e71",
+        "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-glm-5.4/cbcb4784bd6814be94c2c09190655df223d77e71/README.md",
+        "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-glm-5.4/cbcb4784bd6814be94c2c09190655df223d77e71/preview.png",
+        "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-glm-5.4/cbcb4784bd6814be94c2c09190655df223d77e71/index.html",
+        "https://avaterxxx.github.io/pelican-ride-3d-glm-5.4/",
+        "https://github.com/AvaterXXX/pelican-ride-3d-hub",
+        "https://codeload.github.com/AvaterXXX/pelican-ride-3d-glm-5.4/tar.gz/cbcb4784bd6814be94c2c09190655df223d77e71"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM-5.4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/AvaterXXX/pelican-ride-3d-glm-5.4/commit/cbcb4784bd6814be94c2c09190655df223d77e71",
+      "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-glm-5.4/cbcb4784bd6814be94c2c09190655df223d77e71/README.md"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GLM-5.4",
+      "sourceHarness": "ZCode",
+      "sourceRevision": "cbcb4784bd6814be94c2c09190655df223d77e71",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-04T02:38:42Z",
+      "sourceGenerationWindowReported": "2026-12-01 14:18:45–15:13:20 as reported by the author",
+      "sourceElapsedTime": "54 minutes 35 seconds in one conversation with one prompt, author-reported",
+      "sourceCodeAvailable": true,
+      "previewOnly": true,
+      "sourceRuntimeFileSha256": {
+        "index.html": "8361b207b777c33b1dc7e5d88692465666096bfe4acbee3bc029a2516cf70e20"
+      },
+      "sourceRepositoryArchiveSha256": "a29fbe78acd40bcb3fbb2bbb34f9934839b6977db2bc91e60af64abb03161151"
+    },
+    "sourcePublicationDate": "2026-12-04",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-glm-5.4/cbcb4784bd6814be94c2c09190655df223d77e71/index.html",
+      "sourceHtmlSha256": "8361b207b777c33b1dc7e5d88692465666096bfe4acbee3bc029a2516cf70e20",
+      "frameSha256": "f69f062485f438282b7e5b8827c4d35dac30cc99152ddede2e68fb268c5e235a",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Chromium WebGL2 frame from the exact pinned HTML, run with external network requests blocked."
+    }
+  },
+  {
+    "id": "github-suereey-astra-pelican-frog-chase-2026-12-03",
+    "originalId": "github-suereey-astra-pelican-frog-chase-2026-12-03",
+    "kind": "timeline",
+    "title": "GPT-6.2 Astra · 红围巾鹈鹕追赶青蛙",
+    "model": "GPT-6.2 Astra",
+    "author": "Lily (suereey)",
+    "date": "2026-12-03",
+    "month": "2026-12",
+    "notes": "Lily 记录用 GPT Astra 6.2（xhigh max）生成这件 14 秒循环 SVG。题面要求一只红围巾鹈鹕沿海骑车，追上一只骑小车超车的青蛙。文章页标日期 12 月 1 日，目录采用可核的 12 月 3 日原文与作品固定提交时间。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://suereey.com/guides/pelican-riding-a-bicycle/",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "xhigh max",
+    "promptCategory": "derivative",
+    "promptStatus": "Create a seamlessly looping, self-contained animated SVG. A pelican pedals leisurely along a seaside path, its red scarf fluttering in the breeze. A frog on a tiny bicycle races past it from behind. The pelican spots the frog and gives chase.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/github-suereey-astra-pelican-frog-chase.svg",
+        "source": "https://raw.githubusercontent.com/suereey/suereey.github.io/c8cbd3812c385038bf092b6c8181c9b0980d253e/guides/pelican-riding-a-bicycle/gpt-astra-6-2.svg",
+        "sha256": "a1c9ae48bcb05016e074fa12d3043cd16ddb599310c8556e958db5dcb4cc0b63",
+        "caption": "作者发布的原始 SVG 循环动画",
+        "captionEn": "Creator-published original SVG loop",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/github-suereey-astra-pelican-frog-chase.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/suereey/suereey.github.io/c8cbd3812c385038bf092b6c8181c9b0980d253e/guides/pelican-riding-a-bicycle/gpt-astra-6-2.svg",
+    "path": "/specimens/github-suereey-astra-pelican-frog-chase-2026-12-03/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-suereey-astra-pelican-frog-chase-2026-12-03/",
+    "markdown": "/specimens/github-suereey-astra-pelican-frog-chase-2026-12-03/index.md",
+    "updated": "2026-12-04",
+    "rights": "署名 Lily（suereey），保留作者发布的原始 SVG。来源未明确作品转载许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Astra · The Breakaway",
+        "model": "GPT-6.2 Astra",
+        "notes": "Lily documents a 14-second looping SVG generated with GPT Astra 6.2 at xhigh max. In the prompt, a pelican wearing a red scarf pursues a frog that overtakes it on a small bicycle by the sea. The article displays December 1. The archive uses the December 3 pinned commit that publishes both the article and artwork.",
+        "rights": "Credited to Lily (suereey). The archive preserves the published SVG bytes. The source does not specify a redistribution license.",
+        "promptStatus": "Create a seamlessly looping, self-contained animated SVG. A pelican pedals leisurely along a seaside path, its red scarf fluttering in the breeze. A frog on a tiny bicycle races past it from behind. The pelican spots the frog and gives chase.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://suereey.com/guides/pelican-riding-a-bicycle/",
+        "https://github.com/suereey/suereey.github.io/commit/c8cbd3812c385038bf092b6c8181c9b0980d253e",
+        "https://raw.githubusercontent.com/suereey/suereey.github.io/c8cbd3812c385038bf092b6c8181c9b0980d253e/guides/pelican-riding-a-bicycle/index.html",
+        "https://raw.githubusercontent.com/suereey/suereey.github.io/c8cbd3812c385038bf092b6c8181c9b0980d253e/guides/pelican-riding-a-bicycle/gpt-astra-6-2.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://suereey.com/guides/pelican-riding-a-bicycle/",
+      "https://github.com/suereey/suereey.github.io/commit/c8cbd3812c385038bf092b6c8181c9b0980d253e",
+      "https://raw.githubusercontent.com/suereey/suereey.github.io/c8cbd3812c385038bf092b6c8181c9b0980d253e/guides/pelican-riding-a-bicycle/index.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT Astra 6.2",
+      "sourceEffortLabel": "xhigh max",
+      "sourceAnimationSeconds": 14,
+      "sourceArticleDisplayDate": "2026-12-01",
+      "sourcePublicationTimestamp": "2026-12-03T19:57:45Z",
+      "sourcePublicationTimezone": "UTC",
+      "sourceRevision": "c8cbd3812c385038bf092b6c8181c9b0980d253e",
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-03"
+  },
+  {
+    "id": "github-suereey-carbon-pelican-frog-chase-2026-12-03",
+    "originalId": "github-suereey-carbon-pelican-frog-chase-2026-12-03",
+    "kind": "timeline",
+    "title": "Gemini 4 Carbon · 海边鹈鹕与青蛙竞逐",
+    "model": "Gemini 4 Carbon",
+    "author": "Lily (suereey)",
+    "date": "2026-12-03",
+    "month": "2026-12",
+    "notes": "Lily 记录用 Gemini 4 Carbon（high）生成这件 16 秒循环 SVG。题面要求一只红围巾鹈鹕沿海骑车，追上一只骑小车超车的青蛙。文章页标日期 12 月 1 日，目录采用可核的 12 月 3 日原文与作品固定提交时间。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://suereey.com/guides/pelican-riding-a-bicycle/",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "high",
+    "promptCategory": "derivative",
+    "promptStatus": "Create a seamlessly looping, self-contained animated SVG. A pelican pedals leisurely along a seaside path, its red scarf fluttering in the breeze. A frog on a tiny bicycle races past it from behind. The pelican spots the frog and gives chase.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/github-suereey-carbon-pelican-frog-chase.svg",
+        "source": "https://raw.githubusercontent.com/suereey/suereey.github.io/c8cbd3812c385038bf092b6c8181c9b0980d253e/guides/pelican-riding-a-bicycle/gemini-4-carbon.svg",
+        "sha256": "7679272062ce46f5efb31fe6d6eef5ac46348a2fe2d533c7ee7c660e48f24548",
+        "caption": "作者发布的原始 SVG 循环动画",
+        "captionEn": "Creator-published original SVG loop",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/github-suereey-carbon-pelican-frog-chase.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/suereey/suereey.github.io/c8cbd3812c385038bf092b6c8181c9b0980d253e/guides/pelican-riding-a-bicycle/gemini-4-carbon.svg",
+    "path": "/specimens/github-suereey-carbon-pelican-frog-chase-2026-12-03/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-suereey-carbon-pelican-frog-chase-2026-12-03/",
+    "markdown": "/specimens/github-suereey-carbon-pelican-frog-chase-2026-12-03/index.md",
+    "updated": "2026-12-04",
+    "rights": "署名 Lily（suereey），保留作者发布的原始 SVG。来源未明确作品转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Carbon · Pelican & Frog Seaside Bicycle Chase",
+        "model": "Gemini 4 Carbon",
+        "notes": "Lily documents a 16-second looping SVG generated with Gemini 4 Carbon at high. In the prompt, a pelican wearing a red scarf pursues a frog that overtakes it on a small bicycle by the sea. The article displays December 1. The archive uses the December 3 pinned commit that publishes both the article and artwork.",
+        "rights": "Credited to Lily (suereey). The archive preserves the published SVG bytes. The source does not specify a redistribution license.",
+        "promptStatus": "Create a seamlessly looping, self-contained animated SVG. A pelican pedals leisurely along a seaside path, its red scarf fluttering in the breeze. A frog on a tiny bicycle races past it from behind. The pelican spots the frog and gives chase.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://suereey.com/guides/pelican-riding-a-bicycle/",
+        "https://github.com/suereey/suereey.github.io/commit/c8cbd3812c385038bf092b6c8181c9b0980d253e",
+        "https://raw.githubusercontent.com/suereey/suereey.github.io/c8cbd3812c385038bf092b6c8181c9b0980d253e/guides/pelican-riding-a-bicycle/index.html",
+        "https://raw.githubusercontent.com/suereey/suereey.github.io/c8cbd3812c385038bf092b6c8181c9b0980d253e/guides/pelican-riding-a-bicycle/gemini-4-carbon.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Carbon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://suereey.com/guides/pelican-riding-a-bicycle/",
+      "https://github.com/suereey/suereey.github.io/commit/c8cbd3812c385038bf092b6c8181c9b0980d253e",
+      "https://raw.githubusercontent.com/suereey/suereey.github.io/c8cbd3812c385038bf092b6c8181c9b0980d253e/guides/pelican-riding-a-bicycle/index.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini 4 Carbon",
+      "sourceEffortLabel": "high",
+      "sourceAnimationSeconds": 16,
+      "sourceArticleDisplayDate": "2026-12-01",
+      "sourcePublicationTimestamp": "2026-12-03T19:57:45Z",
+      "sourcePublicationTimezone": "UTC",
+      "sourceRevision": "c8cbd3812c385038bf092b6c8181c9b0980d253e",
+      "sourceCodeAvailable": true,
+      "sourceHarness": "Google Antigravity"
+    },
+    "sourcePublicationDate": "2026-12-03"
+  },
+  {
+    "id": "x-deepusleepy-sonnet-next-coastal-ride-2026-12-03",
+    "originalId": "x-deepusleepy-sonnet-next-coastal-ride-2026-12-03",
+    "kind": "timeline",
+    "title": "Claude Sonnet Next · 从海滨骑上星空",
+    "model": "Claude Sonnet Next",
+    "author": "Deepu (@Deepusleepy)",
+    "date": "2026-12-03",
+    "month": "2026-12",
+    "notes": "Deepu 公开表示，他请 Sonnet Next 做一段尽可能出色的鹈鹕 SVG 动画。画面沿用作者较早短片中的同一只鹈鹕、绿自行车与海滨，随后骑上云层并遇见星空鲸鱼。保留原帖发布的完整 86 秒影片及早期短片，两段合计一件衍生作品。作者未公开确切提示词、生成档位或 SVG 源码。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/Deepusleepy/status/2128578189870170136",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/deepusleepy-sonnet-next-coast-to-stars-720p.mp4",
+        "source": "https://video.twimg.com/amplify_video/2128576241997643776/vid/avc1/1280x720/xHJPFmZD98KiWRyj.mp4?tag=29",
+        "sha256": "6cef2b25ad9384e005282baab96cd361e8562800330fce6d30e156cca8d52a49",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2128576241997643776/vid/avc1/1280x720/xHJPFmZD98KiWRyj.mp4?tag=29",
+          "sourceSha256": "6cef2b25ad9384e005282baab96cd361e8562800330fce6d30e156cca8d52a49",
+          "frameTime": 18,
+          "sha256": "d543205ae583bedc92d73513fa9853ad8fa9cb4227104fa56370ae7023e6af50"
+        },
+        "caption": "作者发布的完整 86 秒影片，X 提供的 720p MP4",
+        "captionEn": "Complete 86-second film posted by the author, in the 720p MP4 rendition served by X",
+        "poster": "/media/collected/2026-12-04-1500-daily/deepusleepy-sonnet-next-coast-to-stars-720p-poster.jpg"
+      },
+      {
+        "src": "/media/collected/2026-12-04-1500-daily/deepusleepy-sonnet-next-coastal-ride-720p.mp4",
+        "source": "https://video.twimg.com/amplify_video/2128209999377879040/vid/avc1/1166x720/LxhgDpqL1LdbEOuy.mp4?tag=29",
+        "sha256": "bba444f90dec9780b5e51ba22093bfc05af65a2bc6e9a052ab81dbfee05a332b",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2128209999377879040/vid/avc1/1166x720/LxhgDpqL1LdbEOuy.mp4?tag=29",
+          "sourceSha256": "bba444f90dec9780b5e51ba22093bfc05af65a2bc6e9a052ab81dbfee05a332b",
+          "frameTime": 3,
+          "sha256": "7745ac41056c5ca7811226dee406a3ae0bbe023a3ea514b93b3c0de11eda1256"
+        },
+        "detailOnly": true,
+        "caption": "作者较早发布的完整海滨骑行短片",
+        "captionEn": "Earlier complete coastal cycling clip posted by the same author",
+        "poster": "/media/collected/2026-12-04-1500-daily/deepusleepy-sonnet-next-coastal-ride-720p-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-04-1500-daily/deepusleepy-sonnet-next-coast-to-stars-720p-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-deepusleepy-sonnet-next-coastal-ride-2026-12-03/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-deepusleepy-sonnet-next-coastal-ride-2026-12-03/",
+    "markdown": "/specimens/x-deepusleepy-sonnet-next-coastal-ride-2026-12-03/index.md",
+    "updated": "2026-12-04",
+    "rights": "保留 Deepu 署名以及作者公开上传的两段完整影片。公开帖未附单独媒体许可证。",
+    "i18n": {
+      "en": {
+        "title": "Claude Sonnet Next · A Ride from the Shore into the Stars",
+        "model": "Claude Sonnet Next",
+        "notes": "Deepu says they asked Sonnet Next to make its best animated pelican SVG. The pelican, green bicycle and coast match an earlier short clip by the same creator. The longer story ascends through the clouds and meets a whale among the stars. The full 86-second public video and the earlier clip are preserved together as one derivative work. The author has not published the exact prompt, effort setting or SVG source file in the cited posts.",
+        "rights": "Credits Deepu and preserves both complete films publicly posted by the author. No separate media license was stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/Deepusleepy/status/2128578189870170136",
+        "https://x.com/Deepusleepy/status/2128217641353392315",
+        "https://x.com/Deepusleepy/status/2128203208925618378",
+        "https://video.twimg.com/amplify_video/2128576241997643776/vid/avc1/1280x720/xHJPFmZD98KiWRyj.mp4?tag=29",
+        "https://video.twimg.com/amplify_video/2128209999377879040/vid/avc1/1166x720/LxhgDpqL1LdbEOuy.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Sonnet Next"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/Deepusleepy/status/2128578189870170136",
+      "https://x.com/Deepusleepy/status/2128217641353392315",
+      "https://x.com/Deepusleepy/status/2128203208925618378"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Sonnet Next",
+      "sourcePublicationTimestamp": "2026-12-03T19:52:42Z",
+      "sourceCodeAvailable": false,
+      "promptStatus": "Summary only: the author asked Sonnet Next for the best animated pelican SVG it could make.",
+      "modelLabelStatus": "Author-reported route; exact deployed version undisclosed."
+    },
+    "sourcePublicationDate": "2026-12-03"
   }
 ]
