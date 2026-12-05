@@ -412200,5 +412200,637 @@
       },
       "method": "Actual Chromium frame from the exact author HTML and any pinned runtime dependencies, under an outbound-deny policy."
     }
+  },
+  {
+    "id": "x-notjazii-astra-62-reverse-pelican-2026-12-05",
+    "originalId": "x-notjazii-astra-62-reverse-pelican-2026-12-05",
+    "kind": "timeline",
+    "title": "GPT-6.2 Astra Max · 自行车骑鹈鹕",
+    "model": "GPT-6.2 Astra",
+    "author": "J A Z I I (@notjazii)",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "作者在 Codex Max 档用同一个提示词生成两段纯 SVG 动画。本件是对照原片的上半段，原片标注 GPT 6.2 Astra。作者称这次运行超过一小时。题面把自行车和鹈鹕的位置倒过来。保留完整对照原片及用于逐帧校验的 X 720 像素宽版本。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/notjazii/status/2129223856821039248",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Max",
+    "promptCategory": "derivative",
+    "promptStatus": "create a very realistic styled bike riding on a pelican. animate and using svg. make it look even more realistic and improve the wing flapping animation. keep it pure svg. improve the whole animation, like it'll be ultra real. do not use image gen or look at reference",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-astra-rumor/jazii-astra-62-reverse-pelican.mp4",
+        "source": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29",
+        "sha256": "a45a0091d5b60a6e5c24727e38cd088071b8a500cec49bad8a4179bb981a04e2",
+        "extraction": {
+          "kind": "reviewed-video-panel",
+          "source": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29",
+          "sourceSha256": "38ec62e73b3c00519ff60e21cab0603658ecfdac0377a71196fba1b0f38f388e",
+          "box": {
+            "left": 0,
+            "top": 26,
+            "width": 720,
+            "height": 430
+          },
+          "startFrame": 0,
+          "endFrame": 720,
+          "sourceFrames": 720,
+          "sourceFps": 60,
+          "method": "ffmpeg:lossless-panel-preserve-color-and-timing",
+          "decodedFrames": 720,
+          "decodedFrameHashesSha256": "3ba2d96f7c2d6a00a7a132670a77701ca51c1a1f7d3ea9965bbd7df58312a158"
+        },
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29",
+          "sourceSha256": "a45a0091d5b60a6e5c24727e38cd088071b8a500cec49bad8a4179bb981a04e2",
+          "frameTime": 4,
+          "sha256": "c0434ec5eb84895d62123db85d6e2ea4f842e6328d58af325905efe001361c18"
+        },
+        "caption": "对照原片中的独立作品，逐帧无损分离",
+        "captionEn": "Individual output from the comparison, cropped with lossless frame verification",
+        "poster": "/media/collected/2026-12-06-astra-rumor/jazii-astra-62-reverse-pelican-poster.jpg"
+      },
+      {
+        "src": "/media/collected/2026-12-06-astra-rumor/jazii-astra-comparison-original.mp4",
+        "source": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/1600x2072/JGuvkFdtJN_oyggD.mp4?tag=29",
+        "sha256": "c0429fe80b91dc369679481599ac8d7726b7c82ebb54ce5ae3d85f919f7f224c",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/1600x2072/JGuvkFdtJN_oyggD.mp4?tag=29",
+          "sourceSha256": "c0429fe80b91dc369679481599ac8d7726b7c82ebb54ce5ae3d85f919f7f224c",
+          "frameTime": 4,
+          "sha256": "7ef709252f54b2577a5b1168c13cdd84df51dea403280178b67573319b23d1f3"
+        },
+        "detailOnly": true,
+        "caption": "作者原帖完整对照原片（1600×2072）",
+        "captionEn": "Complete original comparison from the creator (1600×2072)",
+        "poster": "/media/collected/2026-12-06-astra-rumor/jazii-astra-comparison-original-poster.jpg"
+      },
+      {
+        "src": "/media/collected/2026-12-06-astra-rumor/jazii-astra-comparison-720.mp4",
+        "source": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29",
+        "sha256": "38ec62e73b3c00519ff60e21cab0603658ecfdac0377a71196fba1b0f38f388e",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29",
+          "sourceSha256": "38ec62e73b3c00519ff60e21cab0603658ecfdac0377a71196fba1b0f38f388e",
+          "frameTime": 4,
+          "sha256": "7908b4de01a5ba8c82b5182b043cee667b97d47bd92d236a7c3e936a079782ae"
+        },
+        "detailOnly": true,
+        "caption": "X 完整对照版本（720×932，校验用）",
+        "captionEn": "Complete X comparison rendition (720×932, used for verification)",
+        "poster": "/media/collected/2026-12-06-astra-rumor/jazii-astra-comparison-720-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-astra-rumor/jazii-astra-62-reverse-pelican-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-notjazii-astra-62-reverse-pelican-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-notjazii-astra-62-reverse-pelican-2026-12-05/",
+    "markdown": "/specimens/x-notjazii-astra-62-reverse-pelican-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留作者署名、公开原片及出处。未见独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Astra Max · Bicycle Riding a Pelican",
+        "model": "GPT-6.2 Astra",
+        "notes": "The creator ran the same prompt twice in Codex at Max effort to produce pure SVG animations. This is the upper output, labeled GPT 6.2 Astra in the original comparison. The creator reports that this run took over an hour. The prompt reverses the roles of the bicycle and the pelican. The intact full comparison and the 720-pixel-wide X rendition used for frame verification are retained.",
+        "rights": "Credits the creator and preserves the published film and its source link. A separate redistribution license was not found.",
+        "promptStatus": "create a very realistic styled bike riding on a pelican. animate and using svg. make it look even more realistic and improve the wing flapping animation. keep it pure svg. improve the whole animation, like it'll be ultra real. do not use image gen or look at reference",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/notjazii/status/2129223856821039248",
+        "https://x.com/notjazii/status/2129224301257834602",
+        "https://x.com/notjazii/status/2129185309132718569",
+        "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29",
+        "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/1600x2072/JGuvkFdtJN_oyggD.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/notjazii/status/2129223856821039248",
+      "https://x.com/notjazii/status/2129224301257834602"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-05T14:38:21Z",
+      "sourceModelLabel": "GPT 6.2 Astra",
+      "tool": "Codex",
+      "reasoningEffort": "Max",
+      "sourceArtifactFormat": "Author-posted comparison recording of pure SVG animation",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-05"
+  },
+  {
+    "id": "x-notjazii-astra-routed-reverse-pelican-2026-12-05",
+    "originalId": "x-notjazii-astra-routed-reverse-pelican-2026-12-05",
+    "kind": "timeline",
+    "title": "疑似 GPT-6.3 Astra Max · 自行车骑鹈鹕",
+    "model": "GPT-6.3 Astra（疑似路由）",
+    "author": "J A Z I I (@notjazii)",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "作者在 Codex Max 档选用 GPT-6.2 Astra，用同一提示词生成纯 SVG 动画。对照原片下半段标注 Routed Astra，作者称运行约 30 分钟，并在另一条原帖推测请求路由到了 6.3。实际后端版本未核实。保留完整对照原片及用于逐帧校验的 X 720 像素宽版本。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/notjazii/status/2129223856821039248",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Max",
+    "promptCategory": "derivative",
+    "promptStatus": "create a very realistic styled bike riding on a pelican. animate and using svg. make it look even more realistic and improve the wing flapping animation. keep it pure svg. improve the whole animation, like it'll be ultra real. do not use image gen or look at reference",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-astra-rumor/jazii-astra-routed-reverse-pelican.mp4",
+        "source": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29",
+        "sha256": "70d2e883e617da1c687f7979eb60eda9ba54af81be5b1fba01909326d55cea04",
+        "extraction": {
+          "kind": "reviewed-video-panel",
+          "source": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29",
+          "sourceSha256": "38ec62e73b3c00519ff60e21cab0603658ecfdac0377a71196fba1b0f38f388e",
+          "box": {
+            "left": 0,
+            "top": 482,
+            "width": 720,
+            "height": 450
+          },
+          "startFrame": 0,
+          "endFrame": 720,
+          "sourceFrames": 720,
+          "sourceFps": 60,
+          "method": "ffmpeg:lossless-panel-preserve-color-and-timing",
+          "decodedFrames": 720,
+          "decodedFrameHashesSha256": "adbba9a54007639b0db1bb2454374f0a9e4c4bfa35f8b1ec9e15124c482f9996"
+        },
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29",
+          "sourceSha256": "70d2e883e617da1c687f7979eb60eda9ba54af81be5b1fba01909326d55cea04",
+          "frameTime": 4,
+          "sha256": "eeedf9c7df85b4f1bd53c34d7afec30eaf0514dc6bec4aa261643d2179cb1dfd"
+        },
+        "caption": "对照原片中的独立作品，逐帧无损分离",
+        "captionEn": "Individual output from the comparison, cropped with lossless frame verification",
+        "poster": "/media/collected/2026-12-06-astra-rumor/jazii-astra-routed-reverse-pelican-poster.jpg"
+      },
+      {
+        "src": "/media/collected/2026-12-06-astra-rumor/jazii-astra-comparison-original.mp4",
+        "source": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/1600x2072/JGuvkFdtJN_oyggD.mp4?tag=29",
+        "sha256": "c0429fe80b91dc369679481599ac8d7726b7c82ebb54ce5ae3d85f919f7f224c",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/1600x2072/JGuvkFdtJN_oyggD.mp4?tag=29",
+          "sourceSha256": "c0429fe80b91dc369679481599ac8d7726b7c82ebb54ce5ae3d85f919f7f224c",
+          "frameTime": 4,
+          "sha256": "7ef709252f54b2577a5b1168c13cdd84df51dea403280178b67573319b23d1f3"
+        },
+        "detailOnly": true,
+        "caption": "作者原帖完整对照原片（1600×2072）",
+        "captionEn": "Complete original comparison from the creator (1600×2072)",
+        "poster": "/media/collected/2026-12-06-astra-rumor/jazii-astra-comparison-original-poster.jpg"
+      },
+      {
+        "src": "/media/collected/2026-12-06-astra-rumor/jazii-astra-comparison-720.mp4",
+        "source": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29",
+        "sha256": "38ec62e73b3c00519ff60e21cab0603658ecfdac0377a71196fba1b0f38f388e",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29",
+          "sourceSha256": "38ec62e73b3c00519ff60e21cab0603658ecfdac0377a71196fba1b0f38f388e",
+          "frameTime": 4,
+          "sha256": "7908b4de01a5ba8c82b5182b043cee667b97d47bd92d236a7c3e936a079782ae"
+        },
+        "detailOnly": true,
+        "caption": "X 完整对照版本（720×932，校验用）",
+        "captionEn": "Complete X comparison rendition (720×932, used for verification)",
+        "poster": "/media/collected/2026-12-06-astra-rumor/jazii-astra-comparison-720-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-astra-rumor/jazii-astra-routed-reverse-pelican-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-notjazii-astra-routed-reverse-pelican-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-notjazii-astra-routed-reverse-pelican-2026-12-05/",
+    "markdown": "/specimens/x-notjazii-astra-routed-reverse-pelican-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留作者署名、公开原片及出处。未见独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Suspected GPT-6.3 Astra Max · Bicycle Riding a Pelican",
+        "model": "GPT-6.3 Astra (suspected routing)",
+        "notes": "The creator selected GPT-6.2 Astra in Codex at Max effort and used the same prompt to generate pure SVG animation. The lower output is labeled Routed Astra in the original comparison. The creator reports roughly 30 minutes for this run and speculates in another post that it was routed to 6.3. The backend version remains unverified. The intact full comparison and the 720-pixel-wide X rendition used for frame verification are retained.",
+        "rights": "Credits the creator and preserves the published film and its source link. A separate redistribution license was not found.",
+        "promptStatus": "create a very realistic styled bike riding on a pelican. animate and using svg. make it look even more realistic and improve the wing flapping animation. keep it pure svg. improve the whole animation, like it'll be ultra real. do not use image gen or look at reference",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/notjazii/status/2129223856821039248",
+        "https://x.com/notjazii/status/2129224301257834602",
+        "https://x.com/notjazii/status/2129185309132718569",
+        "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29",
+        "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/1600x2072/JGuvkFdtJN_oyggD.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra（疑似路由）"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/notjazii/status/2129223856821039248",
+      "https://x.com/notjazii/status/2129224301257834602"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-05T14:38:21Z",
+      "sourceModelLabel": "Routed Astra",
+      "tool": "Codex",
+      "reasoningEffort": "Max",
+      "sourceArtifactFormat": "Author-posted comparison recording of pure SVG animation",
+      "sourceCodeAvailable": false,
+      "sourceSelectedModel": "GPT-6.2 Astra",
+      "modelAttribution": "author-suspected GPT-6.3 Astra routing; backend verification unavailable"
+    },
+    "sourcePublicationDate": "2026-12-05"
+  },
+  {
+    "id": "x-leo114119-astra-63-qin-pelican-stack-2026-12-05",
+    "originalId": "x-leo114119-astra-63-qin-pelican-stack-2026-12-05",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra（疑似灰测） · 秦始皇、白熊与机翼上的鹈鹕",
+    "model": "GPT-6.3 Astra（疑似灰测）",
+    "author": "Leo · Building w/ AI (@leo114119)",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "作者将原片上栏标为疑似灰测的 6.3 Astra。画面以国潮插画风表现秦始皇骑白熊、白熊搭乘骑自行车的鹈鹕，自行车和鹈鹕位于飞机机翼上，孙悟空在驾驶舱。作者明确说明作品由 SVG 代码生成。实际后端版本未获独立确认。保留原帖完整对照图片。公开原件为图片，尚未取得 SVG 文件和完整提示词。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/leo114119/status/2129274046194016633",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-astra-rumor/leo-astra-63-qin-pelican-stack.png",
+        "source": "https://pbs.twimg.com/media/HYyzcGnbMAA6a7D.jpg?name=orig",
+        "sha256": "5920e6205c5558f08ac271b940097e241785e800e0e13ff42ba4fe3b0df8a470",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "94bd1eecfcb9f0dd355403f8635bcb980b9e14b1ec9adba713aa0865a3803a3e",
+          "box": [
+            0,
+            72,
+            1920,
+            1736
+          ],
+          "pixelSha256": "e86c22b0d569d4999c2be45060a0ea90185f8886dc34afdc557362df2782559c"
+        },
+        "caption": "从作者对照原图无损分离的单幅作品",
+        "captionEn": "Single output separated pixel-exactly from the creator’s comparison image",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-06-astra-rumor/leo-astra-qin-pelican-stack-comparison-original.jpg",
+        "source": "https://pbs.twimg.com/media/HYyzcGnbMAA6a7D.jpg?name=orig",
+        "sha256": "94bd1eecfcb9f0dd355403f8635bcb980b9e14b1ec9adba713aa0865a3803a3e",
+        "detailOnly": true,
+        "caption": "作者公开的完整上、下对照原图",
+        "captionEn": "Complete up-and-down comparison image published by the creator",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-astra-rumor/leo-astra-63-qin-pelican-stack.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-leo114119-astra-63-qin-pelican-stack-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-leo114119-astra-63-qin-pelican-stack-2026-12-05/",
+    "markdown": "/specimens/x-leo114119-astra-63-qin-pelican-stack-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留作者署名与公开原图，未见独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra (suspected preview) · The Qin Emperor, the Bear and the Cycling Pelican",
+        "model": "GPT-6.3 Astra (suspected preview)",
+        "notes": "The upper image is the creator’s purported Astra 6.3 preview. It depicts the Qin emperor riding a white bear atop a cycling pelican on an airplane wing, with Sun Wukong in the cockpit. The creator explicitly describes a generated SVG. The actual backend version remains unverified. The complete comparison image is archived. The public artifact is a raster image; the SVG file and full prompt were not obtained.",
+        "rights": "Credits the creator and preserves the published comparison image. A separate redistribution license was not found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/leo114119/status/2129274046194016633",
+        "https://pbs.twimg.com/media/HYyzcGnbMAA6a7D.jpg?name=orig"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra（疑似灰测）"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/leo114119/status/2129274046194016633"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-05T17:57:47Z",
+      "sourceModelLabel": "6.3 Astra / GPT-6.3 ASTRA",
+      "sourceArtifactFormat": "X comparison JPEG depicting two author-reported generated SVG outputs",
+      "sourceCodeAvailable": false,
+      "promptSummary": "始皇骑熊骑鹈鹕骑单车坐飞机糖果题 (creator’s brief theme, not the complete prompt)",
+      "modelAttribution": "creator’s grey-test label; no independently verified backend version"
+    },
+    "sourcePublicationDate": "2026-12-05",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-06-astra-rumor/leo-astra-qin-pelican-stack-comparison-original.jpg",
+      "crop": "/media/collected/2026-12-06-astra-rumor/leo-astra-63-qin-pelican-stack.png",
+      "box": [
+        0,
+        72,
+        1920,
+        1736
+      ],
+      "sourceSha256": "94bd1eecfcb9f0dd355403f8635bcb980b9e14b1ec9adba713aa0865a3803a3e",
+      "cropSha256": "5920e6205c5558f08ac271b940097e241785e800e0e13ff42ba4fe3b0df8a470",
+      "pixelSha256": "e86c22b0d569d4999c2be45060a0ea90185f8886dc34afdc557362df2782559c"
+    }
+  },
+  {
+    "id": "x-leo114119-astra-62-qin-pelican-stack-2026-12-05",
+    "originalId": "x-leo114119-astra-62-qin-pelican-stack-2026-12-05",
+    "kind": "timeline",
+    "title": "GPT-6.2 Astra · 秦始皇、白熊与机翼上的鹈鹕",
+    "model": "GPT-6.2 Astra",
+    "author": "Leo · Building w/ AI (@leo114119)",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "作者将原片下栏标为 6.2 Astra。同一叠塔题得到简化配色的画面，保留白熊、鹈鹕、自行车、飞机与「21!」文字。作者明确说明作品由 SVG 代码生成。保留原帖完整对照图片。公开原件为图片，尚未取得 SVG 文件和完整提示词。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/leo114119/status/2129274046194016633",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-astra-rumor/leo-astra-62-qin-pelican-stack.png",
+        "source": "https://pbs.twimg.com/media/HYyzcGnbMAA6a7D.jpg?name=orig",
+        "sha256": "2c9ac08e5843cfbef083ff58114a54c123e82a9ed687719d9eadaa852cf069b1",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "94bd1eecfcb9f0dd355403f8635bcb980b9e14b1ec9adba713aa0865a3803a3e",
+          "box": [
+            0,
+            1816,
+            1920,
+            3160
+          ],
+          "pixelSha256": "3e28b96758b23e4e0977c81d45884f4595df56f2cb7e613bdea03771f79607fc"
+        },
+        "caption": "从作者对照原图无损分离的单幅作品",
+        "captionEn": "Single output separated pixel-exactly from the creator’s comparison image",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-06-astra-rumor/leo-astra-qin-pelican-stack-comparison-original.jpg",
+        "source": "https://pbs.twimg.com/media/HYyzcGnbMAA6a7D.jpg?name=orig",
+        "sha256": "94bd1eecfcb9f0dd355403f8635bcb980b9e14b1ec9adba713aa0865a3803a3e",
+        "detailOnly": true,
+        "caption": "作者公开的完整上、下对照原图",
+        "captionEn": "Complete up-and-down comparison image published by the creator",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-astra-rumor/leo-astra-62-qin-pelican-stack.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-leo114119-astra-62-qin-pelican-stack-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-leo114119-astra-62-qin-pelican-stack-2026-12-05/",
+    "markdown": "/specimens/x-leo114119-astra-62-qin-pelican-stack-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留作者署名与公开原图，未见独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Astra · The Qin Emperor, the Bear and the Cycling Pelican",
+        "model": "GPT-6.2 Astra",
+        "notes": "The lower image is labeled Astra 6.2 by the creator. Its softer palette depicts the same stack of bear, pelican, bicycle and airplane, with a “21!” speech bubble. The creator explicitly describes a generated SVG. The complete comparison image is archived. The public artifact is a raster image; the SVG file and full prompt were not obtained.",
+        "rights": "Credits the creator and preserves the published comparison image. A separate redistribution license was not found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/leo114119/status/2129274046194016633",
+        "https://pbs.twimg.com/media/HYyzcGnbMAA6a7D.jpg?name=orig"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/leo114119/status/2129274046194016633"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-05T17:57:47Z",
+      "sourceModelLabel": "6.2 Astra / GPT-6.2 ASTRA",
+      "sourceArtifactFormat": "X comparison JPEG depicting two author-reported generated SVG outputs",
+      "sourceCodeAvailable": false,
+      "promptSummary": "始皇骑熊骑鹈鹕骑单车坐飞机糖果题 (creator’s brief theme, not the complete prompt)"
+    },
+    "sourcePublicationDate": "2026-12-05",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-06-astra-rumor/leo-astra-qin-pelican-stack-comparison-original.jpg",
+      "crop": "/media/collected/2026-12-06-astra-rumor/leo-astra-62-qin-pelican-stack.png",
+      "box": [
+        0,
+        1816,
+        1920,
+        3160
+      ],
+      "sourceSha256": "94bd1eecfcb9f0dd355403f8635bcb980b9e14b1ec9adba713aa0865a3803a3e",
+      "cropSha256": "2c9ac08e5843cfbef083ff58114a54c123e82a9ed687719d9eadaa852cf069b1",
+      "pixelSha256": "3e28b96758b23e4e0977c81d45884f4595df56f2cb7e613bdea03771f79607fc"
+    }
+  },
+  {
+    "id": "linuxdo-leogion-gpt62-astra-high-coastal-ride-2026-12-04",
+    "originalId": "linuxdo-leogion-gpt62-astra-high-coastal-ride-2026-12-04",
+    "kind": "timeline",
+    "title": "GPT-6.2 Astra High · 鹈鹕的海边骑行",
+    "model": "GPT-6.2 Astra",
+    "author": "Leogion",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "Leogion 在 Codex 界面中选用 GPT-6.2 Astra High，公开截图记录了提示词、SVG 动画的 HTML 输出，以及红帽鹈鹕骑车的预览。作者根据画风和指纹测试猜测可能路由到新模型，实际后端版本未获证实。原帖未附 HTML 文件，馆藏展示作者截图中的画面。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3301502",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "High",
+    "promptCategory": "classic",
+    "promptStatus": "创建一个html,内容是svp绘制的鹈鹕骑自行车动画",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-astra-rumor/leogion-gpt62-astra-high-coastal-ride.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/1/c/4/1c40b3c60128bb5ec58bdb4d6bae47da17c4ea6a.jpeg",
+        "sha256": "273e351056b1ef95720d9ec307117b158d21be0300fd0a5ad779ed2e1b1e186c",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "20b61e0b121ebc9b34b40ab9ed8ae93ac23dc43140f30ac56aed5d087cd59312",
+          "box": [
+            957,
+            104,
+            1920,
+            1044
+          ],
+          "pixelSha256": "3ca90bede893db4b6bc4c8047c3811d06e267aff2706bae8e4bfe3bec5b31d8e"
+        },
+        "caption": "作者截图中的作品画面",
+        "captionEn": "Artwork crop from the creator’s screenshot",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-06-astra-rumor/leogion-gpt62-astra-high-complete-source.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/1/c/4/1c40b3c60128bb5ec58bdb4d6bae47da17c4ea6a.jpeg",
+        "sha256": "20b61e0b121ebc9b34b40ab9ed8ae93ac23dc43140f30ac56aed5d087cd59312",
+        "detailOnly": true,
+        "caption": "作者发布的完整 Codex 截图",
+        "captionEn": "Complete Codex screenshot published by the creator",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-astra-rumor/leogion-gpt62-astra-high-coastal-ride.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-leogion-gpt62-astra-high-coastal-ride-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-leogion-gpt62-astra-high-coastal-ride-2026-12-04/",
+    "markdown": "/specimens/linuxdo-leogion-gpt62-astra-high-coastal-ride-2026-12-04/index.md",
+    "updated": "2026-12-06",
+    "rights": "署名 Leogion，保留作者公开截图及出处。未见作品单独转载授权。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Astra High · Pelican Seaside Ride",
+        "model": "GPT-6.2 Astra",
+        "notes": "Leogion selected GPT-6.2 Astra High in Codex. The author’s screenshot shows the prompt, the SVG animation HTML output, and a rendered preview of a red-capped pelican on a bicycle. The author suspected new routing based on its style and a fingerprint test, but the backend model version has not been verified. The post does not attach the HTML, so the archive shows the artwork in the author’s screenshot.",
+        "rights": "Credited to Leogion. The author’s publicly shared screenshot and source are retained. No separate redistribution license was found.",
+        "promptStatus": "创建一个html,内容是svp绘制的鹈鹕骑自行车动画",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3301502",
+        "https://linux.do/t/topic/3301502?tl=en",
+        "https://cdn3.ldstatic.com/original/4X/1/c/4/1c40b3c60128bb5ec58bdb4d6bae47da17c4ea6a.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3301502",
+      "https://cdn3.ldstatic.com/original/4X/1/c/4/1c40b3c60128bb5ec58bdb4d6bae47da17c4ea6a.jpeg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.2 Astra High",
+      "requestedReasoningEffort": "high",
+      "sourcePlatform": "Codex",
+      "routingStatus": "author-suspected-unverified",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceArtifactFormat": "HTML with SVG animation",
+      "postDisplayTimeUTC": "2026-12-04 09:21",
+      "promptTranscriptionNote": "Original screenshot spells SVG as svp"
+    },
+    "sourcePublicationDate": "2026-12-04",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-06-astra-rumor/leogion-gpt62-astra-high-complete-source.jpeg",
+      "crop": "/media/collected/2026-12-06-astra-rumor/leogion-gpt62-astra-high-coastal-ride.png",
+      "box": [
+        957,
+        104,
+        1920,
+        1044
+      ],
+      "sourceSha256": "20b61e0b121ebc9b34b40ab9ed8ae93ac23dc43140f30ac56aed5d087cd59312",
+      "cropSha256": "273e351056b1ef95720d9ec307117b158d21be0300fd0a5ad779ed2e1b1e186c",
+      "pixelSha256": "3ca90bede893db4b6bc4c8047c3811d06e267aff2706bae8e4bfe3bec5b31d8e"
+    }
   }
 ]

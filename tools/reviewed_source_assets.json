@@ -40598,5 +40598,65 @@
         "model": "Grok 4.7 Fast"
       }
     ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/1600x2072/JGuvkFdtJN_oyggD.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-06-astra-rumor/x/jazii-pair-native.mp4",
+    "sha256": "c0429fe80b91dc369679481599ac8d7726b7c82ebb54ce5ae3d85f919f7f224c",
+    "bytes": 14151842,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/notjazii/status/2129223856821039248",
+        "model": "GPT-6.2 Astra"
+      },
+      {
+        "sourceUrl": "https://x.com/notjazii/status/2129223856821039248",
+        "model": "GPT-6.3 Astra（疑似路由）"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-06-astra-rumor/x/jazii-pair-720p.mp4",
+    "sha256": "38ec62e73b3c00519ff60e21cab0603658ecfdac0377a71196fba1b0f38f388e",
+    "bytes": 1520808,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/notjazii/status/2129223856821039248",
+        "model": "GPT-6.2 Astra"
+      },
+      {
+        "sourceUrl": "https://x.com/notjazii/status/2129223856821039248",
+        "model": "GPT-6.3 Astra（疑似路由）"
+      }
+    ]
+  },
+  {
+    "url": "https://pbs.twimg.com/media/HYyzcGnbMAA6a7D.jpg?name=orig",
+    "path": "pelican-archive/research/2026-12-06-astra-rumor/x/leo-stack-source.jpg",
+    "sha256": "94bd1eecfcb9f0dd355403f8635bcb980b9e14b1ec9adba713aa0865a3803a3e",
+    "bytes": 971078,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/leo114119/status/2129274046194016633",
+        "model": "GPT-6.3 Astra（疑似灰测）"
+      },
+      {
+        "sourceUrl": "https://x.com/leo114119/status/2129274046194016633",
+        "model": "GPT-6.2 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/1/c/4/1c40b3c60128bb5ec58bdb4d6bae47da17c4ea6a.jpeg",
+    "path": "pelican-archive/research/2026-12-06-astra-rumor/independent/leogion-original.jpeg",
+    "sha256": "20b61e0b121ebc9b34b40ab9ed8ae93ac23dc43140f30ac56aed5d087cd59312",
+    "bytes": 294852,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3301502",
+        "model": "GPT-6.2 Astra"
+      }
+    ]
   }
 ]

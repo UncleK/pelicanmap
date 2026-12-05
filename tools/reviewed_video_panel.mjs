@@ -7,6 +7,13 @@ import {cropPath} from './reviewed_video_crop.mjs';
 
 const digest=b=>crypto.createHash('sha256').update(b).digest('hex');
 export const PANELS={
+  'https://x.com/notjazii/status/2129223856821039248':{
+    url:'https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29',
+    sha256:'38ec62e73b3c00519ff60e21cab0603658ecfdac0377a71196fba1b0f38f388e',
+    width:720,height:932,frames:720,fps:60,
+    boxes:[[0,26,720,430],[0,482,720,450]],ranges:[[0,720]],
+    models:['GPT-6.2 Astra','GPT-6.3 Astra（疑似路由）'],format:'animation',
+    method:'ffmpeg:lossless-panel-preserve-color-and-timing',presentationTimeBase:'1:15360'},
   "https://x.com/laopai1990/status/2121985114766967052":{"url":"https://video.twimg.com/amplify_video/2121983341713129472/vid/avc1/2940x1732/F91V9pWO1PreQczi.mp4?tag=29","sha256":"732bfa2635e437a86e4a7691752516511083f47a78f6a54947b0fd5a3ebc8973","width":2940,"height":1732,"frames":511,"fps":50.93023255813954,"boxes":[[1304,446,1628,1018]],"ranges":[[0,511]],"models":["GPT-6.2 Astra（灰度，来源标注）"],"format":"animation","method":"ffmpeg:lossless-panel-preserve-color-and-timing","presentationTimeBase":"1:60000"},
   "https://x.com/laopai1990/status/2121989622024835460":{"url":"https://video.twimg.com/amplify_video/2121988960398536704/vid/avc1/2940x1732/_nmGi9DunMCUM5uh.mp4?tag=29","sha256":"9e67974c10e1d37543d5ab94f1cbf3431436b9d7f88300354a99410e1e8b4f38","width":2940,"height":1732,"frames":968,"fps":53.82761816496756,"boxes":[[1304,340,1628,1154]],"ranges":[[321,585]],"models":["GPT-6.2 Astra（灰度，来源标注）"],"format":"3d","method":"ffmpeg:lossless-panel-preserve-color-and-timing","presentationTimeBase":"1:60000"},
   'https://x.com/teddyaisi/status/2120858620795748859':{
