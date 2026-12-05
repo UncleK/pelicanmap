@@ -1181,5 +1181,17 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-01-1500-daily/svg/rack-review.json",
     "safety": "Reviewed the complete standalone HTML and inline script. Document has no external files or links, network calls, storage, dynamic execution, forms, navigation, workers or messaging. The script updates SVG attributes and one pause button. In sandboxed Chrome the exact source animated, paused and resumed with no page errors or outside requests."
+  },
+  "panda-ai-deepseek-v41-flash-grand-tour-2026-11-26": {
+    "reviewed": true,
+    "sourceUrl": "https://showcase.pandaai.me/showcase/pelican-grand-tour-deepseek-v4-1-flash/",
+    "sourceCodeUrl": "https://showcase.pandaai.me/demos/pelican-grand-tour.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/panda-ai-deepseek-v41-flash-grand-tour-2026-11-26/",
+    "sourceBytes": 61121,
+    "sha256": "ef27ef7a6c191cbd6d415994d0396e475fa51b9dd424d4c8e756d1e26b8952d4",
+    "notes": {
+      "zh": "Panda AI 档案日期取发布页结构化日期。完整 30 秒原作使用 SVG 绘制一只系红围巾的鹈鹕在海岸骑行，Canvas 负责颗粒纹理。提示要求画面细致，原作的主任务仍是骑行。已在隔离环境核验连续帧。",
+      "en": "The publisher dates this release in its page metadata. In the complete 30-second original, a red-scarfed pelican cycles along the waterfront. The HTML uses SVG for the scene and a Canvas layer for grain. Continuous frames were checked in isolation."
+    }
   }
 }

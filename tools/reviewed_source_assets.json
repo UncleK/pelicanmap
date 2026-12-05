@@ -40314,5 +40314,289 @@
         "model": "Claude Sonnet Next"
       }
     ]
+  },
+  {
+    "url": "https://showcase.pandaai.me/demos/pelican-grand-tour.html",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/independent/panda-original.html",
+    "sha256": "ef27ef7a6c191cbd6d415994d0396e475fa51b9dd424d4c8e756d1e26b8952d4",
+    "bytes": 61121,
+    "bindings": [
+      {
+        "sourceUrl": "https://showcase.pandaai.me/showcase/pelican-grand-tour-deepseek-v4-1-flash/",
+        "model": "DeepSeek V4.1 Flash"
+      }
+    ]
+  },
+  {
+    "url": "https://showcase.pandaai.me/demos/posters/pelican-grand-tour.jpg",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/independent/panda-poster.jpg",
+    "sha256": "d61e3171aab6c1f0a668173c5125e1423260f8b51317304c95d08ff0c2ef09a4",
+    "bytes": 123575,
+    "bindings": [
+      {
+        "sourceUrl": "https://showcase.pandaai.me/showcase/pelican-grand-tour-deepseek-v4-1-flash/",
+        "model": "DeepSeek V4.1 Flash"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/kings0527/pelican-bicycle/a97d2c5c8dc780ca14370e4f9a3667be88ac7b59/docs/preview.gif",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/independent/kings-original.gif",
+    "sha256": "72a15605555242f5044c7c863da5db801a2217c00218328aa81f911fdafa8b11",
+    "bytes": 349310,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/kings0527/pelican-bicycle/blob/a97d2c5c8dc780ca14370e4f9a3667be88ac7b59/README.md",
+        "model": "DeepSeek V4 Flash"
+      }
+    ]
+  },
+  {
+    "url": "https://hypeorcode.com/o/raw/pelican-bicycle/qwen4-35b-a3b.8d724625.txt",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/svg/hype-qwen4.svg",
+    "sha256": "a7ecdb99812aadd4dd9e7dd66183fa197f16a123d0ce9cd48a3a175c95018800",
+    "bytes": 5098,
+    "bindings": [
+      {
+        "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/qwen4-35b-a3b/",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://hypeorcode.com/o/raw/pelican-bicycle/flint-1-1.2abd31c9.txt",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/svg/hype-flint-1-1.svg",
+    "sha256": "6253d7f1c7e360326561a775ecdb76470d0e4024def8f780283de150bd92e254",
+    "bytes": 1964,
+    "bindings": [
+      {
+        "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/flint-1-1/",
+        "model": "Flint 1.1"
+      }
+    ]
+  },
+  {
+    "url": "https://hypeorcode.com/o/raw/pelican-bicycle/glm-5-4.e8d5603e.txt",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/svg/hype-glm-5-4.svg",
+    "sha256": "bea4dc03b1deee69366e157560e22d453dcfc8a76b1e54a267609ea9f17bb5ea",
+    "bytes": 7205,
+    "bindings": [
+      {
+        "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/glm-5-4/",
+        "model": "GLM 5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://hypeorcode.com/o/raw/pelican-bicycle/ergo-1-0.0abb9162.txt",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/svg/hype-ergo-1-0.svg",
+    "sha256": "08acc774f2f1318793659cf1bd4372ede7a8f95d5abd41ff278941c8278eeac5",
+    "bytes": 10956,
+    "bindings": [
+      {
+        "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/ergo-1-0/",
+        "model": "Amazon Ergo 1.0"
+      }
+    ]
+  },
+  {
+    "url": "https://hypeorcode.com/o/raw/pelican-bicycle/step-5.3e059957.txt",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/svg/hype-step-5.svg",
+    "sha256": "3bd85bf78e3f3c316085fb8e14943113c88f7db96c010b07dcbbeb5c3d9e29ac",
+    "bytes": 11341,
+    "bindings": [
+      {
+        "sourceUrl": "https://hypeorcode.com/c/pelican-bicycle/step-5/",
+        "model": "Step 5"
+      }
+    ]
+  },
+  {
+    "url": "https://tests.jazii.dev/tests/minimax-m4-pelican-svg/pelican-bicycle.svg",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/svg/jazii-minimax-m4.svg",
+    "sha256": "2de31bb94ac5dca08962be40f752e79bac1f55754f698b79b2ffefe5798bb809",
+    "bytes": 71609,
+    "bindings": [
+      {
+        "sourceUrl": "https://tests.jazii.dev/tests/minimax-m4-pelican-svg/",
+        "model": "MiniMax M4"
+      }
+    ]
+  },
+  {
+    "url": "https://news.sulat.com/wp-content/uploads/2026/12/qwen4-35b-a3b-pelican-six-models.jpg",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/svg/sulat-qwen4-six-original.jpg",
+    "sha256": "8caf2e5383159e88a10dbad899658f4e94c6e71abc4ae0379329da0f784e8e07",
+    "bytes": 227523,
+    "bindings": [
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/04/qwen4-35b-a3b/",
+        "model": "Qwen4-35B-A3B"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/04/qwen4-35b-a3b/",
+        "model": "Kimi K3.1 Pro"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/04/qwen4-35b-a3b/",
+        "model": "DeepSeek V4.1 Flash"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/04/qwen4-35b-a3b/",
+        "model": "Claude Haiku 5.5"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/04/qwen4-35b-a3b/",
+        "model": "GPT-6.2 Sol"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/04/qwen4-35b-a3b/",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://i.redd.it/rrkl70j0ho5i1.png",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/svg/reddit-ntdls-original.png",
+    "sha256": "d92e6a48d7fcdff20119f000c9f70b50fef05e41e231531a7698f32951cafb07",
+    "bytes": 3727588,
+    "bindings": [
+      {
+        "sourceUrl": "https://www.reddit.com/r/LocalLLM/comments/1yd9wxl/qwen4_35ba3b_fp8_pelican_on_a_bike/",
+        "model": "Qwen4-35B-A3B-FP8"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2128816712527060992/vid/avc1/1280x720/BCVi88uprLRjEL6V.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/motion/jazii-m4-video.mp4",
+    "sha256": "a43a616ceec54e4337c636e2048d4e005f9fa7bdcaf04c9e24f16a8168008698",
+    "bytes": 8271730,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/notjazii/status/2128819075727884586",
+        "model": "MiniMax M4"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/6/7/3/67361926abf0fd529406855a30b3cccd43be07cd.gif",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/motion/elazo-cycling-original.gif",
+    "sha256": "fce5bcc3790c159bc183c0ca73e1a453821489ab737fe9ad0bb03bb2d9aba950",
+    "bytes": 2725935,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3302073",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://sonnet-tihu.pages.dev/",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/interactive/feng-host.html",
+    "sha256": "6fac8286c235778f6bc05520b3e461e7b539bf382db70ab07949fc4b45a37504",
+    "bytes": 345883,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3297276",
+        "model": "Claude Sonnet 5.5"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/a/6/e/a6e174bebeb4cf1d770c39cff6933b5dd1225341.jpeg",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/interactive/feng-cover.jpeg",
+    "sha256": "c6f5dc131bb1b7bf3db4c23159cff28a3dbdcd4355e513279bef5397f97ce1a3",
+    "bytes": 486151,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3297276",
+        "model": "Claude Sonnet 5.5"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2128504346283528192/vid/avc1/2560x1300/ee0x5KRN1w2JKVRJ.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/interactive/charlie-video-high.mp4",
+    "sha256": "d9099395eef9176c9b6ca5582e8d1d40b6f87071ee819a328dceee668da54d6d",
+    "bytes": 52027690,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/Charl1ehimself/status/2128504647623245904",
+        "model": "MiniMax M4"
+      }
+    ]
+  },
+  {
+    "url": "https://bmx-on-a-pelican.deed.page/",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/interactive/charlie-demo.html",
+    "sha256": "091b28c5c1bb8723f6c489a21080cb11a04eb0907373379e409ee4170854a03a",
+    "bytes": 1268524,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/Charl1ehimself/status/2128504647623245904",
+        "model": "MiniMax M4"
+      }
+    ]
+  },
+  {
+    "url": "https://bmx-on-a-pelican.deed.page/flight.jpg",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/interactive/charlie-preview.jpeg",
+    "sha256": "bfcf68ab026dd5f96322c69af69b9a78652d57604cbcc996833192f1b39ae344",
+    "bytes": 296818,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/Charl1ehimself/status/2128504647623245904",
+        "model": "MiniMax M4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Tiggy-Chan/minimax-m4-pelican-bike/589ece8178d1f230ec1f97cb82819ec93aeee908/minimax-m4-pelican-bike.html",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/interactive/tiggy.html",
+    "sha256": "cde99f51086121508cc34797ab9670e8a64e9e39a5eadcf6ce53fd2600e9d332",
+    "bytes": 44795,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Tiggy-Chan/minimax-m4-pelican-bike/commit/589ece8178d1f230ec1f97cb82819ec93aeee908",
+        "model": "MiniMax M4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/SlightDust/pelican-bicycle/0b71d635d214f7a591e76b9a77ffa1703fb48af9/subq-savant-1.4/index.html",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/interactive/slight.html",
+    "sha256": "20a54a3744e7233c4e910e075ecdb230e3b5f45ba1005efe154fa59ab695d304",
+    "bytes": 19410,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/SlightDust/pelican-bicycle/commit/0b71d635d214f7a591e76b9a77ffa1703fb48af9",
+        "model": "SubQ Savant 1.4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-hub/5440b1f34cbc73b925fd87238f3de0f2cce4da69/grok-4.7-fast-xhigh/index.html",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/interactive/avater-grok.html",
+    "sha256": "86a080529ae950ce08a00aa251680268bc73a01fb5eb4a9fd15c6d874a79f9d5",
+    "bytes": 3792,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/AvaterXXX/pelican-ride-3d-hub/commit/c7dcff8b1872761941ee27ef4fd636fd7f83c45a",
+        "model": "Grok 4.7 Fast"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-hub/5440b1f34cbc73b925fd87238f3de0f2cce4da69/grok-4.7-fast-xhigh/preview.png",
+    "path": "pelican-archive/research/2026-12-05-1500-daily/interactive/avater-grok.png",
+    "sha256": "ed7a2d8f11534ce408321726de6f240571fbf93f3527281ab40d83cf9b1f3ea3",
+    "bytes": 274110,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/AvaterXXX/pelican-ride-3d-hub/commit/c7dcff8b1872761941ee27ef4fd636fd7f83c45a",
+        "model": "Grok 4.7 Fast"
+      }
+    ]
   }
 ]
