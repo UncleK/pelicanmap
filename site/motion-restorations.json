@@ -1193,5 +1193,41 @@
       "zh": "Panda AI 档案日期取发布页结构化日期。完整 30 秒原作使用 SVG 绘制一只系红围巾的鹈鹕在海岸骑行，Canvas 负责颗粒纹理。提示要求画面细致，原作的主任务仍是骑行。已在隔离环境核验连续帧。",
       "en": "The publisher dates this release in its page metadata. In the complete 30-second original, a red-scarfed pelican cycles along the waterfront. The HTML uses SVG for the scene and a Canvas layer for grain. Continuous frames were checked in isolation."
     }
+  },
+  "github-xbox123z-fable-5-2-first-pelican-2026-12-05": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/Xbox123z/pelican-bicycle/blob/eef3c5c5f1659edb70ab753b462b6676dd7ee650/index.html",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/eef3c5c5f1659edb70ab753b462b6676dd7ee650/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-xbox123z-fable-5-2-first-pelican-2026-12-05/",
+    "sourceBytes": 36902,
+    "sha256": "6dbe240582ff3c5401a17c63a5d9c5814018da58a778ccaa37effddfa7574625",
+    "notes": {
+      "zh": "作者标注由中转站的 bansos/claude-fable-5.2 生成设计与代码。完整 HTML 用 SVG 车身和 Canvas 风景呈现一只骑车鹈鹕。车身与鸟的视角在原版不一致，保留原样。隔离环境下实际观察到曲柄转动和按向右键后的调速。",
+      "en": "The creator credited the intermediary label bansos/claude-fable-5.2 for the visual design and code. The complete HTML uses an SVG bicycle and a Canvas landscape for a single cycling pelican. The original mismatch between the bike and bird perspectives is preserved. In isolation, the crank visibly rotated and the Right Arrow changed the cycling speed."
+    }
+  },
+  "github-xbox123z-gpt-6-2-astra-side-view-pelican-2026-12-05": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/Xbox123z/pelican-bicycle/blob/f089c4eff7d42c56c9c53a7f8ad7118de300028d/astra.html",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/astra.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-xbox123z-gpt-6-2-astra-side-view-pelican-2026-12-05/",
+    "sourceBytes": 31695,
+    "sha256": "2f8a82c83bf903d64a657f5e5493586743ed4c9b16e7d60ce981edfa34445126",
+    "notes": {
+      "zh": "作者用同一题面和侧视几何要求，借中转 API 分块生成三个独立版本。本件是 gpt-6.2-astra 对应的完整原 HTML，采用向右骑行的单只鹈鹕和滚动背景。隔离环境下实际观察到曲柄转动和按向右键后的调速。",
+      "en": "The creator used a shared prompt and side-view geometry requirements across three independent outputs, generated in chunks through an intermediary API. This intact HTML corresponds to the gpt-6.2-astra label and depicts one rightward-riding pelican against a scrolling landscape. In isolation, the crank visibly rotated and the Right Arrow changed the cycling speed."
+    }
+  },
+  "github-xbox123z-opus-5-5-side-view-pelican-2026-12-05": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/Xbox123z/pelican-bicycle/blob/f089c4eff7d42c56c9c53a7f8ad7118de300028d/opus.html",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/opus.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-xbox123z-opus-5-5-side-view-pelican-2026-12-05/",
+    "sourceBytes": 34100,
+    "sha256": "c68bdceef0ed31144d736db383b1a708589fb80700132297153da595f79c2805",
+    "notes": {
+      "zh": "作者用同一题面和侧视几何要求，借中转 API 分块生成三个独立版本。本件是 claude-opus-5.5 对应的完整原 HTML，记录轮组、曲柄和蹬踏运动。隔离环境下实际观察到曲柄转动和按向右键后的调速。",
+      "en": "The creator used a shared prompt and side-view geometry requirements across three independent outputs, generated in chunks through an intermediary API. This intact HTML corresponds to the claude-opus-5.5 label and shows wheel, crank and pedaling motion. In isolation, the crank visibly rotated and the Right Arrow changed the cycling speed."
+    }
   }
 }

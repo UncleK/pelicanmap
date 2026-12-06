@@ -214,5 +214,47 @@
       "Existing v3 progress selected stage 02. Seeded game keys and an unrelated key remained byte-identical."
     ],
     "safety": "Fixed source and exact GitHub Pages offline asset audited. The binary matches the GitHub Actions release artifact and embeds scripts, styles, images, and Three.js. Game-namespaced preferences, progress and appearance may be shared with the legacy mirror; seeded v3 progress and an unrelated key were preserved byte-for-byte through mount, actual gameplay and pause. The game can copy share text only after explicit interaction. Isolated Chromium denied clipboard, device permissions, workers, and external requests, and served only the fixture and original HTML with no outbound attempt or browser error."
+  },
+  "github-xbox123z-fable-5-2-first-pelican-2026-12-05": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-xbox123z-fable-5-2-first-pelican-2026-12-05/",
+    "controls": {
+      "zh": "左右方向键改变踩踏速度，N 切换夜景，点击画面或按空格响铃。",
+      "en": "Use Left/Right to change pedaling speed, N to switch the night scene, or click the scene/press Space to ring the bell."
+    },
+    "reviewedAt": "2026-12-06",
+    "sourceUrl": "https://github.com/Xbox123z/pelican-bicycle/blob/eef3c5c5f1659edb70ab753b462b6676dd7ee650/index.html",
+    "sourceSha256": "6dbe240582ff3c5401a17c63a5d9c5814018da58a778ccaa37effddfa7574625",
+    "verifiedActions": [
+      "Right arrow changed cycling speed from 22 to 25 and the crank rotated continuously"
+    ],
+    "safety": "The complete exact-byte standalone author HTML was reviewed and executed in Chromium with every outbound request denied. No external scripts, dependencies, persistent storage, form submission or navigation. Source rights are retained as stated on the case."
+  },
+  "github-xbox123z-gpt-6-2-astra-side-view-pelican-2026-12-05": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-xbox123z-gpt-6-2-astra-side-view-pelican-2026-12-05/",
+    "controls": {
+      "zh": "左右方向键改变踩踏速度，N 切换夜景，点击画面或按空格响铃。",
+      "en": "Use Left/Right to change pedaling speed, N to switch the night scene, or click the scene/press Space to ring the bell."
+    },
+    "reviewedAt": "2026-12-06",
+    "sourceUrl": "https://github.com/Xbox123z/pelican-bicycle/blob/f089c4eff7d42c56c9c53a7f8ad7118de300028d/astra.html",
+    "sourceSha256": "2f8a82c83bf903d64a657f5e5493586743ed4c9b16e7d60ce981edfa34445126",
+    "verifiedActions": [
+      "Right arrow changed cycling speed from 18 km/h to 21 km/h and the crank rotated continuously"
+    ],
+    "safety": "The complete exact-byte standalone author HTML was reviewed and executed in Chromium with every outbound request denied. No external scripts, dependencies, persistent storage, form submission or navigation. Source rights are retained as stated on the case."
+  },
+  "github-xbox123z-opus-5-5-side-view-pelican-2026-12-05": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-xbox123z-opus-5-5-side-view-pelican-2026-12-05/",
+    "controls": {
+      "zh": "左右方向键改变踩踏速度，N 切换夜景，点击画面或按空格响铃。",
+      "en": "Use Left/Right to change pedaling speed, N to switch the night scene, or click the scene/press Space to ring the bell."
+    },
+    "reviewedAt": "2026-12-06",
+    "sourceUrl": "https://github.com/Xbox123z/pelican-bicycle/blob/f089c4eff7d42c56c9c53a7f8ad7118de300028d/opus.html",
+    "sourceSha256": "c68bdceef0ed31144d736db383b1a708589fb80700132297153da595f79c2805",
+    "verifiedActions": [
+      "Right arrow changed cycling speed from 22 to 24 and the crank rotated continuously"
+    ],
+    "safety": "The complete exact-byte standalone author HTML was reviewed and executed in Chromium with every outbound request denied. No external scripts, dependencies, persistent storage, form submission or navigation. Source rights are retained as stated on the case."
   }
 }

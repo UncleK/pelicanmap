@@ -412832,5 +412832,1951 @@
       "cropSha256": "273e351056b1ef95720d9ec307117b158d21be0300fd0a5ad779ed2e1b1e186c",
       "pixelSha256": "3ca90bede893db4b6bc4c8047c3811d06e267aff2706bae8e4bfe3bec5b31d8e"
     }
+  },
+  {
+    "id": "x-veknqaq-astra-routed-coastal-pelican-2026-12-05",
+    "originalId": "x-veknqaq-astra-routed-coastal-pelican-2026-12-05",
+    "kind": "timeline",
+    "title": "顺风去看海 · 鹈鹕的海滨骑行",
+    "model": "GPT-6.3 Astra（疑似路由）",
+    "author": "VkDream (@VeknQAQ)",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "一只白鹈鹕骑着红色单车经过海边。作者录屏保留了纯 SVG 与 JavaScript 题面及实际踩踏，底部选中的档位显示 GPT-6.2 Astra Max。作者称为 6.3 Astra 灰测，实际后端路由未获独立确认。保留 8.4 秒完整公开录屏，独立 HTML 和 12 秒循环原文件尚未公开取得。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/VeknQAQ/status/2129227731921666155",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Max（界面显示）",
+    "promptCategory": "classic",
+    "promptStatus": "请使用纯 SVG 和 JavaScript，制作一段鹈鹕骑自行车的动画。\n\n一只白色鹈鹕骑着一辆红色自行车，沿着阳光明媚的海滨公路前进。双脚交替踩踏板，翅膀扶着车把，身体随骑行动作自然摆动，车轮、链条和脚踏板正确联动。\n\n追求尽可能精美的画面、丰富的细节和自然流畅的动作，充分发挥你的审美和创造力。\n\n动画时长 12 秒，16:9，支持无缝循环。\n\n所有内容必须由代码绘制，禁止联网、引用外部素材或使用图片生成工具。交付一个可以直接在浏览器打开的独立 HTML 文件。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/veknqaq-classic-pelican-recording.mp4",
+        "source": "https://video.twimg.com/amplify_video/2129227347039784961/vid/avc1/1692x974/4IQQYIY1Eo2z2AU0.mp4?tag=29",
+        "sha256": "4f568ab662cbf68ad7e85a5dabd4ad908dd3d5c53e27b32edc1cd6f43e3c33f9",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2129227347039784961/vid/avc1/1692x974/4IQQYIY1Eo2z2AU0.mp4?tag=29",
+          "sourceSha256": "4f568ab662cbf68ad7e85a5dabd4ad908dd3d5c53e27b32edc1cd6f43e3c33f9",
+          "frameTime": 1,
+          "sha256": "ada70bc6ffb8a5022a277400350b870229a2b4b908b41c4976c3398bbb993924"
+        },
+        "caption": "作者发布的完整录屏",
+        "captionEn": "Full original recording posted by the creator",
+        "poster": "/media/collected/2026-12-06-1500-daily/veknqaq-classic-pelican-recording-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/veknqaq-classic-pelican-recording-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-veknqaq-astra-routed-coastal-pelican-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-veknqaq-astra-routed-coastal-pelican-2026-12-05/",
+    "markdown": "/specimens/x-veknqaq-astra-routed-coastal-pelican-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留作者署名、公开录屏和出处。未见独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "A Tailwind to the Sea · The Pelican’s Coastal Ride",
+        "model": "GPT-6.3 Astra (suspected routing)",
+        "notes": "A single white pelican pedals a red bicycle along the coast. The recording shows the pure SVG and JavaScript prompt, visible pedaling, and GPT-6.2 Astra Max in the selector. The creator attributes the run to a 6.3 Astra preview. The backend routing is unverified. The full 8.4-second public recording is archived. The standalone HTML and requested 12-second loop were not obtained.",
+        "rights": "Credits the creator and preserves the public recording and its source. A separate redistribution license was not found.",
+        "promptStatus": "请使用纯 SVG 和 JavaScript，制作一段鹈鹕骑自行车的动画。\n\n一只白色鹈鹕骑着一辆红色自行车，沿着阳光明媚的海滨公路前进。双脚交替踩踏板，翅膀扶着车把，身体随骑行动作自然摆动，车轮、链条和脚踏板正确联动。\n\n追求尽可能精美的画面、丰富的细节和自然流畅的动作，充分发挥你的审美和创造力。\n\n动画时长 12 秒，16:9，支持无缝循环。\n\n所有内容必须由代码绘制，禁止联网、引用外部素材或使用图片生成工具。交付一个可以直接在浏览器打开的独立 HTML 文件。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/VeknQAQ/status/2129227731921666155",
+        "https://video.twimg.com/amplify_video/2129227347039784961/vid/avc1/1692x974/4IQQYIY1Eo2z2AU0.mp4?tag=29",
+        "https://x.com/VeknQAQ/status/2129222697280503830",
+        "https://x.com/VeknQAQ/status/2129228138752496057",
+        "https://x.com/adityaa_behera/status/2129297679629099336"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra（疑似路由）"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/VeknQAQ/status/2129227731921666155",
+      "https://video.twimg.com/amplify_video/2129227347039784961/vid/avc1/1692x974/4IQQYIY1Eo2z2AU0.mp4?tag=29"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-05T14:53:45Z",
+      "sourceModelLabel": "6.3Astra",
+      "modelSelector": "GPT-6.2 Astra Max",
+      "modelAttribution": "Creator attributes this to a 6.3 preview; no independently verified backend route.",
+      "sourceArtifactFormat": "Highest-bitrate full MP4 posted to X; Codex and animated output visible in frame.",
+      "sourceCodeAvailable": false,
+      "sourceTiming": "The Codex panel displays 8 minutes 49 seconds; the prompt requests a 12-second loop. The original X recording is 8.4 seconds.",
+      "originalPromptAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-05"
+  },
+  {
+    "id": "x-veknqaq-astra-routed-pelican-express-2026-12-05",
+    "originalId": "x-veknqaq-astra-routed-pelican-express-2026-12-05",
+    "kind": "timeline",
+    "title": "暴雨急送 · 鹈鹕骑手",
+    "model": "GPT-6.3 Astra（疑似路由）",
+    "author": "VkDream (@VeknQAQ)",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "鹈鹕戴头盔骑车在雨夜送外卖，车轮溅起水花，街景随骑行移动。录屏的生成结果显示《暴雨急送·鹈鹕骑手》为原生 SVG，选择器显示 GPT-6.2 Astra Max。作者称是 6.3 Astra，实际后端路由未获独立确认。保留 4.8 秒完整公开录屏，原始 SVG 和完整题面尚未公开取得。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/VeknQAQ/status/2129250490773106805",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Max（界面显示）",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/veknqaq-rain-pelican-recording.mp4",
+        "source": "https://video.twimg.com/amplify_video/2129250229543370752/vid/avc1/1694x984/pw0mBINNnx_Txea_.mp4?tag=29",
+        "sha256": "a9123353feeb79af116b579bddbfd8aa10e7429b49f0410149a1b1d83126b739",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2129250229543370752/vid/avc1/1694x984/pw0mBINNnx_Txea_.mp4?tag=29",
+          "sourceSha256": "a9123353feeb79af116b579bddbfd8aa10e7429b49f0410149a1b1d83126b739",
+          "frameTime": 1,
+          "sha256": "a2a46f2dd762fb77e5b9c31e98fc65d64699ffaec5993f96dc81e68eb3f9b868"
+        },
+        "caption": "作者发布的完整录屏",
+        "captionEn": "Full original recording posted by the creator",
+        "poster": "/media/collected/2026-12-06-1500-daily/veknqaq-rain-pelican-recording-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/veknqaq-rain-pelican-recording-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-veknqaq-astra-routed-pelican-express-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-veknqaq-astra-routed-pelican-express-2026-12-05/",
+    "markdown": "/specimens/x-veknqaq-astra-routed-pelican-express-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留作者署名、公开录屏和出处。未见独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Downpour Delivery · The Pelican Courier",
+        "model": "GPT-6.3 Astra (suspected routing)",
+        "notes": "A helmeted pelican rides through a rainy city delivering food, with wheel spray and moving scenery. The recording displays the generated native SVG, titled Downpour Delivery, and GPT-6.2 Astra Max in the selector. The creator calls it 6.3 Astra. The backend routing is unverified. The full 4.8-second public recording is archived. The SVG and complete prompt were not obtained.",
+        "rights": "Credits the creator and preserves the public recording and its source. A separate redistribution license was not found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/VeknQAQ/status/2129250490773106805",
+        "https://video.twimg.com/amplify_video/2129250229543370752/vid/avc1/1694x984/pw0mBINNnx_Txea_.mp4?tag=29",
+        "https://x.com/VeknQAQ/status/2129222697280503830",
+        "https://x.com/VeknQAQ/status/2129251667795386729",
+        "https://x.com/adityaa_behera/status/2129290495675535738",
+        "https://x.com/catry55/status/2129265926977773899"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra（疑似路由）"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/VeknQAQ/status/2129250490773106805",
+      "https://video.twimg.com/amplify_video/2129250229543370752/vid/avc1/1694x984/pw0mBINNnx_Txea_.mp4?tag=29"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-05T16:24:11Z",
+      "sourceModelLabel": "6.3Astra",
+      "modelSelector": "GPT-6.2 Astra Max",
+      "modelAttribution": "Creator attributes this to a 6.3 preview; no independently verified backend route.",
+      "sourceArtifactFormat": "Highest-bitrate full MP4 posted to X; Codex and animated output visible in frame.",
+      "sourceCodeAvailable": false,
+      "sourceTiming": "The Codex panel displays 10 minutes 50 seconds and describes an eight-second output loop; the original X recording is 4.8 seconds.",
+      "originalPromptAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-05"
+  },
+  {
+    "id": "x-ishanjx-gemini-4-neon-pelican-on-a-cruiser-2026-11-19",
+    "originalId": "x-ishanjx-gemini-4-neon-pelican-on-a-cruiser-2026-11-19",
+    "kind": "timeline",
+    "title": "Gemini 4 Neon · 巡航自行车上的鹈鹕",
+    "model": "Gemini 4 Neon",
+    "author": "Ishan (@IshanJX)",
+    "date": "2026-11-19",
+    "month": "2026-11",
+    "notes": "作者公开引用要求使用 Three.js 的原提示词，并将完整录屏标为 Gemini 4 Neon 的输出。鹈鹕围着蓝白条纹围巾骑红色单车，录屏展示多个角度和响铃。作品按单只鹈鹕骑车归入常规馆藏。未找到可独立运行的作者原代码。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/IshanJX/status/2123245967256486182",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/ishanjx-author-original.mp4",
+        "source": "https://video.twimg.com/amplify_video/2123245512568782848/vid/avc1/1280x720/Zf6LC_SljrbXZN7y.mp4?tag=14",
+        "sha256": "1e29a1afda8f31ed0de46c65c88e9ef1d61d34e5d7a660acfc988055da928273",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2123245512568782848/vid/avc1/1280x720/Zf6LC_SljrbXZN7y.mp4?tag=14",
+          "sourceSha256": "1e29a1afda8f31ed0de46c65c88e9ef1d61d34e5d7a660acfc988055da928273",
+          "frameTime": 5,
+          "sha256": "13d45485514b3d7c15440da37b755242d8105a79733bdfb54fd5887331c7c107"
+        },
+        "caption": "作者公开发布的完整 MP4",
+        "captionEn": "Complete MP4 published by the creator",
+        "poster": "/media/collected/2026-12-06-1500-daily/ishanjx-author-original-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/ishanjx-author-original-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-ishanjx-gemini-4-neon-pelican-on-a-cruiser-2026-11-19/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-ishanjx-gemini-4-neon-pelican-on-a-cruiser-2026-11-19/",
+    "markdown": "/specimens/x-ishanjx-gemini-4-neon-pelican-on-a-cruiser-2026-11-19/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留作者署名及原帖出处，未见独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Neon · Pelican on a Cruiser",
+        "model": "Gemini 4 Neon",
+        "notes": "The author quotes the prompt naming Three.js and labels the complete screencast as Gemini 4 Neon output. The striped-scarf pelican pedals a red cruiser; the published clip demonstrates multiple viewpoints and a bell. No separately runnable author source was found.",
+        "rights": "Preserves the creator credit and source post. No separate redistribution license was found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/IshanJX/status/2123245967256486182",
+        "https://aivs.tv/p/2123245967256486182/",
+        "https://video.twimg.com/amplify_video/2123245512568782848/vid/avc1/1280x720/Zf6LC_SljrbXZN7y.mp4?tag=14"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Neon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/IshanJX/status/2123245967256486182"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-11-19T02:44:21Z",
+      "sourceModelLabel": "Gemini 4 Neon",
+      "sourceCodeAvailable": false,
+      "sourceArtifactFormat": "Three.js interactive scene shown in the full author-posted MP4",
+      "promptStatus": "Make An SVG Of A Pelican Riding A Bicycle In Three.js"
+    },
+    "sourcePublicationDate": "2026-11-19"
+  },
+  {
+    "id": "x-drstaone-solar-mini-45-animated-pelican-2026-12-03",
+    "originalId": "x-drstaone-solar-mini-45-animated-pelican-2026-12-03",
+    "kind": "timeline",
+    "title": "Solar Mini 4.5 · 红车公路骑行",
+    "model": "Solar Mini 4.5",
+    "author": "DrstaOne (@DrstaOne)",
+    "date": "2026-12-03",
+    "month": "2026-12",
+    "notes": "作者在原帖明确将当次公开录屏标作 Solar-Mini 4.5 的鹈鹕 SVG。鹈鹕骑红色单车，车轮、车脚与公路标线持续移动。作者帖给出题名，未披露完整提示词或可下载的 SVG 源码。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/DrstaOne/status/2128556681626030370",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/drstaone-author-original.mp4",
+        "source": "https://video.twimg.com/amplify_video/2128556333385584640/vid/avc1/1590x1178/3HN9idmNUx3woKdP.mp4?tag=29",
+        "sha256": "0e38fa8b98940591342ed4805cb02014d5840dbe07c380cd75065259adf18338",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2128556333385584640/vid/avc1/1590x1178/3HN9idmNUx3woKdP.mp4?tag=29",
+          "sourceSha256": "0e38fa8b98940591342ed4805cb02014d5840dbe07c380cd75065259adf18338",
+          "frameTime": 4,
+          "sha256": "a820cc2129615292d282f76720e3771909f472c13ef6d3a4ff90510ed9c6b9ac"
+        },
+        "caption": "作者公开发布的完整 MP4",
+        "captionEn": "Complete MP4 published by the creator",
+        "poster": "/media/collected/2026-12-06-1500-daily/drstaone-author-original-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/drstaone-author-original-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-drstaone-solar-mini-45-animated-pelican-2026-12-03/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-drstaone-solar-mini-45-animated-pelican-2026-12-03/",
+    "markdown": "/specimens/x-drstaone-solar-mini-45-animated-pelican-2026-12-03/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留作者署名及原帖出处，未见独立转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Solar Mini 4.5 · A Road Ride on a Red Bike",
+        "model": "Solar Mini 4.5",
+        "notes": "The original post identifies the author’s recording as a Solar-Mini 4.5 pelican SVG. The pelican rides a red bicycle with moving wheels, feet and road markings. The post provides a task label; no complete prompt or downloadable SVG source was found.",
+        "rights": "Preserves the creator credit and source post. No separate redistribution license was found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/DrstaOne/status/2128556681626030370",
+        "https://x.com/upstageai/status/2128363343949992014",
+        "https://video.twimg.com/amplify_video/2128556333385584640/vid/avc1/1590x1178/3HN9idmNUx3woKdP.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Solar Mini 4.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/DrstaOne/status/2128556681626030370"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-03T18:27:14Z",
+      "sourceModelLabel": "Solar Mini 4.5",
+      "sourceCodeAvailable": false,
+      "sourceArtifactFormat": "Animated SVG as identified by the creator, preserved as the full author-posted MP4",
+      "promptStatus": "The author labels the task “Pelican riding a bicycle.” Full prompt wording was not disclosed."
+    },
+    "sourcePublicationDate": "2026-12-03"
+  },
+  {
+    "id": "reddit-tokenlearner-qwen4-35b-a3b-ud-q4-k-xl-pelican-2026-12-04",
+    "originalId": "reddit-tokenlearner-qwen4-35b-a3b-ud-q4-k-xl-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · 晴天里的红车",
+    "model": "Qwen4-35B-A3B",
+    "author": "TokenLearner",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "TokenLearner 在公开首帖报告，以 RTX 3090 和 llama.cpp 运行 Unsloth 的 UD-Q4_K_XL，推理档位 xhigh，在 OpenCode 中生成。作者在同帖解释该组测试由模型写代码并由编程代理渲染。归档作者上传的 PNG，完整提示词和 SVG 源码尚未公开定位。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://www.reddit.com/r/LocalLLaMA/comments/1ycd825/qwen_4_35b_first_pelican/",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "UD-Q4_K_XL · xhigh",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/reddit-tokenlearner-qwen4-35b-a3b-ud-q4-k-xl-pelican-2026-12-04.png",
+        "source": "https://i.redd.it/d6b8knoijg5i1.png",
+        "sha256": "f720b474b9fd6870a589c23cda8f20ae0c82c037ef9a4bf0b7202e7756c41b66",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/reddit-tokenlearner-qwen4-35b-a3b-ud-q4-k-xl-pelican-2026-12-04.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/reddit-tokenlearner-qwen4-35b-a3b-ud-q4-k-xl-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/reddit-tokenlearner-qwen4-35b-a3b-ud-q4-k-xl-pelican-2026-12-04/",
+    "markdown": "/specimens/reddit-tokenlearner-qwen4-35b-a3b-ud-q4-k-xl-pelican-2026-12-04/index.md",
+    "updated": "2026-12-06",
+    "rights": "保存作者公开上传的原图，保留来源和署名。未见作品的单独再发布授权。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · A Red Bicycle in the Sun",
+        "model": "Qwen4-35B-A3B",
+        "notes": "TokenLearner reports running Unsloth’s UD-Q4_K_XL with llama.cpp on an RTX 3090, at xhigh effort in OpenCode. In the same thread, the author explains these tests were drawn in code and rendered by the coding agent. The archive preserves the author’s PNG upload. The full prompt and SVG source have not been located publicly.",
+        "rights": "Preserves the author’s public upload with attribution and its source. No separate redistribution license for the output was identified.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://www.reddit.com/r/LocalLLaMA/comments/1ycd825/qwen_4_35b_first_pelican/",
+        "https://www.reddit.com/r/LocalLLaMA/comments/1ycd825/comment/19tljmfljeko4/",
+        "https://theaterfi.re/post/3868884",
+        "https://i.redd.it/d6b8knoijg5i1.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://www.reddit.com/r/LocalLLaMA/comments/1ycd825/qwen_4_35b_first_pelican/",
+      "https://www.reddit.com/r/LocalLLaMA/comments/1ycd825/comment/19tljmfljeko4/",
+      "https://theaterfi.re/post/3868884"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B-UD-Q4_K_XL",
+      "sourceCodeAvailable": false,
+      "sourceArtifactFormat": "Author-uploaded raster render",
+      "tool": "OpenCode with llama.cpp",
+      "quantization": "Unsloth UD-Q4_K_XL",
+      "requestedReasoningEffort": "xhigh",
+      "gpu": "RTX 3090",
+      "kvCache": "f16",
+      "reportedTokens": "35k",
+      "reportedSpeed": "60 t/s"
+    },
+    "sourcePublicationDate": "2026-12-04"
+  },
+  {
+    "id": "reddit-gingertapirs-qwen4-35b-a3b-ud-q4-k-m-pelican-2026-12-04",
+    "originalId": "reddit-gingertapirs-qwen4-35b-a3b-ud-q4-k-m-pelican-2026-12-04",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · 白底线描骑行",
+    "model": "Qwen4-35B-A3B",
+    "author": "GingerTapirs",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "notes": "GingerTapirs 在同一讨论中独立运行 UD-Q4_K_M，公开了 llama.cpp 构建、Tesla T4、SVG 代码解码和该次运行日志，并附上实际图像。作者特别指出输出没有背景。完整提示词和 SVG 源码尚未公开定位。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://www.reddit.com/r/LocalLLaMA/comments/1ycd825/comment/19tljdq5kua79/",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "UD-Q4_K_M",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/reddit-gingertapirs-qwen4-35b-a3b-ud-q4-k-m-pelican-2026-12-04.jpeg",
+        "source": "https://i.redd.it/7jaisqklzg5i1.jpeg",
+        "sha256": "857ef1bf40e935b3d4dd09a8121e022d6bdd3dac523bf6d2d2a6d00ce3c1469b",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/reddit-gingertapirs-qwen4-35b-a3b-ud-q4-k-m-pelican-2026-12-04.jpeg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/reddit-gingertapirs-qwen4-35b-a3b-ud-q4-k-m-pelican-2026-12-04/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/reddit-gingertapirs-qwen4-35b-a3b-ud-q4-k-m-pelican-2026-12-04/",
+    "markdown": "/specimens/reddit-gingertapirs-qwen4-35b-a3b-ud-q4-k-m-pelican-2026-12-04/index.md",
+    "updated": "2026-12-06",
+    "rights": "保存作者公开上传的原图，保留来源和署名。未见作品的单独再发布授权。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · A Bicycle Ride in Line Art",
+        "model": "Qwen4-35B-A3B",
+        "notes": "GingerTapirs reports an independent UD-Q4_K_M run in the same discussion, sharing the llama.cpp build, Tesla T4, SVG code decoding and the run log with the result. The author notes the output has no background. The full prompt and SVG source have not been located publicly.",
+        "rights": "Preserves the author’s public upload with attribution and its source. No separate redistribution license for the output was identified.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://www.reddit.com/r/LocalLLaMA/comments/1ycd825/comment/19tljdq5kua79/",
+        "https://www.reddit.com/r/LocalLLaMA/comments/1ycd825/qwen_4_35b_first_pelican/",
+        "https://theaterfi.re/post/3868884",
+        "https://i.redd.it/7jaisqklzg5i1.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://www.reddit.com/r/LocalLLaMA/comments/1ycd825/comment/19tljdq5kua79/",
+      "https://www.reddit.com/r/LocalLLaMA/comments/1ycd825/qwen_4_35b_first_pelican/",
+      "https://theaterfi.re/post/3868884"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B UD-Q4_K_M",
+      "sourceCodeAvailable": false,
+      "sourceArtifactFormat": "Author-uploaded raster render",
+      "tool": "llama.cpp master 59b7165",
+      "quantization": "UD-Q4_K_M",
+      "gpu": "Tesla T4 15 GB",
+      "reportedDecodeTokens": 2335,
+      "reportedDecodeSpeed": "25.6 t/s"
+    },
+    "sourcePublicationDate": "2026-12-04"
+  },
+  {
+    "id": "github-xbox123z-fable-5-2-first-pelican-2026-12-05",
+    "originalId": "github-xbox123z-fable-5-2-first-pelican-2026-12-05",
+    "kind": "timeline",
+    "title": "Claude Fable 5.2 · 第一版海边骑行",
+    "model": "Claude Fable 5.2",
+    "author": "Xbox123z",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "作者标注由中转站的 bansos/claude-fable-5.2 生成设计与代码。完整 HTML 用 SVG 车身和 Canvas 风景呈现一只骑车鹈鹕。车身与鸟的视角在原版不一致，保留原样。隔离环境下实际观察到曲柄转动和按向右键后的调速。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/Xbox123z/pelican-bicycle/blob/eef3c5c5f1659edb70ab753b462b6676dd7ee650/index.html",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-xbox123z-fable-5-2-first-pelican-2026-12-05-browser.png",
+        "source": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/eef3c5c5f1659edb70ab753b462b6676dd7ee650/index.html",
+        "sha256": "33d8b7e73408de96690a6d02862fdc3cd041e93b51777cec27fa887194bd2e48",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "6dbe240582ff3c5401a17c63a5d9c5814018da58a778ccaa37effddfa7574625",
+          "frameSha256": "33d8b7e73408de96690a6d02862fdc3cd041e93b51777cec27fa887194bd2e48",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Actual Chromium frame from the complete pinned author HTML, captured after loading with outbound requests denied."
+        },
+        "caption": "完整原作的浏览器运行截帧",
+        "captionEn": "Browser frame from the complete original running",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/github-xbox123z-fable-5-2-first-pelican-2026-12-05-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://xbox123z.github.io/pelican-bicycle/pelican-v1-original.html",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/eef3c5c5f1659edb70ab753b462b6676dd7ee650/index.html",
+    "path": "/specimens/github-xbox123z-fable-5-2-first-pelican-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-xbox123z-fable-5-2-first-pelican-2026-12-05/",
+    "markdown": "/specimens/github-xbox123z-fable-5-2-first-pelican-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留 Xbox123z 署名。原件与作者演示公开可访问，未找到单独再分发许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Fable 5.2 · First Coastal Ride",
+        "model": "Claude Fable 5.2",
+        "notes": "The creator credited the intermediary label bansos/claude-fable-5.2 for the visual design and code. The complete HTML uses an SVG bicycle and a Canvas landscape for a single cycling pelican. The original mismatch between the bike and bird perspectives is preserved. In isolation, the crank visibly rotated and the Right Arrow changed the cycling speed.",
+        "rights": "Credited to Xbox123z. The original and creator demo are publicly available; no separate redistribution license was located.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/Xbox123z/pelican-bicycle/blob/eef3c5c5f1659edb70ab753b462b6676dd7ee650/index.html",
+        "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/eef3c5c5f1659edb70ab753b462b6676dd7ee650/README.md",
+        "https://github.com/Xbox123z/pelican-bicycle/commit/eef3c5c5f1659edb70ab753b462b6676dd7ee650",
+        "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/eef3c5c5f1659edb70ab753b462b6676dd7ee650/index.html",
+        "https://xbox123z.github.io/pelican-bicycle/pelican-v1-original.html"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Fable 5.2"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/eef3c5c5f1659edb70ab753b462b6676dd7ee650/README.md",
+      "https://github.com/Xbox123z/pelican-bicycle/commit/eef3c5c5f1659edb70ab753b462b6676dd7ee650"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "bansos/claude-fable-5.2",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-05T09:49:05Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "eef3c5c5f1659edb70ab753b462b6676dd7ee650",
+      "sourceOriginalHtmlSha256": "6dbe240582ff3c5401a17c63a5d9c5814018da58a778ccaa37effddfa7574625",
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-05",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/eef3c5c5f1659edb70ab753b462b6676dd7ee650/index.html",
+      "sourceHtmlSha256": "6dbe240582ff3c5401a17c63a5d9c5814018da58a778ccaa37effddfa7574625",
+      "frameSha256": "33d8b7e73408de96690a6d02862fdc3cd041e93b51777cec27fa887194bd2e48",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Actual Chromium frame from the complete pinned author HTML, captured after loading with outbound requests denied."
+    }
+  },
+  {
+    "id": "github-xbox123z-gpt-6-2-astra-side-view-pelican-2026-12-05",
+    "originalId": "github-xbox123z-gpt-6-2-astra-side-view-pelican-2026-12-05",
+    "kind": "timeline",
+    "title": "GPT-6.2 Astra · 侧视骑行",
+    "model": "GPT-6.2 Astra",
+    "author": "Xbox123z",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "作者用同一题面和侧视几何要求，借中转 API 分块生成三个独立版本。本件是 gpt-6.2-astra 对应的完整原 HTML，采用向右骑行的单只鹈鹕和滚动背景。隔离环境下实际观察到曲柄转动和按向右键后的调速。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/Xbox123z/pelican-bicycle/blob/f089c4eff7d42c56c9c53a7f8ad7118de300028d/astra.html",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-xbox123z-gpt-6-2-astra-side-view-pelican-2026-12-05-browser.png",
+        "source": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/astra.html",
+        "sha256": "14c4e72d8b56b829db8b0daba8390d8473a237709f2aab3e110360c80f3b9897",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "2f8a82c83bf903d64a657f5e5493586743ed4c9b16e7d60ce981edfa34445126",
+          "frameSha256": "14c4e72d8b56b829db8b0daba8390d8473a237709f2aab3e110360c80f3b9897",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Actual Chromium frame from the complete pinned author HTML, captured after loading with outbound requests denied."
+        },
+        "caption": "完整原作的浏览器运行截帧",
+        "captionEn": "Browser frame from the complete original running",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/github-xbox123z-gpt-6-2-astra-side-view-pelican-2026-12-05-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://xbox123z.github.io/pelican-bicycle/astra.html",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/astra.html",
+    "path": "/specimens/github-xbox123z-gpt-6-2-astra-side-view-pelican-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-xbox123z-gpt-6-2-astra-side-view-pelican-2026-12-05/",
+    "markdown": "/specimens/github-xbox123z-gpt-6-2-astra-side-view-pelican-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留 Xbox123z 署名。原件与作者演示公开可访问，未找到单独再分发许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Astra · A Ride in Side Profile",
+        "model": "GPT-6.2 Astra",
+        "notes": "The creator used a shared prompt and side-view geometry requirements across three independent outputs, generated in chunks through an intermediary API. This intact HTML corresponds to the gpt-6.2-astra label and depicts one rightward-riding pelican against a scrolling landscape. In isolation, the crank visibly rotated and the Right Arrow changed the cycling speed.",
+        "rights": "Credited to Xbox123z. The original and creator demo are publicly available; no separate redistribution license was located.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/Xbox123z/pelican-bicycle/blob/f089c4eff7d42c56c9c53a7f8ad7118de300028d/astra.html",
+        "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/README.md",
+        "https://github.com/Xbox123z/pelican-bicycle/commit/f089c4eff7d42c56c9c53a7f8ad7118de300028d",
+        "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/astra.html",
+        "https://xbox123z.github.io/pelican-bicycle/astra.html"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/README.md",
+      "https://github.com/Xbox123z/pelican-bicycle/commit/f089c4eff7d42c56c9c53a7f8ad7118de300028d"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "gpt-6.2-astra",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-05T11:49:18Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "f089c4eff7d42c56c9c53a7f8ad7118de300028d",
+      "sourceOriginalHtmlSha256": "2f8a82c83bf903d64a657f5e5493586743ed4c9b16e7d60ce981edfa34445126",
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-05",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/astra.html",
+      "sourceHtmlSha256": "2f8a82c83bf903d64a657f5e5493586743ed4c9b16e7d60ce981edfa34445126",
+      "frameSha256": "14c4e72d8b56b829db8b0daba8390d8473a237709f2aab3e110360c80f3b9897",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Actual Chromium frame from the complete pinned author HTML, captured after loading with outbound requests denied."
+    }
+  },
+  {
+    "id": "github-xbox123z-opus-5-5-side-view-pelican-2026-12-05",
+    "originalId": "github-xbox123z-opus-5-5-side-view-pelican-2026-12-05",
+    "kind": "timeline",
+    "title": "Claude Opus 5.5 · 侧视骑行",
+    "model": "Claude Opus 5.5",
+    "author": "Xbox123z",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "作者用同一题面和侧视几何要求，借中转 API 分块生成三个独立版本。本件是 claude-opus-5.5 对应的完整原 HTML，记录轮组、曲柄和蹬踏运动。隔离环境下实际观察到曲柄转动和按向右键后的调速。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/Xbox123z/pelican-bicycle/blob/f089c4eff7d42c56c9c53a7f8ad7118de300028d/opus.html",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-xbox123z-opus-5-5-side-view-pelican-2026-12-05-browser.png",
+        "source": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/opus.html",
+        "sha256": "1adff2ca0b0ee17f64923e20d3c3b792c247f507633ba386d02260bfb572fb7c",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "c68bdceef0ed31144d736db383b1a708589fb80700132297153da595f79c2805",
+          "frameSha256": "1adff2ca0b0ee17f64923e20d3c3b792c247f507633ba386d02260bfb572fb7c",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Actual Chromium frame from the complete pinned author HTML, captured after loading with outbound requests denied."
+        },
+        "caption": "完整原作的浏览器运行截帧",
+        "captionEn": "Browser frame from the complete original running",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/github-xbox123z-opus-5-5-side-view-pelican-2026-12-05-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://xbox123z.github.io/pelican-bicycle/opus.html",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/opus.html",
+    "path": "/specimens/github-xbox123z-opus-5-5-side-view-pelican-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-xbox123z-opus-5-5-side-view-pelican-2026-12-05/",
+    "markdown": "/specimens/github-xbox123z-opus-5-5-side-view-pelican-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留 Xbox123z 署名。原件与作者演示公开可访问，未找到单独再分发许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.5 · A Ride in Side Profile",
+        "model": "Claude Opus 5.5",
+        "notes": "The creator used a shared prompt and side-view geometry requirements across three independent outputs, generated in chunks through an intermediary API. This intact HTML corresponds to the claude-opus-5.5 label and shows wheel, crank and pedaling motion. In isolation, the crank visibly rotated and the Right Arrow changed the cycling speed.",
+        "rights": "Credited to Xbox123z. The original and creator demo are publicly available; no separate redistribution license was located.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/Xbox123z/pelican-bicycle/blob/f089c4eff7d42c56c9c53a7f8ad7118de300028d/opus.html",
+        "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/README.md",
+        "https://github.com/Xbox123z/pelican-bicycle/commit/f089c4eff7d42c56c9c53a7f8ad7118de300028d",
+        "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/opus.html",
+        "https://xbox123z.github.io/pelican-bicycle/opus.html"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/README.md",
+      "https://github.com/Xbox123z/pelican-bicycle/commit/f089c4eff7d42c56c9c53a7f8ad7118de300028d"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "claude-opus-5.5",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-05T11:49:18Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "f089c4eff7d42c56c9c53a7f8ad7118de300028d",
+      "sourceOriginalHtmlSha256": "c68bdceef0ed31144d736db383b1a708589fb80700132297153da595f79c2805",
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-05",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/opus.html",
+      "sourceHtmlSha256": "c68bdceef0ed31144d736db383b1a708589fb80700132297153da595f79c2805",
+      "frameSha256": "1adff2ca0b0ee17f64923e20d3c3b792c247f507633ba386d02260bfb572fb7c",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Actual Chromium frame from the complete pinned author HTML, captured after loading with outbound requests denied."
+    }
+  },
+  {
+    "id": "github-xbox123z-fable-5-2-side-view-failed-run-2026-12-05",
+    "originalId": "github-xbox123z-fable-5-2-side-view-failed-run-2026-12-05",
+    "kind": "timeline",
+    "title": "Claude Fable 5.2 · 侧视骑行未动的原稿",
+    "model": "Claude Fable 5.2",
+    "author": "Xbox123z",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "作者用同一侧视题面与分块 API 生成三件独立对照，本件对应新版 claude-fable-5.2。原 HTML 确实渲染出了鹈鹕和自行车，但动画触发 JavaScript 错误，曲柄保持不动。馆藏显示真实静止截帧并保留原 HTML，以记录这次生成的实际缺陷。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/Xbox123z/pelican-bicycle/blob/f089c4eff7d42c56c9c53a7f8ad7118de300028d/fable.html",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-xbox123z-fable-5-2-side-view-failed-run-2026-12-05-browser.png",
+        "source": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/fable.html",
+        "sha256": "1c768eb9899512eabb92d5803070389546c0491d819885f80e0af3ed9bae7483",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "23915420836c9a2c03c4fba3fb121576a8fcb86ad7a2bfb6eff5ff6ca77d38b7",
+          "frameSha256": "1c768eb9899512eabb92d5803070389546c0491d819885f80e0af3ed9bae7483",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Actual Chromium frame from the complete pinned author HTML, captured after loading with outbound requests denied."
+        },
+        "caption": "冻结的原作实际呈现的静止画面",
+        "captionEn": "Actual still render of the stalled original",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/github-xbox123z-fable-5-2-side-view-failed-run-2026-12-05-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://xbox123z.github.io/pelican-bicycle/fable.html",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/fable.html",
+    "path": "/specimens/github-xbox123z-fable-5-2-side-view-failed-run-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-xbox123z-fable-5-2-side-view-failed-run-2026-12-05/",
+    "markdown": "/specimens/github-xbox123z-fable-5-2-side-view-failed-run-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留 Xbox123z 署名。原件与作者演示公开可访问，未找到单独再分发许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Fable 5.2 · Side-View Ride With Stalled Motion",
+        "model": "Claude Fable 5.2",
+        "notes": "The creator generated three independent outputs from the same side-view task through a chunked API workflow. The revised claude-fable-5.2 HTML renders its pelican and bicycle, but a JavaScript error stalls the animation and crank. The actual static render and complete original HTML preserve that run’s defect.",
+        "rights": "Credited to Xbox123z. The original and creator demo are publicly available; no separate redistribution license was located.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/Xbox123z/pelican-bicycle/blob/f089c4eff7d42c56c9c53a7f8ad7118de300028d/fable.html",
+        "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/fable.html",
+        "https://xbox123z.github.io/pelican-bicycle/fable.html",
+        "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/README.md",
+        "https://github.com/Xbox123z/pelican-bicycle/commit/f089c4eff7d42c56c9c53a7f8ad7118de300028d"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Fable 5.2"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/README.md",
+      "https://github.com/Xbox123z/pelican-bicycle/commit/f089c4eff7d42c56c9c53a7f8ad7118de300028d"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "claude-fable-5.2",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-05T11:49:18Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "f089c4eff7d42c56c9c53a7f8ad7118de300028d",
+      "sourceOriginalHtmlSha256": "23915420836c9a2c03c4fba3fb121576a8fcb86ad7a2bfb6eff5ff6ca77d38b7",
+      "previewOnly": true,
+      "sourceRuntimeDefect": "dt is not defined before first crank movement"
+    },
+    "sourcePublicationDate": "2026-12-05",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/fable.html",
+      "sourceHtmlSha256": "23915420836c9a2c03c4fba3fb121576a8fcb86ad7a2bfb6eff5ff6ca77d38b7",
+      "frameSha256": "1c768eb9899512eabb92d5803070389546c0491d819885f80e0af3ed9bae7483",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Actual Chromium frame from the complete pinned author HTML, captured after loading with outbound requests denied."
+    }
+  },
+  {
+    "id": "github-gkapusta-ride-the-pelican-benchmark-2026-12-05",
+    "originalId": "github-gkapusta-ride-the-pelican-benchmark-2026-12-05",
+    "kind": "timeline",
+    "title": "Claude Fable 5.2 · 骑进鹈鹕评测",
+    "model": "Claude Fable 5.2",
+    "author": "gkapusta",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "在华沙收集鲱鱼，升级鹈鹕画法和骑行性能，并与骑独轮车的驯鹿竞速；其中的型号为游戏虚构。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/gkapusta/advent-of-slop-05-pelican-on-a-bike/blob/b6fdbc3612a0a916a8b7c3162cc0d13db1942890/README.md",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-gkapusta-ride-the-pelican-benchmark-2026-12-05-browser.png",
+        "source": "https://gkapusta.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "sha256": "39a70e2623debf64a1480e39062a952ae31c55ed6bda87162c027985a9437413",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "8f866b93d0497d405e6b56082ede1a21ecb7e565367a787d9f82c30f25090a2c",
+          "frameSha256": "39a70e2623debf64a1480e39062a952ae31c55ed6bda87162c027985a9437413",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+        },
+        "caption": "完整原作实际运行截帧",
+        "captionEn": "Actual frame from the complete original running",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-gkapusta-ride-the-pelican-benchmark-2026-12-05-author.png",
+        "source": "https://raw.githubusercontent.com/gkapusta/advent-of-slop-05-pelican-on-a-bike/b6fdbc3612a0a916a8b7c3162cc0d13db1942890/public/preview.png",
+        "sha256": "dfc1a41f5ef1fe5fc0faac5a70bb91bd4049098a067f7110d6159011b67ab5d0",
+        "detailOnly": true,
+        "caption": "作者发布的原始预览",
+        "captionEn": "Original creator preview",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/github-gkapusta-ride-the-pelican-benchmark-2026-12-05-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://gkapusta.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "sourceCodeUrl": "https://gkapusta.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "/specimens/github-gkapusta-ride-the-pelican-benchmark-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-gkapusta-ride-the-pelican-benchmark-2026-12-05/",
+    "markdown": "/specimens/github-gkapusta-ride-the-pelican-benchmark-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留 gkapusta 署名。原作公开可访问，未找到该项目独立再分发许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Fable 5.2 · Ride the Pelican Benchmark",
+        "model": "Claude Fable 5.2",
+        "notes": "Collect herring in Warsaw to upgrade the pelican’s drawing and riding ability, then race a reindeer on a unicycle. The model tiers are fictional.",
+        "rights": "Credited to gkapusta. The public project did not list a separate redistribution license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/gkapusta/advent-of-slop-05-pelican-on-a-bike/blob/b6fdbc3612a0a916a8b7c3162cc0d13db1942890/README.md",
+        "https://github.com/gkapusta/advent-of-slop-05-pelican-on-a-bike/commit/b6fdbc3612a0a916a8b7c3162cc0d13db1942890",
+        "https://gkapusta.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "https://gkapusta.github.io/advent-of-slop-05-pelican-on-a-bike/preview.png",
+        "https://advent-of-slop.quesma.com/day/5/",
+        "https://advent-of-slop.quesma.com/api/entries?day=5",
+        "https://raw.githubusercontent.com/gkapusta/advent-of-slop-05-pelican-on-a-bike/b6fdbc3612a0a916a8b7c3162cc0d13db1942890/public/preview.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Fable 5.2"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/gkapusta/advent-of-slop-05-pelican-on-a-bike/blob/b6fdbc3612a0a916a8b7c3162cc0d13db1942890/README.md",
+      "https://github.com/gkapusta/advent-of-slop-05-pelican-on-a-bike/commit/b6fdbc3612a0a916a8b7c3162cc0d13db1942890",
+      "https://advent-of-slop.quesma.com/api/entries?day=5"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Fable 5.2",
+      "sourceHarness": "Claude Code",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-05T10:15:06Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "b6fdbc3612a0a916a8b7c3162cc0d13db1942890",
+      "sourceOriginalHtmlSha256": "8f866b93d0497d405e6b56082ede1a21ecb7e565367a787d9f82c30f25090a2c",
+      "sourceSubmissionId": 75,
+      "previewOnly": true,
+      "effort": "high",
+      "sourceEffort": "high"
+    },
+    "sourcePublicationDate": "2026-12-05",
+    "frameProvenance": {
+      "sourceHtml": "https://gkapusta.github.io/advent-of-slop-05-pelican-on-a-bike/",
+      "sourceHtmlSha256": "8f866b93d0497d405e6b56082ede1a21ecb7e565367a787d9f82c30f25090a2c",
+      "frameSha256": "39a70e2623debf64a1480e39062a952ae31c55ed6bda87162c027985a9437413",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+    }
+  },
+  {
+    "id": "github-stared-vistula-pixel-ride-2026-12-05",
+    "originalId": "github-stared-vistula-pixel-ride-2026-12-05",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · 维斯瓦河像素骑行",
+    "model": "Qwen4-35B-A3B",
+    "author": "stared",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "作者用 UD-Q4_K_XL 量化模型和 OpenCode 制作华沙像素骑行游戏。可选起点、变道、调速和捡金币。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/stared/advent-of-slop-05-pelican-on-a-bike/blob/5f41c10f005a2e37b51a98358449b440ff48bddf/README.md",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-stared-vistula-pixel-ride-2026-12-05-browser.png",
+        "source": "https://stared.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "sha256": "9d4681186000eb432fc572053221fe3611127610106ec63aa5bddf14216fa8bc",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "5b7cd044bf9d8c72b1f8cc79678b6996fbf25be96e6bbf35e80dfb6cb6a0f1e1",
+          "frameSha256": "9d4681186000eb432fc572053221fe3611127610106ec63aa5bddf14216fa8bc",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+        },
+        "caption": "完整原作实际运行截帧",
+        "captionEn": "Actual frame from the complete original running",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-stared-vistula-pixel-ride-2026-12-05-author.png",
+        "source": "https://raw.githubusercontent.com/stared/advent-of-slop-05-pelican-on-a-bike/5f41c10f005a2e37b51a98358449b440ff48bddf/public/preview.png",
+        "sha256": "a2656b5721f5e269e075ca5f5acdef68879399e39d727b28679f4128e68a6962",
+        "detailOnly": true,
+        "caption": "作者发布的原始预览",
+        "captionEn": "Original creator preview",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/github-stared-vistula-pixel-ride-2026-12-05-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://stared.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "sourceCodeUrl": "https://stared.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "/specimens/github-stared-vistula-pixel-ride-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-stared-vistula-pixel-ride-2026-12-05/",
+    "markdown": "/specimens/github-stared-vistula-pixel-ride-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留 stared 署名。原作公开可访问，未找到该项目独立再分发许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · Pixel Ride Along the Vistula",
+        "model": "Qwen4-35B-A3B",
+        "notes": "The creator used the UD-Q4_K_XL quantization and OpenCode for a Warsaw cycling game with selectable starting points, lane changes, speed control and coins.",
+        "rights": "Credited to stared. The public project did not list a separate redistribution license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/stared/advent-of-slop-05-pelican-on-a-bike/blob/5f41c10f005a2e37b51a98358449b440ff48bddf/README.md",
+        "https://github.com/stared/advent-of-slop-05-pelican-on-a-bike/commit/5f41c10f005a2e37b51a98358449b440ff48bddf",
+        "https://stared.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "https://p.migdal.pl/advent-of-slop-05-pelican-on-a-bike/preview.png",
+        "https://advent-of-slop.quesma.com/day/5/",
+        "https://advent-of-slop.quesma.com/api/entries?day=5",
+        "https://raw.githubusercontent.com/stared/advent-of-slop-05-pelican-on-a-bike/5f41c10f005a2e37b51a98358449b440ff48bddf/public/preview.png",
+        "https://news.ycombinator.com/item?id=50773801"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/stared/advent-of-slop-05-pelican-on-a-bike/blob/5f41c10f005a2e37b51a98358449b440ff48bddf/README.md",
+      "https://github.com/stared/advent-of-slop-05-pelican-on-a-bike/commit/5f41c10f005a2e37b51a98358449b440ff48bddf",
+      "https://advent-of-slop.quesma.com/api/entries?day=5"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B UD-Q4_K_XL (llama.cpp), OpenCode",
+      "sourceHarness": "OpenCode",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-05T12:00:03Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "5f41c10f005a2e37b51a98358449b440ff48bddf",
+      "sourceOriginalHtmlSha256": "5b7cd044bf9d8c72b1f8cc79678b6996fbf25be96e6bbf35e80dfb6cb6a0f1e1",
+      "sourceSubmissionId": 76,
+      "previewOnly": true,
+      "sourceQuantization": "UD-Q4_K_XL"
+    },
+    "sourcePublicationDate": "2026-12-05",
+    "frameProvenance": {
+      "sourceHtml": "https://stared.github.io/advent-of-slop-05-pelican-on-a-bike/",
+      "sourceHtmlSha256": "5b7cd044bf9d8c72b1f8cc79678b6996fbf25be96e6bbf35e80dfb6cb6a0f1e1",
+      "frameSha256": "9d4681186000eb432fc572053221fe3611127610106ec63aa5bddf14216fa8bc",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+    }
+  },
+  {
+    "id": "github-ogrodmichal-qwop-pelican-city-2026-12-05",
+    "originalId": "github-ogrodmichal-qwop-pelican-city-2026-12-05",
+    "kind": "timeline",
+    "title": "Claude Fable 5.2 · 鹈鹕双腿平衡骑行",
+    "model": "Claude Fable 5.2",
+    "author": "OgrodMichal",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "玩家分别控制双腿，并调整重心防止头重脚轻的鹈鹕摔车；原作有三套画风。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/OgrodMichal/advent-of-slop-05-pelican-on-a-bike/blob/864d55a53d5c78b0be654c349ece54993889a305/README.md",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-ogrodmichal-qwop-pelican-city-2026-12-05-browser.png",
+        "source": "https://ogrodmichal.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "sha256": "d463c4da15e1b8818a87674ec4fe52f916b08f4b05c07fcada1b7044752f34fb",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "c0347c426f66ab1f8ad17ea963223b280052842fa7710cebcdbd01a3ebdf6167",
+          "frameSha256": "d463c4da15e1b8818a87674ec4fe52f916b08f4b05c07fcada1b7044752f34fb",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+        },
+        "caption": "完整原作实际运行截帧",
+        "captionEn": "Actual frame from the complete original running",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-ogrodmichal-qwop-pelican-city-2026-12-05-author.png",
+        "source": "https://raw.githubusercontent.com/OgrodMichal/advent-of-slop-05-pelican-on-a-bike/864d55a53d5c78b0be654c349ece54993889a305/public/preview.png",
+        "sha256": "7ed7099bb3ae14a0d57a0b8d5e8d498d5e59fbf742037d6feb04d4bfbefa123a",
+        "detailOnly": true,
+        "caption": "作者发布的原始预览",
+        "captionEn": "Original creator preview",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/github-ogrodmichal-qwop-pelican-city-2026-12-05-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://ogrodmichal.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "sourceCodeUrl": "https://ogrodmichal.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "/specimens/github-ogrodmichal-qwop-pelican-city-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-ogrodmichal-qwop-pelican-city-2026-12-05/",
+    "markdown": "/specimens/github-ogrodmichal-qwop-pelican-city-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留 OgrodMichal 署名。原作公开可访问，未找到该项目独立再分发许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Fable 5.2 · QWOP-Style Pelican City Ride",
+        "model": "Claude Fable 5.2",
+        "notes": "Pedal each leg and shift the rider’s weight to prevent a top-heavy pelican from falling, with three visual styles.",
+        "rights": "Credited to OgrodMichal. The public project did not list a separate redistribution license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/OgrodMichal/advent-of-slop-05-pelican-on-a-bike/blob/864d55a53d5c78b0be654c349ece54993889a305/README.md",
+        "https://github.com/OgrodMichal/advent-of-slop-05-pelican-on-a-bike/commit/864d55a53d5c78b0be654c349ece54993889a305",
+        "https://ogrodmichal.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "https://ogrodmichal.github.io/advent-of-slop-05-pelican-on-a-bike/preview.png",
+        "https://advent-of-slop.quesma.com/day/5/",
+        "https://advent-of-slop.quesma.com/api/entries?day=5",
+        "https://raw.githubusercontent.com/OgrodMichal/advent-of-slop-05-pelican-on-a-bike/864d55a53d5c78b0be654c349ece54993889a305/public/preview.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Fable 5.2"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/OgrodMichal/advent-of-slop-05-pelican-on-a-bike/blob/864d55a53d5c78b0be654c349ece54993889a305/README.md",
+      "https://github.com/OgrodMichal/advent-of-slop-05-pelican-on-a-bike/commit/864d55a53d5c78b0be654c349ece54993889a305",
+      "https://advent-of-slop.quesma.com/api/entries?day=5"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Fable 5.2",
+      "sourceHarness": "Claude Code",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-05T23:38:18Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "864d55a53d5c78b0be654c349ece54993889a305",
+      "sourceOriginalHtmlSha256": "c0347c426f66ab1f8ad17ea963223b280052842fa7710cebcdbd01a3ebdf6167",
+      "sourceSubmissionId": 84,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-05",
+    "frameProvenance": {
+      "sourceHtml": "https://ogrodmichal.github.io/advent-of-slop-05-pelican-on-a-bike/",
+      "sourceHtmlSha256": "c0347c426f66ab1f8ad17ea963223b280052842fa7710cebcdbd01a3ebdf6167",
+      "frameSha256": "d463c4da15e1b8818a87674ec4fe52f916b08f4b05c07fcada1b7044752f34fb",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+    }
+  },
+  {
+    "id": "github-julianvolodia-rear-view-pedaling-2026-12-05",
+    "originalId": "github-julianvolodia-rear-view-pedaling-2026-12-05",
+    "kind": "timeline",
+    "title": "Claude Haiku 5.5 · 鹈鹕背视骑行",
+    "model": "Claude Haiku 5.5",
+    "author": "JulianVolodia",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "相机从后方跟随骑车的单只鹈鹕。左右脚交替踩踏，还可以维持平衡和刹车。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/JulianVolodia/advent-of-slop-05-pelican-on-a-bike/blob/2216d1f68f80cee0d958caf403e8d31db6f9135e/README.md",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-julianvolodia-rear-view-pedaling-2026-12-05-browser.png",
+        "source": "https://julianvolodia.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "sha256": "d59543bc1a599195a420a0530120f3dd6d41feea709f82b45446525bf324f871",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "c8457e13fa18bf456c6992e725a460c4e4ece302bb257c36e4599c011cda4173",
+          "frameSha256": "d59543bc1a599195a420a0530120f3dd6d41feea709f82b45446525bf324f871",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+        },
+        "caption": "完整原作实际运行截帧",
+        "captionEn": "Actual frame from the complete original running",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-julianvolodia-rear-view-pedaling-2026-12-05-author.png",
+        "source": "https://raw.githubusercontent.com/JulianVolodia/advent-of-slop-05-pelican-on-a-bike/2216d1f68f80cee0d958caf403e8d31db6f9135e/public/preview.png",
+        "sha256": "3a374bab039b5ef64c061f08f7bfed6c2262b04adff72af78d7babfd588043c2",
+        "detailOnly": true,
+        "caption": "作者发布的原始预览",
+        "captionEn": "Original creator preview",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/github-julianvolodia-rear-view-pedaling-2026-12-05-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://julianvolodia.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "sourceCodeUrl": "https://julianvolodia.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "/specimens/github-julianvolodia-rear-view-pedaling-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-julianvolodia-rear-view-pedaling-2026-12-05/",
+    "markdown": "/specimens/github-julianvolodia-rear-view-pedaling-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留 JulianVolodia 署名。原作公开可访问，未找到该项目独立再分发许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Haiku 5.5 · Rear-View Pelican Cycling",
+        "model": "Claude Haiku 5.5",
+        "notes": "The camera follows a single pelican down a winding road. Players alternate pedals, balance and brake.",
+        "rights": "Credited to JulianVolodia. The public project did not list a separate redistribution license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/JulianVolodia/advent-of-slop-05-pelican-on-a-bike/blob/2216d1f68f80cee0d958caf403e8d31db6f9135e/README.md",
+        "https://github.com/JulianVolodia/advent-of-slop-05-pelican-on-a-bike/commit/2216d1f68f80cee0d958caf403e8d31db6f9135e",
+        "https://julianvolodia.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "https://julianvolodia.github.io/advent-of-slop-05-pelican-on-a-bike/preview.png",
+        "https://advent-of-slop.quesma.com/day/5/",
+        "https://advent-of-slop.quesma.com/api/entries?day=5",
+        "https://raw.githubusercontent.com/JulianVolodia/advent-of-slop-05-pelican-on-a-bike/2216d1f68f80cee0d958caf403e8d31db6f9135e/public/preview.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Haiku 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/JulianVolodia/advent-of-slop-05-pelican-on-a-bike/blob/2216d1f68f80cee0d958caf403e8d31db6f9135e/README.md",
+      "https://github.com/JulianVolodia/advent-of-slop-05-pelican-on-a-bike/commit/2216d1f68f80cee0d958caf403e8d31db6f9135e",
+      "https://advent-of-slop.quesma.com/api/entries?day=5"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Haiku 5.5 (claude-haiku-5-5)",
+      "sourceHarness": "Claude Code",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-05T09:38:13Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "2216d1f68f80cee0d958caf403e8d31db6f9135e",
+      "sourceOriginalHtmlSha256": "c8457e13fa18bf456c6992e725a460c4e4ece302bb257c36e4599c011cda4173",
+      "sourceSubmissionId": 74,
+      "previewOnly": true,
+      "effort": "medium",
+      "sourceEffort": "medium"
+    },
+    "sourcePublicationDate": "2026-12-05",
+    "frameProvenance": {
+      "sourceHtml": "https://julianvolodia.github.io/advent-of-slop-05-pelican-on-a-bike/",
+      "sourceHtmlSha256": "c8457e13fa18bf456c6992e725a460c4e4ece302bb257c36e4599c011cda4173",
+      "frameSha256": "d59543bc1a599195a420a0530120f3dd6d41feea709f82b45446525bf324f871",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+    }
+  },
+  {
+    "id": "github-zovix-holiday-paperboy-2026-12-05",
+    "originalId": "github-zovix-holiday-paperboy-2026-12-05",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · 鹈鹕雪夜送礼",
+    "model": "Qwen4-35B-A3B",
+    "author": "Zovix",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "鹈鹕在雪夜骑车，玩家对准移动中的邻居门阶，在倒计时结束前把礼物投送到位。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/Zovix/advent-of-slop-05-pelican-on-a-bike/blob/922e80bd65e6a7c82b37df5ca9a643c76ba4e837/README.md",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-zovix-holiday-paperboy-2026-12-05-browser.png",
+        "source": "https://zovix.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "sha256": "7c9970ed038230a119f122ec4e7a6ad8b43f44022bcf68f9c2d4c39b3e93faf0",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "a52fcd8f93957dfcb56ffaac26e37c33c582a8044697362cebbbfcd8293c6a71",
+          "frameSha256": "7c9970ed038230a119f122ec4e7a6ad8b43f44022bcf68f9c2d4c39b3e93faf0",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+        },
+        "caption": "完整原作实际运行截帧",
+        "captionEn": "Actual frame from the complete original running",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-zovix-holiday-paperboy-2026-12-05-author.png",
+        "source": "https://raw.githubusercontent.com/Zovix/advent-of-slop-05-pelican-on-a-bike/922e80bd65e6a7c82b37df5ca9a643c76ba4e837/public/preview.png",
+        "sha256": "79b50fbb1d067bab86c4c77edd886be8824d0fe3c13630cd2b551bb995f193ce",
+        "detailOnly": true,
+        "caption": "作者发布的原始预览",
+        "captionEn": "Original creator preview",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/github-zovix-holiday-paperboy-2026-12-05-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://zovix.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "sourceCodeUrl": "https://zovix.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "/specimens/github-zovix-holiday-paperboy-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-zovix-holiday-paperboy-2026-12-05/",
+    "markdown": "/specimens/github-zovix-holiday-paperboy-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留 Zovix 署名。原作公开可访问，未找到该项目独立再分发许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · Pelican Holiday Paperboy",
+        "model": "Qwen4-35B-A3B",
+        "notes": "A pelican cycles through a snowy night. Players aim gifts at moving doorsteps and deliver them before time runs out.",
+        "rights": "Credited to Zovix. The public project did not list a separate redistribution license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/Zovix/advent-of-slop-05-pelican-on-a-bike/blob/922e80bd65e6a7c82b37df5ca9a643c76ba4e837/README.md",
+        "https://github.com/Zovix/advent-of-slop-05-pelican-on-a-bike/commit/922e80bd65e6a7c82b37df5ca9a643c76ba4e837",
+        "https://zovix.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "https://zovix.github.io/advent-of-slop-05-pelican-on-a-bike/preview.png",
+        "https://advent-of-slop.quesma.com/day/5/",
+        "https://advent-of-slop.quesma.com/api/entries?day=5",
+        "https://raw.githubusercontent.com/Zovix/advent-of-slop-05-pelican-on-a-bike/922e80bd65e6a7c82b37df5ca9a643c76ba4e837/public/preview.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/Zovix/advent-of-slop-05-pelican-on-a-bike/blob/922e80bd65e6a7c82b37df5ca9a643c76ba4e837/README.md",
+      "https://github.com/Zovix/advent-of-slop-05-pelican-on-a-bike/commit/922e80bd65e6a7c82b37df5ca9a643c76ba4e837",
+      "https://advent-of-slop.quesma.com/api/entries?day=5"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B-NVFP4 (Basalt), PI",
+      "sourceHarness": "pi",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-05T15:03:03Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "922e80bd65e6a7c82b37df5ca9a643c76ba4e837",
+      "sourceOriginalHtmlSha256": "a52fcd8f93957dfcb56ffaac26e37c33c582a8044697362cebbbfcd8293c6a71",
+      "sourceSubmissionId": 79,
+      "previewOnly": true,
+      "sourceQuantization": "NVFP4 (Basalt)"
+    },
+    "sourcePublicationDate": "2026-12-05",
+    "frameProvenance": {
+      "sourceHtml": "https://zovix.github.io/advent-of-slop-05-pelican-on-a-bike/",
+      "sourceHtmlSha256": "a52fcd8f93957dfcb56ffaac26e37c33c582a8044697362cebbbfcd8293c6a71",
+      "frameSha256": "7c9970ed038230a119f122ec4e7a6ad8b43f44022bcf68f9c2d4c39b3e93faf0",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+    }
+  },
+  {
+    "id": "github-ripsota-warsaw-christmas-tale-2026-12-05",
+    "originalId": "github-ripsota-warsaw-christmas-tale-2026-12-05",
+    "kind": "timeline",
+    "title": "Gemini 4 Hydrogen · 鹈鹕的华沙圣诞故事",
+    "model": "Gemini 4 Hydrogen",
+    "author": "Ripsota",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "在节日华沙骑车，与市民对话并寻找圣诞鲤鱼。隔离截帧使用后备字体，原页面及字体证据已保留。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/Ripsota/advent-of-slop-05-pelican-on-a-bike/blob/b3dd6131f931e223481dd4260d663d0e10680aaa/README.md",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-ripsota-warsaw-christmas-tale-2026-12-05-browser.png",
+        "source": "https://ripsota.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "sha256": "f80d0e0ef077731229fc944fed99f65afa035ce9358655191256240bcb4aa197",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "fdcf2f6f8fc7a27973654a937da7bc7f2d18f17fce0d7be421e0efd54e41b7b2",
+          "frameSha256": "f80d0e0ef077731229fc944fed99f65afa035ce9358655191256240bcb4aa197",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+        },
+        "caption": "完整原作实际运行截帧",
+        "captionEn": "Actual frame from the complete original running",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-ripsota-warsaw-christmas-tale-2026-12-05-author.png",
+        "source": "https://raw.githubusercontent.com/Ripsota/advent-of-slop-05-pelican-on-a-bike/b3dd6131f931e223481dd4260d663d0e10680aaa/public/preview.png",
+        "sha256": "51c436d6e6516f2707a1ad3f9cc17960c2b511a928e3b0e651f9fc54cdc876f9",
+        "detailOnly": true,
+        "caption": "作者发布的原始预览",
+        "captionEn": "Original creator preview",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/github-ripsota-warsaw-christmas-tale-2026-12-05-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://ripsota.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "sourceCodeUrl": "https://ripsota.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "/specimens/github-ripsota-warsaw-christmas-tale-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-ripsota-warsaw-christmas-tale-2026-12-05/",
+    "markdown": "/specimens/github-ripsota-warsaw-christmas-tale-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留 Ripsota 署名。原作公开可访问，未找到该项目独立再分发许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Hydrogen · A Cosy Warsaw Christmas Tale",
+        "model": "Gemini 4 Hydrogen",
+        "notes": "Cycle through festive Warsaw, talk to residents and find a Christmas carp. The isolated capture used fallback fonts; the original page and font evidence are preserved.",
+        "rights": "Credited to Ripsota. The public project did not list a separate redistribution license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/Ripsota/advent-of-slop-05-pelican-on-a-bike/blob/b3dd6131f931e223481dd4260d663d0e10680aaa/README.md",
+        "https://github.com/Ripsota/advent-of-slop-05-pelican-on-a-bike/commit/b3dd6131f931e223481dd4260d663d0e10680aaa",
+        "https://ripsota.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "https://ripsota.github.io/advent-of-slop-05-pelican-on-a-bike/preview.png",
+        "https://advent-of-slop.quesma.com/day/5/",
+        "https://advent-of-slop.quesma.com/api/entries?day=5",
+        "https://raw.githubusercontent.com/Ripsota/advent-of-slop-05-pelican-on-a-bike/b3dd6131f931e223481dd4260d663d0e10680aaa/public/preview.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Hydrogen"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/Ripsota/advent-of-slop-05-pelican-on-a-bike/blob/b3dd6131f931e223481dd4260d663d0e10680aaa/README.md",
+      "https://github.com/Ripsota/advent-of-slop-05-pelican-on-a-bike/commit/b3dd6131f931e223481dd4260d663d0e10680aaa",
+      "https://advent-of-slop.quesma.com/api/entries?day=5"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini 4 Hydrogen (High)",
+      "sourceHarness": "Antigravity",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-05T15:41:08Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "b3dd6131f931e223481dd4260d663d0e10680aaa",
+      "sourceOriginalHtmlSha256": "fdcf2f6f8fc7a27973654a937da7bc7f2d18f17fce0d7be421e0efd54e41b7b2",
+      "sourceSubmissionId": 80,
+      "previewOnly": true,
+      "effort": "high",
+      "sourceEffort": "high"
+    },
+    "sourcePublicationDate": "2026-12-05",
+    "frameProvenance": {
+      "sourceHtml": "https://ripsota.github.io/advent-of-slop-05-pelican-on-a-bike/",
+      "sourceHtmlSha256": "fdcf2f6f8fc7a27973654a937da7bc7f2d18f17fce0d7be421e0efd54e41b7b2",
+      "frameSha256": "f80d0e0ef077731229fc944fed99f65afa035ce9358655191256240bcb4aa197",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+    }
+  },
+  {
+    "id": "github-tmac1973-christmas-punk-stage-show-2026-12-05",
+    "originalId": "github-tmac1973-christmas-punk-stage-show-2026-12-05",
+    "kind": "timeline",
+    "title": "Gemini 4 Neon · 鹈鹕圣诞朋克舞台",
+    "model": "Gemini 4 Neon",
+    "author": "tmac1973",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "四幕舞台以鹈鹕骑车开场，再切到后台、乐队和飞离。Gemini 用于代码与视觉，ACE-Step 生成的完整原曲一并保存。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/tmac1973/advent-of-slop-05-pelican-on-a-bike/blob/be5cb2ed5302ad8d22c65ccee34d9fee6fa10462/README.md",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-tmac1973-christmas-punk-stage-show-2026-12-05-browser.png",
+        "source": "https://tmac1973.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "sha256": "73f92ddc1f896c2420c519daeb595ae01f278ca3d1fab138f191363badc3df1f",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "f06fa80b1beb309780885837bfd4fa20e659021d04342943bb0535d8e257cd7f",
+          "frameSha256": "73f92ddc1f896c2420c519daeb595ae01f278ca3d1fab138f191363badc3df1f",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+        },
+        "caption": "完整原作实际运行截帧",
+        "captionEn": "Actual frame from the complete original running",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-tmac1973-christmas-punk-stage-show-2026-12-05-author.png",
+        "source": "https://raw.githubusercontent.com/tmac1973/advent-of-slop-05-pelican-on-a-bike/be5cb2ed5302ad8d22c65ccee34d9fee6fa10462/public/preview.png",
+        "sha256": "05ede23f8f7a7ba7579f74b00d9521af54260d62ae6c4c6076af6e30e1037bc5",
+        "detailOnly": true,
+        "caption": "作者发布的原始预览",
+        "captionEn": "Original creator preview",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-tmac1973-christmas-punk-stage-show-2026-12-05-author.mp3",
+        "source": "https://raw.githubusercontent.com/tmac1973/advent-of-slop-05-pelican-on-a-bike/be5cb2ed5302ad8d22c65ccee34d9fee6fa10462/public/no-more-bikes.mp3",
+        "sha256": "134d9f5f86b9b9d9c264d6c3f04072429a319427780f6116303cea4bf053d37d",
+        "detailOnly": true,
+        "caption": "完整原曲",
+        "captionEn": "Complete original song",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/github-tmac1973-christmas-punk-stage-show-2026-12-05-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://tmac1973.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "sourceCodeUrl": "https://tmac1973.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "/specimens/github-tmac1973-christmas-punk-stage-show-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-tmac1973-christmas-punk-stage-show-2026-12-05/",
+    "markdown": "/specimens/github-tmac1973-christmas-punk-stage-show-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留 tmac1973 署名。原作公开可访问，未找到该项目独立再分发许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Neon · Pelican Christmas Punk Stage Show",
+        "model": "Gemini 4 Neon",
+        "notes": "A four-act stage show opens with a bicycle ride, then moves backstage, into a band performance and into flight. Gemini handled code and visuals; the complete original ACE-Step track is retained.",
+        "rights": "Credited to tmac1973. The public project did not list a separate redistribution license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/tmac1973/advent-of-slop-05-pelican-on-a-bike/blob/be5cb2ed5302ad8d22c65ccee34d9fee6fa10462/README.md",
+        "https://github.com/tmac1973/advent-of-slop-05-pelican-on-a-bike/commit/be5cb2ed5302ad8d22c65ccee34d9fee6fa10462",
+        "https://tmac1973.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "https://tmac1973.github.io/advent-of-slop-05-pelican-on-a-bike/preview.png",
+        "https://advent-of-slop.quesma.com/day/5/",
+        "https://advent-of-slop.quesma.com/api/entries?day=5",
+        "https://raw.githubusercontent.com/tmac1973/advent-of-slop-05-pelican-on-a-bike/be5cb2ed5302ad8d22c65ccee34d9fee6fa10462/public/preview.png",
+        "https://raw.githubusercontent.com/tmac1973/advent-of-slop-05-pelican-on-a-bike/be5cb2ed5302ad8d22c65ccee34d9fee6fa10462/public/no-more-bikes.mp3"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Neon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/tmac1973/advent-of-slop-05-pelican-on-a-bike/blob/be5cb2ed5302ad8d22c65ccee34d9fee6fa10462/README.md",
+      "https://github.com/tmac1973/advent-of-slop-05-pelican-on-a-bike/commit/be5cb2ed5302ad8d22c65ccee34d9fee6fa10462",
+      "https://advent-of-slop.quesma.com/api/entries?day=5"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini Neon/Ace-Step Antigravity",
+      "sourceHarness": "Antigravity",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-05T17:35:58Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "be5cb2ed5302ad8d22c65ccee34d9fee6fa10462",
+      "sourceOriginalHtmlSha256": "f06fa80b1beb309780885837bfd4fa20e659021d04342943bb0535d8e257cd7f",
+      "sourceSubmissionId": 82,
+      "previewOnly": true,
+      "sourceAudioModel": "ACE-Step 1.5 XL SFT (ace-step-xl-sft)"
+    },
+    "sourcePublicationDate": "2026-12-05",
+    "frameProvenance": {
+      "sourceHtml": "https://tmac1973.github.io/advent-of-slop-05-pelican-on-a-bike/",
+      "sourceHtmlSha256": "f06fa80b1beb309780885837bfd4fa20e659021d04342943bb0535d8e257cd7f",
+      "frameSha256": "73f92ddc1f896c2420c519daeb595ae01f278ca3d1fab138f191363badc3df1f",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+    }
+  },
+  {
+    "id": "github-luxipux-neon-museum-2026-12-05",
+    "originalId": "github-luxipux-neon-museum-2026-12-05",
+    "kind": "timeline",
+    "title": "Claude Opus 5.5 · 霓虹鹈鹕骑车博物馆",
+    "model": "Claude Opus 5.5",
+    "author": "luxipux",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "赛博风博物馆包含原创 SVG、找瑕疵游戏、零件拼装与剧情内的虚构评分。整个生成的交互项目归为一件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/luxipux/advent-of-slop-05-pelican-on-a-bike/blob/b13e0ca502b08efbff2bc87abc85a8e0b0038422/README.md",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-luxipux-neon-museum-2026-12-05-browser.png",
+        "source": "https://luxipux.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "sha256": "893a84a19eb57281419be3e63eae79ad25ad64a4dcaa107d1b9a66734e0d68c8",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "447d40ba3e5f6cdd55ad7c6ff3d286ea32db007695bef943ec132c30888001fa",
+          "frameSha256": "893a84a19eb57281419be3e63eae79ad25ad64a4dcaa107d1b9a66734e0d68c8",
+          "viewport": {
+            "width": 1200,
+            "height": 800
+          },
+          "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+        },
+        "caption": "完整原作实际运行截帧",
+        "captionEn": "Actual frame from the complete original running",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-06-1500-daily/github-luxipux-neon-museum-2026-12-05-author.png",
+        "source": "https://raw.githubusercontent.com/luxipux/advent-of-slop-05-pelican-on-a-bike/b13e0ca502b08efbff2bc87abc85a8e0b0038422/public/preview.png",
+        "sha256": "4fb7aa4a5aaacb56ed3285e61caed657416beb2ddf60b0d91b135f1ee6316375",
+        "detailOnly": true,
+        "caption": "作者发布的原始预览",
+        "captionEn": "Original creator preview",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-06-1500-daily/github-luxipux-neon-museum-2026-12-05-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://luxipux.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "sourceCodeUrl": "https://luxipux.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "/specimens/github-luxipux-neon-museum-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-luxipux-neon-museum-2026-12-05/",
+    "markdown": "/specimens/github-luxipux-neon-museum-2026-12-05/index.md",
+    "updated": "2026-12-06",
+    "rights": "保留 luxipux 署名。原作公开可访问，未找到该项目独立再分发许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.5 · Neon Museum of Pelicans on Bicycles",
+        "model": "Claude Opus 5.5",
+        "notes": "A cyberpunk exhibit with original SVGs, a flaw-finding game, a parts workshop and fictional ratings. The generated interactive project is archived as one work.",
+        "rights": "Credited to luxipux. The public project did not list a separate redistribution license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/luxipux/advent-of-slop-05-pelican-on-a-bike/blob/b13e0ca502b08efbff2bc87abc85a8e0b0038422/README.md",
+        "https://github.com/luxipux/advent-of-slop-05-pelican-on-a-bike/commit/b13e0ca502b08efbff2bc87abc85a8e0b0038422",
+        "https://luxipux.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "https://luxipux.github.io/advent-of-slop-05-pelican-on-a-bike/preview.png",
+        "https://advent-of-slop.quesma.com/day/5/",
+        "https://advent-of-slop.quesma.com/api/entries?day=5",
+        "https://raw.githubusercontent.com/luxipux/advent-of-slop-05-pelican-on-a-bike/b13e0ca502b08efbff2bc87abc85a8e0b0038422/public/preview.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/luxipux/advent-of-slop-05-pelican-on-a-bike/blob/b13e0ca502b08efbff2bc87abc85a8e0b0038422/README.md",
+      "https://github.com/luxipux/advent-of-slop-05-pelican-on-a-bike/commit/b13e0ca502b08efbff2bc87abc85a8e0b0038422",
+      "https://advent-of-slop.quesma.com/api/entries?day=5"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.5 (claude-opus-5-5)",
+      "sourceHarness": "Claude Code",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-05T13:22:48Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "b13e0ca502b08efbff2bc87abc85a8e0b0038422",
+      "sourceOriginalHtmlSha256": "447d40ba3e5f6cdd55ad7c6ff3d286ea32db007695bef943ec132c30888001fa",
+      "sourceSubmissionId": 77,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-05",
+    "frameProvenance": {
+      "sourceHtml": "https://luxipux.github.io/advent-of-slop-05-pelican-on-a-bike/",
+      "sourceHtmlSha256": "447d40ba3e5f6cdd55ad7c6ff3d286ea32db007695bef943ec132c30888001fa",
+      "frameSha256": "893a84a19eb57281419be3e63eae79ad25ad64a4dcaa107d1b9a66734e0d68c8",
+      "viewport": {
+        "width": 1200,
+        "height": 800
+      },
+      "method": "Actual Chromium frame after input to exact author Pages HTML and archived dependencies under an outbound-deny policy."
+    }
   }
 ]

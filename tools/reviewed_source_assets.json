@@ -40658,5 +40658,329 @@
         "model": "GPT-6.2 Astra"
       }
     ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2129227347039784961/vid/avc1/1692x974/4IQQYIY1Eo2z2AU0.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/astra-x/classic-0-original.mp4",
+    "sha256": "4f568ab662cbf68ad7e85a5dabd4ad908dd3d5c53e27b32edc1cd6f43e3c33f9",
+    "bytes": 3782823,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/VeknQAQ/status/2129227731921666155",
+        "model": "GPT-6.3 Astra（疑似路由）"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2129250229543370752/vid/avc1/1694x984/pw0mBINNnx_Txea_.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/astra-x/rain-0-original.mp4",
+    "sha256": "a9123353feeb79af116b579bddbfd8aa10e7429b49f0410149a1b1d83126b739",
+    "bytes": 4030781,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/VeknQAQ/status/2129250490773106805",
+        "model": "GPT-6.3 Astra（疑似路由）"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2123245512568782848/vid/avc1/1280x720/Zf6LC_SljrbXZN7y.mp4?tag=14",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/motion/ishanjx-original.mp4",
+    "sha256": "1e29a1afda8f31ed0de46c65c88e9ef1d61d34e5d7a660acfc988055da928273",
+    "bytes": 5196617,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/IshanJX/status/2123245967256486182",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2128556333385584640/vid/avc1/1590x1178/3HN9idmNUx3woKdP.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/motion/drstaone-original.mp4",
+    "sha256": "0e38fa8b98940591342ed4805cb02014d5840dbe07c380cd75065259adf18338",
+    "bytes": 7815153,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/DrstaOne/status/2128556681626030370",
+        "model": "Solar Mini 4.5"
+      }
+    ]
+  },
+  {
+    "url": "https://i.redd.it/d6b8knoijg5i1.png",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/svg/tokenlearner-first.png",
+    "sha256": "f720b474b9fd6870a589c23cda8f20ae0c82c037ef9a4bf0b7202e7756c41b66",
+    "bytes": 104708,
+    "bindings": [
+      {
+        "sourceUrl": "https://www.reddit.com/r/LocalLLaMA/comments/1ycd825/qwen_4_35b_first_pelican/",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://i.redd.it/7jaisqklzg5i1.jpeg",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/svg/gingertapirs-qwen4.jpeg",
+    "sha256": "857ef1bf40e935b3d4dd09a8121e022d6bdd3dac523bf6d2d2a6d00ce3c1469b",
+    "bytes": 61576,
+    "bindings": [
+      {
+        "sourceUrl": "https://www.reddit.com/r/LocalLLaMA/comments/1ycd825/comment/19tljdq5kua79/",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/eef3c5c5f1659edb70ab753b462b6676dd7ee650/index.html",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/xbox-v1-index.html",
+    "sha256": "6dbe240582ff3c5401a17c63a5d9c5814018da58a778ccaa37effddfa7574625",
+    "bytes": 36902,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Xbox123z/pelican-bicycle/blob/eef3c5c5f1659edb70ab753b462b6676dd7ee650/index.html",
+        "model": "Claude Fable 5.2"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/astra.html",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/xbox-astra.html",
+    "sha256": "2f8a82c83bf903d64a657f5e5493586743ed4c9b16e7d60ce981edfa34445126",
+    "bytes": 31695,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Xbox123z/pelican-bicycle/blob/f089c4eff7d42c56c9c53a7f8ad7118de300028d/astra.html",
+        "model": "GPT-6.2 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/opus.html",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/xbox-opus.html",
+    "sha256": "c68bdceef0ed31144d736db383b1a708589fb80700132297153da595f79c2805",
+    "bytes": 34100,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Xbox123z/pelican-bicycle/blob/f089c4eff7d42c56c9c53a7f8ad7118de300028d/opus.html",
+        "model": "Claude Opus 5.5"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Xbox123z/pelican-bicycle/f089c4eff7d42c56c9c53a7f8ad7118de300028d/fable.html",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/xbox-fable.html",
+    "sha256": "23915420836c9a2c03c4fba3fb121576a8fcb86ad7a2bfb6eff5ff6ca77d38b7",
+    "bytes": 31384,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Xbox123z/pelican-bicycle/blob/f089c4eff7d42c56c9c53a7f8ad7118de300028d/fable.html",
+        "model": "Claude Fable 5.2"
+      }
+    ]
+  },
+  {
+    "url": "https://gkapusta.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/gkapusta/website/index.html",
+    "sha256": "8f866b93d0497d405e6b56082ede1a21ecb7e565367a787d9f82c30f25090a2c",
+    "bytes": 3008,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/gkapusta/advent-of-slop-05-pelican-on-a-bike/blob/b6fdbc3612a0a916a8b7c3162cc0d13db1942890/README.md",
+        "model": "Claude Fable 5.2"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/gkapusta/advent-of-slop-05-pelican-on-a-bike/b6fdbc3612a0a916a8b7c3162cc0d13db1942890/public/preview.png",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/gkapusta/source/public/preview.png",
+    "sha256": "dfc1a41f5ef1fe5fc0faac5a70bb91bd4049098a067f7110d6159011b67ab5d0",
+    "bytes": 123842,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/gkapusta/advent-of-slop-05-pelican-on-a-bike/blob/b6fdbc3612a0a916a8b7c3162cc0d13db1942890/README.md",
+        "model": "Claude Fable 5.2"
+      }
+    ]
+  },
+  {
+    "url": "https://stared.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/stared/website/index.html",
+    "sha256": "5b7cd044bf9d8c72b1f8cc79678b6996fbf25be96e6bbf35e80dfb6cb6a0f1e1",
+    "bytes": 1315,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/stared/advent-of-slop-05-pelican-on-a-bike/blob/5f41c10f005a2e37b51a98358449b440ff48bddf/README.md",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/stared/advent-of-slop-05-pelican-on-a-bike/5f41c10f005a2e37b51a98358449b440ff48bddf/public/preview.png",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/stared/source/public/preview.png",
+    "sha256": "a2656b5721f5e269e075ca5f5acdef68879399e39d727b28679f4128e68a6962",
+    "bytes": 20462,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/stared/advent-of-slop-05-pelican-on-a-bike/blob/5f41c10f005a2e37b51a98358449b440ff48bddf/README.md",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://ogrodmichal.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/ogrodmichal/website/index.html",
+    "sha256": "c0347c426f66ab1f8ad17ea963223b280052842fa7710cebcdbd01a3ebdf6167",
+    "bytes": 1357,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/OgrodMichal/advent-of-slop-05-pelican-on-a-bike/blob/864d55a53d5c78b0be654c349ece54993889a305/README.md",
+        "model": "Claude Fable 5.2"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/OgrodMichal/advent-of-slop-05-pelican-on-a-bike/864d55a53d5c78b0be654c349ece54993889a305/public/preview.png",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/ogrodmichal/source/public/preview.png",
+    "sha256": "7ed7099bb3ae14a0d57a0b8d5e8d498d5e59fbf742037d6feb04d4bfbefa123a",
+    "bytes": 173012,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/OgrodMichal/advent-of-slop-05-pelican-on-a-bike/blob/864d55a53d5c78b0be654c349ece54993889a305/README.md",
+        "model": "Claude Fable 5.2"
+      }
+    ]
+  },
+  {
+    "url": "https://julianvolodia.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/julianvolodia/website/index.html",
+    "sha256": "c8457e13fa18bf456c6992e725a460c4e4ece302bb257c36e4599c011cda4173",
+    "bytes": 1328,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/JulianVolodia/advent-of-slop-05-pelican-on-a-bike/blob/2216d1f68f80cee0d958caf403e8d31db6f9135e/README.md",
+        "model": "Claude Haiku 5.5"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/JulianVolodia/advent-of-slop-05-pelican-on-a-bike/2216d1f68f80cee0d958caf403e8d31db6f9135e/public/preview.png",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/julianvolodia/source/public/preview.png",
+    "sha256": "3a374bab039b5ef64c061f08f7bfed6c2262b04adff72af78d7babfd588043c2",
+    "bytes": 47341,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/JulianVolodia/advent-of-slop-05-pelican-on-a-bike/blob/2216d1f68f80cee0d958caf403e8d31db6f9135e/README.md",
+        "model": "Claude Haiku 5.5"
+      }
+    ]
+  },
+  {
+    "url": "https://zovix.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/zovix/website/index.html",
+    "sha256": "a52fcd8f93957dfcb56ffaac26e37c33c582a8044697362cebbbfcd8293c6a71",
+    "bytes": 1454,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Zovix/advent-of-slop-05-pelican-on-a-bike/blob/922e80bd65e6a7c82b37df5ca9a643c76ba4e837/README.md",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Zovix/advent-of-slop-05-pelican-on-a-bike/922e80bd65e6a7c82b37df5ca9a643c76ba4e837/public/preview.png",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/zovix/source/public/preview.png",
+    "sha256": "79b50fbb1d067bab86c4c77edd886be8824d0fe3c13630cd2b551bb995f193ce",
+    "bytes": 228624,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Zovix/advent-of-slop-05-pelican-on-a-bike/blob/922e80bd65e6a7c82b37df5ca9a643c76ba4e837/README.md",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://ripsota.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/ripsota/website/index.html",
+    "sha256": "fdcf2f6f8fc7a27973654a937da7bc7f2d18f17fce0d7be421e0efd54e41b7b2",
+    "bytes": 1849,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Ripsota/advent-of-slop-05-pelican-on-a-bike/blob/b3dd6131f931e223481dd4260d663d0e10680aaa/README.md",
+        "model": "Gemini 4 Hydrogen"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Ripsota/advent-of-slop-05-pelican-on-a-bike/b3dd6131f931e223481dd4260d663d0e10680aaa/public/preview.png",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/ripsota/source/public/preview.png",
+    "sha256": "51c436d6e6516f2707a1ad3f9cc17960c2b511a928e3b0e651f9fc54cdc876f9",
+    "bytes": 351891,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Ripsota/advent-of-slop-05-pelican-on-a-bike/blob/b3dd6131f931e223481dd4260d663d0e10680aaa/README.md",
+        "model": "Gemini 4 Hydrogen"
+      }
+    ]
+  },
+  {
+    "url": "https://tmac1973.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/tmac1973/website/index.html",
+    "sha256": "f06fa80b1beb309780885837bfd4fa20e659021d04342943bb0535d8e257cd7f",
+    "bytes": 1504,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/tmac1973/advent-of-slop-05-pelican-on-a-bike/blob/be5cb2ed5302ad8d22c65ccee34d9fee6fa10462/README.md",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tmac1973/advent-of-slop-05-pelican-on-a-bike/be5cb2ed5302ad8d22c65ccee34d9fee6fa10462/public/preview.png",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/tmac1973/source/public/preview.png",
+    "sha256": "05ede23f8f7a7ba7579f74b00d9521af54260d62ae6c4c6076af6e30e1037bc5",
+    "bytes": 452029,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/tmac1973/advent-of-slop-05-pelican-on-a-bike/blob/be5cb2ed5302ad8d22c65ccee34d9fee6fa10462/README.md",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tmac1973/advent-of-slop-05-pelican-on-a-bike/be5cb2ed5302ad8d22c65ccee34d9fee6fa10462/public/no-more-bikes.mp3",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/tmac1973/source/public/no-more-bikes.mp3",
+    "sha256": "134d9f5f86b9b9d9c264d6c3f04072429a319427780f6116303cea4bf053d37d",
+    "bytes": 1679616,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/tmac1973/advent-of-slop-05-pelican-on-a-bike/blob/be5cb2ed5302ad8d22c65ccee34d9fee6fa10462/README.md",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://luxipux.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/luxipux/website/index.html",
+    "sha256": "447d40ba3e5f6cdd55ad7c6ff3d286ea32db007695bef943ec132c30888001fa",
+    "bytes": 2459,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/luxipux/advent-of-slop-05-pelican-on-a-bike/blob/b13e0ca502b08efbff2bc87abc85a8e0b0038422/README.md",
+        "model": "Claude Opus 5.5"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/luxipux/advent-of-slop-05-pelican-on-a-bike/b13e0ca502b08efbff2bc87abc85a8e0b0038422/public/preview.png",
+    "path": "pelican-archive/research/2026-12-06-1500-daily/interactive/quesma-originals/luxipux/source/public/preview.png",
+    "sha256": "4fb7aa4a5aaacb56ed3285e61caed657416beb2ddf60b0d91b135f1ee6316375",
+    "bytes": 115030,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/luxipux/advent-of-slop-05-pelican-on-a-bike/blob/b13e0ca502b08efbff2bc87abc85a8e0b0038422/README.md",
+        "model": "Claude Opus 5.5"
+      }
+    ]
   }
 ]
