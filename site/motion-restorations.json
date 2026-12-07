@@ -1229,5 +1229,17 @@
       "zh": "作者用同一题面和侧视几何要求，借中转 API 分块生成三个独立版本。本件是 claude-opus-5.5 对应的完整原 HTML，记录轮组、曲柄和蹬踏运动。隔离环境下实际观察到曲柄转动和按向右键后的调速。",
       "en": "The creator used a shared prompt and side-view geometry requirements across three independent outputs, generated in chunks through an intermediary API. This intact HTML corresponds to the claude-opus-5.5 label and shows wheel, crank and pedaling motion. In isolation, the crank visibly rotated and the Right Arrow changed the cycling speed."
     }
+  },
+  "github-xiiiblue-gpt-63-astra-medium-2026-12-07": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/xiiiblue/pelican-bicycle/blob/97322cab6781549cf72a3e7c5ac07f026e810e59/pelican-bicycle-gpt-6.3-astra-medium.html",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/xiiiblue/pelican-bicycle/97322cab6781549cf72a3e7c5ac07f026e810e59/pelican-bicycle-gpt-6.3-astra-medium.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-xiiiblue-gpt-63-astra-medium-2026-12-07/",
+    "sourceBytes": 9743,
+    "sha256": "251ecbed6f6cd80ef7666e13ccbb8814d702f74a1649c0ea17d23c4a7fa70870",
+    "notes": {
+      "zh": "作者在生成对照仓库把这份单文件 HTML 标为 GPT-6.3 Astra Medium。版本按作者标注，尚无独立认证。画面为一只鹈鹕骑车，浏览器抽取的两个实帧确认了动画。作者演示与钉住版本字节一致。",
+      "en": "The creator's model comparison labels this standalone HTML GPT-6.3 Astra Medium. This is the creator's attribution and has not been independently authenticated. The animation shows one cycling pelican. Two browser frames verified the motion, and the live demo was byte-identical to the pinned source."
+    }
   }
 }

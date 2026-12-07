@@ -40982,5 +40982,533 @@
         "model": "Claude Opus 5.5"
       }
     ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2129480784755232768/vid/avc1/1280x720/APwhw0QSgI2_ddBE.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/motion/max-astra-0-original.mp4",
+    "sha256": "4828c65117044c40cdf1dcbfe41f0c9f02691725506301ec61fec18c40a4b84c",
+    "bytes": 5051947,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/Maxq5xs/status/2129480863033532887",
+        "model": "GPT-6.3 Astra（疑似灰测）"
+      }
+    ]
+  },
+  {
+    "url": "https://pbs.twimg.com/media/HY02o3jasAAzAJj.jpg?name=orig",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/motion/justai-0-original.jpg",
+    "sha256": "bcc061a6e9eae35518780724472377f959b8df38bf0f7154135f1c429eba4835",
+    "bytes": 71615,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/my189/status/2129419555693006855",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://pbs.twimg.com/media/HY5_OOhbcAAsqA1.jpg?name=orig",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/motion/feishu-0-original.jpg",
+    "sha256": "609e6523190c85fffd038ae17fcd6d5b2e5c78f8f9995355bd033204cb9da4d7",
+    "bytes": 128392,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/feishutoday/status/2129779569788064074",
+        "model": "GPT-6.3 Astra（疑似路由）"
+      }
+    ]
+  },
+  {
+    "url": "https://pbs.twimg.com/media/HY5_OnjaMAApfTB.jpg?name=orig",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/motion/feishu-1-original.jpg",
+    "sha256": "8348ae314ae3ad45cfaace8adfbadb03114320d770d29dc53d2a10f1c8017421",
+    "bytes": 333808,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/feishutoday/status/2129779569788064074",
+        "model": "GPT-6.3 Astra（疑似路由）"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/runzhliu/aik8s/858213f2ff950cc3b7de873da63049fd5ecc14a3/docs/assets/practices/qwen4-35b-a3b-pro5000-day0/pelican-vllm.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/svg/pelican-vllm.svg",
+    "sha256": "b1186aabe5bdc070fd15c30e1602b6c97f45bf951bf9e9fd199b99e0dde7dc0b",
+    "bytes": 8970,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/runzhliu/aik8s/blob/858213f2ff950cc3b7de873da63049fd5ecc14a3/docs/ai-k8s/practices/qwen4-35b-a3b-pro5000-day0.md#7-同-prompt-svg-动画实测鹈鹕骑自行车h5-在线交互展示",
+        "model": "Qwen4-35B-A3B-FP8"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/runzhliu/aik8s/858213f2ff950cc3b7de873da63049fd5ecc14a3/docs/assets/practices/qwen4-35b-a3b-pro5000-day0/pelican-sglang.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/svg/pelican-sglang.svg",
+    "sha256": "f40133a1b03d2e9a90961930fa6d0ee33f79dff8d5b333d5e6940397710cb654",
+    "bytes": 9046,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/runzhliu/aik8s/blob/858213f2ff950cc3b7de873da63049fd5ecc14a3/docs/ai-k8s/practices/qwen4-35b-a3b-pro5000-day0.md#7-同-prompt-svg-动画实测鹈鹕骑自行车h5-在线交互展示",
+        "model": "Qwen4-35B-A3B-FP8"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/a/2/3/a2306aaedf2cf835ffd5d7ed0d453f17629476fc.jpeg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/svg/sunuuc-0.jpeg",
+    "sha256": "48f560d6ace5faa543a707e22a9e4e391d3e0d15c34171398c127154225e2eb7",
+    "bytes": 231941,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3310855/1",
+        "model": "GPT-6.3 Sol（疑似路由）"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/0/5/d/05d45a3bedbf51ece2330c07aa2a112507ac49c2.jpeg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/svg/sunuuc-1.jpeg",
+    "sha256": "8f975d870102cf346c22de4f9e431a4f4d8ab2ffd764c78923f89467827ebcad",
+    "bytes": 241429,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3310855/1",
+        "model": "GPT-6.3 Sol（疑似路由）"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/4/3/6/436f202e8e49343c44c7a6df65880e9836ec22a0.gif",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/svg/cheluen-standard.gif",
+    "sha256": "aafdbf397e2279ca2f2a1471a6c5a910cc87c717bd48a719a9cfa2870a94058b",
+    "bytes": 2290679,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3312242/1",
+        "model": "tinsel-alpha"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/8/7/4/87451d2cda86664dc3fca1a2a88f9d624ab78c8b.webp",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/svg/cheluen-reverse.webp",
+    "sha256": "ea69c501fc1cedd073129846411eef52bb808709ae00ad9761181cbe70cb5f48",
+    "bytes": 3177242,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3312242/1",
+        "model": "tinsel-alpha"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/e/a/0/ea09d0bd9ad3e5aa3245c9fd3bcc52c1cc0d8527.jpeg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/svg/oddfar-0.jpeg",
+    "sha256": "29b603473d1a649e91907e6b0937bc2255d32845e6680bea880aa1bb60904599",
+    "bytes": 389523,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3313558/1",
+        "model": "GPT-6.3 Astra（疑似路由）"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/f/1/1/f117fb45da5c9d5d72c6160d8642aecd863848e9.jpeg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/svg/oddfar-1.jpeg",
+    "sha256": "0658e06f69f49bb2770c5a743530a2a05c1ea5f539c8f2e202796cff0cde15c9",
+    "bytes": 174179,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3313558/1",
+        "model": "GPT-6.2 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xiiiblue/pelican-bicycle/97322cab6781549cf72a3e7c5ac07f026e810e59/pelican-bicycle-gpt-6.3-astra-medium.html",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/interactive/originals/xiiiblue/pelican-bicycle-gpt-6.3-astra-medium.html",
+    "sha256": "251ecbed6f6cd80ef7666e13ccbb8814d702f74a1649c0ea17d23c4a7fa70870",
+    "bytes": 9743,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/xiiiblue/pelican-bicycle/blob/97322cab6781549cf72a3e7c5ac07f026e810e59/pelican-bicycle-gpt-6.3-astra-medium.html",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/CHNHJF/pelican-bike/768f18c53b7cc90763cc4ac33ba2594cacd792d1/index.html",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/interactive/originals/chnhjf/index.html",
+    "sha256": "728686f47bcac8c6df9fbbe2cc8fb595bb08fc3bd1b7e2c5f8e3b3290ec1aadf",
+    "bytes": 1480178,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/CHNHJF/pelican-bike/blob/768f18c53b7cc90763cc4ac33ba2594cacd792d1/index.html",
+        "model": "MiniMax M4 + DeepSeek Harness"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/huawei-cengyan/pelican-bicycle-game/2b8ccc59ba23247b2b6471aa2b7c9589cee6c491/index.html",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/interactive/originals/huawei-cengyan/index.html",
+    "sha256": "6a9e078265b5fa7ba77838481f6b588200ef5d5a7e146065c1225f1e9225c98b",
+    "bytes": 166406,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/huawei-cengyan/pelican-bicycle-game/blob/2b8ccc59ba23247b2b6471aa2b7c9589cee6c491/index.html",
+        "model": "未披露（AI 协作）"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/upstage/solar-mini4/beagle-race.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/upstage--solar-mini4--beagle-race.svg",
+    "sha256": "acc8936ee32b099a76f217f583ca0b1a50a5a16f1e54e96393173bef64cc02bc",
+    "bytes": 15500,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/upstage/solar-mini4/beagle-race",
+        "model": "Solar Mini 4"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/aion-labs/aion-3.5/enhanced.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/aion-labs--aion-3.5--enhanced.svg",
+    "sha256": "0dac72624333077c25ff442381ddc22be084a2c78a45a60aa5d5f64f4fe1e9b6",
+    "bytes": 7361,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/aion-labs/aion-3.5/enhanced",
+        "model": "Aion 3.5"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/qwen/qwen3.8-max-prime/enhanced.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/qwen--qwen3.8-max-prime--enhanced.svg",
+    "sha256": "8a2a55d245f89f652ab26b5c366d378e1eb9f0669aa698fc2e489f034e88be62",
+    "bytes": 8451,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/qwen/qwen3.8-max-prime/enhanced",
+        "model": "Qwen3.8 Max Prime"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/fireworks/ember-1/beagle-onewheel.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/fireworks--ember-1--beagle-onewheel.svg",
+    "sha256": "a41eb315cd55598c3ea3e2e4d0a105064e6d953639f14f4c23f6a6b918a7fb2b",
+    "bytes": 9497,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/fireworks/ember-1/beagle-onewheel",
+        "model": "Ember-1"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/perceptron/perceptron-mk1.5/beagle-race.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/perceptron--perceptron-mk1.5--beagle-race.svg",
+    "sha256": "342f1913d459699784b7e30031c072ddbabde9e0a6b8d88f625cc033b9cb4e32",
+    "bytes": 3475,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/perceptron/perceptron-mk1.5/beagle-race",
+        "model": "Perceptron Mk1.5"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/typesafe/jev-router/enhanced.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/typesafe--jev-router--enhanced.svg",
+    "sha256": "c3eeea11db7626a1f8ef388863cf05b4dd31c393bd7a9b3c0a93c491473f7597",
+    "bytes": 17371,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/typesafe/jev-router/enhanced",
+        "model": "Jev Router"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/openai/gpt-6.1-sol/classic.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/openai--gpt-6.1-sol--classic.svg",
+    "sha256": "7f29b6253ee49786b41394e4d6478bff9a67aa837732194520c18ee6baf60e59",
+    "bytes": 5467,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/openai/gpt-6.1-sol/classic",
+        "model": "GPT-6.1 Sol"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/openai/gpt-6.1-sol-pro/classic.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/openai--gpt-6.1-sol-pro--classic.svg",
+    "sha256": "b9536638025fa91613242bfcb538491608d600cd620a34b02de3d4d1b724c114",
+    "bytes": 5349,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/openai/gpt-6.1-sol-pro/classic",
+        "model": "GPT-6.1 Sol Pro"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/unbiased/pareto-26.10-preview/beagle-boat.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/unbiased--pareto-26.10-preview--beagle-boat.svg",
+    "sha256": "26ecba1db28d0a0dce44d3f821ece56ef7443a1a15a312ba671096159899b085",
+    "bytes": 22495,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/unbiased/pareto-26.10-preview/beagle-boat",
+        "model": "Pareto 26.10 Preview"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/mistralai/mistral-large-4-0/classic.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/mistralai--mistral-large-4-0--classic.svg",
+    "sha256": "e3d2e0e283453cb531ac23a35c7242f242038628522cdf7b44ff835083494aed",
+    "bytes": 5681,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/mistralai/mistral-large-4-0/classic",
+        "model": "Mistral Large 4"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/anthropic/claude-haiku-5.5/enhanced.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/anthropic--claude-haiku-5.5--enhanced.svg",
+    "sha256": "8ea8308ca7f0dbc427cfacbf6fbc54ed1433c060ff71b371813c61ac9191456c",
+    "bytes": 5808,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/anthropic/claude-haiku-5.5/enhanced",
+        "model": "Claude Haiku 5.5"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/stepfun/step-5-preview/beagle-onewheel.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/stepfun--step-5-preview--beagle-onewheel.svg",
+    "sha256": "617cbc09b63ce2c09eb4b7f62103f2f9cdbeedb48bd4d2bcc0b1373744160361",
+    "bytes": 8719,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/stepfun/step-5-preview/beagle-onewheel",
+        "model": "Step 5 Preview"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/meta/muse-wonder/beagle-race.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/meta--muse-wonder--beagle-race.svg",
+    "sha256": "d861c0e16fa717720079a821759e55f6cafa0e4344f734ad17b5e5ac0cc9f7a8",
+    "bytes": 14256,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/meta/muse-wonder/beagle-race",
+        "model": "Muse Wonder"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/google/gemini-4-argon/enhanced.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/google--gemini-4-argon--enhanced.svg",
+    "sha256": "2df3c697ea04e2c2a62bc3c193e60dcbdfde9396fdcd27c537fe38264993505c",
+    "bytes": 24067,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/google/gemini-4-argon/enhanced",
+        "model": "Gemini 4 Argon"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/unbiased/pareto-26.9/classic.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/unbiased--pareto-26.9--classic.svg",
+    "sha256": "979abd5df83cf183946f3633e2a4a7b5b35c814b0463e6a72916212d3048cea4",
+    "bytes": 4996,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/unbiased/pareto-26.9/classic",
+        "model": "Pareto 26.9"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/unbiased/pareto-26.10/beagle-onewheel.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/unbiased--pareto-26.10--beagle-onewheel.svg",
+    "sha256": "bb19f1e9c48dc792add8038f5cf033af6e6fca0b83d6a33f273c9f20fe7ff7b3",
+    "bytes": 8696,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/unbiased/pareto-26.10/beagle-onewheel",
+        "model": "Pareto 26.10"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/nvidia/nemotron-3.5-super-vl/beagle-race.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/nvidia--nemotron-3.5-super-vl--beagle-race.svg",
+    "sha256": "fe3eb2aa17eb054e22ba09e9d5aa97150bb82f6ed899dde8d4aa4086c5f5099b",
+    "bytes": 7047,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/nvidia/nemotron-3.5-super-vl/beagle-race",
+        "model": "Nemotron 3.5 Super VL"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/reflection/beam-1.0-501b-a23b/classic.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/reflection--beam-1.0-501b-a23b--classic.svg",
+    "sha256": "3e2d74e674379da74a45b23dabd44726e0797d3f5f55da7a6cea6b4e630beaa6",
+    "bytes": 4012,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/reflection/beam-1.0-501b-a23b/classic",
+        "model": "Beam 1.0 501B A23B"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/elorian/glimpse/classic.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/elorian--glimpse--classic.svg",
+    "sha256": "29e88679d5546b263d3adf81001fd4c8613ae04058f0b799a5f96bd3171f0037",
+    "bytes": 4766,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/elorian/glimpse/classic",
+        "model": "Glimpse"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/minimax/minimax-m3.1-flash/beagle-boat.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/minimax--minimax-m3.1-flash--beagle-boat.svg",
+    "sha256": "ebbae145171041890c0c76b82cfb9e5fab7938b7d5ace0c4178a63d526e257ea",
+    "bytes": 32731,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/minimax/minimax-m3.1-flash/beagle-boat",
+        "model": "MiniMax M3.1 Flash"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/moonshotai/kimi-k3.1-pro/classic.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/moonshotai--kimi-k3.1-pro--classic.svg",
+    "sha256": "44752a390baa518324f065d53b8b3622824c41687c5c74e507aba8c78793342c",
+    "bytes": 5022,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/moonshotai/kimi-k3.1-pro/classic",
+        "model": "Kimi K3.1 Pro"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/openai/gpt-6.1-terra/beagle-onewheel.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/openai--gpt-6.1-terra--beagle-onewheel.svg",
+    "sha256": "3821ad9a9d518d9a78e58d4c2477c35a3f18219dce5d844867622e31b5ebd2e0",
+    "bytes": 6524,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/openai/gpt-6.1-terra/beagle-onewheel",
+        "model": "GPT-6.1 Terra"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/openai/gpt-6.1-terra-pro/beagle-onewheel.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/openai--gpt-6.1-terra-pro--beagle-onewheel.svg",
+    "sha256": "50695843a0cc8bc66e4164d4525f296ec397ca9174cf6b6c585f4323f5ca88e4",
+    "bytes": 6003,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/openai/gpt-6.1-terra-pro/beagle-onewheel",
+        "model": "GPT-6.1 Terra Pro"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/particle-ai/particle-1/beagle-race.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/particle-ai--particle-1--beagle-race.svg",
+    "sha256": "0b21956aadb5e90de7145b3b371552bbb154da816b85b080ebcf9b574cefe52f",
+    "bytes": 17151,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/particle-ai/particle-1/beagle-race",
+        "model": "Particle-1"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/motif-technologies/motif-3/enhanced.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/motif-technologies--motif-3--enhanced.svg",
+    "sha256": "899d0f303f8cc58d25516bf627c1251640014af354d643421d0f0d5092aeae69",
+    "bytes": 3637,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/motif-technologies/motif-3/enhanced",
+        "model": "Motif 3"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/tencent/hy4/beagle-onewheel.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/tencent--hy4--beagle-onewheel.svg",
+    "sha256": "856068a1f01b609097855174d0270aff2ffb805f4793d19a0091171b518dd445",
+    "bytes": 8419,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/tencent/hy4/beagle-onewheel",
+        "model": "Hy4"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/meta/muse-ember/enhanced.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/meta--muse-ember--enhanced.svg",
+    "sha256": "c073a8aba5dcce81354cb238762b8098faa8d616176b5d7bebcc014afdb59ae8",
+    "bytes": 10840,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/meta/muse-ember/enhanced",
+        "model": "Muse Ember"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/thinkingmachines/inkling-2-small/enhanced.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/thinkingmachines--inkling-2-small--enhanced.svg",
+    "sha256": "0d3c9943658054c3f1ae100dd8a047179a82fc1bdec57d9f032425d1786f3741",
+    "bytes": 12776,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/thinkingmachines/inkling-2-small/enhanced",
+        "model": "Inkling 2 Small"
+      }
+    ]
+  },
+  {
+    "url": "https://pelicans.wtf/pelicans/google/gemini-4-hydrogen/beagle-onewheel.svg",
+    "path": "pelican-archive/research/2026-12-07-1500-daily/followup/original/google--gemini-4-hydrogen--beagle-onewheel.svg",
+    "sha256": "788ba7279b228d8953848c966faf7979175818992be2d1b1aab9b389b2a22613",
+    "bytes": 11013,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicans.wtf/hatch/google/gemini-4-hydrogen/beagle-onewheel",
+        "model": "Gemini 4 Hydrogen"
+      }
+    ]
   }
 ]
