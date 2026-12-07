@@ -26,8 +26,17 @@ def write_json(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf8', newline='\n')
 
 
+ORACLE_TRANSPORT = Path('E:/VP/testclaw/codex_setup/scripts/oracle-release.py')
+
+
 class Connection:
     def __init__(self, host, key):
+        self.oracle = host is None
+        if self.oracle:
+            if key is not None:
+                raise ValueError('--ssh-key requires an explicit --host')
+            return
+        key = key or Path.home()/'.ssh/polybtc_vps'
         if not re.fullmatch(r'[A-Za-z0-9.-]+', host) or not Path(key).is_file():
             raise ValueError('Valid SSH host and existing key are required')
         self.target = 'root@' + host
@@ -36,7 +45,9 @@ class Connection:
                         '-o', 'ServerAliveInterval=15', '-o', 'ServerAliveCountMax=3']
 
     def command(self, command, *, data=None, timeout=120):
-        result = subprocess.run(['ssh', *self.options, self.target, command],
+        args = ([sys.executable, str(ORACLE_TRANSPORT), 'run', '--', command]
+                if self.oracle else ['ssh', *self.options, self.target, command])
+        result = subprocess.run(args,
             input=data, capture_output=True, text=True, encoding='utf8', timeout=timeout)
         if result.returncode:
             raise RuntimeError((result.stderr or result.stdout)[-2500:])
@@ -46,9 +57,10 @@ class Connection:
         return json.loads(self.command('python3 -B -', data=script, timeout=timeout))
 
     def upload(self, source, destination):
-        result = subprocess.run(['scp', '-q', *self.options, str(Path(source).resolve()),
-                                 self.target + ':' + destination],
-                                capture_output=True, text=True, encoding='utf8', timeout=180)
+        source = str(Path(source).resolve())
+        args = ([sys.executable, str(ORACLE_TRANSPORT), 'upload', source, destination]
+                if self.oracle else ['scp', '-q', *self.options, source, self.target + ':' + destination])
+        result = subprocess.run(args, capture_output=True, text=True, encoding='utf8', timeout=180)
         if result.returncode:
             raise RuntimeError(result.stderr[-2000:])
 
@@ -301,18 +313,24 @@ def publish(batch, connection):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('mode', choices=['prepare', 'build', 'publish', 'verify'])
-    parser.add_argument('--batch', type=Path, required=True)
-    parser.add_argument('--host', default='65.21.248.102')
-    parser.add_argument('--ssh-key', type=Path, default=Path.home()/'.ssh/polybtc_vps')
+    parser.add_argument('mode', choices=['prepare', 'build', 'publish', 'verify', 'check-host'])
+    parser.add_argument('--batch', type=Path)
+    parser.add_argument('--host', help='Explicit alternative SSH host (default: Oracle Tokyo)')
+    parser.add_argument('--ssh-key', type=Path, help='Key for an explicit alternative SSH host')
     parser.add_argument('--include-runtime', action='store_true')
     parser.add_argument('--shared-code', action='store_true', help='Package a locally built and tested website-only code release')
     parser.add_argument('--built-tree', type=Path, help='Scoped local site build over the verified inventory')
     args = parser.parse_args()
+    if args.mode == 'check-host':
+        connection = Connection(args.host, args.ssh_key)
+        print(connection.command('hostname && id -u && readlink -e /srv/pelicanmap/current'), end='')
+        raise SystemExit(0)
+    if args.batch is None:
+        parser.error('--batch is required for this mode')
     batch = args.batch.resolve()
     if not batch.is_relative_to((ROOT/'pelican-archive/research').resolve()):
         raise ValueError('Batch evidence must be inside pelican-archive/research')
-    connection = Connection(args.host, args.ssh_key)
+    connection = Connection(args.host, args.ssh_key) if args.mode in ('prepare', 'publish') else None
     if args.mode == 'prepare':result = prepare(batch, connection)
     elif args.mode == 'build':result = build(batch, args.include_runtime, shared_code=args.shared_code, built_tree=args.built_tree)
     elif args.mode == 'publish':result = publish(batch, connection)

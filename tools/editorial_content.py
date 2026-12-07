@@ -147,28 +147,79 @@ def agent_sections(language='zh'):
 
 def agent_guide(counts, updated, language='zh'):
     en = language == 'en'
-    prefix = '/en' if en else ''
-    lang_query = '?lang=en' if en else ''
-    head = '# Pelican Bicycle Archive'+('' if en else ' / 鹈鹕骑车标本馆')
-    guide = head+'\n\n> '+INTRO[language]+f'\n\nCatalog {CATALOG_VERSION} · {updated}\n\n'
-    for title, text in scope_sections(counts, language)+agent_sections(language):
-        guide += '## '+title+'\n\n'+text+'\n\n'
-    guide += '## '+('Data and interfaces' if en else '数据与接口')+'\n\n'
-    for title, path in [('JSON',prefix+'/data/catalog.json'),('CSV',prefix+'/data/catalog.csv'),
-                        ('About' if en else '关于与收录方法',prefix+'/about/index.md'),
-                        ('HTTP / MCP',prefix+'/developers/'),('OpenAPI','/openapi.json'),
-                        ('Benchmark',prefix+'/tags/benchmark/'),('Collecting policy','/data/collecting-policy.json'),('Model release evidence','/data/model-releases.json')]:
-        guide += '- ['+title+']('+BASE+path+')\n'
-    guide += '\nGET '+BASE+'/api/v1/specimens'+lang_query+'\n\nMCP: '+BASE+'/mcp (Streamable HTTP: search_specimens, get_specimen, get_timeline; lang: zh/en/ru/pt-BR).\n'
+    if en:
+        guide = f'# Pelican Bicycle Archive (PelicanMap)\n\n> {INTRO["en"]}\n\nCatalog {CATALOG_VERSION} · {updated}\n\n'
+        for title, text in scope_sections(counts, 'en') + agent_sections('en'):
+            guide += '## ' + title + '\n\n' + text + '\n\n'
+        guide += '## Data and interfaces\n\n'
+        for title, path in [
+            ('Agent Card (A2A discovery)', '/.well-known/agent-card.json'),
+            ('OpenAPI 3.1', '/openapi.json'),
+            ('HTTP / MCP Guide', '/en/developers/'),
+            ('English JSON Catalog', '/en/data/catalog.json'),
+            ('English CSV Catalog', '/en/data/catalog.csv'),
+            ('Chinese JSON Catalog', '/data/catalog.json'),
+            ('Chinese CSV Catalog', '/data/catalog.csv'),
+            ('Chinese / Bilingual Guide', '/llms.txt'),
+            ('About & Methods', '/en/about/index.md'),
+            ('Benchmarks', '/en/tags/benchmark/'),
+            ('Collecting Policy', '/data/collecting-policy.json'),
+            ('Model Release Evidence', '/data/model-releases.json'),
+        ]:
+            guide += '- [' + title + '](' + BASE + path + ')\n'
+        guide += '\nGET ' + BASE + '/api/v1/specimens?lang=en\nGET ' + BASE + '/api/v1/stats\n\nMCP: ' + BASE + '/mcp (Streamable HTTP: search_specimens, get_specimen, get_timeline; lang: zh/en/ru/pt-BR).\n'
+        return guide
+
+    # Root /llms.txt is English-first bilingual while retaining all Chinese scope sections.
+    guide = (
+        f'# Pelican Bicycle Archive (PelicanMap) / 鹈鹕骑车标本馆\n\n'
+        f'> {INTRO["en"]}\n\n'
+        f'Catalog {CATALOG_VERSION} · {updated} · {counts["cases"]} verified code-generated works '
+        f'({counts["timeline"]} classic timeline works; {counts["referenceRecords"]} separate upstream benchmark samples).\n\n'
+        '## Quick Links (English & Machine-Readable Endpoints)\n\n'
+        f'- [English Agent Guide (/en/llms.txt)]({BASE}/en/llms.txt)\n'
+        f'- [Agent Card (/.well-known/agent-card.json)]({BASE}/.well-known/agent-card.json)\n'
+        f'- [OpenAPI 3.1 Specification (/openapi.json)]({BASE}/openapi.json)\n'
+        f'- [MCP Streamable HTTP Endpoint (/mcp)]({BASE}/mcp)\n'
+        f'- [English Catalog JSON (/en/data/catalog.json)]({BASE}/en/data/catalog.json)\n'
+        f'- [English Catalog CSV (/en/data/catalog.csv)]({BASE}/en/data/catalog.csv)\n'
+        f'- [Chinese Catalog JSON (/data/catalog.json)]({BASE}/data/catalog.json)\n'
+        f'- [Chinese Catalog CSV (/data/catalog.csv)]({BASE}/data/catalog.csv)\n'
+        f'- [Atomic Statistics Snapshot (/api/v1/stats)]({BASE}/api/v1/stats)\n'
+        f'- [About & Methodology (EN)]({BASE}/en/about/index.md)\n\n'
+        '## English Overview\n\n'
+        f'{scope_sections(counts, "en")[0][1]}\n\n'
+        f'Read-only HTTP API: `GET {BASE}/api/v1/specimens?lang=en&limit=20` · `GET {BASE}/api/v1/timeline?lang=en` · `GET {BASE}/api/v1/stats`\n\n'
+        f'MCP (Streamable HTTP, no auth): `{BASE}/mcp` — tools: `search_specimens`, `get_specimen`, `get_timeline` (`lang`: `zh`, `en`, `ru`, `pt-BR`).\n\n'
+        f'---\n\n> {INTRO["zh"]}\n\n'
+    )
+    for title, text in scope_sections(counts, 'zh') + agent_sections('zh'):
+        guide += '## ' + title + '\n\n' + text + '\n\n'
+    guide += '## 数据与接口\n\n'
+    for title, path in [
+        ('English Guide', '/en/llms.txt'),
+        ('Agent Card', '/.well-known/agent-card.json'),
+        ('JSON', '/data/catalog.json'),
+        ('CSV', '/data/catalog.csv'),
+        ('关于与收录方法', '/about/index.md'),
+        ('HTTP / MCP', '/developers/'),
+        ('OpenAPI', '/openapi.json'),
+        ('Benchmark', '/tags/benchmark/'),
+        ('Collecting policy', '/data/collecting-policy.json'),
+        ('Model release evidence', '/data/model-releases.json'),
+    ]:
+        guide += '- [' + title + '](' + BASE + path + ')\n'
+    guide += '\nGET ' + BASE + '/api/v1/specimens\n\nMCP: ' + BASE + '/mcp (Streamable HTTP: search_specimens, get_specimen, get_timeline; lang: zh/en/ru/pt-BR).\n'
     return guide
 
 
 def website_schema():
-    # One stable site identity covers both languages on the existing subdomain.
+    # One stable site identity covers all languages on the existing subdomain.
     return {'@type': 'WebSite', '@id': WEBSITE_ID, 'url': BASE+'/',
-            'name': SITE_NAMES['en'],
-            'alternateName': [SITE_NAMES['zh'], 'Pelican Map'],
-            'inLanguage': ['zh-CN', 'en', 'ru', 'pt-BR']}
+            'name': 'Pelican Bicycle Archive (PelicanMap)',
+            'alternateName': [SITE_NAMES['en'], SITE_NAMES['zh'], 'PelicanMap', 'Pelican Map'],
+            'sameAs': ['https://github.com/UncleK/pelicanmap', 'https://aveniqa.com'],
+            'inLanguage': ['en', 'zh-CN', 'ru', 'pt-BR']}
 
 
 def home_schema(title, language='zh'):

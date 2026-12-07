@@ -21,22 +21,22 @@ class RetentionTests(unittest.TestCase):
             (path / 'catalog.json').write_text('{}')
         (self.base / 'current').symlink_to(self.releases / self.names[-1])
 
-    def test_prune_keeps_latest_three_and_is_idempotent(self):
+    def test_prune_keeps_current_and_previous_and_is_idempotent(self):
         report = prune_releases(self.base)
-        self.assertEqual(set(report['removed']), set(self.names[:3]))
-        self.assertEqual({p.name for p in self.releases.iterdir()}, set(self.names[3:]))
+        self.assertEqual(set(report['removed']), set(self.names[:4]))
+        self.assertEqual({p.name for p in self.releases.iterdir()}, set(self.names[4:]))
         self.assertEqual(prune_releases(self.base)['removed'], [])
         self.assertTrue((self.base / 'current/site/data/catalog.json').is_file())
 
-    def test_rollback_keeps_serving_release_and_two_newest(self):
+    def test_rollback_keeps_serving_release_and_newest_other(self):
         (self.base / 'current').unlink()
         (self.base / 'current').symlink_to(self.releases / self.names[0])
-        self.assertEqual(set(prune_releases(self.base)['kept']), {self.names[0], *self.names[-2:]})
+        self.assertEqual(set(prune_releases(self.base)['kept']), {self.names[0], self.names[-1]})
 
     def test_dry_run_preserves_all_files(self):
         report = prune_releases(self.base, dry_run=True)
         self.assertEqual(report['removed'], [])
-        self.assertEqual(len(report['planned']), 3)
+        self.assertEqual(len(report['planned']), 4)
         self.assertEqual(len(list(self.releases.iterdir())), 6)
 
     def test_symlinks_and_unrecognized_directories_are_not_targets(self):
@@ -80,6 +80,30 @@ class RetentionTests(unittest.TestCase):
         finally:
             os.chdir(cwd)
         self.assertEqual(len(list(self.releases.iterdir())), 6)
+
+    def test_prunes_old_release_inventories_keeping_latest_ten_and_protected(self):
+        inv_dir = self.base / 'state/release-inventories'
+        inv_dir.mkdir(parents=True)
+        inv_names = [f'20261001T1000{x:02d}Z.json' for x in range(13)]
+        for name in inv_names:
+            (inv_dir / name).write_text('{}')
+        # Also create an inventory matching the oldest release and roll back to it.
+        (inv_dir / f'{self.names[0]}.json').write_text('{}')
+        (inv_dir / 'notes.txt').write_text('keep')
+        (self.base / 'current').unlink()
+        (self.base / 'current').symlink_to(self.releases / self.names[0])
+
+        dry = prune_releases(self.base, dry_run=True)
+        self.assertEqual(dry['inventoriesRemoved'], [])
+        self.assertEqual(len(dry['inventoriesPlanned']), 4)
+
+        report = prune_releases(self.base)
+        self.assertEqual(len(report['inventoriesKept']), 10)
+        self.assertIn(f'{self.names[0]}.json', report['inventoriesKept'])
+        self.assertEqual(len(report['inventoriesRemoved']), 4)
+        self.assertEqual(report['inventoriesIgnored'], ['notes.txt'])
+        self.assertTrue((inv_dir / 'notes.txt').is_file())
+        self.assertEqual(prune_releases(self.base)['inventoriesRemoved'], [])
 
 
 class ReleaseTimeTests(unittest.TestCase):

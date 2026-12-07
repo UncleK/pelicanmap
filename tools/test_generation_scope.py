@@ -37,7 +37,15 @@ class GenerationScopeTests(unittest.TestCase):
 
     def test_sitemap_does_not_publish_withdrawn_outputs(self):
         root=ET.parse(ROOT/'public-site/sitemap.xml').getroot()
-        locations=[x.text for x in root.findall('{*}url/{*}loc')]
+        if root.tag.endswith('sitemapindex'):
+            locations=[]
+            for sm in root.findall('{*}sitemap/{*}loc'):
+                child_path=sm.text.removeprefix('https://pelicanmap.aveniqa.com').lstrip('/')
+                child=ET.parse(ROOT/'public-site'/child_path).getroot()
+                locations.extend(x.text for x in child.findall('{*}url/{*}loc'))
+        else:
+            locations=[x.text for x in root.findall('{*}url/{*}loc')]
+        self.assertGreater(len(locations),3000)
         self.assertFalse(any('simon-veo2-output-' in x for x in locations))
         for url in locations:
             path=url.removeprefix('https://pelicanmap.aveniqa.com').lstrip('/')

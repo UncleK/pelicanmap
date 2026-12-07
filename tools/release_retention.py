@@ -1,4 +1,4 @@
-"""Keep three Pelican Map releases. Call prune_releases only under publish.lock."""
+"""Keep the current Pelican Map release and one rollback release. Call prune_releases only under publish.lock."""
 import argparse
 import datetime as dt
 import json
@@ -8,7 +8,8 @@ import re
 import shutil
 
 BASE = Path('/srv/pelicanmap')
-KEEP = 3
+KEEP = 2
+KEEP_INVENTORIES = 10
 RELEASE_NAME = re.compile(r'^(\d{8}T\d{6})(\d{6})?Z(?:-auto)?$')
 
 
@@ -66,14 +67,43 @@ def plan_releases(base=BASE):
     return base, current, kept, removed, ignored
 
 
+def plan_inventories(base, kept_release_names):
+    inv_dir = base / 'state/release-inventories'
+    if not inv_dir.exists() and not inv_dir.is_symlink():
+        return [], [], []
+    if inv_dir.is_symlink() or not inv_dir.is_dir():
+        raise ValueError('Release inventory root must be a real directory')
+    candidates = []
+    ignored = []
+    for path in inv_dir.iterdir():
+        if path.is_symlink() or not path.is_file() or path.suffix != '.json' or release_time(Path(path.stem)) is None:
+            ignored.append(path.name)
+        else:
+            candidates.append(path)
+    candidates.sort(key=lambda path: (release_time(Path(path.stem)), path.name), reverse=True)
+    protected = [path for path in candidates if path.stem in kept_release_names]
+    extras = [path for path in candidates if path.stem not in kept_release_names]
+    kept = protected + extras[:max(0, KEEP_INVENTORIES - len(protected))]
+    kept_set = set(kept)
+    removed = [path for path in candidates if path not in kept_set]
+    return kept, removed, ignored
+
+
 def prune_releases(base=BASE, *, dry_run=False):
     base, current, kept, removed, ignored = plan_releases(base)
+    inv_kept, inv_removed, inv_ignored = plan_inventories(base, {path.name for path in kept})
     before = shutil.disk_usage(base).free
     report = {
         'at': dt.datetime.now(dt.timezone.utc).isoformat(), 'keep': KEEP,
+        'keepInventories': KEEP_INVENTORIES,
         'current': current.name, 'kept': [path.name for path in kept],
         'removed': [], 'planned': [path.name for path in removed],
-        'ignored': ignored, 'dryRun': dry_run, 'freeBytesBefore': before,
+        'ignored': ignored,
+        'inventoriesKept': [path.name for path in inv_kept],
+        'inventoriesPlanned': [path.name for path in inv_removed],
+        'inventoriesRemoved': [],
+        'inventoriesIgnored': inv_ignored,
+        'dryRun': dry_run, 'freeBytesBefore': before,
     }
     if not dry_run:
         for path in removed:
@@ -84,6 +114,14 @@ def prune_releases(base=BASE, *, dry_run=False):
                 raise ValueError('Current changed without the publication lock')
             shutil.rmtree(path)
             report['removed'].append(path.name)
+        inv_dir = (base / 'state/release-inventories').resolve() if inv_removed else None
+        for path in inv_removed:
+            if path.is_symlink() or path.resolve(strict=True).parent != inv_dir:
+                raise ValueError('Inventory target changed: ' + str(path))
+            if (base / 'current').resolve(strict=True) != current:
+                raise ValueError('Current changed without the publication lock')
+            path.unlink()
+            report['inventoriesRemoved'].append(path.name)
     report['freeBytesAfter'] = shutil.disk_usage(base).free
     report['freedBytes'] = report['freeBytesAfter'] - before
     if not dry_run:

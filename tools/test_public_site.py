@@ -73,7 +73,9 @@ class PublicSiteTests(unittest.TestCase):
                 public = next(x for x in catalog['items'] if x['id'] == item['id'])
                 if public.get('referenceOnly'):
                     self.assertNotIn(item['id'], timeline_html)
-                    self.assertNotIn('/collections/'+public['batch']['id']+'/',timeline_html)
+                    collection_id = (public.get('batch') or {}).get('id') or public.get('benchmarkCollection')
+                    if collection_id:
+                        self.assertNotIn('/collections/'+collection_id+'/',timeline_html)
                 elif public.get('batch'):
                     self.assertIn('/collections/'+public['batch']['id']+'/', timeline_html)
                     batch_html=(OUT/prefix/'collections'/public['batch']['id']/'index.html').read_text(encoding='utf8')
@@ -115,7 +117,7 @@ class PublicSiteTests(unittest.TestCase):
                     self.assertNotIn('href="/'+prefix+'specimens/hf-openenv-',str(document.select_one('[data-results]')))
                 self.assertEqual(len(cards),0,prefix+listing)
             index=BeautifulSoup((OUT/prefix/'tags/benchmark/index.html').read_text(encoding='utf8'),'html.parser')
-            self.assertEqual(len(index.select('[data-benchmark-collection]')),2)
+            self.assertEqual(len(index.select('[data-benchmark-collection]')),len(json.loads((ROOT/'site/benchmarks/index.json').read_text(encoding='utf8'))))
             self.assertFalse(index.select('.page-top p,.callout.benchmark-disclaimer'))
             self.assertIsNotNone(index.select_one('nav.nav a[aria-current=page]'))
 
@@ -220,7 +222,7 @@ class PublicSiteTests(unittest.TestCase):
             for prefix in ['', 'en/']:
                 for name in ['index.html','index.md']:
                     self.assertFalse((OUT/prefix/'specimens'/entry['id']/name).exists(),entry['id'])
-            for relative in ['sitemap.xml','feed.xml','en/feed.xml','data/catalog.json','en/data/catalog.json']:
+            for relative in ['sitemap.xml','sitemaps/core.xml','sitemaps/en-specimens.xml','sitemaps/zh-specimens.xml','feed.xml','en/feed.xml','data/catalog.json','en/data/catalog.json']:
                 self.assertNotIn(entry['id'],(OUT/relative).read_text(encoding='utf-8'))
 
 if __name__ == '__main__':

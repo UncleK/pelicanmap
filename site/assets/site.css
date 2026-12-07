@@ -246,3 +246,28 @@ html[lang=en] .hero .hero-title{font:500 clamp(38px,4.2vw,60px)/1.07 Georgia,ser
 .browse-family-row .browse-button{overflow:hidden}.browse-family-row .browse-button>span:not(.search-active){min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 
 @media(max-width:380px){html[lang="ru"] .hero-title{font-size:36px}}
+.footer-ecosystem{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:12px}
+.footer-ecosystem a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.footer-ecosystem a:hover{color:var(--rust)}
+.geo-summary{margin:34px 0}
+.geo-summary h2{font:24px/1.4 var(--serif);margin:0 0 8px}
+.geo-summary>.small{margin:0 0 14px;max-width:780px}
+.table-wrapper{overflow:auto;max-inline-size:100%;max-block-size:min(560px,80vh);container-type:inline-size;border:1px solid var(--line);background:var(--surface)}
+.table-wrapper:focus-visible{outline:3px solid var(--rust);outline-offset:2px}
+.geo-table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px;font-variant-numeric:tabular-nums}
+.geo-table caption{text-align:left;padding:12px 14px;font-size:12px;color:var(--muted);background:var(--paper);border-bottom:1px solid var(--line)}
+.geo-table thead{position:sticky;inset-block-start:0;z-index:1;background:var(--paper)}
+.geo-table th,.geo-table td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.geo-table thead th{font-size:12px;color:var(--muted);font-weight:600;white-space:nowrap}
+.geo-table tbody th{position:sticky;inset-inline-start:0;background:var(--surface);font-weight:600;color:var(--ink)}
+.geo-table tbody a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.geo-table tbody tr:last-child th,.geo-table tbody tr:last-child td{border-bottom:0}
+@container (width < 600px){
+  .geo-table,.geo-table thead,.geo-table tbody,.geo-table tr,.geo-table th,.geo-table td{display:block}
+  .geo-table thead{display:none}
+  .geo-table tr{margin-block-end:12px;border-bottom:2px solid var(--line);background:var(--surface)}
+  .geo-table tbody tr:last-child{margin-block-end:0;border-bottom:0}
+  .geo-table tbody th{position:sticky;inset-block-start:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line)}
+  .geo-table td{border-bottom:1px solid var(--line);padding:8px 14px}
+  .geo-table td::before{content:attr(data-label) ": ";font-weight:600;color:var(--muted)}
+}

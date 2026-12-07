@@ -53,11 +53,11 @@ class EditorialTests(unittest.TestCase):
             self.assertEqual(website['@type'],'WebSite')
             self.assertEqual(website['url'],'https://pelicanmap.aveniqa.com/')
             self.assertEqual(website['@id'],website['url']+'#website')
-            self.assertEqual(website['name'],'Pelican Bicycle Archive')
+            self.assertEqual(website['name'],'Pelican Bicycle Archive (PelicanMap)')
             self.assertIn('鹈鹕骑车标本馆',website['alternateName'])
             self.assertIn('Pelican Map',website['alternateName'])
             self.assertEqual(home.select_one('.brand strong').get_text(),'Pelican Bicycle Archive' if lang=='en' else '鹈鹕骑车标本馆')
-            self.assertEqual(home.select_one('meta[property="og:site_name"]')['content'],'Pelican Bicycle Archive' if lang=='en' else '鹈鹕骑车标本馆')
+            self.assertEqual(home.select_one('meta[property="og:site_name"]')['content'],'Pelican Bicycle Archive (PelicanMap)' if lang=='en' else '鹈鹕骑车标本馆 (PelicanMap)')
             prefix='en/' if lang=='en' else ''
             markdown=(OUT/prefix/'index.md').read_text(encoding='utf8')
             self.assertIn(HOME_COPY[lang]['question'],markdown)
@@ -135,7 +135,15 @@ class EditorialTests(unittest.TestCase):
             self.assertTrue(soup.title.get_text(strip=True),str(path))
             self.assertTrue(soup.select_one('meta[name=description]')['content'],str(path))
             self.assertEqual(soup.select_one('meta[property="og:url"]')['content'],canonical)
-            self.assertEqual({x['hreflang'] for x in soup.select('link[hreflang]')},{'zh-CN','en','ru','pt-BR','x-default'})
+            alternates={x['hreflang']:x['href'] for x in soup.select('link[hreflang]')}
+            unprefixed=canonical.removeprefix('https://pelicanmap.aveniqa.com')
+            for prefix_strip in ('/en','/ru','/pt-BR'):
+                if unprefixed.startswith(prefix_strip+'/'):
+                    unprefixed=unprefixed[len(prefix_strip):]
+                    break
+            expected_langs={'zh-CN','en','x-default'} if (unprefixed.startswith('/specimens/') and unprefixed!='/specimens/') else {'zh-CN','en','ru','pt-BR','x-default'}
+            self.assertEqual(set(alternates),expected_langs,str(path))
+            self.assertEqual(alternates['x-default'],'https://pelicanmap.aveniqa.com/en'+unprefixed,str(path))
             schema=json.loads(soup.select_one('script[type="application/ld+json"]').string)
             self.assertEqual(schema['url'],canonical)
             self.assertEqual(schema['inLanguage'],lang)
@@ -175,7 +183,7 @@ class EditorialTests(unittest.TestCase):
         self.assertIn('timelineVisible',api['components']['schemas']['Record']['properties'])
 
     def test_removed_year_route_has_no_stale_non_ai_card(self):
-        sitemap=(OUT/'sitemap.xml').read_text(encoding='utf8')
+        sitemap=(OUT/'sitemap.xml').read_text(encoding='utf8')+''.join(p.read_text(encoding='utf8') for p in (OUT/'sitemaps').glob('*.xml'))
         for lang in ['zh','en']:
             soup=self.soup('timeline/1988/index.html',lang)
             self.assertTrue(soup.select_one('meta[name=robots]')['content'].startswith('noindex'))

@@ -138,8 +138,16 @@ def language_links(path,lang):
     chevron='<svg class="language-chevron" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>'
     return f'<details class="language-menu"><summary aria-label="{label}" title="{label}">{globe}{chevron}</summary><div>'+''.join(anchor(key) for key in LOCALES)+'</div></details>'
 
+def is_specimen_subpath(path):
+    return path.startswith('/specimens/') and path != '/specimens/'
+
 def alternates(path):
-    return ''.join(f'<link rel="alternate" hreflang="{item["tag"]}" href="{BASE+locale_path(path,key)}">' for key,item in LOCALES.items())+f'<link rel="alternate" hreflang="x-default" href="{BASE+path}">'
+    en_url=BASE+locale_path(path,'en')
+    if is_specimen_subpath(path):
+        return (f'<link rel="alternate" hreflang="zh-CN" href="{BASE+path}">'
+                f'<link rel="alternate" hreflang="en" href="{en_url}">'
+                f'<link rel="alternate" hreflang="x-default" href="{en_url}">')
+    return ''.join(f'<link rel="alternate" hreflang="{item["tag"]}" href="{BASE+locale_path(path,key)}">' for key,item in LOCALES.items())+f'<link rel="alternate" hreflang="x-default" href="{en_url}">'
 
 def shared_head(text,path,lang,version):
     text=re.sub(r'<link\b[^>]*\bhreflang=[^>]+>','',text)
@@ -156,6 +164,7 @@ def shared_head(text,path,lang,version):
     return text
 
 def localized_html(text,path,lang,version,counts=None):
+    from seo_geo import clean_meta_description
     soup=BeautifulSoup(text,'html.parser')
     soup.html['lang']=LOCALES[lang]['tag']
     editorial=LOCALES[lang].get('editorial',{}).get(path.strip('/'))
@@ -170,25 +179,32 @@ def localized_html(text,path,lang,version,counts=None):
         soup.select_one('main').clear()
         soup.select_one('main').append(BeautifulSoup(content,'html.parser'))
         soup.title.string=editorial['title']+' · Pelican Bicycle Archive'
-        for tag in soup.select('meta[name=description],meta[property="og:description"],meta[name="twitter:description"]'):tag['content']=editorial['paragraphs'][0][:200]
+        ed_desc=clean_meta_description(editorial['paragraphs'][0],170,lang)
+        for tag in soup.select('meta[name=description],meta[property="og:description"],meta[name="twitter:description"]'):tag['content']=ed_desc
         for tag in soup.select('meta[property="og:title"],meta[name="twitter:title"]'):tag['content']=editorial['title']
+    if is_specimen_subpath(path):
+        robots=soup.select_one('meta[name=robots]')
+        if robots is not None:robots['content']='noindex,follow'
     for tag in soup.select('link[hreflang], a[data-language], .language-menu'):tag.decompose()
     for tag in soup.find_all(True):
         for key in ('href','data-base'):
             if tag.get(key):tag[key]=rewrite_url(tag[key],lang)
-        for key in ('title','aria-label','placeholder','alt'):
+        for key in ('title','aria-label','placeholder','alt','data-label'):
             if tag.get(key):tag[key]=translate(tag[key],lang)
         if tag.name=='meta' and tag.get('content'):
             if tag.get('property')=='og:locale':tag['content']='ru_RU' if lang=='ru' else 'pt_BR'
             elif tag.get('property')=='og:url':tag['content']=BASE+locale_path(path,lang)
+            elif tag.get('property')=='og:site_name':tag['content']=LOCALES[lang]['strings']['Pelican Bicycle Archive']+' (PelicanMap)'
             else:tag['content']=translate(tag['content'],lang)
         if tag.name=='script' and tag.get('type')=='application/ld+json':
             data=json.loads(tag.string)
-            if editorial:data.update(name=editorial['title'],description=editorial['paragraphs'][0])
-            def localized(value):
-                if isinstance(value,dict):return {k:LOCALES[lang]['tag'] if k=='inLanguage' and isinstance(v,str) else localized(v) for k,v in value.items()}
-                if isinstance(value,list):return [localized(v) for v in value]
-                if isinstance(value,str):return translate(rewrite_url(value,lang),lang)
+            schema_type=data.get('@type')
+            if editorial and schema_type=='CollectionPage':data.update(name=editorial['title'],description=editorial['paragraphs'][0])
+            def localized(value,preserve_urls=False):
+                if isinstance(value,dict):
+                    return {k:(LOCALES[lang]['tag'] if k=='inLanguage' and isinstance(v,str) else localized(v,preserve_urls or k in ('distribution','sameAs'))) for k,v in value.items()}
+                if isinstance(value,list):return [localized(v,preserve_urls) for v in value]
+                if isinstance(value,str):return value if preserve_urls else translate(rewrite_url(value,lang),lang)
                 return value
             tag.string=json.dumps(localized(data),ensure_ascii=False).replace('<','\\u003c')
     for node in list(soup.find_all(string=True)):
@@ -197,7 +213,7 @@ def localized_html(text,path,lang,version,counts=None):
         if node.find_parent(attrs={'data-preserve-source':True}):continue
         value=translate(str(node),lang)
         if value!=str(node):node.replace_with(value)
-    soup.title.string=translate(soup.title.get_text().split(' · Pelican Bicycle Archive')[0],lang)+' · '+LOCALES[lang]['strings']['Pelican Bicycle Archive']
+    soup.title.string=translate(soup.title.get_text().split(' · Pelican Bicycle Archive')[0],lang)+' · '+LOCALES[lang]['strings']['Pelican Bicycle Archive']+' (PelicanMap)'
     notice=soup.new_tag('p',attrs={'class':'locale-notice','data-translation-scope':'interface'})
     notice.string=LOCALES[lang]['notice']
     soup.select_one('main').insert(0,notice)
@@ -210,12 +226,15 @@ def build(output,cache=None):
     from editorial_content import csv_text
     from incremental_site import write_text
     from asset_versions import asset_version
+    from case_policy import in_timeline
+    from experiment_batches import group_records
+    from seo_geo import render_rss_feed
     output=Path(output);version=asset_version(ROOT/'site/assets',output/'assets')
     english=json.loads((output/'en/data/catalog.json').read_text(encoding='utf8'))
     write=lambda p,s:write_text(output/p,s)
     stats=statistics(english)
     write('data/stats.json',json.dumps(stats,ensure_ascii=False,separators=(',',':')))
-    code=hashlib.sha256(Path(__file__).read_bytes()+(ROOT/'site/i18n/locales.json').read_bytes()).hexdigest()
+    code=hashlib.sha256(Path(__file__).read_bytes()+(ROOT/'tools/seo_geo.py').read_bytes()+(ROOT/'site/i18n/locales.json').read_bytes()).hexdigest()
     sources=sorted((output/'en').rglob('*.html'))
     for source in sources:
         relative=source.relative_to(output/'en').as_posix()
@@ -240,21 +259,72 @@ def build(output,cache=None):
         guide+='\n'.join(f'{name}: {BASE}/{lang}/{target}' for name,target in [('JSON','data/catalog.json'),('CSV','data/catalog.csv'),('Guide','developers/')])
         guide+=f'\nHTTP / MCP: lang={lang}; stable IDs, dates and original media.\n'+english['countingNote']
         write(f'{lang}/llms.txt',guide)
-        feed=(output/'en/feed.xml').read_text(encoding='utf8').replace(BASE+'/en/',BASE+f'/{lang}/')
-        write(f'{lang}/feed.xml',feed)
+        timeline_items=[x for x in value['items'] if in_timeline(x)]
+        feed_items=group_records(sorted(timeline_items,key=lambda x:x['date'],reverse=True))[:30]
+        feed_title=LOCALES[lang]['strings']['Pelican Bicycle Archive']+' (PelicanMap)'
+        feed_desc=LOCALES[lang]['editorial']['about']['paragraphs'][0]
+        write(f'{lang}/feed.xml',render_rss_feed(feed_items,updated=english['updated'],title=feed_title,description=feed_desc,site_link=f'{BASE}/{lang}/',feed_link=f'{BASE}/{lang}/feed.xml',lang_tag=LOCALES[lang]['tag']))
     import subprocess
     subprocess.run(['node', str(ROOT/'tools/build_browse_indexes.mjs'), str(output)], check=True)
-    # All editions have reciprocal alternates. Existing dates and canonical URLs remain stable.
+    # Split monolithic sitemap into a lean sitemapindex (core + en-specimens + zh-specimens).
     ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9','x':'http://www.w3.org/1999/xhtml'}
-    tree=ET.fromstring((output/'sitemap.xml').read_text(encoding='utf8'))
-    rows=[]
-    for row in tree:
-        loc=row.find('s:loc',ns).text
-        if loc.startswith(BASE+'/en/'):continue
-        path=loc.removeprefix(BASE)
-        date=row.find('s:lastmod',ns)
+    root_el=ET.fromstring((output/'sitemap.xml').read_text(encoding='utf8'))
+    zh_dates,en_dates={},{}
+    def collect_urlset(el):
+        for row in el.findall('s:url',ns):
+            loc=row.find('s:loc',ns).text
+            date_el=row.find('s:lastmod',ns)
+            lastmod=date_el.text if date_el is not None else english['updated']
+            if loc.startswith(BASE+'/en/'):
+                en_dates[loc.removeprefix(BASE+'/en')]=lastmod
+            elif loc.startswith(BASE+'/ru/') or loc.startswith(BASE+'/pt-BR/'):
+                continue
+            else:
+                zh_dates[loc.removeprefix(BASE)]=lastmod
+    if root_el.tag.endswith('sitemapindex'):
+        for sm in root_el.findall('s:sitemap',ns):
+            sm_path=sm.find('s:loc',ns).text.removeprefix(BASE).lstrip('/')
+            if (output/sm_path).is_file():
+                collect_urlset(ET.fromstring((output/sm_path).read_text(encoding='utf8')))
+    else:
+        collect_urlset(root_el)
+    all_paths=sorted(set(zh_dates)|set(en_dates))
+    core_paths=[p for p in all_paths if not is_specimen_subpath(p)]
+    specimen_paths=[p for p in all_paths if is_specimen_subpath(p)]
+
+    core_rows=[]
+    for path in core_paths:
+        en_url=BASE+locale_path(path,'en')
+        links=''.join(f'<xhtml:link rel="alternate" hreflang="{item["tag"]}" href="{BASE+locale_path(path,key)}"/>' for key,item in LOCALES.items())+f'<xhtml:link rel="alternate" hreflang="x-default" href="{en_url}"/>'
         for lang in LOCALES:
-            links=''.join(f'<xhtml:link rel="alternate" hreflang="{item["tag"]}" href="{BASE+locale_path(path,key)}"/>' for key,item in LOCALES.items())+f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE+path}"/>'
-            rows.append(f'<url><loc>{BASE+locale_path(path,lang)}</loc><lastmod>{date.text if date is not None else english["updated"]}</lastmod>{links}</url>')
-    write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="'+ns['s']+'" xmlns:xhtml="'+ns['x']+'">'+''.join(rows)+'</urlset>')
-    print(json.dumps({'additionalLocales':['ru','pt-BR'],'sourcePages':len(sources),'stats':{k:stats[k] for k in ('works','timeline','derivatives')}}))
+            lastmod=(en_dates.get(path) if lang!='zh' else zh_dates.get(path)) or zh_dates.get(path) or en_dates.get(path) or english['updated']
+            core_rows.append(f'<url><loc>{BASE+locale_path(path,lang)}</loc><lastmod>{lastmod}</lastmod>{links}</url>')
+
+    en_spec_rows,zh_spec_rows=[],[]
+    for path in specimen_paths:
+        en_url=BASE+locale_path(path,'en')
+        zh_url=BASE+path
+        en_mod=en_dates.get(path) or zh_dates.get(path) or english['updated']
+        zh_mod=zh_dates.get(path) or en_dates.get(path) or english['updated']
+        en_links=f'<xhtml:link rel="alternate" hreflang="en" href="{en_url}"/><xhtml:link rel="alternate" hreflang="zh-CN" href="{zh_url}"/><xhtml:link rel="alternate" hreflang="x-default" href="{en_url}"/>'
+        zh_links=f'<xhtml:link rel="alternate" hreflang="zh-CN" href="{zh_url}"/><xhtml:link rel="alternate" hreflang="en" href="{en_url}"/><xhtml:link rel="alternate" hreflang="x-default" href="{en_url}"/>'
+        en_spec_rows.append(f'<url><loc>{en_url}</loc><lastmod>{en_mod}</lastmod>{en_links}</url>')
+        zh_spec_rows.append(f'<url><loc>{zh_url}</loc><lastmod>{zh_mod}</lastmod>{zh_links}</url>')
+
+    urlset_open='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="'+ns['s']+'" xmlns:xhtml="'+ns['x']+'">'
+    write('sitemaps/core.xml',urlset_open+''.join(core_rows)+'</urlset>')
+    write('sitemaps/en-specimens.xml',urlset_open+''.join(en_spec_rows)+'</urlset>')
+    write('sitemaps/zh-specimens.xml',urlset_open+''.join(zh_spec_rows)+'</urlset>')
+    core_mod=max((en_dates.get(p) or zh_dates.get(p) or english['updated'] for p in core_paths),default=english['updated'])
+    en_spec_mod=max((en_dates.get(p) or english['updated'] for p in specimen_paths),default=english['updated'])
+    zh_spec_mod=max((zh_dates.get(p) or english['updated'] for p in specimen_paths),default=english['updated'])
+    index_xml=(
+        '<?xml version="1.0" encoding="UTF-8"?>'
+        f'<sitemapindex xmlns="{ns["s"]}">'
+        f'<sitemap><loc>{BASE}/sitemaps/core.xml</loc><lastmod>{core_mod}</lastmod></sitemap>'
+        f'<sitemap><loc>{BASE}/sitemaps/en-specimens.xml</loc><lastmod>{en_spec_mod}</lastmod></sitemap>'
+        f'<sitemap><loc>{BASE}/sitemaps/zh-specimens.xml</loc><lastmod>{zh_spec_mod}</lastmod></sitemap>'
+        '</sitemapindex>'
+    )
+    write('sitemap.xml',index_xml)
+    print(json.dumps({'additionalLocales':['ru','pt-BR'],'sourcePages':len(sources),'sitemapUrls':{'core':len(core_rows),'enSpecimens':len(en_spec_rows),'zhSpecimens':len(zh_spec_rows),'total':len(core_rows)+len(en_spec_rows)+len(zh_spec_rows)},'stats':{k:stats[k] for k in ('works','timeline','derivatives')}}))
