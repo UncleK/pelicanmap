@@ -418573,5 +418573,1865 @@
       "totalTokens": 7873,
       "reportedCostUSD": 0.0587595
     }
+  },
+  {
+    "id": "note-tsugunami-qwen4-35b-dsh-2026-12-07",
+    "originalId": "note-tsugunami-qwen4-35b-dsh-2026-12-07",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · DSH 鹈鹕试画",
+    "model": "Qwen4-35B-A3B",
+    "author": "Tsugunami",
+    "date": "2026-12-07",
+    "month": "2026-12",
+    "notes": "作者在本地 Intel Arc Pro B70 上通过 DSH 生成 SVG，记录首次写出约 43 秒。保存作者刊载预览，未取得 SVG。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://note.com/tsugunami/n/n02f083bb8210",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "DSH",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/note-tsugunami-qwen4-35b-dsh-2026-12-07.png",
+        "source": "https://assets.st-note.com/img/1796565144-KAbQ8VHZltPLwsmC9jkeNzI0.png",
+        "sha256": "f66534e7671bd02860c6c6f30d0c35da5babccbc72ef0edecfa8c2d313a8b7b1",
+        "caption": "作者公开原件",
+        "captionEn": "Original public author asset",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/note-tsugunami-qwen4-35b-dsh-2026-12-07.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/note-tsugunami-qwen4-35b-dsh-2026-12-07/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/note-tsugunami-qwen4-35b-dsh-2026-12-07/",
+    "markdown": "/specimens/note-tsugunami-qwen4-35b-dsh-2026-12-07/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留原作者 Tsugunami 的署名、出处和公开附件。未见单独再分发声明。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · DSH pelican study",
+        "model": "Qwen4-35B-A3B",
+        "notes": "The author used DSH with a local Intel Arc Pro B70 and reports about 43 seconds to first SVG output. The published preview is retained. The SVG was not obtained.",
+        "rights": "Original credit, provenance and public media retained for Tsugunami. No separate redistribution statement was located.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://note.com/tsugunami/n/n02f083bb8210",
+        "https://assets.st-note.com/img/1796565144-KAbQ8VHZltPLwsmC9jkeNzI0.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://note.com/tsugunami/n/n02f083bb8210",
+      "https://note.com/tsugunami/n/n02f083bb8210"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B",
+      "sourcePublicationTimestamp": "2026-12-07T00:05:52+09:00",
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-07"
+  },
+  {
+    "id": "note-tsugunami-deepseek-v41-flash-1017-dsh-2026-12-07",
+    "originalId": "note-tsugunami-deepseek-v41-flash-1017-dsh-2026-12-07",
+    "kind": "timeline",
+    "title": "DeepSeek V4.1 Flash 1017 · DSH 鹈鹕试画",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "author": "Tsugunami",
+    "date": "2026-12-07",
+    "month": "2026-12",
+    "notes": "作者在同一 DSH 环境下用 DeepseekV4.1F1017 单独生成对照 SVG，保留公开预览。未见原 SVG 和完整提示词。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://note.com/tsugunami/n/n02f083bb8210",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "DSH",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/note-tsugunami-deepseek-v41-flash-1017-dsh-2026-12-07.png",
+        "source": "https://assets.st-note.com/img/1796566219-mDg5MGdKhTNbfBtrRe2jxSnA.png",
+        "sha256": "6188dc26b16da85991c69fa47b8ec9c88cd5b0d7021eb0dacbe4a539e7c38966",
+        "caption": "作者公开原件",
+        "captionEn": "Original public author asset",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/note-tsugunami-deepseek-v41-flash-1017-dsh-2026-12-07.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/note-tsugunami-deepseek-v41-flash-1017-dsh-2026-12-07/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/note-tsugunami-deepseek-v41-flash-1017-dsh-2026-12-07/",
+    "markdown": "/specimens/note-tsugunami-deepseek-v41-flash-1017-dsh-2026-12-07/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留原作者 Tsugunami 的署名、出处和公开附件。未见单独再分发声明。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek V4.1 Flash 1017 · DSH pelican study",
+        "model": "DeepSeek V4.1 Flash 1017",
+        "notes": "The author separately generated the comparison SVG under the same DSH harness, labelling the model DeepseekV4.1F1017. Only the published preview was available.",
+        "rights": "Original credit, provenance and public media retained for Tsugunami. No separate redistribution statement was located.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://note.com/tsugunami/n/n02f083bb8210",
+        "https://assets.st-note.com/img/1796566219-mDg5MGdKhTNbfBtrRe2jxSnA.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek V4.1 Flash 1017"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://note.com/tsugunami/n/n02f083bb8210",
+      "https://note.com/tsugunami/n/n02f083bb8210"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek V4.1 Flash 1017",
+      "sourcePublicationTimestamp": "2026-12-07T00:05:52+09:00",
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-07"
+  },
+  {
+    "id": "linuxdo-soei-qwen4-35b-pi-bf16-2026-12-07",
+    "originalId": "linuxdo-soei-qwen4-35b-pi-bf16-2026-12-07",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · Pi · BF16",
+    "model": "Qwen4-35B-A3B",
+    "author": "Soei",
+    "date": "2026-12-07",
+    "month": "2026-12",
+    "notes": "作者本地部署对照中的 Pi · BF16 输出。保存公开预览，未见该轮完整原代码。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3316064/1",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "Pi · BF16",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/linuxdo-soei-qwen4-35b-pi-bf16-2026-12-07.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/8/0/4/804b38cd0fadc94b68c3a0f523d027fc7df9b8d0.jpeg",
+        "sha256": "2169eb4b52372f9ea222a4b239366377319f5dec56d5a164a77b74f00609fb7b",
+        "caption": "作者公开原件",
+        "captionEn": "Original public author asset",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/linuxdo-soei-qwen4-35b-pi-bf16-2026-12-07.jpeg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-soei-qwen4-35b-pi-bf16-2026-12-07/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-soei-qwen4-35b-pi-bf16-2026-12-07/",
+    "markdown": "/specimens/linuxdo-soei-qwen4-35b-pi-bf16-2026-12-07/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留原作者 Soei 的署名、出处和公开附件。未见单独再分发声明。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · Pi · BF16",
+        "model": "Qwen4-35B-A3B",
+        "notes": "The poster’s local deployment comparison records Pi with BF16. The original posted preview is retained; complete output code was not available.",
+        "rights": "Original credit, provenance and public media retained for Soei. No separate redistribution statement was located.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3316064/1",
+        "https://t.me/linux_do_channel/593875",
+        "https://cdn3.ldstatic.com/original/4X/8/0/4/804b38cd0fadc94b68c3a0f523d027fc7df9b8d0.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3316064/1",
+      "https://t.me/linux_do_channel/593875"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B",
+      "sourcePublicationTimestamp": "2026-12-07T06:40:21Z",
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-07"
+  },
+  {
+    "id": "linuxdo-soei-qwen4-35b-dsh-bf16-2026-12-07",
+    "originalId": "linuxdo-soei-qwen4-35b-dsh-bf16-2026-12-07",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · DSH · BF16",
+    "model": "Qwen4-35B-A3B",
+    "author": "Soei",
+    "date": "2026-12-07",
+    "month": "2026-12",
+    "notes": "作者本地部署对照中的 DSH · BF16 输出。保存公开预览，未见该轮完整原代码。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3316064/1",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "DSH · BF16",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/linuxdo-soei-qwen4-35b-dsh-bf16-2026-12-07.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/8/e/a/8ea2a988b1126e3c0e15667c0be387e51a7128b7.jpeg",
+        "sha256": "cffa95e231925655397f7aa1a9fafa6fefa0e7f5412a0a5ae7869360973de5ec",
+        "caption": "作者公开原件",
+        "captionEn": "Original public author asset",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/linuxdo-soei-qwen4-35b-dsh-bf16-2026-12-07.jpeg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-soei-qwen4-35b-dsh-bf16-2026-12-07/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-soei-qwen4-35b-dsh-bf16-2026-12-07/",
+    "markdown": "/specimens/linuxdo-soei-qwen4-35b-dsh-bf16-2026-12-07/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留原作者 Soei 的署名、出处和公开附件。未见单独再分发声明。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · DSH · BF16",
+        "model": "Qwen4-35B-A3B",
+        "notes": "The poster’s local deployment comparison records DSH with BF16. The original posted preview is retained; complete output code was not available.",
+        "rights": "Original credit, provenance and public media retained for Soei. No separate redistribution statement was located.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3316064/1",
+        "https://t.me/linux_do_channel/593875",
+        "https://cdn3.ldstatic.com/original/4X/8/e/a/8ea2a988b1126e3c0e15667c0be387e51a7128b7.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3316064/1",
+      "https://t.me/linux_do_channel/593875"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B",
+      "sourcePublicationTimestamp": "2026-12-07T06:40:21Z",
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-07"
+  },
+  {
+    "id": "linuxdo-soei-qwen4-35b-dsh-fp8-2026-12-07",
+    "originalId": "linuxdo-soei-qwen4-35b-dsh-fp8-2026-12-07",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · FP8",
+    "model": "Qwen4-35B-A3B",
+    "author": "Soei",
+    "date": "2026-12-07",
+    "month": "2026-12",
+    "notes": "作者本地部署对照中的 FP8 输出。保存公开预览，未见该轮完整原代码。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3316064/1",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "FP8",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/linuxdo-soei-qwen4-35b-dsh-fp8-2026-12-07.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/f/c/0/fc055ffd5edbf9558bb8bd823fe86bbe708cd5d6.jpeg",
+        "sha256": "205d984d7044d5cc7a7e586b638fb2536f5c1aeccc30fdfe0738b8f57d93a93c",
+        "caption": "作者公开原件",
+        "captionEn": "Original public author asset",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/linuxdo-soei-qwen4-35b-dsh-fp8-2026-12-07.jpeg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-soei-qwen4-35b-dsh-fp8-2026-12-07/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-soei-qwen4-35b-dsh-fp8-2026-12-07/",
+    "markdown": "/specimens/linuxdo-soei-qwen4-35b-dsh-fp8-2026-12-07/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留原作者 Soei 的署名、出处和公开附件。未见单独再分发声明。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · FP8",
+        "model": "Qwen4-35B-A3B",
+        "notes": "The poster’s local deployment comparison records the separately described FP8 run. The original posted preview is retained; complete output code was not available.",
+        "rights": "Original credit, provenance and public media retained for Soei. No separate redistribution statement was located.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3316064/1",
+        "https://t.me/linux_do_channel/593875",
+        "https://cdn3.ldstatic.com/original/4X/f/c/0/fc055ffd5edbf9558bb8bd823fe86bbe708cd5d6.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3316064/1",
+      "https://t.me/linux_do_channel/593875"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B",
+      "sourcePublicationTimestamp": "2026-12-07T06:40:21Z",
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-07"
+  },
+  {
+    "id": "linuxdo-wenjack-qwen4-oq3e-mtp-2026-12-07",
+    "originalId": "linuxdo-wenjack-qwen4-oq3e-mtp-2026-12-07",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B-oQ3e-mtp · M1 Pro 鹈鹕动画",
+    "model": "Qwen4-35B-A3B",
+    "author": "wenjack",
+    "date": "2026-12-07",
+    "month": "2026-12",
+    "notes": "作者在 32 GB M1 Pro 用 oMLX 部署 Qwen4-35B-A3B-oQ3e-mtp，在 Codex 里测试。完整公开动画附件保留为原始 WebP。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3318093/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "oQ3e-mtp",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/linuxdo-wenjack-qwen4-oq3e-mtp-2026-12-07.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/e/2/0/e20dcfb8f5be75b770372fc54ac27f939234b162.webp",
+        "sha256": "3bac52d137b9d4cf05eea9232d025571de01a88ba6436cedc6a9ba508f1acb6b",
+        "caption": "作者公开原件",
+        "captionEn": "Original public author asset",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/linuxdo-wenjack-qwen4-oq3e-mtp-2026-12-07.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-wenjack-qwen4-oq3e-mtp-2026-12-07/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-wenjack-qwen4-oq3e-mtp-2026-12-07/",
+    "markdown": "/specimens/linuxdo-wenjack-qwen4-oq3e-mtp-2026-12-07/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留原作者 wenjack 的署名、出处和公开附件。未见单独再分发声明。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B-oQ3e-mtp · M1 Pro pelican animation",
+        "model": "Qwen4-35B-A3B",
+        "notes": "The author tested Qwen4-35B-A3B-oQ3e-mtp in Codex with oMLX on a 32 GB M1 Pro. The complete published animated WebP is preserved.",
+        "rights": "Original credit, provenance and public media retained for wenjack. No separate redistribution statement was located.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3318093/1",
+        "https://t.me/linux_do_channel/594263",
+        "https://cdn3.ldstatic.com/original/4X/e/2/0/e20dcfb8f5be75b770372fc54ac27f939234b162.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3318093/1",
+      "https://t.me/linux_do_channel/594263"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B",
+      "sourcePublicationTimestamp": "2026-12-07T11:07:48Z",
+      "previewOnly": false
+    },
+    "sourcePublicationDate": "2026-12-07"
+  },
+  {
+    "id": "linuxdo-cheng-qwen4-strata-rtx4070-2026-12-07",
+    "originalId": "linuxdo-cheng-qwen4-strata-rtx4070-2026-12-07",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · Strata 12 GB 本地试画",
+    "model": "Qwen4-35B-A3B",
+    "author": "Cheng (iquanzhan)",
+    "date": "2026-12-07",
+    "month": "2026-12",
+    "notes": "作者用 RTX 4070 12 GB 与 Strata 运行 UD-Q4_K_XL，保存公开浏览器预览和部署附图。原帖所附 HTML 压缩包未能公开取回。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3315702/1",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "UD-Q4_K_XL",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/linuxdo-cheng-qwen4-strata-rtx4070-2026-12-07.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/d/8/f/d8fb03b2ffcb93d0d072c64aba6315e5e7f036a1.png",
+        "sha256": "de4a05e65eaec1c094106d3149702586d2bdcf842d5b9fef5223abe5c8a1e826",
+        "caption": "作者公开原件",
+        "captionEn": "Original public author asset",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/linuxdo-cheng-qwen4-strata-rtx4070-2026-12-07-source-context.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/4/e/f/4efc2ea943455b4b0ed0ce92689f2a2b0d3bfb79.png",
+        "sha256": "7926252173c2808a0c005020491211d38bc9a8d7ec662ad2330775b8fc56a44e",
+        "detailOnly": true,
+        "caption": "作者公开补充图",
+        "captionEn": "Original author context image",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/linuxdo-cheng-qwen4-strata-rtx4070-2026-12-07.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-cheng-qwen4-strata-rtx4070-2026-12-07/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-cheng-qwen4-strata-rtx4070-2026-12-07/",
+    "markdown": "/specimens/linuxdo-cheng-qwen4-strata-rtx4070-2026-12-07/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留原作者 Cheng (iquanzhan) 的署名、出处和公开附件。未见单独再分发声明。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · Strata on 12 GB",
+        "model": "Qwen4-35B-A3B",
+        "notes": "The author ran UD-Q4_K_XL on a 12 GB RTX 4070 with Strata. The published browser preview and setup image are retained; the linked HTML archive was unavailable.",
+        "rights": "Original credit, provenance and public media retained for Cheng (iquanzhan). No separate redistribution statement was located.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3315702/1",
+        "https://t.me/linux_do_channel/593794",
+        "https://cdn3.ldstatic.com/original/4X/d/8/f/d8fb03b2ffcb93d0d072c64aba6315e5e7f036a1.png",
+        "https://cdn3.ldstatic.com/original/4X/4/e/f/4efc2ea943455b4b0ed0ce92689f2a2b0d3bfb79.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3315702/1",
+      "https://t.me/linux_do_channel/593794"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B",
+      "sourcePublicationTimestamp": "2026-12-07T05:49:13Z",
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-07"
+  },
+  {
+    "id": "linuxdo-clippers1-qwen4-uncensored-q4-k-m-2026-12-07",
+    "originalId": "linuxdo-clippers1-qwen4-uncensored-q4-k-m-2026-12-07",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B-Uncensored · M1 Max 骑行",
+    "model": "Qwen4-35B-A3B-Uncensored",
+    "author": "clippers1",
+    "date": "2026-12-07",
+    "month": "2026-12",
+    "notes": "作者记录在 64 GB M1 Max 上用 llama.cpp 运行 Q4_K_M、high 档并发布完整 HTML。原作保留作者指出的后上叉缺失。隔离浏览器已实测轮组和踏板运动。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3319041/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Q4_K_M · high",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/linuxdo-clippers1-qwen4-uncensored-q4-k-m-2026-12-07-browser.png",
+        "source": "https://clippers1.github.io/qwen-35b-q4/",
+        "sha256": "00a2e5aa7894144c6625fcc0351a95ce422fb7b0d8ffe0f6b5ad947c14f04c78",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "c3646d70cfa4c5d2731e9c493a5d76e8af7a7e9668c13fbda55c3a9c86751ba3",
+          "frameSha256": "00a2e5aa7894144c6625fcc0351a95ce422fb7b0d8ffe0f6b5ad947c14f04c78",
+          "viewport": {
+            "width": 1100,
+            "height": 700
+          },
+          "method": "Chromium isolated page from the exact original HTML, no outbound requests."
+        },
+        "caption": "原始 HTML 的浏览器实帧",
+        "captionEn": "Browser frame from the original HTML",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/linuxdo-clippers1-qwen4-uncensored-q4-k-m-2026-12-07-author-preview.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/f/b/4/fb4e685f97b4771af8440767d2c064769257f279.jpeg",
+        "sha256": "301e5a5caa27b6cede45d4ab4e1c698ec11f2ead81a749fddc9a278a9c63ea84",
+        "detailOnly": true,
+        "caption": "作者公开原图",
+        "captionEn": "Original public author screenshot",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/linuxdo-clippers1-qwen4-uncensored-q4-k-m-2026-12-07-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://clippers1.github.io/qwen-35b-q4/",
+    "sourceCodeUrl": "https://clippers1.github.io/qwen-35b-q4/",
+    "path": "/specimens/linuxdo-clippers1-qwen4-uncensored-q4-k-m-2026-12-07/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-clippers1-qwen4-uncensored-q4-k-m-2026-12-07/",
+    "markdown": "/specimens/linuxdo-clippers1-qwen4-uncensored-q4-k-m-2026-12-07/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留 clippers1 署名、公开原件及出处。未见原作独立再分发许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B-Uncensored · M1 Max ride",
+        "model": "Qwen4-35B-A3B-Uncensored",
+        "notes": "The author ran Q4_K_M at high effort in llama.cpp on a 64 GB M1 Max and published the complete HTML. The preserved bicycle lacks the seat stay noted by the author. Isolated Chromium verified ongoing wheel and pedal motion.",
+        "rights": "Credits clippers1 with the public original and provenance. No separate redistribution license for the work was located.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3319041/1",
+        "https://t.me/linux_do_channel/594446",
+        "https://clippers1.github.io/qwen-35b-q4/",
+        "https://github.com/clippers1/qwen-35b-q4/commit/6e8ad4f9679dc3830def159f69f0d9040800f0a7",
+        "https://cdn3.ldstatic.com/original/4X/f/b/4/fb4e685f97b4771af8440767d2c064769257f279.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B-Uncensored"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3319041/1",
+      "https://t.me/linux_do_channel/594446",
+      "https://clippers1.github.io/qwen-35b-q4/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B-Uncensored",
+      "sourcePublicationTimestamp": "2026-12-07T14:18:18Z",
+      "sourceCodeAvailable": true,
+      "sourceOriginalHtmlSha256": "c3646d70cfa4c5d2731e9c493a5d76e8af7a7e9668c13fbda55c3a9c86751ba3"
+    },
+    "sourcePublicationDate": "2026-12-07",
+    "frameProvenance": {
+      "sourceHtml": "https://clippers1.github.io/qwen-35b-q4/",
+      "sourceHtmlSha256": "c3646d70cfa4c5d2731e9c493a5d76e8af7a7e9668c13fbda55c3a9c86751ba3",
+      "frameSha256": "00a2e5aa7894144c6625fcc0351a95ce422fb7b0d8ffe0f6b5ad947c14f04c78",
+      "viewport": {
+        "width": 1100,
+        "height": 700
+      },
+      "method": "Chromium isolated page from the exact original HTML, no outbound requests."
+    }
+  },
+  {
+    "id": "linuxdo-approachai-qwen4-6700xt-2026-12-06",
+    "originalId": "linuxdo-approachai-qwen4-6700xt-2026-12-06",
+    "kind": "timeline",
+    "title": "Qwen4 UD-Q4_K_XL · 6700 XT 鹈鹕快递",
+    "model": "Qwen4",
+    "author": "approachai",
+    "date": "2026-12-06",
+    "month": "2026-12",
+    "notes": "作者用 AMD 6700 XT 12 GB 测试 Qwen4 的 UD-Q4_K_XL 量化。保留原帖提示词、完整 HTML 与作者原图。隔离浏览器实测原场景的连续运动。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3310115/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "UD-Q4_K_XL",
+    "promptCategory": "classic",
+    "promptStatus": "Create an HTML, the content is a 2D animation of a pelican riding a bicycle drawn with SVG. You don't need any testing.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/linuxdo-approachai-qwen4-6700xt-2026-12-06-browser.png",
+        "source": "https://cpa.approachai.com/static/pelican-bicycle-1.html",
+        "sha256": "6c60a4f4057ee0d91119272473bec312b4be60daf7f3404e52f7dfbcad15a85d",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "f153cf40a20c2aca93f1522d079a697ae121a83fdafac323ea054b7db4b2bfe9",
+          "frameSha256": "6c60a4f4057ee0d91119272473bec312b4be60daf7f3404e52f7dfbcad15a85d",
+          "viewport": {
+            "width": 1100,
+            "height": 700
+          },
+          "method": "Chromium isolated page from the exact original HTML, no outbound requests."
+        },
+        "caption": "原始 HTML 的浏览器实帧",
+        "captionEn": "Browser frame from the original HTML",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/linuxdo-approachai-qwen4-6700xt-2026-12-06-author-preview.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/d/5/a/d5a8f4cbf01dd6e1d2a054726f252e710807d640.png",
+        "sha256": "045c370e285f70b801f2fabb870daef7aa3c57fa44ab7f3ca89cc998d8e8bfda",
+        "detailOnly": true,
+        "caption": "作者公开原图",
+        "captionEn": "Original public author screenshot",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/linuxdo-approachai-qwen4-6700xt-2026-12-06-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://cpa.approachai.com/static/pelican-bicycle-1.html",
+    "sourceCodeUrl": "https://cpa.approachai.com/static/pelican-bicycle-1.html",
+    "path": "/specimens/linuxdo-approachai-qwen4-6700xt-2026-12-06/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-approachai-qwen4-6700xt-2026-12-06/",
+    "markdown": "/specimens/linuxdo-approachai-qwen4-6700xt-2026-12-06/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留 approachai 署名、公开原件及出处。未见原作独立再分发许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4 UD-Q4_K_XL · 6700 XT Pelican Express",
+        "model": "Qwen4",
+        "notes": "The author used Qwen4 UD-Q4_K_XL on a 12 GB AMD 6700 XT. The published prompt, complete HTML and original author image are retained. Isolated Chromium verified continuous motion.",
+        "rights": "Credits approachai with the public original and provenance. No separate redistribution license for the work was located.",
+        "promptStatus": "Create an HTML, the content is a 2D animation of a pelican riding a bicycle drawn with SVG. You don't need any testing.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3310115/1",
+        "https://linux.do/t/topic/3310115?tl=en",
+        "https://cpa.approachai.com/static/pelican-bicycle-1.html",
+        "https://t.me/linux_do_channel/592671",
+        "https://cdn3.ldstatic.com/original/4X/d/5/a/d5a8f4cbf01dd6e1d2a054726f252e710807d640.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3310115/1",
+      "https://linux.do/t/topic/3310115?tl=en",
+      "https://cpa.approachai.com/static/pelican-bicycle-1.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4",
+      "sourcePublicationTimestamp": "2026-12-06T03:15:05Z",
+      "sourceCodeAvailable": true,
+      "sourceOriginalHtmlSha256": "f153cf40a20c2aca93f1522d079a697ae121a83fdafac323ea054b7db4b2bfe9"
+    },
+    "sourcePublicationDate": "2026-12-06",
+    "frameProvenance": {
+      "sourceHtml": "https://cpa.approachai.com/static/pelican-bicycle-1.html",
+      "sourceHtmlSha256": "f153cf40a20c2aca93f1522d079a697ae121a83fdafac323ea054b7db4b2bfe9",
+      "frameSha256": "6c60a4f4057ee0d91119272473bec312b4be60daf7f3404e52f7dfbcad15a85d",
+      "viewport": {
+        "width": 1100,
+        "height": 700
+      },
+      "method": "Chromium isolated page from the exact original HTML, no outbound requests."
+    }
+  },
+  {
+    "id": "x-aura-uniiiii-sonnet-56-rain-delivery-2026-12-08",
+    "originalId": "x-aura-uniiiii-sonnet-56-rain-delivery-2026-12-08",
+    "kind": "timeline",
+    "title": "Claude Sonnet 5.6（灰测） · 暴雨送外卖",
+    "model": "Claude Sonnet 5.6（作者标注灰测）",
+    "author": "Mimo (@aura_uniiiii)",
+    "date": "2026-12-08",
+    "month": "2026-12",
+    "notes": "作者在帖中将这次输出标为 Sonnet 5.6 灰测，随后公开同次测试的完整题面，明确交付独立原生 SVG 及循环动画。完整录屏显示一只鹈鹕在城市暴雨中骑车配送，路面、雨线和角色持续变化。保留作者标注与完整版录屏，原 SVG 和实际后端型号未公开。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/aura_uniiiii/status/2130162805877952977",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/x-aura-uniiiii-sonnet-56-rain-delivery-2026-12-08.mp4",
+        "source": "https://video.twimg.com/amplify_video/2130162766208208896/vid/avc1/1920x1080/2Q_PPs7oWXw_tn0u.mp4?tag=29",
+        "sha256": "e7ac44d7fb3d48378ee590e91a5290f36871bb2275aa60ce159a61a0be918f50",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2130162766208208896/vid/avc1/1920x1080/2Q_PPs7oWXw_tn0u.mp4?tag=29",
+          "sourceSha256": "e7ac44d7fb3d48378ee590e91a5290f36871bb2275aa60ce159a61a0be918f50",
+          "frameTime": 3,
+          "sha256": "4e33ab141abe13185ffc02376bc7834d37ba8868997b3d797a0a7a68637a8bbf"
+        },
+        "caption": "作者公开的完整录屏",
+        "captionEn": "Complete recording published by the creator",
+        "poster": "/media/collected/2026-12-08-1500-daily/x-aura-uniiiii-sonnet-56-rain-delivery-2026-12-08-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/x-aura-uniiiii-sonnet-56-rain-delivery-2026-12-08-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-aura-uniiiii-sonnet-56-rain-delivery-2026-12-08/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-aura-uniiiii-sonnet-56-rain-delivery-2026-12-08/",
+    "markdown": "/specimens/x-aura-uniiiii-sonnet-56-rain-delivery-2026-12-08/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留作者署名、公开出处和取得的完整原件。未发现单独的转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Sonnet 5.6 preview · Storm delivery",
+        "model": "Claude Sonnet 5.6（作者标注灰测）",
+        "notes": "The creator attributes this run to a Sonnet 5.6 preview and shared the complete prompt for a self-contained native SVG loop in a reply. The full recording shows a pelican delivering by bicycle in heavy urban rain, with visible motion in the rider, street and rain. The original SVG and backend model ID were not disclosed.",
+        "rights": "Archives the obtained complete public originals with creator attribution and links. No separate redistribution license was found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/aura_uniiiii/status/2130162805877952977",
+        "https://x.com/aura_uniiiii/status/2130176846788784423",
+        "https://video.twimg.com/amplify_video/2130162766208208896/vid/avc1/1920x1080/2Q_PPs7oWXw_tn0u.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Sonnet 5.6（作者标注灰测）"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/aura_uniiiii/status/2130162805877952977",
+      "https://x.com/aura_uniiiii/status/2130176846788784423"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-08T04:49:24+00:00",
+      "sourceModelLabel": "Sonnet 5.6（灰测，作者标注）",
+      "modelAttribution": "Creator-reported preview, no independent backend authentication",
+      "sourceOutputFormat": "Native standalone SVG loop specified in the creator reply",
+      "sourceCodeAvailable": false,
+      "originalPromptAvailable": true,
+      "originalPromptUrl": "https://x.com/aura_uniiiii/status/2130176846788784423",
+      "originalPrompt": "使用纯 SVG 代码创作一段高质量、高完成度、可无缝循环播放的「鹈鹕暴雨天送外卖」动画。主角是一只具有明显鹈鹕特征的大鸟，准确表现其长嘴、喉囊、羽毛、翅膀和身体轮廓，它正以拟人化姿态骑着一辆外卖配送自行车，在暴雨中的城市街道上奋力前行。自行车必须具有完整且合理的机械结构，包括车架、车把、车座、前后车轮、辐条、脚踏板、曲柄、链条、挡泥板和刹车结构，车后固定一个明显的外卖配送箱。鹈鹕需要表现出可信且连贯的骑行动作：双脚交替踩踏脚踏板，腿部动作与曲柄和车轮旋转同步，身体随着踩踏节奏和颠簸轻微起伏，双翅自然控制车把或保持平衡，长嘴和喉囊在逆风中略微晃动。场景设定为暴雨中的城市道路，包含乌云、密集雨线、地面积水、路面倒影、飞溅水花、红绿灯、路牌、店铺招牌、建筑立面、远景天际线和被风吹动的树木或广告牌，并通过至少三层视差滚动营造真实的前进感。动画中需要重点表现恶劣天气带来的动态效果：持续斜向落下的暴雨、车轮碾过积水时溅起的水花、配送箱随骑行轻微晃动、路面反光随着闪电和环境变化而变化、偶尔划过天空的闪电照亮整条街道、风吹动鹈鹕羽毛和配送箱绑带、雨滴打在配送箱和车把上的细节。可以加入一些强化“送外卖”情境的元素，例如车把上的手机导航支架、配送箱上的简洁图标、订单小票、防雨披肩或头盔，让画面一眼就能看出是在冒雨送单。整体风格要求精致、幽默、富有叙事感，既要体现“鹈鹕冒着暴雨坚持送外卖”的荒诞反差感，又要保证自行车结构合理、动作同步、环境运动自然、动画流畅，具备较强的分享传播感。禁止使用外部图片、视频、Base64 位图、Canvas 或第三方图形资源，所有图形必须通过原生 SVG 路径、几何形状、渐变、滤镜和文字元素绘制，动画使用 SVG 原生动画或 CSS 实现。最终交付一个完整、独立、可直接在浏览器中打开并自动播放的 .svg 文件。",
+      "sourceArtifactFormat": "Complete 1920×1080 public X MP4 rendition, 12 seconds, 720 decoded video frames"
+    },
+    "sourcePublicationDate": "2026-12-08"
+  },
+  {
+    "id": "linuxdo-hkebei-qwen4-35b-pelican-chronicle-2026-12-07",
+    "originalId": "linuxdo-hkebei-qwen4-35b-pelican-chronicle-2026-12-07",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · 鹈鹕艺术编年史",
+    "model": "Qwen4-35B-A3B",
+    "author": "hkebei",
+    "date": "2026-12-07",
+    "month": "2026-12",
+    "notes": "作者让本地 Qwen4-35B-A3B 编写、自检代码，由 Gemini 4 Neon 规划、拆分和验收，使用 T3 Code 与 Pi。单文件 Canvas 播放器用二十种美术风格表现鹈鹕骑车，另有片头片尾。保留完整原 HTML、两张原图及实际渲染帧，已离线实测播放与跳章。模型分工依作者说明，未看到完整原提示词。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3318183/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/linuxdo-hkebei-qwen4-35b-pelican-chronicle-2026-12-07.png",
+        "source": "https://html.hkebei.dpdns.org/pelican-test.html",
+        "sha256": "b8862725ce281a6ac4d41592f9ea48e198571e73f7b5c330fa24a2e2eba6a17e",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "4af1e2b364abffd07bba4250e796a22da8eaa64f051bb74115735b44ecdf70ee",
+          "frameSha256": "b8862725ce281a6ac4d41592f9ea48e198571e73f7b5c330fa24a2e2eba6a17e",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "method": "isolated-headless-chrome-canvas-screenshot"
+        },
+        "caption": "作者单文件程序中实际渲染的江户浮世绘一章",
+        "captionEn": "Rendered frame from the Edo woodblock chapter of the creator’s standalone program",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/linuxdo-hkebei-qwen4-35b-pelican-chronicle-2026-12-07-sheet-1.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/7/e/5/7e5e854e4970a0cf3f3c9ea031573742a93c01ba.jpeg",
+        "sha256": "9f77e0cca1a34558efef06ee753c4e4ba2e6cbc658236f5f2117f32ca18510e4",
+        "detailOnly": true,
+        "caption": "作者发布的原始分镜图",
+        "captionEn": "Creator’s original contact sheet",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/linuxdo-hkebei-qwen4-35b-pelican-chronicle-2026-12-07-sheet-2.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/5/0/3/5038e58adb6187fd14f040c102f31e688f40569f.jpeg",
+        "sha256": "8b83ce1e693f2bb9cd70c27095dc71cf54036fe076c5459915433547c12fcd4f",
+        "detailOnly": true,
+        "caption": "作者发布的原始分镜图",
+        "captionEn": "Creator’s original contact sheet",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/linuxdo-hkebei-qwen4-35b-pelican-chronicle-2026-12-07.png",
+    "demoUrl": "",
+    "externalUrl": "https://html.hkebei.dpdns.org/pelican-test.html",
+    "sourceCodeUrl": "https://html.hkebei.dpdns.org/pelican-test.html",
+    "path": "/specimens/linuxdo-hkebei-qwen4-35b-pelican-chronicle-2026-12-07/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-hkebei-qwen4-35b-pelican-chronicle-2026-12-07/",
+    "markdown": "/specimens/linuxdo-hkebei-qwen4-35b-pelican-chronicle-2026-12-07/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留作者署名、公开出处和取得的完整原件。未发现单独的转载许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · Pelican art chronicle",
+        "model": "Qwen4-35B-A3B",
+        "notes": "The author says local Qwen4-35B-A3B wrote and checked the code, with Gemini 4 Neon planning and reviewing the work through T3 Code and Pi. The standalone Canvas player depicts a cycling pelican in twenty art styles, plus an intro and outro. The full original HTML and both source contact sheets are preserved alongside a rendered frame. Playback and chapter navigation were verified offline. The full original prompt is unavailable.",
+        "rights": "Archives the obtained complete public originals with creator attribution and links. No separate redistribution license was found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3318183/1",
+        "https://linux.do/t/topic/3318183?tl=zh_CN",
+        "https://html.hkebei.dpdns.org/pelican-test.html",
+        "https://cdn3.ldstatic.com/original/4X/7/e/5/7e5e854e4970a0cf3f3c9ea031573742a93c01ba.jpeg",
+        "https://cdn3.ldstatic.com/original/4X/5/0/3/5038e58adb6187fd14f040c102f31e688f40569f.jpeg",
+        "https://feedbbs.com/linuxdo/238735",
+        "https://t.me/linux_do_channel/594283"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3318183/1",
+      "https://linux.do/t/topic/3318183?tl=zh_CN",
+      "https://html.hkebei.dpdns.org/pelican-test.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-07T11:24:00+00:00",
+      "sourceModelLabel": "Qwen4-35B-A3B (local code authoring); Gemini 4 Neon (planning / task routing / review)",
+      "sourcePublicationTimestampPrecision": "minute",
+      "sourcePublicationTimeEvidence": "https://linux.do/t/topic/3318183?tl=zh_CN",
+      "sourceToolMention": "T3 Code + Pi",
+      "sourceCodeAvailable": true,
+      "originalPromptAvailable": false,
+      "sourceArtifactFormat": "Complete standalone 587871-byte HTML; 20 Canvas scenes plus intro and outro; 137 seconds"
+    },
+    "sourcePublicationDate": "2026-12-07",
+    "frameProvenance": {
+      "sourceHtml": "https://html.hkebei.dpdns.org/pelican-test.html",
+      "sourceHtmlSha256": "4af1e2b364abffd07bba4250e796a22da8eaa64f051bb74115735b44ecdf70ee",
+      "frameSha256": "b8862725ce281a6ac4d41592f9ea48e198571e73f7b5c330fa24a2e2eba6a17e",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "method": "isolated-headless-chrome-canvas-screenshot"
+    }
+  },
+  {
+    "id": "x-xiangning0-gpt-62-sol-max-sea-ride-2026-12-07",
+    "originalId": "x-xiangning0-gpt-62-sol-max-sea-ride-2026-12-07",
+    "kind": "timeline",
+    "title": "GPT-6.2 Sol Max · 海风骑行",
+    "model": "GPT-6.2 Sol",
+    "author": "Xiangning (@xiangning0)",
+    "date": "2026-12-07",
+    "month": "2026-12",
+    "notes": "作者起初在原帖称“6.3 Sol”，随后两次在同一线程更正为 6.2 Sol。其提示词和输出截图显示 Codex 的 GPT-6.2 Sol Max，明确要求写实动态 SVG，并报告共 10.88 秒无缝循环。保留完整录屏和作者补充的同次生成截图，原 SVG 文件未公开。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/xiangning0/status/2129785605676847603",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Max",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/x-xiangning0-gpt-62-sol-max-sea-ride-2026-12-07.mp4",
+        "source": "https://video.twimg.com/amplify_video/2129785329536385024/vid/avc1/1440x864/sqKfc68SsTRHkizB.mp4?tag=29",
+        "sha256": "fbc58001a057f1d324c63c38bfbe7147721007716e71e8a7bb13f1184e0c6252",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2129785329536385024/vid/avc1/1440x864/sqKfc68SsTRHkizB.mp4?tag=29",
+          "sourceSha256": "fbc58001a057f1d324c63c38bfbe7147721007716e71e8a7bb13f1184e0c6252",
+          "frameTime": 5,
+          "sha256": "7b8e0945c1a9f390c7ab98a74bf048f2949ce886ad437811db158c064b7b0cbe"
+        },
+        "caption": "作者发布的完整 10.88 秒录屏",
+        "captionEn": "Complete 10.88-second creator recording",
+        "poster": "/media/collected/2026-12-08-1500-daily/x-xiangning0-gpt-62-sol-max-sea-ride-2026-12-07-poster.jpg"
+      },
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/x-xiangning0-gpt-62-sol-max-sea-ride-2026-12-07-prompt.png",
+        "source": "https://pbs.twimg.com/media/HY6hewjbUAAKMUj.png?name=orig",
+        "sha256": "438ab2299e1a20d66b23f031181af421bdf6d847f7a51c4bfdb1e43cd5958736",
+        "detailOnly": true,
+        "caption": "作者补充的同次提示词、输出说明和型号截图",
+        "captionEn": "Creator screenshot of the prompt, output and model label",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/x-xiangning0-gpt-62-sol-max-sea-ride-2026-12-07-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-xiangning0-gpt-62-sol-max-sea-ride-2026-12-07/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-xiangning0-gpt-62-sol-max-sea-ride-2026-12-07/",
+    "markdown": "/specimens/x-xiangning0-gpt-62-sol-max-sea-ride-2026-12-07/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留作者署名、公开出处和取得的完整原件。未发现单独的转载许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Sol Max · Sea breeze ride",
+        "model": "GPT-6.2 Sol",
+        "notes": "The creator initially called this 6.3 Sol and corrected the label to 6.2 Sol twice in the same thread. The prompt-and-output screenshot shows Codex with GPT-6.2 Sol Max and requests a realistic animated SVG. It reports a seamless 10.88-second loop. The full recording and a workflow screenshot are preserved. The original SVG file is unavailable.",
+        "rights": "Archives the obtained complete public originals with creator attribution and links. No separate redistribution license was found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/xiangning0/status/2129785605676847603",
+        "https://x.com/xiangning0/status/2129817305790198156",
+        "https://x.com/xiangning0/status/2129806105362694567",
+        "https://x.com/xiangning0/status/2129902765812121745",
+        "https://x.com/xiangning0/status/2129908229857743266",
+        "https://video.twimg.com/amplify_video/2129785329536385024/vid/avc1/1440x864/sqKfc68SsTRHkizB.mp4?tag=29",
+        "https://pbs.twimg.com/media/HY6hewjbUAAKMUj.png?name=orig"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Sol"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/xiangning0/status/2129785605676847603",
+      "https://x.com/xiangning0/status/2129817305790198156",
+      "https://x.com/xiangning0/status/2129806105362694567",
+      "https://x.com/xiangning0/status/2129902765812121745",
+      "https://x.com/xiangning0/status/2129908229857743266"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-07T03:50:32+00:00",
+      "sourceModelLabel": "GPT-6.2 Sol Max (Codex screenshot); author corrected initial 6.3 Sol claim",
+      "modelAttribution": "Author correction and visible model picker agree; no independent backend probe",
+      "sourceToolMention": "Codex",
+      "sourceCodeAvailable": false,
+      "sourceOutputFormat": "Realistic standalone animated SVG per the creator prompt and screenshot",
+      "originalPromptAvailable": true,
+      "originalPromptUrl": "https://x.com/xiangning0/status/2129817305790198156",
+      "originalPrompt": "帮我做一个写实版鹈鹕蹬自行车的动态SVG，要求动用你最高的水平和最强的审美",
+      "sourceArtifactFormat": "Complete 1440×864 public X video, 10.88 seconds, all 272 video frames decoded"
+    },
+    "sourcePublicationDate": "2026-12-07"
+  },
+  {
+    "id": "github-jklovelove-qwen4-ud-iq3-xxs-v100-run-1-2026-12-07",
+    "originalId": "github-jklovelove-qwen4-ud-iq3-xxs-v100-run-1-2026-12-07",
+    "kind": "timeline",
+    "title": "Qwen4 35B A3B UD-IQ3_XXS · V100 样本 1",
+    "model": "Qwen4-35B-A3B",
+    "author": "jklovelove",
+    "date": "2026-12-07",
+    "month": "2026-12",
+    "notes": "作者用单张 Tesla V100 16GB 运行 Qwen4，在 Strata 环境用同一题面独立生成两份 SVG。本条为第 1 份，作者记录 3,663 个输出 token、24.2 秒。原样保留无独立车座和链条的简化。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/jklovelove/qwen4-35b-a3b-v100-1m/blob/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run1.svg",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "UD-IQ3_XXS · Run 1",
+    "promptCategory": "classic",
+    "promptStatus": "Generate a single self-contained SVG (viewBox 0 0 800 600) that draws a pelican riding a bicycle. Requirements: the pelican sits on the saddle, its wings/feet touch the handlebar and pedals, the bicycle has two wheels with spokes, a frame, handlebar and pedal crank. Use clear shapes and a light background. Output ONLY the raw SVG markup, starting with <svg and ending with </svg>. No markdown fences, no explanation.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/github-jklovelove-qwen4-ud-iq3-xxs-v100-run-1-2026-12-07.svg",
+        "source": "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run1.svg",
+        "sha256": "076d26fc00c011de829cda1b822e562ff586a295e05a0508d4ba39c1b1e01cb0",
+        "caption": "模型生成的原始 SVG",
+        "captionEn": "Original model-generated SVG",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/github-jklovelove-qwen4-ud-iq3-xxs-v100-run-1-2026-12-07-author-preview.png",
+        "source": "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/shot_run1.png",
+        "sha256": "610462a290c46178370b75d8c6262961f9f4cd1d350388c713b7042b9796e6bf",
+        "detailOnly": true,
+        "caption": "作者发布的同作预览",
+        "captionEn": "Author-published preview of the same output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/github-jklovelove-qwen4-ud-iq3-xxs-v100-run-1-2026-12-07.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run1.svg",
+    "path": "/specimens/github-jklovelove-qwen4-ud-iq3-xxs-v100-run-1-2026-12-07/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-jklovelove-qwen4-ud-iq3-xxs-v100-run-1-2026-12-07/",
+    "markdown": "/specimens/github-jklovelove-qwen4-ud-iq3-xxs-v100-run-1-2026-12-07/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留 jklovelove 署名与原件；公开仓库固定版本未列独立许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4 35B A3B UD-IQ3_XXS · V100 sample 1",
+        "model": "Qwen4-35B-A3B",
+        "notes": "The author ran Qwen4 on one 16 GB Tesla V100 under Strata and generated two independent SVGs with the same prompt. The author reports 3,663 completion tokens and 24.2 seconds for sample 1. Retains the source's simplified saddle and omitted chain.",
+        "rights": "Credited to jklovelove with the originals retained. The pinned public repository lists no separate license.",
+        "promptStatus": "Generate a single self-contained SVG (viewBox 0 0 800 600) that draws a pelican riding a bicycle. Requirements: the pelican sits on the saddle, its wings/feet touch the handlebar and pedals, the bicycle has two wheels with spokes, a frame, handlebar and pedal crank. Use clear shapes and a light background. Output ONLY the raw SVG markup, starting with <svg and ending with </svg>. No markdown fences, no explanation.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/jklovelove/qwen4-35b-a3b-v100-1m/blob/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run1.svg",
+        "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run1.svg",
+        "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/README.md",
+        "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/scripts/pelican_test.py",
+        "https://github.com/jklovelove/qwen4-35b-a3b-v100-1m/commit/b591b590bf4d9672940a47e61183556129ad8f53",
+        "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/shot_run1.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/README.md",
+      "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/scripts/pelican_test.py",
+      "https://github.com/jklovelove/qwen4-35b-a3b-v100-1m/commit/b591b590bf4d9672940a47e61183556129ad8f53"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B (UD-IQ3_XXS · Run 1)",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-07T05:27:28Z",
+      "sourceRevision": "b591b590bf4d9672940a47e61183556129ad8f53",
+      "sourceQuantization": "UD-IQ3_XXS",
+      "sourceRuntime": "Strata",
+      "sourceGPU": "Tesla V100 16GB",
+      "sourceRun": 1,
+      "sourceReportedCompletionTokens": 3663,
+      "sourceReportedWallSeconds": 24.2
+    },
+    "sourcePublicationDate": "2026-12-07"
+  },
+  {
+    "id": "github-jklovelove-qwen4-ud-iq3-xxs-v100-run-2-2026-12-07",
+    "originalId": "github-jklovelove-qwen4-ud-iq3-xxs-v100-run-2-2026-12-07",
+    "kind": "timeline",
+    "title": "Qwen4 35B A3B UD-IQ3_XXS · V100 样本 2",
+    "model": "Qwen4-35B-A3B",
+    "author": "jklovelove",
+    "date": "2026-12-07",
+    "month": "2026-12",
+    "notes": "作者用单张 Tesla V100 16GB 运行 Qwen4，在 Strata 环境用同一题面独立生成两份 SVG。本条为第 2 份，作者记录 6,991 个输出 token、45.3 秒。第二次独立请求补画了车座和链条。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/jklovelove/qwen4-35b-a3b-v100-1m/blob/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run2.svg",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "UD-IQ3_XXS · Run 2",
+    "promptCategory": "classic",
+    "promptStatus": "Generate a single self-contained SVG (viewBox 0 0 800 600) that draws a pelican riding a bicycle. Requirements: the pelican sits on the saddle, its wings/feet touch the handlebar and pedals, the bicycle has two wheels with spokes, a frame, handlebar and pedal crank. Use clear shapes and a light background. Output ONLY the raw SVG markup, starting with <svg and ending with </svg>. No markdown fences, no explanation.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/github-jklovelove-qwen4-ud-iq3-xxs-v100-run-2-2026-12-07.svg",
+        "source": "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run2.svg",
+        "sha256": "11865c5192996f1978a6b6dc6bb94831316462b3b117d4091fa6a316c4ec1340",
+        "caption": "模型生成的原始 SVG",
+        "captionEn": "Original model-generated SVG",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/github-jklovelove-qwen4-ud-iq3-xxs-v100-run-2-2026-12-07-author-preview.png",
+        "source": "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/shot_run2.png",
+        "sha256": "62b1d7399c943b15e6ece4dfddac18bc3d9348c276f0cbc35d1564e004c53993",
+        "detailOnly": true,
+        "caption": "作者发布的同作预览",
+        "captionEn": "Author-published preview of the same output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/github-jklovelove-qwen4-ud-iq3-xxs-v100-run-2-2026-12-07.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run2.svg",
+    "path": "/specimens/github-jklovelove-qwen4-ud-iq3-xxs-v100-run-2-2026-12-07/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-jklovelove-qwen4-ud-iq3-xxs-v100-run-2-2026-12-07/",
+    "markdown": "/specimens/github-jklovelove-qwen4-ud-iq3-xxs-v100-run-2-2026-12-07/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留 jklovelove 署名与原件；公开仓库固定版本未列独立许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4 35B A3B UD-IQ3_XXS · V100 sample 2",
+        "model": "Qwen4-35B-A3B",
+        "notes": "The author ran Qwen4 on one 16 GB Tesla V100 under Strata and generated two independent SVGs with the same prompt. The author reports 6,991 completion tokens and 45.3 seconds for sample 2. This independent second request produced a visible saddle and chain.",
+        "rights": "Credited to jklovelove with the originals retained. The pinned public repository lists no separate license.",
+        "promptStatus": "Generate a single self-contained SVG (viewBox 0 0 800 600) that draws a pelican riding a bicycle. Requirements: the pelican sits on the saddle, its wings/feet touch the handlebar and pedals, the bicycle has two wheels with spokes, a frame, handlebar and pedal crank. Use clear shapes and a light background. Output ONLY the raw SVG markup, starting with <svg and ending with </svg>. No markdown fences, no explanation.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/jklovelove/qwen4-35b-a3b-v100-1m/blob/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run2.svg",
+        "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run2.svg",
+        "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/README.md",
+        "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/scripts/pelican_test.py",
+        "https://github.com/jklovelove/qwen4-35b-a3b-v100-1m/commit/b591b590bf4d9672940a47e61183556129ad8f53",
+        "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/shot_run2.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/README.md",
+      "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/scripts/pelican_test.py",
+      "https://github.com/jklovelove/qwen4-35b-a3b-v100-1m/commit/b591b590bf4d9672940a47e61183556129ad8f53"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B (UD-IQ3_XXS · Run 2)",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-07T05:27:28Z",
+      "sourceRevision": "b591b590bf4d9672940a47e61183556129ad8f53",
+      "sourceQuantization": "UD-IQ3_XXS",
+      "sourceRuntime": "Strata",
+      "sourceGPU": "Tesla V100 16GB",
+      "sourceRun": 2,
+      "sourceReportedCompletionTokens": 6991,
+      "sourceReportedWallSeconds": 45.3
+    },
+    "sourcePublicationDate": "2026-12-07"
+  },
+  {
+    "id": "github-bluehawana-qwen4-ud-q4-k-xl-canvas-2026-12-06",
+    "originalId": "github-bluehawana-qwen4-ud-q4-k-xl-canvas-2026-12-06",
+    "kind": "timeline",
+    "title": "Qwen4 35B A3B · Canvas 鹈鹕骑行四次迭代",
+    "model": "Qwen4-35B-A3B",
+    "author": "bluehawana",
+    "date": "2026-12-06",
+    "month": "2026-12",
+    "notes": "作者 12 月 5 日日记记录在 llama.cpp 启用思考后，让 Qwen4 从零生成并修正 Canvas 动画，12 月 6 日提交四个步骤的原码和原响应。以最终版展示，保留首版漏车座、后续遮挡修正及四次实际请求。隔离浏览器实测车轮、腿和背景持续变化。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval/blob/870d453db4ce55ea4989762f6a199796757479ca/pelican/pelican-bicycle-v4.html",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "UD-Q4_K_XL",
+    "promptCategory": "classic",
+    "promptStatus": "Create a single self-contained HTML file with an animation of a pelican riding a bicycle, written in JavaScript on a <canvas> (no external libraries, no images). The wheels must spin, the pedals and the pelican's legs must move, and the background must scroll. Reply with the complete HTML file in one ```html code block.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/github-bluehawana-qwen4-ud-q4-k-xl-canvas-2026-12-06-browser.png",
+        "source": "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/pelican/pelican-bicycle-v4.html",
+        "sha256": "156902bde71a690b1455b5aa04017af2f3fb8dbe6dd8b9a7a110a402a215e3bc",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "e659895f88b713667fb7112cb9a53df5534a5fadba7219645bd158fd912c9528",
+          "frameSha256": "156902bde71a690b1455b5aa04017af2f3fb8dbe6dd8b9a7a110a402a215e3bc",
+          "viewport": {
+            "width": 1160,
+            "height": 720
+          },
+          "method": "Chromium frame from byte-exact pinned original and only its archived dependencies under a deny-all external network policy."
+        },
+        "caption": "最终版原始 HTML 的浏览器实帧",
+        "captionEn": "Browser frame from the final original HTML",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/github-bluehawana-qwen4-ud-q4-k-xl-canvas-2026-12-06-author-v1.png",
+        "source": "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/pelican/shot-v1.png",
+        "sha256": "f4fc810b950ad69cd9b9df8e244fcf224c073100b20e9e27029ee620ea6c6d2a",
+        "detailOnly": true,
+        "caption": "作者发布的第 1 版截图",
+        "captionEn": "Author-published version 1 screenshot",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/github-bluehawana-qwen4-ud-q4-k-xl-canvas-2026-12-06-author-v4.png",
+        "source": "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/pelican/shot-v4.png",
+        "sha256": "925cf3c575ac783f49370099eeea8a61317febda28a78dfe27b3b558ea420523",
+        "detailOnly": true,
+        "caption": "作者发布的第 4 版截图",
+        "captionEn": "Author-published version 4 screenshot",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/github-bluehawana-qwen4-ud-q4-k-xl-canvas-2026-12-06-browser.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/pelican/pelican-bicycle-v4.html",
+    "path": "/specimens/github-bluehawana-qwen4-ud-q4-k-xl-canvas-2026-12-06/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-bluehawana-qwen4-ud-q4-k-xl-canvas-2026-12-06/",
+    "markdown": "/specimens/github-bluehawana-qwen4-ud-q4-k-xl-canvas-2026-12-06/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留 bluehawana 署名、固定原码与仓库 MIT 许可证副本。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4 35B A3B · Four iterations of a Canvas pelican ride",
+        "model": "Qwen4-35B-A3B",
+        "notes": "The author's December 5 diary records an animation generated and revised by Qwen4 with thinking enabled in llama.cpp. The four HTML revisions and raw responses were committed on December 6. The final version represents the same evolving work, including the initial missing saddle and later layer fixes. Isolated Chromium confirmed ongoing wheel, leg and background motion.",
+        "rights": "Credited to bluehawana with the pinned source and a copy of the repository's MIT license.",
+        "promptStatus": "Create a single self-contained HTML file with an animation of a pelican riding a bicycle, written in JavaScript on a <canvas> (no external libraries, no images). The wheels must spin, the pedals and the pelican's legs must move, and the background must scroll. Reply with the complete HTML file in one ```html code block.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval/blob/870d453db4ce55ea4989762f6a199796757479ca/pelican/pelican-bicycle-v4.html",
+        "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/pelican/pelican-bicycle-v4.html",
+        "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/DIARY.md",
+        "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/scripts/pelican.py",
+        "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/scripts/pelican_fix.py",
+        "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/scripts/pelican_fix2.py",
+        "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/scripts/pelican_fix3.py",
+        "https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval/commit/870d453db4ce55ea4989762f6a199796757479ca",
+        "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/pelican/shot-v1.png",
+        "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/pelican/shot-v4.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/DIARY.md",
+      "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/scripts/pelican.py",
+      "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/scripts/pelican_fix.py",
+      "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/scripts/pelican_fix2.py",
+      "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/scripts/pelican_fix3.py",
+      "https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval/commit/870d453db4ce55ea4989762f6a199796757479ca"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B (UD-Q4_K_XL)",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-06T11:13:52Z",
+      "sourceRevision": "870d453db4ce55ea4989762f6a199796757479ca",
+      "sourceQuantization": "UD-Q4_K_XL",
+      "sourceRuntime": "llama.cpp",
+      "sourceThinking": "enabled",
+      "sourceDescribedRunDate": "2026-12-05",
+      "sourceIterationCount": 4,
+      "sourceCodeAvailable": true,
+      "sourceOriginalHtmlSha256": "e659895f88b713667fb7112cb9a53df5534a5fadba7219645bd158fd912c9528",
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-06",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/pelican/pelican-bicycle-v4.html",
+      "sourceHtmlSha256": "e659895f88b713667fb7112cb9a53df5534a5fadba7219645bd158fd912c9528",
+      "frameSha256": "156902bde71a690b1455b5aa04017af2f3fb8dbe6dd8b9a7a110a402a215e3bc",
+      "viewport": {
+        "width": 1160,
+        "height": 720
+      },
+      "method": "Chromium frame from byte-exact pinned original and only its archived dependencies under a deny-all external network policy."
+    }
+  },
+  {
+    "id": "github-luodaoyi-qwen4-heretic-infernix-threejs-2026-12-08",
+    "originalId": "github-luodaoyi-qwen4-heretic-infernix-threejs-2026-12-08",
+    "kind": "timeline",
+    "title": "Qwen4 Heretic Infernix · Three.js 鹈鹕骑行记",
+    "model": "Qwen4-35B-A3B-Heretic-NVFP4-Dense8-Infernix",
+    "author": "luodaoyi",
+    "date": "2026-12-08",
+    "month": "2026-12",
+    "notes": "作者注明通过 DeepSeek Harness 在 Colab G4 端点生成。三维鹈鹕沿公路骑行，可调速度、拖拽、切视角、鸣笛和切换昼夜。原作者在线演示与首次提交 HTML 字节一致；隔离浏览器验证了画面运动和昼夜切换。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/luodaoyi/qwen4-35b-a3b/blob/2c48597502ca2155bf68eb2642c2b4b6fe78bf42/docs/demos/pelican-bicycle.html",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/github-luodaoyi-qwen4-heretic-infernix-threejs-2026-12-08-browser.png",
+        "source": "https://raw.githubusercontent.com/luodaoyi/qwen4-35b-a3b/2c48597502ca2155bf68eb2642c2b4b6fe78bf42/docs/demos/pelican-bicycle.html",
+        "sha256": "867231a649d65e711ddb0aeacd076c66d39aac984ea3207d54a64cafab64d920",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "7a9c0cf56a38323c45fcbb2a3fd30a561c963a10b764da674343aefe3666132b",
+          "frameSha256": "867231a649d65e711ddb0aeacd076c66d39aac984ea3207d54a64cafab64d920",
+          "viewport": {
+            "width": 1160,
+            "height": 720
+          },
+          "method": "Chromium frame from byte-exact pinned original and only its archived dependencies under a deny-all external network policy."
+        },
+        "caption": "原始 Three.js 作品浏览器实帧",
+        "captionEn": "Browser frame from the original Three.js scene",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/github-luodaoyi-qwen4-heretic-infernix-threejs-2026-12-08-browser.png",
+    "demoUrl": "",
+    "externalUrl": "https://luodaoyi.github.io/qwen4-35b-a3b/demos/pelican-bicycle.html",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/luodaoyi/qwen4-35b-a3b/2c48597502ca2155bf68eb2642c2b4b6fe78bf42/docs/demos/pelican-bicycle.html",
+    "path": "/specimens/github-luodaoyi-qwen4-heretic-infernix-threejs-2026-12-08/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-luodaoyi-qwen4-heretic-infernix-threejs-2026-12-08/",
+    "markdown": "/specimens/github-luodaoyi-qwen4-heretic-infernix-threejs-2026-12-08/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留 luodaoyi 署名，以及原仓库和 Three.js 依赖的 MIT 许可证副本。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4 Heretic Infernix · Three.js pelican ride",
+        "model": "Qwen4-35B-A3B-Heretic-NVFP4-Dense8-Infernix",
+        "notes": "The author credits DeepSeek Harness and their Colab G4 model endpoint. The 3D road ride has speed, orbit, viewpoint, bell and day/night controls. The author's live demo exactly matches the first published HTML. Isolated Chromium verified scene motion and the day/night toggle.",
+        "rights": "Credited to luodaoyi. Copies of the MIT licenses for the original repository and the Three.js dependency are retained.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/luodaoyi/qwen4-35b-a3b/blob/2c48597502ca2155bf68eb2642c2b4b6fe78bf42/docs/demos/pelican-bicycle.html",
+        "https://raw.githubusercontent.com/luodaoyi/qwen4-35b-a3b/2c48597502ca2155bf68eb2642c2b4b6fe78bf42/docs/demos/pelican-bicycle.html",
+        "https://raw.githubusercontent.com/luodaoyi/qwen4-35b-a3b/2c48597502ca2155bf68eb2642c2b4b6fe78bf42/docs/index.html",
+        "https://raw.githubusercontent.com/luodaoyi/qwen4-35b-a3b/2c48597502ca2155bf68eb2642c2b4b6fe78bf42/README.md",
+        "https://github.com/luodaoyi/qwen4-35b-a3b/commit/2c48597502ca2155bf68eb2642c2b4b6fe78bf42",
+        "https://luodaoyi.github.io/qwen4-35b-a3b/demos/pelican-bicycle.html",
+        "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B-Heretic-NVFP4-Dense8-Infernix"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://raw.githubusercontent.com/luodaoyi/qwen4-35b-a3b/2c48597502ca2155bf68eb2642c2b4b6fe78bf42/docs/index.html",
+      "https://raw.githubusercontent.com/luodaoyi/qwen4-35b-a3b/2c48597502ca2155bf68eb2642c2b4b6fe78bf42/README.md",
+      "https://github.com/luodaoyi/qwen4-35b-a3b/commit/2c48597502ca2155bf68eb2642c2b4b6fe78bf42"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B-Heretic-NVFP4-Dense8-Infernix",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-08T06:26:40Z",
+      "sourceRevision": "2c48597502ca2155bf68eb2642c2b4b6fe78bf42",
+      "sourceRuntime": "DeepSeek Harness · Colab G4",
+      "sourceOutputLimit": 131072,
+      "sourceCodeAvailable": true,
+      "sourceOriginalHtmlSha256": "7a9c0cf56a38323c45fcbb2a3fd30a561c963a10b764da674343aefe3666132b",
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-08",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/luodaoyi/qwen4-35b-a3b/2c48597502ca2155bf68eb2642c2b4b6fe78bf42/docs/demos/pelican-bicycle.html",
+      "sourceHtmlSha256": "7a9c0cf56a38323c45fcbb2a3fd30a561c963a10b764da674343aefe3666132b",
+      "frameSha256": "867231a649d65e711ddb0aeacd076c66d39aac984ea3207d54a64cafab64d920",
+      "viewport": {
+        "width": 1160,
+        "height": 720
+      },
+      "method": "Chromium frame from byte-exact pinned original and only its archived dependencies under a deny-all external network policy."
+    }
+  },
+  {
+    "id": "github-chenwainuo-qwen4-fast-fp4-svg-2026-12-07",
+    "originalId": "github-chenwainuo-qwen4-fast-fp4-svg-2026-12-07",
+    "kind": "timeline",
+    "title": "Qwen4 35B A3B · qwen4_fast --fp4 鹈鹕骑行",
+    "model": "Qwen4-35B-A3B-NVFP4",
+    "author": "chenwainuo",
+    "date": "2026-12-07",
+    "month": "2026-12",
+    "notes": "作者用 RTX 5090、qwen4_fast --fp4 流式生成鹈鹕骑车 SVG。原帖展示的作品为静态，完整原 GIF 记录 SVG 代码逐步流出和渲染过程。图片和录屏末尾是同一次生成。仓库公开了原预览和录屏，未见单独 SVG 文件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/chenwainuo/qwen4_fast/blob/7044c21100719d7691a8031febebf639d9be61ed/assets/bird_fp4_pelican.png",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "qwen4_fast --fp4",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/github-chenwainuo-qwen4-fast-fp4-svg-2026-12-07.png",
+        "source": "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/assets/bird_fp4_pelican.png",
+        "sha256": "55e3fa30b15be8245a05118930c842422e38acadc52936dc9ccb81627e4da2f8",
+        "caption": "作者发布的 SVG 渲染原图",
+        "captionEn": "Author-published original SVG render",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/github-chenwainuo-qwen4-fast-fp4-svg-2026-12-07-original-stream.gif",
+        "source": "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/c846c5fef597d57b85217e1e7b8ae5f20cf54b72/assets/pelican_bike_demo.gif",
+        "sha256": "8d4a11ee1fa64308ccea60dc54cb1651ab300b2f808906cad2123b57468565ab",
+        "detailOnly": true,
+        "caption": "作者发布的完整流式生成 GIF",
+        "captionEn": "Complete author-published streaming generation GIF",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/github-chenwainuo-qwen4-fast-fp4-svg-2026-12-07.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/github-chenwainuo-qwen4-fast-fp4-svg-2026-12-07/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-chenwainuo-qwen4-fast-fp4-svg-2026-12-07/",
+    "markdown": "/specimens/github-chenwainuo-qwen4-fast-fp4-svg-2026-12-07/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留 chenwainuo 署名、原图、流式录屏和仓库 Apache 2.0 许可文本。未见该衍生图像的单独权利声明。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4 35B A3B · qwen4_fast --fp4 pelican",
+        "model": "Qwen4-35B-A3B-NVFP4",
+        "notes": "The creator streamed this pelican SVG using qwen4_fast --fp4 on an RTX 5090. The resulting composition is static. The original GIF captures code streaming and progressive rendering of the same output as the published still. The repository provides the original preview and recording; a separate SVG file was not located.",
+        "rights": "Credited to chenwainuo with the original images, streaming recordings, and repository Apache 2.0 notice. No separate artwork rights statement was located.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/chenwainuo/qwen4_fast/blob/7044c21100719d7691a8031febebf639d9be61ed/assets/bird_fp4_pelican.png",
+        "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/assets/bird_fp4_pelican.png",
+        "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/README.md",
+        "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/BENCHMARK_REPORT.md",
+        "https://github.com/chenwainuo/qwen4_fast/commit/7044c21100719d7691a8031febebf639d9be61ed",
+        "https://github.com/chenwainuo/qwen4_fast/commit/c846c5fef597d57b85217e1e7b8ae5f20cf54b72",
+        "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/c846c5fef597d57b85217e1e7b8ae5f20cf54b72/assets/pelican_bike_demo.gif"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B-NVFP4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/README.md",
+      "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/BENCHMARK_REPORT.md",
+      "https://github.com/chenwainuo/qwen4_fast/commit/7044c21100719d7691a8031febebf639d9be61ed"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B-NVFP4 (qwen4_fast --fp4)",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-07T06:26:50Z",
+      "sourceRevision": "7044c21100719d7691a8031febebf639d9be61ed",
+      "sourceFirstPublishedRevision": "c846c5fef597d57b85217e1e7b8ae5f20cf54b72",
+      "sourceRuntime": "qwen4_fast --fp4",
+      "sourceGPU": "RTX 5090",
+      "sourceCodeAvailable": false,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-07"
+  },
+  {
+    "id": "github-chenwainuo-qwen4-fast-fp6-svg-2026-12-07",
+    "originalId": "github-chenwainuo-qwen4-fast-fp6-svg-2026-12-07",
+    "kind": "timeline",
+    "title": "Qwen4 35B A3B · qwen4_fast --fp6 鹈鹕骑行",
+    "model": "Qwen4-35B-A3B-NVFP4",
+    "author": "chenwainuo",
+    "date": "2026-12-07",
+    "month": "2026-12",
+    "notes": "作者用 RTX 5090、qwen4_fast --fp6 流式生成鹈鹕骑车 SVG。原帖展示的作品为静态，完整原 GIF 记录 SVG 代码逐步流出和渲染过程。图片和录屏末尾是同一次生成。仓库公开了原预览和录屏，未见单独 SVG 文件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/chenwainuo/qwen4_fast/blob/7044c21100719d7691a8031febebf639d9be61ed/assets/bird_fp6_pelican.png",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "qwen4_fast --fp6",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/github-chenwainuo-qwen4-fast-fp6-svg-2026-12-07.png",
+        "source": "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/assets/bird_fp6_pelican.png",
+        "sha256": "7e4216e7c6ed8dff28e1a3e37c8b37276c02295a9be64466b9b4349dd47d7cf3",
+        "caption": "作者发布的 SVG 渲染原图",
+        "captionEn": "Author-published original SVG render",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/github-chenwainuo-qwen4-fast-fp6-svg-2026-12-07-original-stream.gif",
+        "source": "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/assets/pelican_bike_fp6_demo.gif",
+        "sha256": "7b3d7b6fd08de9a87fb2ecb5cbfd046b1563a008c5e19b811dc4e8d94d9f10a0",
+        "detailOnly": true,
+        "caption": "作者发布的完整流式生成 GIF",
+        "captionEn": "Complete author-published streaming generation GIF",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/github-chenwainuo-qwen4-fast-fp6-svg-2026-12-07.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/github-chenwainuo-qwen4-fast-fp6-svg-2026-12-07/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-chenwainuo-qwen4-fast-fp6-svg-2026-12-07/",
+    "markdown": "/specimens/github-chenwainuo-qwen4-fast-fp6-svg-2026-12-07/index.md",
+    "updated": "2026-12-08",
+    "rights": "保留 chenwainuo 署名、原图、流式录屏和仓库 Apache 2.0 许可文本。未见该衍生图像的单独权利声明。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4 35B A3B · qwen4_fast --fp6 pelican",
+        "model": "Qwen4-35B-A3B-NVFP4",
+        "notes": "The creator streamed this pelican SVG using qwen4_fast --fp6 on an RTX 5090. The resulting composition is static. The original GIF captures code streaming and progressive rendering of the same output as the published still. The repository provides the original preview and recording; a separate SVG file was not located.",
+        "rights": "Credited to chenwainuo with the original images, streaming recordings, and repository Apache 2.0 notice. No separate artwork rights statement was located.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/chenwainuo/qwen4_fast/blob/7044c21100719d7691a8031febebf639d9be61ed/assets/bird_fp6_pelican.png",
+        "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/assets/bird_fp6_pelican.png",
+        "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/README.md",
+        "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/BENCHMARK_REPORT.md",
+        "https://github.com/chenwainuo/qwen4_fast/commit/7044c21100719d7691a8031febebf639d9be61ed",
+        "https://github.com/chenwainuo/qwen4_fast/commit/1c964aaa44484014b8eb1e10b93d7185e349cca1",
+        "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/assets/pelican_bike_fp6_demo.gif"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B-NVFP4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/README.md",
+      "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/BENCHMARK_REPORT.md",
+      "https://github.com/chenwainuo/qwen4_fast/commit/7044c21100719d7691a8031febebf639d9be61ed"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B-NVFP4 (qwen4_fast --fp6)",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimestamp": "2026-12-07T06:47:52Z",
+      "sourceRevision": "7044c21100719d7691a8031febebf639d9be61ed",
+      "sourceFirstPublishedRevision": "1c964aaa44484014b8eb1e10b93d7185e349cca1",
+      "sourceRuntime": "qwen4_fast --fp6",
+      "sourceGPU": "RTX 5090",
+      "sourceCodeAvailable": false,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-07"
+  },
+  {
+    "id": "media-ai-era-xing41-preview-coastal-pelican-2026-12-05",
+    "originalId": "media-ai-era-xing41-preview-coastal-pelican-2026-12-05",
+    "kind": "timeline",
+    "title": "Xing4.1-Preview · 海滨信使",
+    "model": "Xing4.1-Preview",
+    "author": "新智元",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "新智元第一手试用中的侧视骑行。作者用正侧面查看车座和踏板动作，后轮侧袋露出一封信。保存智源社区刊载的完整 188 帧动画。首次公开日取 12 月 5 日署名转载，未见原始程序或逐字提示词。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://www.wangssgh.com/news/LDDFJUAU0511ABV6?id=LDDFJUAU0511ABV6",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-08-1500-daily/media-ai-era-xing41-preview-coastal-pelican-2026-12-05.gif",
+        "source": "https://simg.baai.ac.cn/hub-detail/b3c43df5d3e905ec915c6fdf7b3702da1796554801997.webp",
+        "sha256": "547d8f662394eeefcc018423805305b91c1f8b1733325aeb148a63ae9208f558",
+        "caption": "新智元完整发布动画",
+        "captionEn": "Complete published AI Era animation",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-08-1500-daily/media-ai-era-xing41-preview-coastal-pelican-2026-12-05.gif",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/media-ai-era-xing41-preview-coastal-pelican-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/media-ai-era-xing41-preview-coastal-pelican-2026-12-05/",
+    "markdown": "/specimens/media-ai-era-xing41-preview-coastal-pelican-2026-12-05/index.md",
+    "updated": "2026-12-08",
+    "rights": "署名新智元，保留原公众号链接和署名刊载来源。未见动画单独的再分发声明。",
+    "i18n": {
+      "en": {
+        "title": "Xing4.1-Preview · Coastal Post Rider",
+        "model": "Xing4.1-Preview",
+        "notes": "A side-on cycling study from AI Era’s hands-on Xing4.1-Preview report. The author chose the angle to inspect the saddle and pedal motion, with a letter visible in the rear bag. The complete 188-frame animation is preserved from the BAAI Community edition. The December 5 publication date is attested by a credited reprint. Original code and verbatim prompt were not located.",
+        "rights": "Credited to AI Era, with its original WeChat link and attributed publication retained. No separate redistribution statement for this animation was located.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://www.wangssgh.com/news/LDDFJUAU0511ABV6?id=LDDFJUAU0511ABV6",
+        "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=1&mid=2652747035&sn=f43b000da18bdfd12f79fe3ff8001999",
+        "https://hub.baai.ac.cn/view/60405",
+        "https://ainrk.com/article/article-31939",
+        "https://simg.baai.ac.cn/hub-detail/b3c43df5d3e905ec915c6fdf7b3702da1796554801997.webp",
+        "https://github.com/XingChen-AGI/Xing4.1-Preview"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Xing4.1-Preview"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://www.wangssgh.com/news/LDDFJUAU0511ABV6?id=LDDFJUAU0511ABV6",
+      "https://hub.baai.ac.cn/view/60405",
+      "https://ainrk.com/article/article-31939"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Xing4.1-Preview",
+      "sourcePublicationTimezone": "Asia/Shanghai",
+      "evidencedMotionFrames": 188,
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-05"
   }
 ]

@@ -1241,5 +1241,45 @@
       "zh": "作者在生成对照仓库把这份单文件 HTML 标为 GPT-6.3 Astra Medium。版本按作者标注，尚无独立认证。画面为一只鹈鹕骑车，浏览器抽取的两个实帧确认了动画。作者演示与钉住版本字节一致。",
       "en": "The creator's model comparison labels this standalone HTML GPT-6.3 Astra Medium. This is the creator's attribution and has not been independently authenticated. The animation shows one cycling pelican. Two browser frames verified the motion, and the live demo was byte-identical to the pinned source."
     }
+  },
+  "linuxdo-clippers1-qwen4-uncensored-q4-k-m-2026-12-07": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3319041/1",
+    "sourceCodeUrl": "https://clippers1.github.io/qwen-35b-q4/",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-clippers1-qwen4-uncensored-q4-k-m-2026-12-07/",
+    "sourceBytes": 16328,
+    "sha256": "c3646d70cfa4c5d2731e9c493a5d76e8af7a7e9668c13fbda55c3a9c86751ba3"
+  },
+  "linuxdo-approachai-qwen4-6700xt-2026-12-06": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3310115/1",
+    "sourceCodeUrl": "https://cpa.approachai.com/static/pelican-bicycle-1.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-approachai-qwen4-6700xt-2026-12-06/",
+    "sourceBytes": 9449,
+    "sha256": "f153cf40a20c2aca93f1522d079a697ae121a83fdafac323ea054b7db4b2bfe9"
+  },
+  "linuxdo-hkebei-qwen4-35b-pelican-chronicle-2026-12-07": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3318183/1",
+    "sourceCodeUrl": "https://html.hkebei.dpdns.org/pelican-test.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-hkebei-qwen4-35b-pelican-chronicle-2026-12-07/",
+    "sourceBytes": 587871,
+    "sha256": "4af1e2b364abffd07bba4250e796a22da8eaa64f051bb74115735b44ecdf70ee",
+    "notes": {
+      "zh": "完整单文件 HTML。隔离浏览器实测作者播放器播放、跳章。默认保持作者的暂停状态，点击画面或播放键启动动画。",
+      "en": "Complete standalone HTML. The creator’s player and chapter navigation were tested in an isolated browser. It opens paused as authored; click the canvas or play button to start."
+    }
+  },
+  "github-bluehawana-qwen4-ud-q4-k-xl-canvas-2026-12-06": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval/blob/870d453db4ce55ea4989762f6a199796757479ca/pelican/pelican-bicycle-v4.html",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/pelican/pelican-bicycle-v4.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-bluehawana-qwen4-ud-q4-k-xl-canvas-2026-12-06/",
+    "sourceBytes": 11749,
+    "sha256": "e659895f88b713667fb7112cb9a53df5534a5fadba7219645bd158fd912c9528",
+    "notes": {
+      "zh": "作者 12 月 5 日日记记录在 llama.cpp 启用思考后，让 Qwen4 从零生成并修正 Canvas 动画，12 月 6 日提交四个步骤的原码和原响应。以最终版展示，保留首版漏车座、后续遮挡修正及四次实际请求。隔离浏览器实测车轮、腿和背景持续变化。",
+      "en": "The author's December 5 diary records an animation generated and revised by Qwen4 with thinking enabled in llama.cpp. The four HTML revisions and raw responses were committed on December 6. The final version represents the same evolving work, including the initial missing saddle and later layer fixes. Isolated Chromium confirmed ongoing wheel, leg and background motion."
+    }
   }
 }

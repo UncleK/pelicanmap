@@ -41510,5 +41510,377 @@
         "model": "Gemini 4 Hydrogen"
       }
     ]
+  },
+  {
+    "url": "https://assets.st-note.com/img/1796565144-KAbQ8VHZltPLwsmC9jkeNzI0.png",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/svg/note-qwen-unscaled.png",
+    "sha256": "f66534e7671bd02860c6c6f30d0c35da5babccbc72ef0edecfa8c2d313a8b7b1",
+    "bytes": 52365,
+    "bindings": [
+      {
+        "sourceUrl": "https://note.com/tsugunami/n/n02f083bb8210",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://assets.st-note.com/img/1796566219-mDg5MGdKhTNbfBtrRe2jxSnA.png",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/svg/note-deepseek-unscaled.png",
+    "sha256": "6188dc26b16da85991c69fa47b8ec9c88cd5b0d7021eb0dacbe4a539e7c38966",
+    "bytes": 110972,
+    "bindings": [
+      {
+        "sourceUrl": "https://note.com/tsugunami/n/n02f083bb8210",
+        "model": "DeepSeek V4.1 Flash 1017"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/8/0/4/804b38cd0fadc94b68c3a0f523d027fc7df9b8d0.jpeg",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/svg/soei-pi.jpeg",
+    "sha256": "2169eb4b52372f9ea222a4b239366377319f5dec56d5a164a77b74f00609fb7b",
+    "bytes": 155303,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3316064/1",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/8/e/a/8ea2a988b1126e3c0e15667c0be387e51a7128b7.jpeg",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/svg/soei-dsh.jpeg",
+    "sha256": "cffa95e231925655397f7aa1a9fafa6fefa0e7f5412a0a5ae7869360973de5ec",
+    "bytes": 83877,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3316064/1",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/f/c/0/fc055ffd5edbf9558bb8bd823fe86bbe708cd5d6.jpeg",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/svg/soei-fp8.jpeg",
+    "sha256": "205d984d7044d5cc7a7e586b638fb2536f5c1aeccc30fdfe0738b8f57d93a93c",
+    "bytes": 77485,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3316064/1",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/e/2/0/e20dcfb8f5be75b770372fc54ac27f939234b162.webp",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/svg/wenjack-preview.webp",
+    "sha256": "3bac52d137b9d4cf05eea9232d025571de01a88ba6436cedc6a9ba508f1acb6b",
+    "bytes": 382666,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3318093/1",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/d/8/f/d8fb03b2ffcb93d0d072c64aba6315e5e7f036a1.png",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/svg/cheng-preview.png",
+    "sha256": "de4a05e65eaec1c094106d3149702586d2bdcf842d5b9fef5223abe5c8a1e826",
+    "bytes": 72444,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3315702/1",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/4/e/f/4efc2ea943455b4b0ed0ce92689f2a2b0d3bfb79.png",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/svg/cheng-hardware.png",
+    "sha256": "7926252173c2808a0c005020491211d38bc9a8d7ec662ad2330775b8fc56a44e",
+    "bytes": 51713,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3315702/1",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://clippers1.github.io/qwen-35b-q4/",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/svg/clippers.html",
+    "sha256": "c3646d70cfa4c5d2731e9c493a5d76e8af7a7e9668c13fbda55c3a9c86751ba3",
+    "bytes": 16328,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3319041/1",
+        "model": "Qwen4-35B-A3B-Uncensored"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/f/b/4/fb4e685f97b4771af8440767d2c064769257f279.jpeg",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/svg/clippers-preview.jpeg",
+    "sha256": "301e5a5caa27b6cede45d4ab4e1c698ec11f2ead81a749fddc9a278a9c63ea84",
+    "bytes": 179693,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3319041/1",
+        "model": "Qwen4-35B-A3B-Uncensored"
+      }
+    ]
+  },
+  {
+    "url": "https://cpa.approachai.com/static/pelican-bicycle-1.html",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/svg/approach_demo.html",
+    "sha256": "f153cf40a20c2aca93f1522d079a697ae121a83fdafac323ea054b7db4b2bfe9",
+    "bytes": 9449,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3310115/1",
+        "model": "Qwen4"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/d/5/a/d5a8f4cbf01dd6e1d2a054726f252e710807d640.png",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/svg/approach-preview.png",
+    "sha256": "045c370e285f70b801f2fabb870daef7aa3c57fa44ab7f3ca89cc998d8e8bfda",
+    "bytes": 97284,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3310115/1",
+        "model": "Qwen4"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2130162766208208896/vid/avc1/1920x1080/2Q_PPs7oWXw_tn0u.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/motion/aura-rain-complete.mp4",
+    "sha256": "e7ac44d7fb3d48378ee590e91a5290f36871bb2275aa60ce159a61a0be918f50",
+    "bytes": 16259129,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/aura_uniiiii/status/2130162805877952977",
+        "model": "Claude Sonnet 5.6（作者标注灰测）"
+      }
+    ]
+  },
+  {
+    "url": "https://html.hkebei.dpdns.org/pelican-test.html",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/motion/hkebei-pelican-test.html",
+    "sha256": "4af1e2b364abffd07bba4250e796a22da8eaa64f051bb74115735b44ecdf70ee",
+    "bytes": 587871,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3318183/1",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/7/e/5/7e5e854e4970a0cf3f3c9ea031573742a93c01ba.jpeg",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/motion/hkebei-sheet-01-10.jpeg",
+    "sha256": "9f77e0cca1a34558efef06ee753c4e4ba2e6cbc658236f5f2117f32ca18510e4",
+    "bytes": 424263,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3318183/1",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/5/0/3/5038e58adb6187fd14f040c102f31e688f40569f.jpeg",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/motion/hkebei-sheet-11-20.jpeg",
+    "sha256": "8b83ce1e693f2bb9cd70c27095dc71cf54036fe076c5459915433547c12fcd4f",
+    "bytes": 481400,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3318183/1",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2129785329536385024/vid/avc1/1440x864/sqKfc68SsTRHkizB.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/motion/xiangning-sol-complete.mp4",
+    "sha256": "fbc58001a057f1d324c63c38bfbe7147721007716e71e8a7bb13f1184e0c6252",
+    "bytes": 4503464,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/xiangning0/status/2129785605676847603",
+        "model": "GPT-6.2 Sol"
+      }
+    ]
+  },
+  {
+    "url": "https://pbs.twimg.com/media/HY6hewjbUAAKMUj.png?name=orig",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/motion/xiangning-prompt-2.png",
+    "sha256": "438ab2299e1a20d66b23f031181af421bdf6d847f7a51c4bfdb1e43cd5958736",
+    "bytes": 115166,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/xiangning0/status/2129785605676847603",
+        "model": "GPT-6.2 Sol"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run1.svg",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/interactive/originals/jklovelove/docs/pelican/pelican_run1.svg",
+    "sha256": "076d26fc00c011de829cda1b822e562ff586a295e05a0508d4ba39c1b1e01cb0",
+    "bytes": 3894,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/jklovelove/qwen4-35b-a3b-v100-1m/blob/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run1.svg",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/shot_run1.png",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/interactive/originals/jklovelove/docs/pelican/shot_run1.png",
+    "sha256": "610462a290c46178370b75d8c6262961f9f4cd1d350388c713b7042b9796e6bf",
+    "bytes": 53911,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/jklovelove/qwen4-35b-a3b-v100-1m/blob/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run1.svg",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run2.svg",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/interactive/originals/jklovelove/docs/pelican/pelican_run2.svg",
+    "sha256": "11865c5192996f1978a6b6dc6bb94831316462b3b117d4091fa6a316c4ec1340",
+    "bytes": 4101,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/jklovelove/qwen4-35b-a3b-v100-1m/blob/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run2.svg",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jklovelove/qwen4-35b-a3b-v100-1m/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/shot_run2.png",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/interactive/originals/jklovelove/docs/pelican/shot_run2.png",
+    "sha256": "62b1d7399c943b15e6ece4dfddac18bc3d9348c276f0cbc35d1564e004c53993",
+    "bytes": 59336,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/jklovelove/qwen4-35b-a3b-v100-1m/blob/b591b590bf4d9672940a47e61183556129ad8f53/docs/pelican/pelican_run2.svg",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/pelican/pelican-bicycle-v4.html",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/interactive/originals/bluehawana/pelican/pelican-bicycle-v4.html",
+    "sha256": "e659895f88b713667fb7112cb9a53df5534a5fadba7219645bd158fd912c9528",
+    "bytes": 11749,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval/blob/870d453db4ce55ea4989762f6a199796757479ca/pelican/pelican-bicycle-v4.html",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/pelican/shot-v1.png",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/interactive/originals/bluehawana/pelican/shot-v1.png",
+    "sha256": "f4fc810b950ad69cd9b9df8e244fcf224c073100b20e9e27029ee620ea6c6d2a",
+    "bytes": 66644,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval/blob/870d453db4ce55ea4989762f6a199796757479ca/pelican/pelican-bicycle-v4.html",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/bluehawana/qwen4-35b-a3b-m5max-eval/870d453db4ce55ea4989762f6a199796757479ca/pelican/shot-v4.png",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/interactive/originals/bluehawana/pelican/shot-v4.png",
+    "sha256": "925cf3c575ac783f49370099eeea8a61317febda28a78dfe27b3b558ea420523",
+    "bytes": 69089,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval/blob/870d453db4ce55ea4989762f6a199796757479ca/pelican/pelican-bicycle-v4.html",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/luodaoyi/qwen4-35b-a3b/2c48597502ca2155bf68eb2642c2b4b6fe78bf42/docs/demos/pelican-bicycle.html",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/interactive/originals/luodaoyi/docs/demos/pelican-bicycle.html",
+    "sha256": "7a9c0cf56a38323c45fcbb2a3fd30a561c963a10b764da674343aefe3666132b",
+    "bytes": 29456,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/luodaoyi/qwen4-35b-a3b/blob/2c48597502ca2155bf68eb2642c2b4b6fe78bf42/docs/demos/pelican-bicycle.html",
+        "model": "Qwen4-35B-A3B-Heretic-NVFP4-Dense8-Infernix"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/assets/bird_fp4_pelican.png",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/interactive/originals/qwen4fast/assets/bird_fp4_pelican.png",
+    "sha256": "55e3fa30b15be8245a05118930c842422e38acadc52936dc9ccb81627e4da2f8",
+    "bytes": 117027,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/chenwainuo/qwen4_fast/blob/7044c21100719d7691a8031febebf639d9be61ed/assets/bird_fp4_pelican.png",
+        "model": "Qwen4-35B-A3B-NVFP4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/c846c5fef597d57b85217e1e7b8ae5f20cf54b72/assets/pelican_bike_demo.gif",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/interactive/originals/qwen4fast/assets/pelican_bike_demo-first.gif",
+    "sha256": "8d4a11ee1fa64308ccea60dc54cb1651ab300b2f808906cad2123b57468565ab",
+    "bytes": 1773122,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/chenwainuo/qwen4_fast/blob/7044c21100719d7691a8031febebf639d9be61ed/assets/bird_fp4_pelican.png",
+        "model": "Qwen4-35B-A3B-NVFP4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/assets/bird_fp6_pelican.png",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/interactive/originals/qwen4fast/assets/bird_fp6_pelican.png",
+    "sha256": "7e4216e7c6ed8dff28e1a3e37c8b37276c02295a9be64466b9b4349dd47d7cf3",
+    "bytes": 104660,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/chenwainuo/qwen4_fast/blob/7044c21100719d7691a8031febebf639d9be61ed/assets/bird_fp6_pelican.png",
+        "model": "Qwen4-35B-A3B-NVFP4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/chenwainuo/qwen4_fast/7044c21100719d7691a8031febebf639d9be61ed/assets/pelican_bike_fp6_demo.gif",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/interactive/originals/qwen4fast/assets/pelican_bike_fp6_demo.gif",
+    "sha256": "7b3d7b6fd08de9a87fb2ecb5cbfd046b1563a008c5e19b811dc4e8d94d9f10a0",
+    "bytes": 2195051,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/chenwainuo/qwen4_fast/blob/7044c21100719d7691a8031febebf639d9be61ed/assets/bird_fp6_pelican.png",
+        "model": "Qwen4-35B-A3B-NVFP4"
+      }
+    ]
+  },
+  {
+    "url": "https://simg.baai.ac.cn/hub-detail/b3c43df5d3e905ec915c6fdf7b3702da1796554801997.webp",
+    "path": "pelican-archive/research/2026-12-08-1500-daily/independent/xing-ai-era.webp",
+    "sha256": "547d8f662394eeefcc018423805305b91c1f8b1733325aeb148a63ae9208f558",
+    "bytes": 5512530,
+    "bindings": [
+      {
+        "sourceUrl": "https://www.wangssgh.com/news/LDDFJUAU0511ABV6?id=LDDFJUAU0511ABV6",
+        "model": "Xing4.1-Preview"
+      }
+    ]
   }
 ]
