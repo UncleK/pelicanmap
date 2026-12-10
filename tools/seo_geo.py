@@ -19,6 +19,8 @@ E = lambda value: html.escape(str(value or ''), quote=True)
 
 BRAND_EN = 'Pelican Bicycle Archive (PelicanMap)'
 BRAND_ZH = '鹈鹕骑车标本馆 (PelicanMap)'
+GLAMA_MCP_URL = 'https://glama.ai/mcp/connectors/com.aveniqa/pelicanmap'
+MCP_REGISTRY_NAME = 'com.aveniqa/pelicanmap'
 
 SISTER_LINKS = (
     ('Aveniqa', 'https://aveniqa.com/'),
@@ -642,11 +644,40 @@ def benchmark_coverage_table(root=ROOT, language='zh'):
     )
 
 
+def about_mcp_section(language='zh'):
+    """Static MCP registry & Glama Connector backlink section for About pages."""
+    mcp_url = BASE + '/mcp'
+    if language == 'en':
+        return (
+            '<section class="geo-summary prose" data-geo-summary="mcp-access">'
+            '<h2>Machine-readable data &amp; remote MCP</h2>'
+            '<p>PelicanMap provides a public, read-only remote MCP (Streamable HTTP) endpoint at '
+            f'<code>{E(mcp_url)}</code> (no authentication required), listed in the Official MCP Registry as '
+            f'<code>{E(MCP_REGISTRY_NAME)}</code> and indexed on '
+            f'<a href="{E(GLAMA_MCP_URL)}" target="_blank" rel="noopener noreferrer">Glama MCP Connector</a>. '
+            'See <a href="/en/developers/">Data &amp; agent access</a> for HTTP API, OpenAPI, JSON/CSV catalog exports, '
+            'and MCP tool documentation.</p>'
+            '</section>'
+        )
+    return (
+        '<section class="geo-summary prose" data-geo-summary="mcp-access">'
+        '<h2>机器可读数据与远程 MCP</h2>'
+        '<p>PelicanMap 提供公开、只读的远程 MCP（Streamable HTTP）服务，地址为 '
+        f'<code>{E(mcp_url)}</code>（无需登录或 API Key），已在 Official MCP Registry 注册为 '
+        f'<code>{E(MCP_REGISTRY_NAME)}</code>，并收录于 '
+        f'<a href="{E(GLAMA_MCP_URL)}" target="_blank" rel="noopener noreferrer">Glama MCP Connector</a>。'
+        'HTTP API、OpenAPI、JSON/CSV 目录导出与 MCP 工具说明见 '
+        '<a href="/developers/">数据与 Agent 接入</a>。</p>'
+        '</section>'
+    )
+
+
 def about_geo_tables(items, root=ROOT, language='zh'):
     return (
         year_evolution_table(items, language)
         + model_family_table(items, language)
         + benchmark_coverage_table(root, language)
+        + about_mcp_section(language)
     )
 
 

@@ -7,7 +7,10 @@ import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 
 from case_policy import is_case
-from seo_geo import clean_meta_description, zh_specimen_description, en_specimen_description
+from seo_geo import (
+    clean_meta_description, zh_specimen_description, en_specimen_description,
+    GLAMA_MCP_URL, MCP_REGISTRY_NAME,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'public-site'
@@ -217,6 +220,19 @@ class SeoGeoRenderedTests(unittest.TestCase):
         for rel in ('about/index.html', 'en/about/index.html'):
             soup = BeautifulSoup((OUT / rel).read_text(encoding='utf8'), 'html.parser')
             self.assertEqual(len(soup.select('table.geo-table')), 3, rel)
+            mcp_sec = soup.select_one('[data-geo-summary="mcp-access"]')
+            self.assertIsNotNone(mcp_sec, rel)
+            glama_link = mcp_sec.find('a', href=GLAMA_MCP_URL)
+            self.assertIsNotNone(glama_link, rel)
+            self.assertEqual(glama_link.get('target'), '_blank', rel)
+            self.assertEqual(set(glama_link.get('rel') or []), {'noopener', 'noreferrer'}, rel)
+            sec_text = mcp_sec.get_text(' ', strip=True)
+            self.assertIn(MCP_REGISTRY_NAME, sec_text, rel)
+            self.assertIn(BASE + '/mcp', sec_text, rel)
+        for rel in ('about/index.md', 'en/about/index.md'):
+            md_text = (OUT / rel).read_text(encoding='utf8')
+            self.assertIn(MCP_REGISTRY_NAME, md_text, rel)
+            self.assertIn(BASE + '/mcp', md_text, rel)
         for rel in ('timeline/index.html', 'en/timeline/index.html'):
             soup = BeautifulSoup((OUT / rel).read_text(encoding='utf8'), 'html.parser')
             self.assertEqual(len(soup.select('table.geo-table')), 2, rel)
