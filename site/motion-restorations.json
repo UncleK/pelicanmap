@@ -1281,49 +1281,5 @@
       "zh": "作者 12 月 5 日日记记录在 llama.cpp 启用思考后，让 Qwen4 从零生成并修正 Canvas 动画，12 月 6 日提交四个步骤的原码和原响应。以最终版展示，保留首版漏车座、后续遮挡修正及四次实际请求。隔离浏览器实测车轮、腿和背景持续变化。",
       "en": "The author's December 5 diary records an animation generated and revised by Qwen4 with thinking enabled in llama.cpp. The four HTML revisions and raw responses were committed on December 6. The final version represents the same evolving work, including the initial missing saddle and later layer fixes. Isolated Chromium confirmed ongoing wheel, leg and background motion."
     }
-  },
-  "github-protocol314-role-swap-2026-12-08": {
-    "reviewed": true,
-    "sourceUrl": "https://github.com/Protocol314/pelican-bike/blob/72bc32103f0a84bd4bebeb6b2413de932b623355/index.html",
-    "sourceCodeUrl": "https://raw.githubusercontent.com/Protocol314/pelican-bike/72bc32103f0a84bd4bebeb6b2413de932b623355/index.html",
-    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-protocol314-role-swap-2026-12-08/",
-    "sha256": "14dd1fbd567a21efa4549e1d5d574e2a84db8bbb09351ed61ac51469c0990931",
-    "sourceBytes": 6373,
-    "fullDocument": true,
-    "reviewEvidence": "2026-12-10-supplement-evening/approved-runtime.json",
-    "safety": "Archived local files reviewed and rendered in a sandboxed no-account browser, with no external-network access. Recorded two distinct frames and an input action."
-  },
-  "github-zeyu118-deepseek-flash-salt-marsh-2026-10-19": {
-    "reviewed": true,
-    "sourceUrl": "https://github.com/zeyu118-abc/pelican-slow-ride/blob/ed1fb98837dcb27a137ca816e9a6f2bb1f751cef/index.html",
-    "sourceCodeUrl": "https://raw.githubusercontent.com/zeyu118-abc/pelican-slow-ride/ed1fb98837dcb27a137ca816e9a6f2bb1f751cef/index.html",
-    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-zeyu118-deepseek-flash-salt-marsh-2026-10-19/",
-    "sha256": "7af8edf1581f6e97730449f64b4b0b04a00982026aeb268229f602cbc2dedde6",
-    "sourceBytes": 81658,
-    "fullDocument": true,
-    "reviewEvidence": "2026-12-10-supplement-evening/approved-runtime.json",
-    "safety": "Archived local files reviewed and rendered in a sandboxed no-account browser, with no external-network access. Recorded two distinct frames and an input action."
-  },
-  "github-deepjh-seaside-sunglasses-2026-09-21": {
-    "reviewed": true,
-    "sourceUrl": "https://github.com/DeepJH/gemini-3-8-high-codex-pelican-riding-a-bicycle-test/blob/ce0ca16ade5e0120669ef7144aeafd0df73e20e9/index.html",
-    "sourceCodeUrl": "https://raw.githubusercontent.com/DeepJH/gemini-3-8-high-codex-pelican-riding-a-bicycle-test/ce0ca16ade5e0120669ef7144aeafd0df73e20e9/index.html",
-    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-deepjh-seaside-sunglasses-2026-09-21/",
-    "sha256": "1a1958c4775c6380d2032755e6729a6c3df97e7d92bb54ca4a728b481eceda1e",
-    "sourceBytes": 24541,
-    "fullDocument": true,
-    "reviewEvidence": "2026-12-10-supplement-evening/approved-runtime.json",
-    "safety": "Archived local files reviewed and rendered in a sandboxed no-account browser, with no external-network access. Recorded two distinct frames and an input action."
-  },
-  "github-deepjh-coastal-fish-gear-2026-09-26": {
-    "reviewed": true,
-    "sourceUrl": "https://github.com/DeepJH/gemini-3-8-high-codex-pelican-riding-a-bicycle-test-2/blob/b2d96fce1e71666bfb2255f865d43b949276f550/index.html",
-    "sourceCodeUrl": "https://raw.githubusercontent.com/DeepJH/gemini-3-8-high-codex-pelican-riding-a-bicycle-test-2/b2d96fce1e71666bfb2255f865d43b949276f550/index.html",
-    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-deepjh-coastal-fish-gear-2026-09-26/",
-    "sha256": "329050f79db222c96a439568a4b91fa672bb2eb978034b33ab0ca6aaab9de1e2",
-    "sourceBytes": 19927,
-    "fullDocument": true,
-    "reviewEvidence": "2026-12-10-supplement-evening/approved-runtime.json",
-    "safety": "Archived local files reviewed and rendered in a sandboxed no-account browser, with no external-network access. Recorded two distinct frames and an input action."
   }
 }
