@@ -420433,5 +420433,88 @@
       "sourceCodeAvailable": false
     },
     "sourcePublicationDate": "2026-12-05"
+  },
+  {
+    "id": "github-fxsjy-airmind-qwen4-35b-ui-demo-2026-12-08",
+    "originalId": "github-fxsjy-airmind-qwen4-35b-ui-demo-2026-12-08",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B · AirMind 中的蓝色单车",
+    "model": "Qwen4-35B-A3B",
+    "author": "Andy Sun (@fxsjy)",
+    "date": "2026-12-08",
+    "month": "2026-12",
+    "notes": "AirMind 作者展示在本地界面输入题面、输出 SVG 并预览的过程。画面中白色鹈鹕骑蓝车，朝画面右侧前进。保留的是作者发布的完整 56 帧 GIF，不是可编辑的 SVG；未独立复现运行或测速。 © 2026 Andy Sun。MIT 许可及原文：https://github.com/fxsjy/AirMind/blob/02f4457e0cc822e7daf0e49c8846abb8f845aaba/LICENSE",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/fxsjy/AirMind/blob/02f4457e0cc822e7daf0e49c8846abb8f845aaba/assets/ui-demo.gif",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Draw an animated SVG of a pelican riding a bicycle.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-10-1500-catchup/github-fxsjy-airmind-qwen4-35b-ui-demo-2026-12-08.gif",
+        "source": "https://raw.githubusercontent.com/fxsjy/AirMind/02f4457e0cc822e7daf0e49c8846abb8f845aaba/assets/ui-demo.gif",
+        "sha256": "93b6b955416e3910a9d98c910813626df54641e67880340b15c5bad32994bed6",
+        "caption": "作者界面录制原件",
+        "captionEn": "Original author interface recording",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-10-1500-catchup/github-fxsjy-airmind-qwen4-35b-ui-demo-2026-12-08.gif",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/github-fxsjy-airmind-qwen4-35b-ui-demo-2026-12-08/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-fxsjy-airmind-qwen4-35b-ui-demo-2026-12-08/",
+    "markdown": "/specimens/github-fxsjy-airmind-qwen4-35b-ui-demo-2026-12-08/index.md",
+    "updated": "2026-12-10",
+    "rights": "原作者 Andy Sun，MIT。原件按固定版本保留，许可全文：MIT License\n\nCopyright (c) 2026 Andy Sun\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B · The blue bicycle in AirMind",
+        "model": "Qwen4-35B-A3B",
+        "notes": "The AirMind author shows the prompt and SVG preview in the local interface. A white pelican rides a blue bicycle facing right. The preserved work is the complete published 56-frame GIF, not the editable SVG; this is not an independent run or timing measurement. © 2026 Andy Sun. MIT license and original notice: https://github.com/fxsjy/AirMind/blob/02f4457e0cc822e7daf0e49c8846abb8f845aaba/LICENSE",
+        "rights": "Original by Andy Sun, MIT. The original file is preserved at the cited revision. License notice: MIT License\n\nCopyright (c) 2026 Andy Sun\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+        "promptStatus": "Draw an animated SVG of a pelican riding a bicycle.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/fxsjy/AirMind/blob/02f4457e0cc822e7daf0e49c8846abb8f845aaba/assets/ui-demo.gif",
+        "https://github.com/fxsjy/AirMind/blob/02f4457e0cc822e7daf0e49c8846abb8f845aaba/README.md",
+        "https://github.com/fxsjy/AirMind/blob/02f4457e0cc822e7daf0e49c8846abb8f845aaba/LICENSE",
+        "https://github.com/fxsjy/AirMind/commit/02f4457e0cc822e7daf0e49c8846abb8f845aaba"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/fxsjy/AirMind/blob/02f4457e0cc822e7daf0e49c8846abb8f845aaba/assets/ui-demo.gif",
+      "https://github.com/fxsjy/AirMind/blob/02f4457e0cc822e7daf0e49c8846abb8f845aaba/README.md"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-35B-A3B",
+      "sourcePublicationTimestamp": "2026-12-08T12:29:24Z",
+      "sourceCodeAvailable": false,
+      "evidencedMotionFrames": 56,
+      "sourceOutputSelector": "Published AirMind UI demonstration; not a separate program, ranking, or verified benchmark."
+    },
+    "sourcePublicationDate": "2026-12-08"
   }
 ]
