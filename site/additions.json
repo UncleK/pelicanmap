@@ -423771,5 +423771,359 @@
       "originalHtmlSha256": "120cf6e88aef358c6fb80be032934bbba3fb8455743bad969bf5e0fb25054c86"
     },
     "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "github-buaijia-astra63-pelican-r1-a",
+    "originalId": "github-buaijia-astra63-pelican-r1-a",
+    "kind": "timeline",
+    "title": "海岸骑行 · Codex 对照 A1",
+    "model": "GPT-6.3 Astra",
+    "author": "buaijiabandelaowang",
+    "date": "2026-12-11",
+    "month": "2026-12",
+    "notes": "第 1 轮的 A.svg，保留完整 SMIL 动画。作者请求使用 GPT-6.3 Astra High，实际后端型号未获确认。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/openai/codex/discussions/67310",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "High · A1",
+    "promptCategory": "classic",
+    "promptStatus": "用 SVG 制作一段真正循环播放的动画，一只白鹈鹕骑着自行车向右行进。白鹈鹕有长长的橙黄喙、大喉囊、白羽、长颈、两只蹼足。双轮辐条连续转动，双脚和相反的曲柄必须同步绕牙盘圆周运动，膝关节弯曲，车把、车座、链条与车轮完整相连。身体随骑行上下起伏，背景海岸风景向左滚动。画面优美协调，手写完整单文件 SVG，1200×900。仅用 SMIL animate、animateTransform 等原生 SVG 动画，禁止用脚本、CSS 动画、外部资源或位图，不使用工具，不读写文件。只输出完整 <svg>...</svg>，不要解释。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-discussion-svg/github-buaijia-astra63-pelican-r1-a.svg",
+        "source": "https://github.com/user-attachments/files/36246484/pelican-originals.zip",
+        "sha256": "ec91e618cb5a7bbccde32e77025b19a99828069bf86fa9556529d3003af1e71f",
+        "extraction": {
+          "kind": "discussion-zip-svg",
+          "member": "A.svg",
+          "sourceSha256": "10586ce9b0bfea46a1ece21ca939168cd27c4d6d5329a29e59b357b625cf0348"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-discussion-svg/github-buaijia-astra63-pelican-r1-a.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/user-attachments/files/36246484/pelican-originals.zip",
+    "path": "/specimens/github-buaijia-astra63-pelican-r1-a/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-buaijia-astra63-pelican-r1-a/",
+    "markdown": "/specimens/github-buaijia-astra63-pelican-r1-a/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者署名和原帖。作者未另列作品许可。",
+    "i18n": {
+      "en": {
+        "title": "Coastal Ride · Codex comparison A1",
+        "model": "GPT-6.3 Astra",
+        "notes": "Original SMIL animation from A.svg in round 1. The author requested GPT-6.3 Astra High. The serving model was not independently verified.",
+        "rights": "Original attachments posted publicly by the tester; discussion does not state a separate reuse license.",
+        "promptStatus": "用 SVG 制作一段真正循环播放的动画，一只白鹈鹕骑着自行车向右行进。白鹈鹕有长长的橙黄喙、大喉囊、白羽、长颈、两只蹼足。双轮辐条连续转动，双脚和相反的曲柄必须同步绕牙盘圆周运动，膝关节弯曲，车把、车座、链条与车轮完整相连。身体随骑行上下起伏，背景海岸风景向左滚动。画面优美协调，手写完整单文件 SVG，1200×900。仅用 SMIL animate、animateTransform 等原生 SVG 动画，禁止用脚本、CSS 动画、外部资源或位图，不使用工具，不读写文件。只输出完整 <svg>...</svg>，不要解释。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/openai/codex/discussions/67310",
+        "https://github.com/user-attachments/files/36246484/pelican-originals.zip",
+        "https://github.com/openai/codex/discussions/67310#discussioncomment-20330374",
+        "https://github.com/openai/codex/discussions/67310#discussioncomment-20332035",
+        "https://github.com/openai/codex/discussions/67310#discussioncomment-20332326"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/openai/codex/discussions/67310",
+      "https://github.com/user-attachments/files/36246484/pelican-originals.zip"
+    ],
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-11T23:14:23Z",
+      "requestedModel": "gpt-6.3-astra",
+      "requestedReasoningEffort": "high",
+      "tool": "Codex 0.177.1",
+      "sourceArchiveMember": "A.svg",
+      "sourceArchiveSha256": "10586ce9b0bfea46a1ece21ca939168cd27c4d6d5329a29e59b357b625cf0348",
+      "sourceArchiveMemberSha256": "ec91e618cb5a7bbccde32e77025b19a99828069bf86fa9556529d3003af1e71f"
+    },
+    "sourcePublicationDate": "2026-12-11"
+  },
+  {
+    "id": "github-buaijia-astra63-pelican-r1-b",
+    "originalId": "github-buaijia-astra63-pelican-r1-b",
+    "kind": "timeline",
+    "title": "海岸骑行 · Codex 对照 B1",
+    "model": "GPT-6.3 Astra",
+    "author": "buaijiabandelaowang",
+    "date": "2026-12-11",
+    "month": "2026-12",
+    "notes": "第 1 轮的 B.svg，保留完整 SMIL 动画。作者请求使用 GPT-6.3 Astra High，实际后端型号未获确认。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/openai/codex/discussions/67310",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "High · B1",
+    "promptCategory": "classic",
+    "promptStatus": "用 SVG 制作一段真正循环播放的动画，一只白鹈鹕骑着自行车向右行进。白鹈鹕有长长的橙黄喙、大喉囊、白羽、长颈、两只蹼足。双轮辐条连续转动，双脚和相反的曲柄必须同步绕牙盘圆周运动，膝关节弯曲，车把、车座、链条与车轮完整相连。身体随骑行上下起伏，背景海岸风景向左滚动。画面优美协调，手写完整单文件 SVG，1200×900。仅用 SMIL animate、animateTransform 等原生 SVG 动画，禁止用脚本、CSS 动画、外部资源或位图，不使用工具，不读写文件。只输出完整 <svg>...</svg>，不要解释。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-discussion-svg/github-buaijia-astra63-pelican-r1-b.svg",
+        "source": "https://github.com/user-attachments/files/36246484/pelican-originals.zip",
+        "sha256": "8a2f6d36230df3e8cdea69b06fbd0c0bdad70a47282c0bc8a62d058f3b60466d",
+        "extraction": {
+          "kind": "discussion-zip-svg",
+          "member": "B.svg",
+          "sourceSha256": "10586ce9b0bfea46a1ece21ca939168cd27c4d6d5329a29e59b357b625cf0348"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-discussion-svg/github-buaijia-astra63-pelican-r1-b.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/user-attachments/files/36246484/pelican-originals.zip",
+    "path": "/specimens/github-buaijia-astra63-pelican-r1-b/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-buaijia-astra63-pelican-r1-b/",
+    "markdown": "/specimens/github-buaijia-astra63-pelican-r1-b/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者署名和原帖。作者未另列作品许可。",
+    "i18n": {
+      "en": {
+        "title": "Coastal Ride · Codex comparison B1",
+        "model": "GPT-6.3 Astra",
+        "notes": "Original SMIL animation from B.svg in round 1. The author requested GPT-6.3 Astra High. The serving model was not independently verified.",
+        "rights": "Original attachments posted publicly by the tester; discussion does not state a separate reuse license.",
+        "promptStatus": "用 SVG 制作一段真正循环播放的动画，一只白鹈鹕骑着自行车向右行进。白鹈鹕有长长的橙黄喙、大喉囊、白羽、长颈、两只蹼足。双轮辐条连续转动，双脚和相反的曲柄必须同步绕牙盘圆周运动，膝关节弯曲，车把、车座、链条与车轮完整相连。身体随骑行上下起伏，背景海岸风景向左滚动。画面优美协调，手写完整单文件 SVG，1200×900。仅用 SMIL animate、animateTransform 等原生 SVG 动画，禁止用脚本、CSS 动画、外部资源或位图，不使用工具，不读写文件。只输出完整 <svg>...</svg>，不要解释。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/openai/codex/discussions/67310",
+        "https://github.com/user-attachments/files/36246484/pelican-originals.zip",
+        "https://github.com/openai/codex/discussions/67310#discussioncomment-20330374",
+        "https://github.com/openai/codex/discussions/67310#discussioncomment-20332035",
+        "https://github.com/openai/codex/discussions/67310#discussioncomment-20332326"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/openai/codex/discussions/67310",
+      "https://github.com/user-attachments/files/36246484/pelican-originals.zip"
+    ],
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-11T23:14:23Z",
+      "requestedModel": "gpt-6.3-astra",
+      "requestedReasoningEffort": "high",
+      "tool": "Codex 0.177.1",
+      "sourceArchiveMember": "B.svg",
+      "sourceArchiveSha256": "10586ce9b0bfea46a1ece21ca939168cd27c4d6d5329a29e59b357b625cf0348",
+      "sourceArchiveMemberSha256": "8a2f6d36230df3e8cdea69b06fbd0c0bdad70a47282c0bc8a62d058f3b60466d"
+    },
+    "sourcePublicationDate": "2026-12-11"
+  },
+  {
+    "id": "github-buaijia-astra63-pelican-r2-a",
+    "originalId": "github-buaijia-astra63-pelican-r2-a",
+    "kind": "timeline",
+    "title": "海岸骑行 · Codex 对照 A2",
+    "model": "GPT-6.3 Astra",
+    "author": "buaijiabandelaowang",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "第 2 轮的 A.svg，保留完整 SMIL 动画。作者请求使用 GPT-6.3 Astra High，实际后端型号未获确认。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/openai/codex/discussions/67329",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "High · A2",
+    "promptCategory": "classic",
+    "promptStatus": "用 SVG 制作一段真正循环播放的动画，一只白鹈鹕骑着自行车向右行进。白鹈鹕有长长的橙黄喙、大喉囊、白羽、长颈、两只蹼足。双轮辐条连续转动，双脚和相反的曲柄必须同步绕牙盘圆周运动，膝关节弯曲，车把、车座、链条与车轮完整相连。身体随骑行上下起伏，背景海岸风景向左滚动。画面优美协调，手写完整单文件 SVG，1200×900。仅用 SMIL animate、animateTransform 等原生 SVG 动画，禁止用脚本、CSS 动画、外部资源或位图，不使用工具，不读写文件。只输出完整 <svg>...</svg>，不要解释。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-discussion-svg/github-buaijia-astra63-pelican-r2-a.svg",
+        "source": "https://github.com/user-attachments/files/36247847/pelicans-round2-svg.zip",
+        "sha256": "398787adcd7bb1e0264e5e60108c5a86180bdcc1c1d12ac3b894ba77c6cea5a0",
+        "extraction": {
+          "kind": "discussion-zip-svg",
+          "member": "A.svg",
+          "sourceSha256": "20bc13ab75df0ab59ac7299f3f0a84f67e258b256c30e2a1c0595f202f889616"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-discussion-svg/github-buaijia-astra63-pelican-r2-a.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/user-attachments/files/36247847/pelicans-round2-svg.zip",
+    "path": "/specimens/github-buaijia-astra63-pelican-r2-a/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-buaijia-astra63-pelican-r2-a/",
+    "markdown": "/specimens/github-buaijia-astra63-pelican-r2-a/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者署名和原帖。作者未另列作品许可。",
+    "i18n": {
+      "en": {
+        "title": "Coastal Ride · Codex comparison A2",
+        "model": "GPT-6.3 Astra",
+        "notes": "Original SMIL animation from A.svg in round 2. The author requested GPT-6.3 Astra High. The serving model was not independently verified.",
+        "rights": "Original attachments posted publicly by the tester; discussion does not state a separate reuse license.",
+        "promptStatus": "用 SVG 制作一段真正循环播放的动画，一只白鹈鹕骑着自行车向右行进。白鹈鹕有长长的橙黄喙、大喉囊、白羽、长颈、两只蹼足。双轮辐条连续转动，双脚和相反的曲柄必须同步绕牙盘圆周运动，膝关节弯曲，车把、车座、链条与车轮完整相连。身体随骑行上下起伏，背景海岸风景向左滚动。画面优美协调，手写完整单文件 SVG，1200×900。仅用 SMIL animate、animateTransform 等原生 SVG 动画，禁止用脚本、CSS 动画、外部资源或位图，不使用工具，不读写文件。只输出完整 <svg>...</svg>，不要解释。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/openai/codex/discussions/67329",
+        "https://github.com/user-attachments/files/36247847/pelicans-round2-svg.zip"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/openai/codex/discussions/67329",
+      "https://github.com/user-attachments/files/36247847/pelicans-round2-svg.zip"
+    ],
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-12T00:28:45Z",
+      "requestedModel": "gpt-6.3-astra",
+      "requestedReasoningEffort": "high",
+      "tool": "Codex 0.177.1",
+      "sourceArchiveMember": "A.svg",
+      "sourceArchiveSha256": "20bc13ab75df0ab59ac7299f3f0a84f67e258b256c30e2a1c0595f202f889616",
+      "sourceArchiveMemberSha256": "398787adcd7bb1e0264e5e60108c5a86180bdcc1c1d12ac3b894ba77c6cea5a0"
+    },
+    "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "github-buaijia-astra63-pelican-r2-b",
+    "originalId": "github-buaijia-astra63-pelican-r2-b",
+    "kind": "timeline",
+    "title": "海岸骑行 · Codex 对照 B2",
+    "model": "GPT-6.3 Astra",
+    "author": "buaijiabandelaowang",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "第 2 轮的 B.svg，保留完整 SMIL 动画。作者请求使用 GPT-6.3 Astra High，实际后端型号未获确认。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/openai/codex/discussions/67329",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "High · B2",
+    "promptCategory": "classic",
+    "promptStatus": "用 SVG 制作一段真正循环播放的动画，一只白鹈鹕骑着自行车向右行进。白鹈鹕有长长的橙黄喙、大喉囊、白羽、长颈、两只蹼足。双轮辐条连续转动，双脚和相反的曲柄必须同步绕牙盘圆周运动，膝关节弯曲，车把、车座、链条与车轮完整相连。身体随骑行上下起伏，背景海岸风景向左滚动。画面优美协调，手写完整单文件 SVG，1200×900。仅用 SMIL animate、animateTransform 等原生 SVG 动画，禁止用脚本、CSS 动画、外部资源或位图，不使用工具，不读写文件。只输出完整 <svg>...</svg>，不要解释。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-discussion-svg/github-buaijia-astra63-pelican-r2-b.svg",
+        "source": "https://github.com/user-attachments/files/36247847/pelicans-round2-svg.zip",
+        "sha256": "36ee4da7f446e39951dc7613c6ec0b3cace754d8d89c8fa68e797780b516e912",
+        "extraction": {
+          "kind": "discussion-zip-svg",
+          "member": "B.svg",
+          "sourceSha256": "20bc13ab75df0ab59ac7299f3f0a84f67e258b256c30e2a1c0595f202f889616"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-discussion-svg/github-buaijia-astra63-pelican-r2-b.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/user-attachments/files/36247847/pelicans-round2-svg.zip",
+    "path": "/specimens/github-buaijia-astra63-pelican-r2-b/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-buaijia-astra63-pelican-r2-b/",
+    "markdown": "/specimens/github-buaijia-astra63-pelican-r2-b/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者署名和原帖。作者未另列作品许可。",
+    "i18n": {
+      "en": {
+        "title": "Coastal Ride · Codex comparison B2",
+        "model": "GPT-6.3 Astra",
+        "notes": "Original SMIL animation from B.svg in round 2. The author requested GPT-6.3 Astra High. The serving model was not independently verified.",
+        "rights": "Original attachments posted publicly by the tester; discussion does not state a separate reuse license.",
+        "promptStatus": "用 SVG 制作一段真正循环播放的动画，一只白鹈鹕骑着自行车向右行进。白鹈鹕有长长的橙黄喙、大喉囊、白羽、长颈、两只蹼足。双轮辐条连续转动，双脚和相反的曲柄必须同步绕牙盘圆周运动，膝关节弯曲，车把、车座、链条与车轮完整相连。身体随骑行上下起伏，背景海岸风景向左滚动。画面优美协调，手写完整单文件 SVG，1200×900。仅用 SMIL animate、animateTransform 等原生 SVG 动画，禁止用脚本、CSS 动画、外部资源或位图，不使用工具，不读写文件。只输出完整 <svg>...</svg>，不要解释。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/openai/codex/discussions/67329",
+        "https://github.com/user-attachments/files/36247847/pelicans-round2-svg.zip"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/openai/codex/discussions/67329",
+      "https://github.com/user-attachments/files/36247847/pelicans-round2-svg.zip"
+    ],
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-12T00:28:45Z",
+      "requestedModel": "gpt-6.3-astra",
+      "requestedReasoningEffort": "high",
+      "tool": "Codex 0.177.1",
+      "sourceArchiveMember": "B.svg",
+      "sourceArchiveSha256": "20bc13ab75df0ab59ac7299f3f0a84f67e258b256c30e2a1c0595f202f889616",
+      "sourceArchiveMemberSha256": "36ee4da7f446e39951dc7613c6ec0b3cace754d8d89c8fa68e797780b516e912"
+    },
+    "sourcePublicationDate": "2026-12-12"
   }
 ]

@@ -42398,5 +42398,37 @@
         "model": "GPT-6.3 Astra"
       }
     ]
+  },
+  {
+    "url": "https://github.com/user-attachments/files/36246484/pelican-originals.zip",
+    "path": "pelican-archive/research/2026-12-12-astra63-featured/svg/originals/codex-r1.zip",
+    "bytes": 15497,
+    "sha256": "10586ce9b0bfea46a1ece21ca939168cd27c4d6d5329a29e59b357b625cf0348",
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/openai/codex/discussions/67310",
+        "model": "GPT-6.3 Astra",
+        "members": {
+          "A.svg": "ec91e618cb5a7bbccde32e77025b19a99828069bf86fa9556529d3003af1e71f",
+          "B.svg": "8a2f6d36230df3e8cdea69b06fbd0c0bdad70a47282c0bc8a62d058f3b60466d"
+        }
+      }
+    ]
+  },
+  {
+    "url": "https://github.com/user-attachments/files/36247847/pelicans-round2-svg.zip",
+    "path": "pelican-archive/research/2026-12-12-astra63-featured/svg/originals/codex-r2.zip",
+    "bytes": 16074,
+    "sha256": "20bc13ab75df0ab59ac7299f3f0a84f67e258b256c30e2a1c0595f202f889616",
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/openai/codex/discussions/67329",
+        "model": "GPT-6.3 Astra",
+        "members": {
+          "A.svg": "398787adcd7bb1e0264e5e60108c5a86180bdcc1c1d12ac3b894ba77c6cea5a0",
+          "B.svg": "36ee4da7f446e39951dc7613c6ec0b3cace754d8d89c8fa68e797780b516e912"
+        }
+      }
+    ]
   }
 ]
