@@ -420433,5 +420433,2462 @@
       "sourceCodeAvailable": false
     },
     "sourcePublicationDate": "2026-12-05"
+  },
+  {
+    "id": "simon-gpt-6-3-astra-low-2026-12-11",
+    "originalId": "simon-gpt-6-3-astra-low-2026-12-11",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · Simon Willison 的 low 档鹈鹕骑车",
+    "model": "GPT-6.3 Astra",
+    "author": "Simon Willison",
+    "date": "2026-12-11",
+    "month": "2026-12",
+    "notes": "Simon Willison 发布的五档对照中独立的 low 档输出。作者确认只有一轮响应、没有看图返修。作品日期采用原 Gist 的 UTC 公开日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "low",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/simon-gpt-6-3-astra-low-2026-12-11.svg",
+        "source": "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+        "sha256": "3c3b892a227c7fcd5e979bb7cbad2e279353a7948f40a1cbddd81bb0f2a4a27f",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "7f577f0b02ed37831f4665949897658ffb409aad3de111a7d59e0fb32fd822bf",
+          "responseIndex": 0,
+          "svgIndex": 0
+        },
+        "caption": "逐字提取的原始 SVG",
+        "captionEn": "Verbatim SVG from the original response",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/simon-gpt-6-3-astra-low-2026-12-11.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+    "path": "/specimens/simon-gpt-6-3-astra-low-2026-12-11/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-gpt-6-3-astra-low-2026-12-11/",
+    "markdown": "/specimens/simon-gpt-6-3-astra-low-2026-12-11/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者与出处。原文及 Gist 未注明此作品的单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Simon Willison’s low Pelican",
+        "model": "GPT-6.3 Astra",
+        "notes": "The independent low run in Simon Willison’s five-effort comparison. The author confirms it was one turn, without a chance to see the rendered SVG and revise it. The artwork date is the source Gist’s UTC publication day.",
+        "rights": "Author and source are credited. The article and Gist state no separate open license for the artwork.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "https://gist.github.com/simonw/3d3d7376c24ed5cdf837906de6811c81",
+        "https://api.github.com/gists/3d3d7376c24ed5cdf837906de6811c81",
+        "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+        "https://news.ycombinator.com/item?id=50859148",
+        "https://news.ycombinator.com/item?id=50859830"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+      "https://news.ycombinator.com/item?id=50859148",
+      "https://news.ycombinator.com/item?id=50859830"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "gpt-6.3-astra",
+      "reasoningEffort": "low",
+      "iterationCountKnown": true,
+      "iterations": 1
+    },
+    "modelRunGroup": "simon-gpt-6-3-astra-2026-12-11",
+    "sourcePublicationDate": "2026-12-11",
+    "sourceResponseTimestamp": "2026-12-11T19:47:12"
+  },
+  {
+    "id": "simon-gpt-6-3-astra-medium-2026-12-11",
+    "originalId": "simon-gpt-6-3-astra-medium-2026-12-11",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · Simon Willison 的 medium 档鹈鹕骑车",
+    "model": "GPT-6.3 Astra",
+    "author": "Simon Willison",
+    "date": "2026-12-11",
+    "month": "2026-12",
+    "notes": "Simon Willison 发布的五档对照中独立的 medium 档输出。作者确认只有一轮响应、没有看图返修。作品日期采用原 Gist 的 UTC 公开日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "medium",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/simon-gpt-6-3-astra-medium-2026-12-11.svg",
+        "source": "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+        "sha256": "ad059ad8ea71c379cf2df2acf67e192a97d6845f0a48a9da54d9c10b3e1874be",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "7f577f0b02ed37831f4665949897658ffb409aad3de111a7d59e0fb32fd822bf",
+          "responseIndex": 1,
+          "svgIndex": 0
+        },
+        "caption": "逐字提取的原始 SVG",
+        "captionEn": "Verbatim SVG from the original response",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/simon-gpt-6-3-astra-medium-2026-12-11.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+    "path": "/specimens/simon-gpt-6-3-astra-medium-2026-12-11/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-gpt-6-3-astra-medium-2026-12-11/",
+    "markdown": "/specimens/simon-gpt-6-3-astra-medium-2026-12-11/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者与出处。原文及 Gist 未注明此作品的单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Simon Willison’s medium Pelican",
+        "model": "GPT-6.3 Astra",
+        "notes": "The independent medium run in Simon Willison’s five-effort comparison. The author confirms it was one turn, without a chance to see the rendered SVG and revise it. The artwork date is the source Gist’s UTC publication day.",
+        "rights": "Author and source are credited. The article and Gist state no separate open license for the artwork.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "https://gist.github.com/simonw/3d3d7376c24ed5cdf837906de6811c81",
+        "https://api.github.com/gists/3d3d7376c24ed5cdf837906de6811c81",
+        "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+        "https://news.ycombinator.com/item?id=50859148",
+        "https://news.ycombinator.com/item?id=50859830"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+      "https://news.ycombinator.com/item?id=50859148",
+      "https://news.ycombinator.com/item?id=50859830"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "gpt-6.3-astra",
+      "reasoningEffort": "medium",
+      "iterationCountKnown": true,
+      "iterations": 1
+    },
+    "modelRunGroup": "simon-gpt-6-3-astra-2026-12-11",
+    "sourcePublicationDate": "2026-12-11",
+    "sourceResponseTimestamp": "2026-12-11T19:48:10"
+  },
+  {
+    "id": "simon-gpt-6-3-astra-high-2026-12-11",
+    "originalId": "simon-gpt-6-3-astra-high-2026-12-11",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · Simon Willison 的 high 档鹈鹕骑车",
+    "model": "GPT-6.3 Astra",
+    "author": "Simon Willison",
+    "date": "2026-12-11",
+    "month": "2026-12",
+    "notes": "Simon Willison 发布的五档对照中独立的 high 档输出。作者确认只有一轮响应、没有看图返修。作品日期采用原 Gist 的 UTC 公开日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "high",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/simon-gpt-6-3-astra-high-2026-12-11.svg",
+        "source": "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+        "sha256": "7be2ee02b2ca499df5ba8e4c7b4708c578ac69d27f0eb1c60041ac874a4077ba",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "7f577f0b02ed37831f4665949897658ffb409aad3de111a7d59e0fb32fd822bf",
+          "responseIndex": 2,
+          "svgIndex": 0
+        },
+        "caption": "逐字提取的原始 SVG",
+        "captionEn": "Verbatim SVG from the original response",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/simon-gpt-6-3-astra-high-2026-12-11.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+    "path": "/specimens/simon-gpt-6-3-astra-high-2026-12-11/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-gpt-6-3-astra-high-2026-12-11/",
+    "markdown": "/specimens/simon-gpt-6-3-astra-high-2026-12-11/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者与出处。原文及 Gist 未注明此作品的单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Simon Willison’s high Pelican",
+        "model": "GPT-6.3 Astra",
+        "notes": "The independent high run in Simon Willison’s five-effort comparison. The author confirms it was one turn, without a chance to see the rendered SVG and revise it. The artwork date is the source Gist’s UTC publication day.",
+        "rights": "Author and source are credited. The article and Gist state no separate open license for the artwork.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "https://gist.github.com/simonw/3d3d7376c24ed5cdf837906de6811c81",
+        "https://api.github.com/gists/3d3d7376c24ed5cdf837906de6811c81",
+        "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+        "https://news.ycombinator.com/item?id=50859148",
+        "https://news.ycombinator.com/item?id=50859830"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+      "https://news.ycombinator.com/item?id=50859148",
+      "https://news.ycombinator.com/item?id=50859830"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "iterationCountKnown": true,
+      "iterations": 1
+    },
+    "modelRunGroup": "simon-gpt-6-3-astra-2026-12-11",
+    "sourcePublicationDate": "2026-12-11",
+    "sourceResponseTimestamp": "2026-12-11T19:49:32"
+  },
+  {
+    "id": "simon-gpt-6-3-astra-xhigh-2026-12-11",
+    "originalId": "simon-gpt-6-3-astra-xhigh-2026-12-11",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · Simon Willison 的 xhigh 档鹈鹕骑车",
+    "model": "GPT-6.3 Astra",
+    "author": "Simon Willison",
+    "date": "2026-12-11",
+    "month": "2026-12",
+    "notes": "Simon Willison 发布的五档对照中独立的 xhigh 档输出。作者确认只有一轮响应、没有看图返修。作品日期采用原 Gist 的 UTC 公开日期。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "xhigh",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/simon-gpt-6-3-astra-xhigh-2026-12-11.svg",
+        "source": "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+        "sha256": "e4648a50e9545f906239e16f200da488ab603514ec689e74d0eec8b02a967b87",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "7f577f0b02ed37831f4665949897658ffb409aad3de111a7d59e0fb32fd822bf",
+          "responseIndex": 3,
+          "svgIndex": 0
+        },
+        "caption": "逐字提取的原始 SVG",
+        "captionEn": "Verbatim SVG from the original response",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/simon-gpt-6-3-astra-xhigh-2026-12-11-author.webp",
+        "source": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp",
+        "sha256": "66094bb65ef6703ad08547cb22a3f4aa802d4d1ff8364a49b08c3f5ff0305a96",
+        "detailOnly": true,
+        "caption": "作者发布的渲染图",
+        "captionEn": "The author’s published render",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/simon-gpt-6-3-astra-xhigh-2026-12-11.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+    "path": "/specimens/simon-gpt-6-3-astra-xhigh-2026-12-11/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-gpt-6-3-astra-xhigh-2026-12-11/",
+    "markdown": "/specimens/simon-gpt-6-3-astra-xhigh-2026-12-11/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者与出处。原文及 Gist 未注明此作品的单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Simon Willison’s xhigh Pelican",
+        "model": "GPT-6.3 Astra",
+        "notes": "The independent xhigh run in Simon Willison’s five-effort comparison. The author confirms it was one turn, without a chance to see the rendered SVG and revise it. The artwork date is the source Gist’s UTC publication day.",
+        "rights": "Author and source are credited. The article and Gist state no separate open license for the artwork.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "https://gist.github.com/simonw/3d3d7376c24ed5cdf837906de6811c81",
+        "https://api.github.com/gists/3d3d7376c24ed5cdf837906de6811c81",
+        "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+        "https://news.ycombinator.com/item?id=50859148",
+        "https://news.ycombinator.com/item?id=50859830",
+        "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+      "https://news.ycombinator.com/item?id=50859148",
+      "https://news.ycombinator.com/item?id=50859830"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "gpt-6.3-astra",
+      "reasoningEffort": "xhigh",
+      "iterationCountKnown": true,
+      "iterations": 1
+    },
+    "modelRunGroup": "simon-gpt-6-3-astra-2026-12-11",
+    "sourcePublicationDate": "2026-12-11",
+    "sourceResponseTimestamp": "2026-12-11T19:52:07"
+  },
+  {
+    "id": "simon-gpt-6-3-astra-max-2026-12-11",
+    "originalId": "simon-gpt-6-3-astra-max-2026-12-11",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · Simon Willison 的 max 档鹈鹕骑车",
+    "model": "GPT-6.3 Astra",
+    "author": "Simon Willison",
+    "date": "2026-12-11",
+    "month": "2026-12",
+    "notes": "Simon Willison 发布的五档对照中独立的 max 档输出。作者确认只有一轮响应、没有看图返修。作品日期采用原 Gist 的 UTC 公开日期。作者指出后脚与后轮的遮挡关系有误，原样保留。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "max",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/simon-gpt-6-3-astra-max-2026-12-11.svg",
+        "source": "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+        "sha256": "371a44c044179882afd2840b52f01c810b8abf4e44d7d16bbbe83961c3b7c9d1",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "7f577f0b02ed37831f4665949897658ffb409aad3de111a7d59e0fb32fd822bf",
+          "responseIndex": 4,
+          "svgIndex": 0
+        },
+        "caption": "逐字提取的原始 SVG",
+        "captionEn": "Verbatim SVG from the original response",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/simon-gpt-6-3-astra-max-2026-12-11-author.webp",
+        "source": "https://static.simonwillison.net/static/2026/astra-6.3-max.webp",
+        "sha256": "7e3d164f185d9c90efc48416988467c29f9b0abdf5cb0a1133dad65f871ce8c8",
+        "detailOnly": true,
+        "caption": "作者发布的渲染图",
+        "captionEn": "The author’s published render",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/simon-gpt-6-3-astra-max-2026-12-11.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+    "path": "/specimens/simon-gpt-6-3-astra-max-2026-12-11/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simon-gpt-6-3-astra-max-2026-12-11/",
+    "markdown": "/specimens/simon-gpt-6-3-astra-max-2026-12-11/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者与出处。原文及 Gist 未注明此作品的单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Simon Willison’s max Pelican",
+        "model": "GPT-6.3 Astra",
+        "notes": "The independent max run in Simon Willison’s five-effort comparison. The author confirms it was one turn, without a chance to see the rendered SVG and revise it. The artwork date is the source Gist’s UTC publication day. The author notes the distant foot is layered in front of the rear wheel.",
+        "rights": "Author and source are credited. The article and Gist state no separate open license for the artwork.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "https://gist.github.com/simonw/3d3d7376c24ed5cdf837906de6811c81",
+        "https://api.github.com/gists/3d3d7376c24ed5cdf837906de6811c81",
+        "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+        "https://news.ycombinator.com/item?id=50859148",
+        "https://news.ycombinator.com/item?id=50859830",
+        "https://static.simonwillison.net/static/2026/astra-6.3-max.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+      "https://news.ycombinator.com/item?id=50859148",
+      "https://news.ycombinator.com/item?id=50859830"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "gpt-6.3-astra",
+      "reasoningEffort": "max",
+      "iterationCountKnown": true,
+      "iterations": 1
+    },
+    "modelRunGroup": "simon-gpt-6-3-astra-2026-12-11",
+    "sourcePublicationDate": "2026-12-11",
+    "sourceResponseTimestamp": "2026-12-11T19:57:42"
+  },
+  {
+    "id": "adam-holter-gpt-6-3-astra-xhigh-svg-2026-12-11",
+    "originalId": "adam-holter-gpt-6-3-astra-xhigh-svg-2026-12-11",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · Adam Holter 的 xhigh 档鹈鹕骑车",
+    "model": "GPT-6.3 Astra",
+    "author": "Adam Holter",
+    "date": "2026-12-11",
+    "month": "2026-12",
+    "notes": "作者使用 Linux 上的 Codex CLI 0.177.1，在 xhigh 推理档位独立运行。保留首轮完整 SVG 和原站渲染图，作者未进行返修。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://adam.holter.com/tests/model/gpt-6-3-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "xhigh",
+    "promptCategory": "classic",
+    "promptStatus": "a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/adam-holter-gpt-6-3-astra-xhigh-svg-2026-12-11.svg",
+        "source": "https://adam.holter.com/tests/runs/2026-12-11-gpt-6-3-astra-d4f80851-7493-4ace-9bc0-951872e244a3/pelican-bicycle-svg/result.svg",
+        "sha256": "92be116934d06912b7a9eb0c34d1ea5969c778ca953fbac3871a9526786efe08",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/adam-holter-gpt-6-3-astra-xhigh-svg-2026-12-11-author.png",
+        "source": "https://adam.holter.com/tests/runs/2026-12-11-gpt-6-3-astra-d4f80851-7493-4ace-9bc0-951872e244a3/pelican-bicycle-svg/result.png",
+        "sha256": "e67fc4835b678e82ed5e439b5991a898e875af0207fd2334a2a22b2988cbe36e",
+        "detailOnly": true,
+        "caption": "作者发布的渲染图",
+        "captionEn": "The author’s published render",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/adam-holter-gpt-6-3-astra-xhigh-svg-2026-12-11.svg",
+    "demoUrl": "",
+    "externalUrl": "https://adam.holter.com/tests/pelican-bicycle-svg/",
+    "sourceCodeUrl": "https://adam.holter.com/tests/runs/2026-12-11-gpt-6-3-astra-d4f80851-7493-4ace-9bc0-951872e244a3/pelican-bicycle-svg/result.svg",
+    "path": "/specimens/adam-holter-gpt-6-3-astra-xhigh-svg-2026-12-11/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/adam-holter-gpt-6-3-astra-xhigh-svg-2026-12-11/",
+    "markdown": "/specimens/adam-holter-gpt-6-3-astra-xhigh-svg-2026-12-11/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留 Adam Holter 署名与出处。站点有版权声明，未见这份输出的单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Adam Holter’s xhigh Pelican",
+        "model": "GPT-6.3 Astra",
+        "notes": "The author ran Codex CLI 0.177.1 on Linux at xhigh effort in isolation. This is the untouched first SVG and the author’s accompanying render.",
+        "rights": "Credits Adam Holter and the original source. The website carries a copyright notice and lists no separate open license for this output.",
+        "promptStatus": "a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://adam.holter.com/tests/model/gpt-6-3-astra/",
+        "https://adam.holter.com/tests/pelican-bicycle-svg/",
+        "https://adam.holter.com/tests/runs/2026-12-11-gpt-6-3-astra-d4f80851-7493-4ace-9bc0-951872e244a3/pelican-bicycle-svg/result.svg",
+        "https://adam.holter.com/tests/runs/2026-12-11-gpt-6-3-astra-d4f80851-7493-4ace-9bc0-951872e244a3/pelican-bicycle-svg/result.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://adam.holter.com/tests/model/gpt-6-3-astra/",
+      "https://adam.holter.com/tests/pelican-bicycle-svg/",
+      "https://adam.holter.com/tests/runs/2026-12-11-gpt-6-3-astra-d4f80851-7493-4ace-9bc0-951872e244a3/pelican-bicycle-svg/result.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "tool": "Codex CLI 0.177.1",
+      "reasoningEffort": "xhigh",
+      "sourceArtifactFormat": "Static SVG",
+      "iterationCountKnown": true,
+      "iterations": 1
+    },
+    "sourcePublicationDate": "2026-12-11"
+  },
+  {
+    "id": "sulat-63-launch-gpt-6-3-astra-pelican-2026-12-12",
+    "originalId": "sulat-63-launch-gpt-6-3-astra-pelican-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · Sulat 鹈鹕骑车",
+    "model": "GPT-6.3 Astra",
+    "author": "JP Caparas",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "JP Caparas 用同一提示词各运行一次并发布七格结果。此幅呈现围巾、青色车架和可见齿轮。完整对照图随档保存；单独的 SVG 源文件未公开取得。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the SVG code.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/sulat-63-launch-gpt-6-3-astra-pelican-2026-12-12.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+        "sha256": "e7f79b77eca9f352323210f8df503c6bac1c1d45610cac2fb713567daac934aa",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+          "box": [
+            89,
+            65,
+            719,
+            625
+          ],
+          "pixelSha256": "b9e73c0e0b086886932fcec8b4fb35afaeae89ffc3e9fcb3ce8c8b98cebd2242"
+        },
+        "caption": "作者对照原图中的单幅 SVG 渲染",
+        "captionEn": "One SVG rendering from the author’s comparison",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/sulat-63-launch-gpt-6-3-astra-pelican-2026-12-12-comparison-original.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+        "sha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+        "detailOnly": true,
+        "caption": "作者发布的完整七格对照图",
+        "captionEn": "Complete seven-panel image as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/sulat-63-launch-gpt-6-3-astra-pelican-2026-12-12.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-63-launch-gpt-6-3-astra-pelican-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-63-launch-gpt-6-3-astra-pelican-2026-12-12/",
+    "markdown": "/specimens/sulat-63-launch-gpt-6-3-astra-pelican-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者署名及完整发布图。单格是对应画面的忠实裁切；原文未列素材单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Sulat Pelican Test",
+        "model": "GPT-6.3 Astra",
+        "notes": "JP Caparas ran the same prompt once per model and posted a seven-panel comparison. This panel shows a scarf, a teal frame, and visible gears. The complete source image is archived. The separate SVG source was unavailable.",
+        "rights": "Preserves author credit and the complete published image. The panel is a faithful crop. The article does not state a separate open license for the artwork.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the SVG code.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/12/gpt-6-3-astra/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3 Astra",
+      "sourcePublicationTimestamp": "2026-12-11T19:30:41Z",
+      "sourceCodeAvailable": false,
+      "sourceArtifactFormat": "static SVG",
+      "previewOnly": true,
+      "sourceGroup": "sulat-63-astra-launch-pelican-2026-12-12",
+      "authorReportedOutputTokens": 4991,
+      "authorReportedElapsedSeconds": 56.5
+    },
+    "sourcePublicationDate": "2026-12-12",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-12-catchup/sulat-63-launch-gpt-6-3-astra-pelican-2026-12-12-comparison-original.png",
+      "crop": "/media/collected/2026-12-12-catchup/sulat-63-launch-gpt-6-3-astra-pelican-2026-12-12.png",
+      "box": [
+        89,
+        65,
+        719,
+        625
+      ],
+      "sourceSha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+      "cropSha256": "e7f79b77eca9f352323210f8df503c6bac1c1d45610cac2fb713567daac934aa",
+      "pixelSha256": "b9e73c0e0b086886932fcec8b4fb35afaeae89ffc3e9fcb3ce8c8b98cebd2242"
+    }
+  },
+  {
+    "id": "sulat-63-launch-gpt-6-2-astra-pelican-2026-12-12",
+    "originalId": "sulat-63-launch-gpt-6-2-astra-pelican-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.2 Astra · Sulat 鹈鹕骑车",
+    "model": "GPT-6.2 Astra",
+    "author": "JP Caparas",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "JP Caparas 用同一提示词各运行一次并发布七格结果。此幅呈现深色辐条和宽大的车轮。完整对照图随档保存；单独的 SVG 源文件未公开取得。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the SVG code.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/sulat-63-launch-gpt-6-2-astra-pelican-2026-12-12.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+        "sha256": "2e4b76a5e2c6ab05d43a09db0f537d1f09da24bf47fcd3ae9027b6b01ca35430",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+          "box": [
+            823,
+            65,
+            1569,
+            625
+          ],
+          "pixelSha256": "64b235add93427c556ab7c80e6e0a354d1443dbc5dbeb13f72968a716f580e4c"
+        },
+        "caption": "作者对照原图中的单幅 SVG 渲染",
+        "captionEn": "One SVG rendering from the author’s comparison",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/sulat-63-launch-gpt-6-2-astra-pelican-2026-12-12-comparison-original.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+        "sha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+        "detailOnly": true,
+        "caption": "作者发布的完整七格对照图",
+        "captionEn": "Complete seven-panel image as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/sulat-63-launch-gpt-6-2-astra-pelican-2026-12-12.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-63-launch-gpt-6-2-astra-pelican-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-63-launch-gpt-6-2-astra-pelican-2026-12-12/",
+    "markdown": "/specimens/sulat-63-launch-gpt-6-2-astra-pelican-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者署名及完整发布图。单格是对应画面的忠实裁切；原文未列素材单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Astra · Sulat Pelican Test",
+        "model": "GPT-6.2 Astra",
+        "notes": "JP Caparas ran the same prompt once per model and posted a seven-panel comparison. This panel shows dark spokes and oversized wheels. The complete source image is archived. The separate SVG source was unavailable.",
+        "rights": "Preserves author credit and the complete published image. The panel is a faithful crop. The article does not state a separate open license for the artwork.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the SVG code.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/12/gpt-6-3-astra/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.2 Astra",
+      "sourcePublicationTimestamp": "2026-12-11T19:30:41Z",
+      "sourceCodeAvailable": false,
+      "sourceArtifactFormat": "static SVG",
+      "previewOnly": true,
+      "sourceGroup": "sulat-63-astra-launch-pelican-2026-12-12",
+      "authorReportedOutputTokens": 1789,
+      "authorReportedElapsedSeconds": 45.1
+    },
+    "sourcePublicationDate": "2026-12-12",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-12-catchup/sulat-63-launch-gpt-6-2-astra-pelican-2026-12-12-comparison-original.png",
+      "crop": "/media/collected/2026-12-12-catchup/sulat-63-launch-gpt-6-2-astra-pelican-2026-12-12.png",
+      "box": [
+        823,
+        65,
+        1569,
+        625
+      ],
+      "sourceSha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+      "cropSha256": "2e4b76a5e2c6ab05d43a09db0f537d1f09da24bf47fcd3ae9027b6b01ca35430",
+      "pixelSha256": "64b235add93427c556ab7c80e6e0a354d1443dbc5dbeb13f72968a716f580e4c"
+    }
+  },
+  {
+    "id": "sulat-63-launch-kimi-k3-1-pro-pelican-2026-12-12",
+    "originalId": "sulat-63-launch-kimi-k3-1-pro-pelican-2026-12-12",
+    "kind": "timeline",
+    "title": "Kimi K3.1 Pro · Sulat 鹈鹕骑车",
+    "model": "Kimi K3.1 Pro",
+    "author": "JP Caparas",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "JP Caparas 用同一提示词各运行一次并发布七格结果。此幅呈现蓝围巾与浅绿地面。完整对照图随档保存；单独的 SVG 源文件未公开取得。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the SVG code.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/sulat-63-launch-kimi-k3-1-pro-pelican-2026-12-12.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+        "sha256": "7a524b4c9c981638296c1012d947d9102d202ff2864e72b945fd92515f22a5ec",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+          "box": [
+            17,
+            691,
+            791,
+            1251
+          ],
+          "pixelSha256": "69381fe4eceedf603a90224206109d7e55b8bfec11e82e9f3ed3b6b111410d0c"
+        },
+        "caption": "作者对照原图中的单幅 SVG 渲染",
+        "captionEn": "One SVG rendering from the author’s comparison",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/sulat-63-launch-kimi-k3-1-pro-pelican-2026-12-12-comparison-original.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+        "sha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+        "detailOnly": true,
+        "caption": "作者发布的完整七格对照图",
+        "captionEn": "Complete seven-panel image as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/sulat-63-launch-kimi-k3-1-pro-pelican-2026-12-12.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-63-launch-kimi-k3-1-pro-pelican-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-63-launch-kimi-k3-1-pro-pelican-2026-12-12/",
+    "markdown": "/specimens/sulat-63-launch-kimi-k3-1-pro-pelican-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者署名及完整发布图。单格是对应画面的忠实裁切；原文未列素材单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Kimi K3.1 Pro · Sulat Pelican Test",
+        "model": "Kimi K3.1 Pro",
+        "notes": "JP Caparas ran the same prompt once per model and posted a seven-panel comparison. This panel shows a blue scarf and a pale green ground. The complete source image is archived. The separate SVG source was unavailable.",
+        "rights": "Preserves author credit and the complete published image. The panel is a faithful crop. The article does not state a separate open license for the artwork.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the SVG code.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Kimi K3.1 Pro"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/12/gpt-6-3-astra/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Kimi K3.1 Pro",
+      "sourcePublicationTimestamp": "2026-12-11T19:30:41Z",
+      "sourceCodeAvailable": false,
+      "sourceArtifactFormat": "static SVG",
+      "previewOnly": true,
+      "sourceGroup": "sulat-63-astra-launch-pelican-2026-12-12",
+      "authorReportedOutputTokens": 5444,
+      "authorReportedElapsedSeconds": 74.8
+    },
+    "sourcePublicationDate": "2026-12-12",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-12-catchup/sulat-63-launch-kimi-k3-1-pro-pelican-2026-12-12-comparison-original.png",
+      "crop": "/media/collected/2026-12-12-catchup/sulat-63-launch-kimi-k3-1-pro-pelican-2026-12-12.png",
+      "box": [
+        17,
+        691,
+        791,
+        1251
+      ],
+      "sourceSha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+      "cropSha256": "7a524b4c9c981638296c1012d947d9102d202ff2864e72b945fd92515f22a5ec",
+      "pixelSha256": "69381fe4eceedf603a90224206109d7e55b8bfec11e82e9f3ed3b6b111410d0c"
+    }
+  },
+  {
+    "id": "sulat-63-launch-deepseek-v4-1-flash-pelican-2026-12-12",
+    "originalId": "sulat-63-launch-deepseek-v4-1-flash-pelican-2026-12-12",
+    "kind": "timeline",
+    "title": "DeepSeek V4.1 Flash · Sulat 鹈鹕骑车",
+    "model": "DeepSeek V4.1 Flash",
+    "author": "JP Caparas",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "JP Caparas 用同一提示词各运行一次并发布七格结果。此幅呈现红帽与细红车架。完整对照图随档保存；单独的 SVG 源文件未公开取得。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the SVG code.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/sulat-63-launch-deepseek-v4-1-flash-pelican-2026-12-12.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+        "sha256": "be2c61057ae85f1b427477e196005c8662bf414cf79c27b5447820cb880123ce",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+          "box": [
+            823,
+            691,
+            1569,
+            1251
+          ],
+          "pixelSha256": "e1c3fdb2c979e43989e047b30559772e4857c7d19648c819818aaa922182b7d6"
+        },
+        "caption": "作者对照原图中的单幅 SVG 渲染",
+        "captionEn": "One SVG rendering from the author’s comparison",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/sulat-63-launch-deepseek-v4-1-flash-pelican-2026-12-12-comparison-original.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+        "sha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+        "detailOnly": true,
+        "caption": "作者发布的完整七格对照图",
+        "captionEn": "Complete seven-panel image as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/sulat-63-launch-deepseek-v4-1-flash-pelican-2026-12-12.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-63-launch-deepseek-v4-1-flash-pelican-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-63-launch-deepseek-v4-1-flash-pelican-2026-12-12/",
+    "markdown": "/specimens/sulat-63-launch-deepseek-v4-1-flash-pelican-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者署名及完整发布图。单格是对应画面的忠实裁切；原文未列素材单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek V4.1 Flash · Sulat Pelican Test",
+        "model": "DeepSeek V4.1 Flash",
+        "notes": "JP Caparas ran the same prompt once per model and posted a seven-panel comparison. This panel shows a red cap and a slender red frame. The complete source image is archived. The separate SVG source was unavailable.",
+        "rights": "Preserves author credit and the complete published image. The panel is a faithful crop. The article does not state a separate open license for the artwork.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the SVG code.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek V4.1 Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/12/gpt-6-3-astra/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek V4.1 Flash",
+      "sourcePublicationTimestamp": "2026-12-11T19:30:41Z",
+      "sourceCodeAvailable": false,
+      "sourceArtifactFormat": "static SVG",
+      "previewOnly": true,
+      "sourceGroup": "sulat-63-astra-launch-pelican-2026-12-12",
+      "authorReportedOutputTokens": 7753,
+      "authorReportedElapsedSeconds": 52.7
+    },
+    "sourcePublicationDate": "2026-12-12",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-12-catchup/sulat-63-launch-deepseek-v4-1-flash-pelican-2026-12-12-comparison-original.png",
+      "crop": "/media/collected/2026-12-12-catchup/sulat-63-launch-deepseek-v4-1-flash-pelican-2026-12-12.png",
+      "box": [
+        823,
+        691,
+        1569,
+        1251
+      ],
+      "sourceSha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+      "cropSha256": "be2c61057ae85f1b427477e196005c8662bf414cf79c27b5447820cb880123ce",
+      "pixelSha256": "e1c3fdb2c979e43989e047b30559772e4857c7d19648c819818aaa922182b7d6"
+    }
+  },
+  {
+    "id": "sulat-63-launch-claude-opus-5-5-pelican-2026-12-12",
+    "originalId": "sulat-63-launch-claude-opus-5-5-pelican-2026-12-12",
+    "kind": "timeline",
+    "title": "Claude Opus 5.5 · Sulat 鹈鹕骑车",
+    "model": "Claude Opus 5.5",
+    "author": "JP Caparas",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "JP Caparas 用同一提示词各运行一次并发布七格结果。此幅呈现细长鸟颈和红色车架。完整对照图随档保存；单独的 SVG 源文件未公开取得。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the SVG code.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/sulat-63-launch-claude-opus-5-5-pelican-2026-12-12.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+        "sha256": "bda9132766bf80a1a12498f6e374f0d1a2bf8e383d224677f05fb89bc83655fa",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+          "box": [
+            31,
+            1317,
+            777,
+            1877
+          ],
+          "pixelSha256": "1d096b86a17a2cd76f8039336360f98d344f360286a745de199b99128fb9033c"
+        },
+        "caption": "作者对照原图中的单幅 SVG 渲染",
+        "captionEn": "One SVG rendering from the author’s comparison",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/sulat-63-launch-claude-opus-5-5-pelican-2026-12-12-comparison-original.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+        "sha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+        "detailOnly": true,
+        "caption": "作者发布的完整七格对照图",
+        "captionEn": "Complete seven-panel image as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/sulat-63-launch-claude-opus-5-5-pelican-2026-12-12.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-63-launch-claude-opus-5-5-pelican-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-63-launch-claude-opus-5-5-pelican-2026-12-12/",
+    "markdown": "/specimens/sulat-63-launch-claude-opus-5-5-pelican-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者署名及完整发布图。单格是对应画面的忠实裁切；原文未列素材单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.5 · Sulat Pelican Test",
+        "model": "Claude Opus 5.5",
+        "notes": "JP Caparas ran the same prompt once per model and posted a seven-panel comparison. This panel shows a long neck and a red frame. The complete source image is archived. The separate SVG source was unavailable.",
+        "rights": "Preserves author credit and the complete published image. The panel is a faithful crop. The article does not state a separate open license for the artwork.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the SVG code.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/12/gpt-6-3-astra/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.5",
+      "sourcePublicationTimestamp": "2026-12-11T19:30:41Z",
+      "sourceCodeAvailable": false,
+      "sourceArtifactFormat": "static SVG",
+      "previewOnly": true,
+      "sourceGroup": "sulat-63-astra-launch-pelican-2026-12-12",
+      "authorReportedOutputTokens": 2204,
+      "authorReportedElapsedSeconds": 18.7
+    },
+    "sourcePublicationDate": "2026-12-12",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-12-catchup/sulat-63-launch-claude-opus-5-5-pelican-2026-12-12-comparison-original.png",
+      "crop": "/media/collected/2026-12-12-catchup/sulat-63-launch-claude-opus-5-5-pelican-2026-12-12.png",
+      "box": [
+        31,
+        1317,
+        777,
+        1877
+      ],
+      "sourceSha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+      "cropSha256": "bda9132766bf80a1a12498f6e374f0d1a2bf8e383d224677f05fb89bc83655fa",
+      "pixelSha256": "1d096b86a17a2cd76f8039336360f98d344f360286a745de199b99128fb9033c"
+    }
+  },
+  {
+    "id": "sulat-63-launch-gemini-4-neon-pelican-2026-12-12",
+    "originalId": "sulat-63-launch-gemini-4-neon-pelican-2026-12-12",
+    "kind": "timeline",
+    "title": "Gemini 4 Neon · Sulat 鹈鹕骑车",
+    "model": "Gemini 4 Neon",
+    "author": "JP Caparas",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "JP Caparas 用同一提示词各运行一次并发布七格结果。此幅呈现浅色地平线前的红色公路车。完整对照图随档保存；单独的 SVG 源文件未公开取得。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the SVG code.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/sulat-63-launch-gemini-4-neon-pelican-2026-12-12.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+        "sha256": "f8e8ad50d76af03917326655064db44f0125af924e32ab43d16ffd0c6a0a8d5b",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+          "box": [
+            823,
+            1317,
+            1569,
+            1877
+          ],
+          "pixelSha256": "9f19c21081da6ba2370b181260191e9b69524ab35717b27b52ad1295fb212d2e"
+        },
+        "caption": "作者对照原图中的单幅 SVG 渲染",
+        "captionEn": "One SVG rendering from the author’s comparison",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/sulat-63-launch-gemini-4-neon-pelican-2026-12-12-comparison-original.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+        "sha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+        "detailOnly": true,
+        "caption": "作者发布的完整七格对照图",
+        "captionEn": "Complete seven-panel image as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/sulat-63-launch-gemini-4-neon-pelican-2026-12-12.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-63-launch-gemini-4-neon-pelican-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-63-launch-gemini-4-neon-pelican-2026-12-12/",
+    "markdown": "/specimens/sulat-63-launch-gemini-4-neon-pelican-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者署名及完整发布图。单格是对应画面的忠实裁切；原文未列素材单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4 Neon · Sulat Pelican Test",
+        "model": "Gemini 4 Neon",
+        "notes": "JP Caparas ran the same prompt once per model and posted a seven-panel comparison. This panel shows a red bicycle along a road under a pale sky. The complete source image is archived. The separate SVG source was unavailable.",
+        "rights": "Preserves author credit and the complete published image. The panel is a faithful crop. The article does not state a separate open license for the artwork.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the SVG code.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4 Neon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/12/gpt-6-3-astra/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini 4 Neon",
+      "sourcePublicationTimestamp": "2026-12-11T19:30:41Z",
+      "sourceCodeAvailable": false,
+      "sourceArtifactFormat": "static SVG",
+      "previewOnly": true,
+      "sourceGroup": "sulat-63-astra-launch-pelican-2026-12-12",
+      "authorReportedOutputTokens": 8056,
+      "authorReportedElapsedSeconds": 49.3
+    },
+    "sourcePublicationDate": "2026-12-12",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-12-catchup/sulat-63-launch-gemini-4-neon-pelican-2026-12-12-comparison-original.png",
+      "crop": "/media/collected/2026-12-12-catchup/sulat-63-launch-gemini-4-neon-pelican-2026-12-12.png",
+      "box": [
+        823,
+        1317,
+        1569,
+        1877
+      ],
+      "sourceSha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+      "cropSha256": "f8e8ad50d76af03917326655064db44f0125af924e32ab43d16ffd0c6a0a8d5b",
+      "pixelSha256": "9f19c21081da6ba2370b181260191e9b69524ab35717b27b52ad1295fb212d2e"
+    }
+  },
+  {
+    "id": "sulat-63-launch-glm-5-4-pelican-2026-12-12",
+    "originalId": "sulat-63-launch-glm-5-4-pelican-2026-12-12",
+    "kind": "timeline",
+    "title": "GLM 5.4 · Sulat 鹈鹕骑车",
+    "model": "GLM 5.4",
+    "author": "JP Caparas",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "JP Caparas 用同一提示词各运行一次并发布七格结果。此幅呈现晴空下的白鹈鹕与红自行车。完整对照图随档保存；单独的 SVG 源文件未公开取得。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the SVG code.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/sulat-63-launch-glm-5-4-pelican-2026-12-12.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+        "sha256": "438bfd009f034698f33d044114efa685c0f81de5e729ab4abf0c5e46ff4525b5",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+          "box": [
+            31,
+            1943,
+            777,
+            2503
+          ],
+          "pixelSha256": "5f0f7a2c99394b19c1523bbe966d4e279ffbb74aec59761e61223288b2a687dd"
+        },
+        "caption": "作者对照原图中的单幅 SVG 渲染",
+        "captionEn": "One SVG rendering from the author’s comparison",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/sulat-63-launch-glm-5-4-pelican-2026-12-12-comparison-original.png",
+        "source": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+        "sha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+        "detailOnly": true,
+        "caption": "作者发布的完整七格对照图",
+        "captionEn": "Complete seven-panel image as published",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/sulat-63-launch-glm-5-4-pelican-2026-12-12.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/sulat-63-launch-glm-5-4-pelican-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/sulat-63-launch-glm-5-4-pelican-2026-12-12/",
+    "markdown": "/specimens/sulat-63-launch-glm-5-4-pelican-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者署名及完整发布图。单格是对应画面的忠实裁切；原文未列素材单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "GLM 5.4 · Sulat Pelican Test",
+        "model": "GLM 5.4",
+        "notes": "JP Caparas ran the same prompt once per model and posted a seven-panel comparison. This panel shows a white pelican on a red bike beneath an open sky. The complete source image is archived. The separate SVG source was unavailable.",
+        "rights": "Preserves author credit and the complete published image. The panel is a faithful crop. The article does not state a separate open license for the artwork.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle. Return only the SVG code.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+        "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM 5.4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://news.sulat.com/2026/12/12/gpt-6-3-astra/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GLM 5.4",
+      "sourcePublicationTimestamp": "2026-12-11T19:30:41Z",
+      "sourceCodeAvailable": false,
+      "sourceArtifactFormat": "static SVG",
+      "previewOnly": true,
+      "sourceGroup": "sulat-63-astra-launch-pelican-2026-12-12",
+      "authorReportedOutputTokens": 15945,
+      "authorReportedElapsedSeconds": 152.1
+    },
+    "sourcePublicationDate": "2026-12-12",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-12-catchup/sulat-63-launch-glm-5-4-pelican-2026-12-12-comparison-original.png",
+      "crop": "/media/collected/2026-12-12-catchup/sulat-63-launch-glm-5-4-pelican-2026-12-12.png",
+      "box": [
+        31,
+        1943,
+        777,
+        2503
+      ],
+      "sourceSha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+      "cropSha256": "438bfd009f034698f33d044114efa685c0f81de5e729ab4abf0c5e46ff4525b5",
+      "pixelSha256": "5f0f7a2c99394b19c1523bbe966d4e279ffbb74aec59761e61223288b2a687dd"
+    }
+  },
+  {
+    "id": "x-marmaduke091-gpt-6-3-astra-max-tailwind-2026-12-12",
+    "originalId": "x-marmaduke091-gpt-6-3-astra-max-tailwind-2026-12-12",
+    "kind": "timeline",
+    "title": "顺风",
+    "model": "GPT-6.3 Astra",
+    "author": "can (@marmaduke091)",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "作者将作品标为 GPT 6.3 Astra Max 一次生成，并在自回复发布完整 SVG。一只戴条纹骑行帽的鹈鹕沿海岸公路骑行。存档原 SVG 与随帖图片。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/marmaduke091/status/2131485828270661888",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Max",
+    "promptCategory": "classic",
+    "promptStatus": "generate an svg of a pelican riding a bicycle as nicely done as you can",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/x-marmaduke091-gpt-6-3-astra-max-tailwind-2026-12-12.svg",
+        "source": "https://www.svgviewer.dev/static-svgs/628503/F8wAW35u.svg",
+        "sha256": "46ec3430a1f963faba4fa7f9f9c69c989c41023bba1d8fd7e0904ec8e86eeccc",
+        "caption": "公开原件 SVG",
+        "captionEn": "Original published SVG",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/x-marmaduke091-gpt-6-3-astra-max-tailwind-2026-12-12-post.jpg",
+        "source": "https://pbs.twimg.com/media/HZSOx6uWkAEOplN.jpg?name=orig",
+        "sha256": "db930686bb69536a81707d4053abb3ec402311bd8aff4f07d5d1065718beee3e",
+        "detailOnly": true,
+        "caption": "作者原帖附图",
+        "captionEn": "Artwork image attached to the author’s post",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/x-marmaduke091-gpt-6-3-astra-max-tailwind-2026-12-12.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://www.svgviewer.dev/static-svgs/628503/F8wAW35u.svg",
+    "path": "/specimens/x-marmaduke091-gpt-6-3-astra-max-tailwind-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-marmaduke091-gpt-6-3-astra-max-tailwind-2026-12-12/",
+    "markdown": "/specimens/x-marmaduke091-gpt-6-3-astra-max-tailwind-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "署名及权利归原作者。公开来源未列单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Tailwind",
+        "model": "GPT-6.3 Astra",
+        "notes": "The author labels this a one-shot GPT 6.3 Astra Max output and shares the complete SVG in a reply. A pelican in a striped cycling cap rides along the coast. The original SVG and the post image are preserved.",
+        "rights": "Original attribution and rights remain with the source creator. No separate open license was stated.",
+        "promptStatus": "generate an svg of a pelican riding a bicycle as nicely done as you can",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/marmaduke091/status/2131485828270661888",
+        "https://x.com/marmaduke091/status/2131485832418939224",
+        "https://www.svgviewer.dev/s/F8wAW35u",
+        "https://www.svgviewer.dev/static-svgs/628503/F8wAW35u.svg",
+        "https://pbs.twimg.com/media/HZSOx6uWkAEOplN.jpg?name=orig",
+        "https://x.com/VectorBench/status/2131488689599782923"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/marmaduke091/status/2131485828270661888",
+      "https://x.com/marmaduke091/status/2131485832418939224",
+      "https://www.svgviewer.dev/static-svgs/628503/F8wAW35u.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT 6.3 Astra Max",
+      "effort": "max",
+      "sourcePublicationTimestamp": "2026-12-11T20:26:37Z",
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "hf-shokou1-looped-qwen4-35b-a3b-pelican-2026-12-05",
+    "originalId": "hf-shokou1-looped-qwen4-35b-a3b-pelican-2026-12-05",
+    "kind": "timeline",
+    "title": "Looped Qwen4 · 草地上的红自行车",
+    "model": "Looped Qwen4-35B-A3B",
+    "author": "Shokou1",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "notes": "模型卡将 800×600 插画明确归给 Looped Qwen，并在同一提交发布完整 SVG。仓库属于 2× Q4 发行版本，样例段落未进一步明示此次生成的循环档位、设置或原提示词。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://huggingface.co/Shokou1/Looped-Qwen4-35B-A3B-2x-q4/commit/3206c3b700b5a82c4eb2065b30fb05aac2967b7b",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/hf-shokou1-looped-qwen4-35b-a3b-pelican-2026-12-05.svg",
+        "source": "https://huggingface.co/Shokou1/Looped-Qwen4-35B-A3B-2x-q4/resolve/3206c3b700b5a82c4eb2065b30fb05aac2967b7b/examples/pelican-bicycle.svg",
+        "sha256": "70064e9174207e5e1bc7e35e5a343cf1d6b70d410651c9466dbd1c9f7943b9ce",
+        "caption": "作者仓库原件",
+        "captionEn": "Exact SVG from the author repository",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/hf-shokou1-looped-qwen4-35b-a3b-pelican-2026-12-05.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://huggingface.co/Shokou1/Looped-Qwen4-35B-A3B-2x-q4/resolve/3206c3b700b5a82c4eb2065b30fb05aac2967b7b/examples/pelican-bicycle.svg",
+    "path": "/specimens/hf-shokou1-looped-qwen4-35b-a3b-pelican-2026-12-05/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/hf-shokou1-looped-qwen4-35b-a3b-pelican-2026-12-05/",
+    "markdown": "/specimens/hf-shokou1-looped-qwen4-35b-a3b-pelican-2026-12-05/index.md",
+    "updated": "2026-12-12",
+    "rights": "完整保留仓库许可与作者署名。仓库声明运行时、脚本和文档为 MIT，Qwen4 权重为 Apache-2.0；样例章节未列单独的作品许可。",
+    "i18n": {
+      "en": {
+        "title": "Looped Qwen4 · Red Bicycle on a Meadow",
+        "model": "Looped Qwen4-35B-A3B",
+        "notes": "The model card explicitly credits Looped Qwen and publishes the complete 800×600 SVG in the same commit. The repository is the 2× Q4 edition. The example section does not specify the precise loop settings or original prompt for this run.",
+        "rights": "Preserves the repository notice and creator attribution. The repository specifies MIT for runtime, scripts and documentation and Apache-2.0 for the Qwen4 weights. The artwork section states no separate artwork license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://huggingface.co/Shokou1/Looped-Qwen4-35B-A3B-2x-q4/commit/3206c3b700b5a82c4eb2065b30fb05aac2967b7b",
+        "https://huggingface.co/Shokou1/Looped-Qwen4-35B-A3B-2x-q4/blob/3206c3b700b5a82c4eb2065b30fb05aac2967b7b/README.md",
+        "https://huggingface.co/Shokou1/Looped-Qwen4-35B-A3B-2x-q4/resolve/3206c3b700b5a82c4eb2065b30fb05aac2967b7b/examples/pelican-bicycle.svg",
+        "https://huggingface.co/Shokou1/Looped-Qwen4-35B-A3B-2x-q4/blob/3206c3b700b5a82c4eb2065b30fb05aac2967b7b/LICENSE"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Looped Qwen4-35B-A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://huggingface.co/Shokou1/Looped-Qwen4-35B-A3B-2x-q4/commit/3206c3b700b5a82c4eb2065b30fb05aac2967b7b",
+      "https://huggingface.co/Shokou1/Looped-Qwen4-35B-A3B-2x-q4/blob/3206c3b700b5a82c4eb2065b30fb05aac2967b7b/README.md",
+      "https://huggingface.co/Shokou1/Looped-Qwen4-35B-A3B-2x-q4/resolve/3206c3b700b5a82c4eb2065b30fb05aac2967b7b/examples/pelican-bicycle.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Looped Qwen",
+      "sourceRevision": "3206c3b700b5a82c4eb2065b30fb05aac2967b7b",
+      "sourcePublicationTimestamp": "2026-12-05T04:39:11Z",
+      "sourceCodeAvailable": true,
+      "promptPublished": false
+    },
+    "sourcePublicationDate": "2026-12-05"
+  },
+  {
+    "id": "x-kdnbmb-astra-next-high-pelican-2026-12-10",
+    "originalId": "x-kdnbmb-astra-next-high-pelican-2026-12-10",
+    "kind": "timeline",
+    "title": "沿海骑行与车篮里的鱼",
+    "model": "GPT-6.3 Astra（疑似预览）",
+    "author": "Intius (@kdnbmb)",
+    "date": "2026-12-10",
+    "month": "2026-12",
+    "notes": "发布早于正式公告。作者称用 GPT‑6.3 Astra（astra-next）High 生成 SVG，耗时约 11 分钟，并在自回复给出提示词。评论质疑型号，作者回复此次没有要求极致细节。作品归属沿用作者的预览声明，公开取得的是随帖图片。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/kdnbmb/status/2131042224645304827",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "High",
+    "promptCategory": "classic",
+    "promptStatus": "make a SVG of a pelican riding a bike",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/x-kdnbmb-astra-next-high-pelican-2026-12-10.jpg",
+        "source": "https://pbs.twimg.com/media/HZL7bdfX0AAzIXq.jpg?name=orig",
+        "sha256": "9244425f6e701db036daa43843d1c0e847f86b656d6fcd1b707b2df3126633e7",
+        "caption": "原帖完整发布图片",
+        "captionEn": "Complete image attached to the original post",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/x-kdnbmb-astra-next-high-pelican-2026-12-10.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-kdnbmb-astra-next-high-pelican-2026-12-10/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-kdnbmb-astra-next-high-pelican-2026-12-10/",
+    "markdown": "/specimens/x-kdnbmb-astra-next-high-pelican-2026-12-10/index.md",
+    "updated": "2026-12-12",
+    "rights": "署名及权利归原作者。公开来源未列单独开放许可。",
+    "i18n": {
+      "en": {
+        "title": "Coastal Ride with a Fish Basket",
+        "model": "GPT-6.3 Astra（疑似预览）",
+        "notes": "Posted before the official announcement. The author reports an approximately 11-minute SVG run at High effort on GPT‑6.3 Astra (astra-next) and supplies the prompt in a reply. A commenter disputed the model attribution. The author clarified that this prompt did not ask for heavy detail. The archived JPEG is the posted image; the model remains a reported preview.",
+        "rights": "Original attribution and rights remain with the source creator. No separate open license was stated.",
+        "promptStatus": "make a SVG of a pelican riding a bike",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/kdnbmb/status/2131042224645304827",
+        "https://x.com/kdnbmb/status/2131042275450921434",
+        "https://pbs.twimg.com/media/HZL7bdfX0AAzIXq.jpg?name=orig",
+        "https://x.com/GrandVisionsAI/status/2131084756834189594",
+        "https://x.com/kdnbmb/status/2131086154128904227"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra（疑似预览）"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/kdnbmb/status/2131042224645304827",
+      "https://x.com/kdnbmb/status/2131042275450921434"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3 Astra (astra-next)",
+      "effort": "high",
+      "sourcePublicationTimestamp": "2026-12-10T15:03:53Z",
+      "sourceCodeAvailable": false,
+      "sourceArtifactFormat": "static SVG",
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-10"
+  },
+  {
+    "id": "x-chetaslua-gpt-63-astra-motion-illusion-2026-12-11",
+    "originalId": "x-chetaslua-gpt-63-astra-motion-illusion-2026-12-11",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · 暂停就消失的鹈鹕",
+    "model": "GPT-6.3 Astra",
+    "author": "Chetaslua (@chetaslua)",
+    "date": "2026-12-11",
+    "month": "2026-12",
+    "notes": "作者明确标注 GPT-6.3 Astra，并说明以纯代码生成运动错视。动态彩色短线中能辨出骑车鹈鹕，静帧中图形融入背景。保留 X 原片。作者随后单独发布的版本指向同一媒体，合计一件。未取得原始代码、提示词或实际档位。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/chetaslua/status/2131480885203710069",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/x-chetaslua-gpt-63-astra-motion-illusion-2026-12-11.mp4",
+        "source": "https://video.twimg.com/amplify_video/2131480694484594689/vid/avc1/3024x1536/pfxe_2YADFh9svFv.mp4?tag=29",
+        "sha256": "946acf6d671a65734e0ac89909aac6b7df1d4e4cc54596d12b51e0c962dc62f1",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2131480694484594689/vid/avc1/3024x1536/pfxe_2YADFh9svFv.mp4?tag=29",
+          "sourceSha256": "946acf6d671a65734e0ac89909aac6b7df1d4e4cc54596d12b51e0c962dc62f1",
+          "frameTime": 1.05,
+          "sha256": "967113b15a83fe33e02b5a0e0adbe0d7524374aa0360e6f7bbc4ed0431fb55b0"
+        },
+        "caption": "作者公开的完整运动错视原片",
+        "captionEn": "Full motion-illusion video published by the creator",
+        "poster": "/media/collected/2026-12-12-catchup/x-chetaslua-gpt-63-astra-motion-illusion-2026-12-11-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/x-chetaslua-gpt-63-astra-motion-illusion-2026-12-11-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-chetaslua-gpt-63-astra-motion-illusion-2026-12-11/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-chetaslua-gpt-63-astra-motion-illusion-2026-12-11/",
+    "markdown": "/specimens/x-chetaslua-gpt-63-astra-motion-illusion-2026-12-11/index.md",
+    "updated": "2026-12-12",
+    "rights": "按原帖署名，保留完整的公开播放原片和原链接。未发现单独的转载许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · The pelican that vanishes on pause",
+        "model": "GPT-6.3 Astra",
+        "notes": "The creator credits GPT-6.3 Astra and describes a pure-code motion illusion. The moving colored marks reveal a cycling pelican that blends into the background in a still frame. The full published X video is preserved. The creator’s subsequent standalone post points to the same media. The runnable source, prompt and effort setting were unavailable.",
+        "rights": "The complete publicly playable video is archived with its creator and source links. No separate redistribution license was found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/chetaslua/status/2131480885203710069",
+        "https://x.com/chetaslua/status/2131483444345733466",
+        "https://xitter.gq/chetaslua/status/2131483444345733466",
+        "https://video.twimg.com/amplify_video/2131480694484594689/vid/avc1/3024x1536/pfxe_2YADFh9svFv.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/chetaslua/status/2131480885203710069",
+      "https://x.com/chetaslua/status/2131483444345733466",
+      "https://xitter.gq/chetaslua/status/2131483444345733466"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-11T20:06:58Z",
+      "sourceModelLabel": "GPT-6.3 Astra",
+      "modelAttribution": "Creator-reported; no independent run metadata or effort setting",
+      "sourceCodeAvailable": false,
+      "originalPromptAvailable": false,
+      "sourceArtifactFormat": "Full 3024×1536 X MP4, 5.711667 s, 329 decoded video frames and AAC audio"
+    },
+    "sourcePublicationDate": "2026-12-11"
+  },
+  {
+    "id": "x-cryptoyangx-gpt-63-astra-max-coastal-2026-12-12",
+    "originalId": "x-cryptoyangx-gpt-63-astra-max-coastal-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra Max · 鹈鹕沿海岸骑行",
+    "model": "GPT-6.3 Astra",
+    "author": "0xYang (@Cryptoyangx)",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "作者在 Max 档用一条公开题面生成独立 HTML 和 SVG 动画。画面中鹈鹕沿海岸骑行，双脚带动踏板，风中围巾和水面持续变化。保留作者公开的完整 12 秒录屏；未见可下载 HTML。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/Cryptoyangx/status/2131569953522561074",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Max",
+    "promptCategory": "classic",
+    "promptStatus": "Create a self-contained HTML file with a 2D SVG animation of a pelican riding a bicycle.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/x-cryptoyangx-gpt-63-astra-max-coastal-2026-12-12.mp4",
+        "source": "https://video.twimg.com/amplify_video/2131569153316450305/vid/avc1/1280x800/44UWhd_1KiDYkYEX.mp4?tag=29",
+        "sha256": "a47ff629b5c0e7be47232557d91a5688e089a0b596d3b3048f2c22cf533fdc67",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2131569153316450305/vid/avc1/1280x800/44UWhd_1KiDYkYEX.mp4?tag=29",
+          "sourceSha256": "a47ff629b5c0e7be47232557d91a5688e089a0b596d3b3048f2c22cf533fdc67",
+          "frameTime": 2,
+          "sha256": "46446443da3de7ef8e4add11b1af80cb72a2cc11aa398e2881f4faf2e72957af"
+        },
+        "caption": "完整公开录屏",
+        "captionEn": "Complete public recording",
+        "poster": "/media/collected/2026-12-12-catchup/x-cryptoyangx-gpt-63-astra-max-coastal-2026-12-12-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/x-cryptoyangx-gpt-63-astra-max-coastal-2026-12-12-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-cryptoyangx-gpt-63-astra-max-coastal-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-cryptoyangx-gpt-63-astra-max-coastal-2026-12-12/",
+    "markdown": "/specimens/x-cryptoyangx-gpt-63-astra-max-coastal-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "按原帖署名，保留完整的公开播放原片和原链接。未发现单独的转载许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra Max · Cycling by the coast",
+        "model": "GPT-6.3 Astra",
+        "notes": "The creator used Max effort with a single published prompt for a standalone HTML and SVG animation. The bird pedals down a coastal path while its scarf and the water move. The complete 12-second recording is archived; no downloadable HTML was found.",
+        "rights": "The complete publicly playable video is archived with its creator and source links. No separate redistribution license was found.",
+        "promptStatus": "Create a self-contained HTML file with a 2D SVG animation of a pelican riding a bicycle.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/Cryptoyangx/status/2131569953522561074",
+        "https://tomelook.com/video/gpt-6-3-gpt-6-3-astra",
+        "https://video.twimg.com/amplify_video/2131569153316450305/vid/avc1/1280x800/44UWhd_1KiDYkYEX.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/Cryptoyangx/status/2131569953522561074",
+      "https://tomelook.com/video/gpt-6-3-gpt-6-3-astra"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-12T02:00:54Z",
+      "sourceModelLabel": "GPT-6.3 Astra",
+      "sourceCodeAvailable": false,
+      "reasoningEffort": "max",
+      "originalPromptAvailable": true,
+      "originalPrompt": "Create a self-contained HTML file with a 2D SVG animation of a pelican riding a bicycle.",
+      "originalPromptUrl": "https://x.com/Cryptoyangx/status/2131569953522561074",
+      "evidencedMotionFrames": 360
+    },
+    "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "linuxdo-supero-gpt-63-astra-weather-tour-2026-12-12",
+    "originalId": "linuxdo-supero-gpt-63-astra-weather-tour-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · 鹈鹕穿过四种天气",
+    "model": "GPT-6.3 Astra",
+    "author": "SuperO",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "作者公开了要求用 Canvas 2D 编写独立 HTML 的题面，以及同一作品的四段 6 秒动图，分别为雪山、公路龙卷风、峡谷冰雹和草甸雷雨。保留四段原始动态 WebP；每段均完整解码为 72 个不同实帧。完整 HTML 和实际档位未公开。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3347050/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "用Canvas 2D画一个胶片质感的鹈鹕骑单车动画，动画的细节越丰富越好，输出HTML，不要使用任何skill。鹈鹕骑着车穿过高山、平原、峡谷、草地这些典型的美国本土景观，并配上雨雪冰雹龙卷风闪电等不同的天气变化，同时鹈鹕和自行车也要与这些天气有交互效果，下雨时地面要有倒影，动画要有一定的立体效果。视觉验收交给我",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/linuxdo-supero-gpt-63-astra-weather-tour-2026-12-12.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/6/a/6/6a655941938c5b8d9d173880661c2007b7bb2e7b.webp",
+        "sha256": "653e8498a532637fc6fd65f1349286c841821c69ef61ac5f318e640b38fc4c44",
+        "caption": "落基山飘雪 · 作者原片",
+        "captionEn": "Snow in the Rockies",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/linuxdo-supero-gpt-63-astra-weather-tour-2026-12-12-2.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/b/e/0/be06af071ae526229d306460069124c56eba7956.webp",
+        "sha256": "51a9d426f7e64d4f91e0952c44661e8053b681a60839f1ddb5d1407d9711eb61",
+        "detailOnly": true,
+        "caption": "大平原龙卷风 · 作者原片",
+        "captionEn": "Plains tornado",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/linuxdo-supero-gpt-63-astra-weather-tour-2026-12-12-3.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/1/d/7/1d7ec8890abb0c5b279eabeabbd906583d035c87.webp",
+        "sha256": "9d893880a898a16c677599013eee696c09bc8bcc0cc838bb20984001bf744de3",
+        "detailOnly": true,
+        "caption": "峡谷冰雹 · 作者原片",
+        "captionEn": "Canyon hail",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/linuxdo-supero-gpt-63-astra-weather-tour-2026-12-12-4.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/e/3/9/e392ed7ebc84594204c3624a51d1cd65af9c335c.webp",
+        "sha256": "b4cc3767ef9281e923211c46ff08eb7fcdc308694ab5ec7d1fa866002c414e4a",
+        "detailOnly": true,
+        "caption": "草甸雷雨 · 作者原片",
+        "captionEn": "Meadow thunderstorm",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/linuxdo-supero-gpt-63-astra-weather-tour-2026-12-12.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-supero-gpt-63-astra-weather-tour-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-supero-gpt-63-astra-weather-tour-2026-12-12/",
+    "markdown": "/specimens/linuxdo-supero-gpt-63-astra-weather-tour-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "按原帖署名，保留完整的公开播放原片和原链接。未发现单独的转载许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · A pelican rides through four kinds of weather",
+        "model": "GPT-6.3 Astra",
+        "notes": "The creator published the Canvas 2D HTML prompt and four six-second clips from one work: snowy mountains, a tornado on the plains, canyon hail and a meadow thunderstorm. The four original animated WebP files each decode to 72 distinct frames. The full HTML and run setting were not published.",
+        "rights": "The complete publicly playable video is archived with its creator and source links. No separate redistribution license was found.",
+        "promptStatus": "用Canvas 2D画一个胶片质感的鹈鹕骑单车动画，动画的细节越丰富越好，输出HTML，不要使用任何skill。鹈鹕骑着车穿过高山、平原、峡谷、草地这些典型的美国本土景观，并配上雨雪冰雹龙卷风闪电等不同的天气变化，同时鹈鹕和自行车也要与这些天气有交互效果，下雨时地面要有倒影，动画要有一定的立体效果。视觉验收交给我",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3347050/1",
+        "https://myailoc.com/3447050.html",
+        "https://cdn3.ldstatic.com/original/4X/6/a/6/6a655941938c5b8d9d173880661c2007b7bb2e7b.webp",
+        "https://cdn3.ldstatic.com/original/4X/b/e/0/be06af071ae526229d306460069124c56eba7956.webp",
+        "https://cdn3.ldstatic.com/original/4X/1/d/7/1d7ec8890abb0c5b279eabeabbd906583d035c87.webp",
+        "https://cdn3.ldstatic.com/original/4X/e/3/9/e392ed7ebc84594204c3624a51d1cd65af9c335c.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3347050/1",
+      "https://myailoc.com/3447050.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-12T03:07Z",
+      "sourceModelLabel": "GPT-6.3 Astra",
+      "sourceCodeAvailable": false,
+      "originalPromptAvailable": true,
+      "originalPrompt": "用Canvas 2D画一个胶片质感的鹈鹕骑单车动画，动画的细节越丰富越好，输出HTML，不要使用任何skill。鹈鹕骑着车穿过高山、平原、峡谷、草地这些典型的美国本土景观，并配上雨雪冰雹龙卷风闪电等不同的天气变化，同时鹈鹕和自行车也要与这些天气有交互效果，下雨时地面要有倒影，动画要有一定的立体效果。视觉验收交给我",
+      "originalPromptUrl": "https://linux.do/t/topic/3347050/1",
+      "evidencedMotionFrames": 288
+    },
+    "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "linuxdo-gpt1-gpt-63-astra-weather-ride-2026-12-12",
+    "originalId": "linuxdo-gpt1-gpt-63-astra-weather-ride-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · 胶片风公路骑行",
+    "model": "GPT-6.3 Astra",
+    "author": "往事随风k (gpt1)",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "作者给出 Canvas 2D 动画题面，并明确把四张高山、平原、峡谷与草地画面归于同一次 GPT-6.3 Astra 输出。保存四张原始截图，现为静态预览。未取得作者的 HTML、可播放动画或与截图逐项对应的档位。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3346325/1",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "用Canvas 2D画一个胶片质感的鹈鹕骑单车动画，动画的细节越丰富越好，输出HTML，不要使用任何skill。鹈鹕骑着车穿过高山、平原、峡谷、草地这些典型的美国本土景观，并配上雨雪冰雹龙卷风闪电等不同的天气变化，同时鹈鹕和自行车也要与这些天气有交互效果，下雨时地面要有倒影，动画要有一定的立体效果。视觉验收交给我",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/linuxdo-gpt1-gpt-63-astra-weather-ride-2026-12-12.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/b/a/d/bad503bca2ec41891d6902e56c0ca1987cdb0ee4.jpeg",
+        "sha256": "571bcc52dec9063a3036bbe36473ebecf101eb43ac4fb5b7f2e535afe74f3143",
+        "caption": "高山 · 作者原始截图",
+        "captionEn": "Mountains · creator screenshot",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/linuxdo-gpt1-gpt-63-astra-weather-ride-2026-12-12-2.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/7/1/e/71e6dbb0f455be0db9524c5db802c66b41138e8b.jpeg",
+        "sha256": "268a9028701362f976e4d8012d301ce4975be95cc85d5281800057e897e99101",
+        "detailOnly": true,
+        "caption": "平原 · 作者原始截图",
+        "captionEn": "Plains · creator screenshot",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/linuxdo-gpt1-gpt-63-astra-weather-ride-2026-12-12-3.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/6/7/1/671f34c540119205b6eda2dcf2dc5ea32a9a66be.jpeg",
+        "sha256": "5849cfde611f5cd75f5a06000fc647b98769d723294c5f22776a498ad70d88fb",
+        "detailOnly": true,
+        "caption": "峡谷 · 作者原始截图",
+        "captionEn": "Canyon · creator screenshot",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-catchup/linuxdo-gpt1-gpt-63-astra-weather-ride-2026-12-12-4.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/8/f/2/8f2d08f228c9ddbb2e9c774b513a71c90e8939fd.jpeg",
+        "sha256": "c190e6af5bf8efbe349fa31a6f4db7b5713d123a99c1930d398494f810b36e84",
+        "detailOnly": true,
+        "caption": "草地 · 作者原始截图",
+        "captionEn": "Meadow · creator screenshot",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/linuxdo-gpt1-gpt-63-astra-weather-ride-2026-12-12.jpeg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-gpt1-gpt-63-astra-weather-ride-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-gpt1-gpt-63-astra-weather-ride-2026-12-12/",
+    "markdown": "/specimens/linuxdo-gpt1-gpt-63-astra-weather-ride-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "按原帖署名，保留完整的公开播放原片和原链接。未发现单独的转载许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · A film-grain road ride",
+        "model": "GPT-6.3 Astra",
+        "notes": "The creator published the Canvas 2D animation prompt and attributed four mountain, plains, canyon and meadow views to one GPT-6.3 Astra output. The four original screenshots are preserved as previews. No HTML, playable version or per-output run setting was located.",
+        "rights": "The complete publicly playable video is archived with its creator and source links. No separate redistribution license was found.",
+        "promptStatus": "用Canvas 2D画一个胶片质感的鹈鹕骑单车动画，动画的细节越丰富越好，输出HTML，不要使用任何skill。鹈鹕骑着车穿过高山、平原、峡谷、草地这些典型的美国本土景观，并配上雨雪冰雹龙卷风闪电等不同的天气变化，同时鹈鹕和自行车也要与这些天气有交互效果，下雨时地面要有倒影，动画要有一定的立体效果。视觉验收交给我",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3346325/1",
+        "https://myailoc.com/3446325.html",
+        "https://cdn3.ldstatic.com/original/4X/b/a/d/bad503bca2ec41891d6902e56c0ca1987cdb0ee4.jpeg",
+        "https://cdn3.ldstatic.com/original/4X/7/1/e/71e6dbb0f455be0db9524c5db802c66b41138e8b.jpeg",
+        "https://cdn3.ldstatic.com/original/4X/6/7/1/671f34c540119205b6eda2dcf2dc5ea32a9a66be.jpeg",
+        "https://cdn3.ldstatic.com/original/4X/8/f/2/8f2d08f228c9ddbb2e9c774b513a71c90e8939fd.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3346325/1",
+      "https://myailoc.com/3446325.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-12T00:38Z",
+      "sourceModelLabel": "GPT-6.3 Astra",
+      "sourceCodeAvailable": false,
+      "originalPromptAvailable": true,
+      "originalPrompt": "用Canvas 2D画一个胶片质感的鹈鹕骑单车动画，动画的细节越丰富越好，输出HTML，不要使用任何skill。鹈鹕骑着车穿过高山、平原、峡谷、草地这些典型的美国本土景观，并配上雨雪冰雹龙卷风闪电等不同的天气变化，同时鹈鹕和自行车也要与这些天气有交互效果，下雨时地面要有倒影，动画要有一定的立体效果。视觉验收交给我",
+      "originalPromptUrl": "https://linux.do/t/topic/3346325/1",
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "linuxdo-gpt1-gpt-62-astra-weather-ride-comparison-2026-12-12",
+    "originalId": "linuxdo-gpt1-gpt-62-astra-weather-ride-comparison-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.2 Astra · 胶片风公路骑行对照",
+    "model": "GPT-6.2 Astra",
+    "author": "往事随风k (gpt1)",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "作者把这张带四段路线章节的独立骑行画面明确标为上一版 GPT-6.2 Astra 的比较样本。保留作者公开原始截图作静态预览，日期为可核的对照公开日。实际生成日、该对照的逐字题面、档位和 HTML 未取得。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3346325/1",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/linuxdo-gpt1-gpt-62-astra-weather-ride-comparison-2026-12-12.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/0/0/5/00593e4ba92b5293d70be178159577f1fbd114b2.jpeg",
+        "sha256": "10ef6e72cfff9d71722c3cfd8022108d8c4910a202253c59d78b524e8c013eb0",
+        "caption": "作者公开的 6.2 对照静态截图",
+        "captionEn": "Creator’s public 6.2 comparison screenshot",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/linuxdo-gpt1-gpt-62-astra-weather-ride-comparison-2026-12-12.jpeg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-gpt1-gpt-62-astra-weather-ride-comparison-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-gpt1-gpt-62-astra-weather-ride-comparison-2026-12-12/",
+    "markdown": "/specimens/linuxdo-gpt1-gpt-62-astra-weather-ride-comparison-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "按原帖署名，保留完整的公开播放原片和原链接。未发现单独的转载许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Astra · Film-grain ride comparison",
+        "model": "GPT-6.2 Astra",
+        "notes": "The creator explicitly labels this distinct four-chapter cycling image as the earlier GPT-6.2 Astra comparison output. The original public screenshot is preserved as a still preview and dated to the comparison publication. Its generation date, exact control prompt, effort and HTML were unavailable.",
+        "rights": "The complete publicly playable video is archived with its creator and source links. No separate redistribution license was found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3346325/1",
+        "https://myailoc.com/3446325.html",
+        "https://cdn3.ldstatic.com/original/4X/0/0/5/00593e4ba92b5293d70be178159577f1fbd114b2.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3346325/1",
+      "https://myailoc.com/3446325.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourcePublicationTimestamp": "2026-12-12T00:38Z",
+      "sourceModelLabel": "GPT-6.2 Astra",
+      "sourceCodeAvailable": false,
+      "originalPromptAvailable": false,
+      "previewOnly": true
+    },
+    "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "github-leightonlabs-doubao-onward-2026-12-12",
+    "originalId": "github-leightonlabs-doubao-onward-2026-12-12",
+    "kind": "timeline",
+    "title": "豆包 · 一路向前",
+    "model": "豆包 (Doubao)",
+    "author": "leightonlabs",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "仓库规定每个 AI 助手独立完成一份鹈鹕骑车，文件及页面署名均为豆包。实测道路标线、云和车轮有连续变化。来源未公开底层版本、推理档位或原始会话。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/leightonlabs/pelican-on-a-bicycle/blob/cb8282d67e6208ab1265a3f002985f4e150c91be/doubao/pelican-bicycle.html",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/github-leightonlabs-doubao-onward-2026-12-12-frame.png",
+        "source": "https://raw.githubusercontent.com/leightonlabs/pelican-on-a-bicycle/cb8282d67e6208ab1265a3f002985f4e150c91be/doubao/pelican-bicycle.html",
+        "sha256": "dec279d5ff04052c59f9a27bbdab2f24f174a8efaa76b6f8973a21912d01cfaa",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "838a8a4f3b1af4521e3d8a9c7a3c02503c000cbd321ca29e076ca0e03beb1561",
+          "frameSha256": "dec279d5ff04052c59f9a27bbdab2f24f174a8efaa76b6f8973a21912d01cfaa",
+          "viewport": {
+            "width": 1000,
+            "height": 650
+          },
+          "method": "Sandboxed Chromium with all network requests blocked except exact local original. Verified two distinct rendered frames and author controls where present."
+        },
+        "caption": "原动画实测截帧",
+        "captionEn": "Actual playback frame from the original animation",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/github-leightonlabs-doubao-onward-2026-12-12-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/leightonlabs/pelican-on-a-bicycle/cb8282d67e6208ab1265a3f002985f4e150c91be/doubao/pelican-bicycle.html",
+    "path": "/specimens/github-leightonlabs-doubao-onward-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-leightonlabs-doubao-onward-2026-12-12/",
+    "markdown": "/specimens/github-leightonlabs-doubao-onward-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "leightonlabs 公开原作，保留署名、出处及公开源文件。原仓库未列许可。",
+    "i18n": {
+      "en": {
+        "title": "Doubao · Onward",
+        "model": "豆包 (Doubao)",
+        "notes": "The challenge assigns one independent pelican output per AI assistant; both directory and page credit Doubao. The road markings, clouds and wheels visibly move. The provider version, effort and original session are undisclosed.",
+        "rights": "leightonlabs published the original publicly. Attribution, source URL and public source are retained. No license is specified in the repository.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/leightonlabs/pelican-on-a-bicycle/blob/cb8282d67e6208ab1265a3f002985f4e150c91be/doubao/pelican-bicycle.html",
+        "https://raw.githubusercontent.com/leightonlabs/pelican-on-a-bicycle/cb8282d67e6208ab1265a3f002985f4e150c91be/doubao/pelican-bicycle.html",
+        "https://github.com/leightonlabs/pelican-on-a-bicycle/blob/cb8282d67e6208ab1265a3f002985f4e150c91be/README.md",
+        "https://github.com/leightonlabs/pelican-on-a-bicycle/commit/cb8282d67e6208ab1265a3f002985f4e150c91be"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "豆包 (Doubao)"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/leightonlabs/pelican-on-a-bicycle/commit/cb8282d67e6208ab1265a3f002985f4e150c91be",
+      "https://github.com/leightonlabs/pelican-on-a-bicycle/blob/cb8282d67e6208ab1265a3f002985f4e150c91be/README.md",
+      "https://github.com/leightonlabs/pelican-on-a-bicycle/blob/cb8282d67e6208ab1265a3f002985f4e150c91be/doubao/pelican-bicycle.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "豆包",
+      "sourcePublicationTimestamp": "2026-12-12T08:53:52Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "cb8282d67e6208ab1265a3f002985f4e150c91be"
+    },
+    "sourcePublicationDate": "2026-12-12",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/leightonlabs/pelican-on-a-bicycle/cb8282d67e6208ab1265a3f002985f4e150c91be/doubao/pelican-bicycle.html",
+      "sourceHtmlSha256": "838a8a4f3b1af4521e3d8a9c7a3c02503c000cbd321ca29e076ca0e03beb1561",
+      "frameSha256": "dec279d5ff04052c59f9a27bbdab2f24f174a8efaa76b6f8973a21912d01cfaa",
+      "viewport": {
+        "width": 1000,
+        "height": 650
+      },
+      "method": "Sandboxed Chromium with all network requests blocked except exact local original. Verified two distinct rendered frames and author controls where present."
+    }
+  },
+  {
+    "id": "github-xiaxinkai-gpt6-coast-2026-12-12",
+    "originalId": "github-xiaxinkai-gpt6-coast-2026-12-12",
+    "kind": "timeline",
+    "title": "海风正好 · 海岸公路上的鹈鹕",
+    "model": "GPT-6",
+    "author": "xiaxinkai",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "首次含原件的提交称 ChatGPT GPT‑6，作者随后在 README 补上原提示词。实测链条、双脚、飞鸟与沿海远景持续变化，暂停后踏板停住并可恢复。来源未公开具体版本或档位。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/xiaxinkai/pelican/blob/6262d9d0f35a4bd4b0d61c1797021b4e07acd91e/index.html",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "创建一个HTML，内容是SVG绘制一个鹈鹕骑自行车的2D动画，你不需要任何测试。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/github-xiaxinkai-gpt6-coast-2026-12-12-frame.png",
+        "source": "https://raw.githubusercontent.com/xiaxinkai/pelican/6262d9d0f35a4bd4b0d61c1797021b4e07acd91e/index.html",
+        "sha256": "7f953ef3f048aabc68ebf2969eae78578f1571a1ab902e919f09fee51b5ec77b",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "709b73caf52b16f4d24580fde099e2e6e5aa28d843940352c461c0b690c41738",
+          "frameSha256": "7f953ef3f048aabc68ebf2969eae78578f1571a1ab902e919f09fee51b5ec77b",
+          "viewport": {
+            "width": 1000,
+            "height": 650
+          },
+          "method": "Sandboxed Chromium with all network requests blocked except exact local original. Verified two distinct rendered frames and author controls where present."
+        },
+        "caption": "原动画实测截帧",
+        "captionEn": "Actual playback frame from the original animation",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/github-xiaxinkai-gpt6-coast-2026-12-12-frame.png",
+    "demoUrl": "",
+    "externalUrl": "https://xiaxinkai.github.io/pelican/",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/xiaxinkai/pelican/6262d9d0f35a4bd4b0d61c1797021b4e07acd91e/index.html",
+    "path": "/specimens/github-xiaxinkai-gpt6-coast-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-xiaxinkai-gpt6-coast-2026-12-12/",
+    "markdown": "/specimens/github-xiaxinkai-gpt6-coast-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "xiaxinkai 公开原作，保留署名、出处及公开源文件。原仓库未列许可。",
+    "i18n": {
+      "en": {
+        "title": "Coastal breeze · A pelican on the seafront",
+        "model": "GPT-6",
+        "notes": "The first artwork commit credits ChatGPT GPT‑6. The README supplies the prompt. Tests showed continuous pedal, chain, gull and scenery motion; pause stopped playback and resume restarted it. No specific version or effort is stated.",
+        "rights": "xiaxinkai published the original publicly. Attribution, source URL and public source are retained. No license is specified in the repository.",
+        "promptStatus": "创建一个HTML，内容是SVG绘制一个鹈鹕骑自行车的2D动画，你不需要任何测试。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/xiaxinkai/pelican/blob/6262d9d0f35a4bd4b0d61c1797021b4e07acd91e/index.html",
+        "https://raw.githubusercontent.com/xiaxinkai/pelican/6262d9d0f35a4bd4b0d61c1797021b4e07acd91e/index.html",
+        "https://github.com/xiaxinkai/pelican/blob/6262d9d0f35a4bd4b0d61c1797021b4e07acd91e/README.md",
+        "https://github.com/xiaxinkai/pelican/commit/cef65480bea453efc12f4a2ff73615c2e519ab1d",
+        "https://xiaxinkai.github.io/pelican/"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/xiaxinkai/pelican/commit/cef65480bea453efc12f4a2ff73615c2e519ab1d",
+      "https://github.com/xiaxinkai/pelican/blob/6262d9d0f35a4bd4b0d61c1797021b4e07acd91e/README.md",
+      "https://github.com/xiaxinkai/pelican/blob/6262d9d0f35a4bd4b0d61c1797021b4e07acd91e/index.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "ChatGPT GPT-6",
+      "sourcePublicationTimestamp": "2026-12-12T08:59:24Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "6262d9d0f35a4bd4b0d61c1797021b4e07acd91e"
+    },
+    "sourcePublicationDate": "2026-12-12",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/xiaxinkai/pelican/6262d9d0f35a4bd4b0d61c1797021b4e07acd91e/index.html",
+      "sourceHtmlSha256": "709b73caf52b16f4d24580fde099e2e6e5aa28d843940352c461c0b690c41738",
+      "frameSha256": "7f953ef3f048aabc68ebf2969eae78578f1571a1ab902e919f09fee51b5ec77b",
+      "viewport": {
+        "width": 1000,
+        "height": 650
+      },
+      "method": "Sandboxed Chromium with all network requests blocked except exact local original. Verified two distinct rendered frames and author controls where present."
+    }
+  },
+  {
+    "id": "github-mhsj894-road-we-drew-gpt63-astra-2026-12-12",
+    "originalId": "github-mhsj894-road-we-drew-gpt63-astra-2026-12-12",
+    "kind": "timeline",
+    "title": "一路成形",
+    "model": "GPT-6.3 Astra",
+    "author": "mhsj894",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "作者用 GPT‑6.3 Astra 生成了一部 200 秒的代码短片。Canvas 线条起步，六只风格各异的鹈鹕骑过同一条路，最后在 Three.js 河岸会合；配乐亦由程序合成。馆内播放作者发布的 v2.0 网页用 1080p 完整副本，来源还提供更高码率成片和离线工程。初版与 v2.0 同日发布，作为同一件作品。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/blob/298f0e70b03e2e8bd7ca53e91d569898f3cd180d/README.md",
+    "format": "video",
+    "formatLabel": "视频",
+    "originalForm": "video",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-catchup/github-mhsj894-road-we-drew-gpt63-astra-2026-12-12.mp4",
+        "source": "https://raw.githubusercontent.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/298f0e70b03e2e8bd7ca53e91d569898f3cd180d/film/preview.mp4",
+        "sha256": "d120a56da02030ada4e2f978201ead1937765062015f0841bc9a930129ebbbe9",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://raw.githubusercontent.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/298f0e70b03e2e8bd7ca53e91d569898f3cd180d/film/preview.mp4",
+          "sourceSha256": "d120a56da02030ada4e2f978201ead1937765062015f0841bc9a930129ebbbe9",
+          "frameTime": 188.5,
+          "sha256": "c09382b2e4f94eec87ae8796755a5466f72fe4a42d3c1fe7ba78b34c2b5952ec"
+        },
+        "caption": "作者发布的 200 秒 v2.0 1080p 网页放映版",
+        "captionEn": "Complete 200-second 1080p v2.0 web edition from the creator",
+        "poster": "/media/collected/2026-12-12-catchup/github-mhsj894-road-we-drew-gpt63-astra-2026-12-12-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-catchup/github-mhsj894-road-we-drew-gpt63-astra-2026-12-12-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "https://mhsj894.github.io/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/298f0e70b03e2e8bd7ca53e91d569898f3cd180d/render.html",
+    "path": "/specimens/github-mhsj894-road-we-drew-gpt63-astra-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-mhsj894-road-we-drew-gpt63-astra-2026-12-12/",
+    "markdown": "/specimens/github-mhsj894-road-we-drew-gpt63-astra-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "mhsj894 公开原作、正式 MP4 与离线工程。保留署名和原出处。影片本身未列单独许可。项目所用 Three.js 另附 MIT 许可。",
+    "i18n": {
+      "en": {
+        "title": "The Road We Drew",
+        "model": "GPT-6.3 Astra",
+        "notes": "A 200-second code-generated short credited to GPT-6.3 Astra. The Canvas line drawing opens a journey that brings six stylized riders together in a Three.js riverside scene, with a synthesized score. The archive plays the full 1080p v2.0 web edition published by the creator, who also offers the higher-bitrate film and offline project. Version 1 and v2.0 appeared the same day and share one record.",
+        "rights": "mhsj894 published the work, original MP4 and offline project. Attribution and original source are retained. No separate license for the film is stated. The bundled Three.js carries its own MIT license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/blob/298f0e70b03e2e8bd7ca53e91d569898f3cd180d/README.md",
+        "https://raw.githubusercontent.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/298f0e70b03e2e8bd7ca53e91d569898f3cd180d/render.html",
+        "https://github.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/commit/e9e88a1f33d0dd1ee98f3560ef574a359a2d9cea",
+        "https://github.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/releases/tag/v2.0.0",
+        "https://github.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/releases/tag/v1.0.0",
+        "https://raw.githubusercontent.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/298f0e70b03e2e8bd7ca53e91d569898f3cd180d/film/preview.mp4",
+        "https://github.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/releases/download/v2.0.0/The_Road_We_Drew.mp4",
+        "https://mhsj894.github.io/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/",
+        "https://github.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/releases/download/v2.0.0/The_Road_We_Drew.zip"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/blob/298f0e70b03e2e8bd7ca53e91d569898f3cd180d/README.md",
+      "https://raw.githubusercontent.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/298f0e70b03e2e8bd7ca53e91d569898f3cd180d/render.html",
+      "https://github.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/commit/e9e88a1f33d0dd1ee98f3560ef574a359a2d9cea"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT 6.3 Astra",
+      "sourcePublicationTimestamp": "2026-12-12T04:05:49Z",
+      "sourceCodeAvailable": true,
+      "sourceRevision": "298f0e70b03e2e8bd7ca53e91d569898f3cd180d",
+      "firstRelease": "https://github.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/releases/tag/v1.0.0",
+      "archivedRelease": "https://github.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/releases/tag/v2.0.0",
+      "sourceOriginalSha256": "fda95539fbaa74ca9e36324dd20193b84ace0e3656dc651fcf4dc309062927a6"
+    },
+    "sourcePublicationDate": "2026-12-12"
   }
 ]

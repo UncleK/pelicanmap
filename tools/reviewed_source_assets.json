@@ -41882,5 +41882,317 @@
         "model": "Xing4.1-Preview"
       }
     ]
+  },
+  {
+    "url": "https://gist.githubusercontent.com/simonw/3d3d7376c24ed5cdf837906de6811c81/raw/4741a52b81eb7ce212b3e53a4ae24b7e0363bccc/pelicans.md",
+    "path": "pelican-archive/research/2026-12-12-catchup/simon/pelicans.md",
+    "sha256": "7f577f0b02ed37831f4665949897658ffb409aad3de111a7d59e0fb32fd822bf",
+    "bytes": 88060,
+    "bindings": [
+      {
+        "sourceUrl": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp",
+    "path": "pelican-archive/research/2026-12-12-catchup/simon/xhigh.webp",
+    "sha256": "66094bb65ef6703ad08547cb22a3f4aa802d4d1ff8364a49b08c3f5ff0305a96",
+    "bytes": 223308,
+    "bindings": [
+      {
+        "sourceUrl": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://static.simonwillison.net/static/2026/astra-6.3-max.webp",
+    "path": "pelican-archive/research/2026-12-12-catchup/simon/max.webp",
+    "sha256": "7e3d164f185d9c90efc48416988467c29f9b0abdf5cb0a1133dad65f871ce8c8",
+    "bytes": 193082,
+    "bindings": [
+      {
+        "sourceUrl": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://adam.holter.com/tests/runs/2026-12-11-gpt-6-3-astra-d4f80851-7493-4ace-9bc0-951872e244a3/pelican-bicycle-svg/result.svg",
+    "path": "pelican-archive/research/2026-12-12-catchup/adam/result.svg",
+    "sha256": "92be116934d06912b7a9eb0c34d1ea5969c778ca953fbac3871a9526786efe08",
+    "bytes": 40658,
+    "bindings": [
+      {
+        "sourceUrl": "https://adam.holter.com/tests/model/gpt-6-3-astra/",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://adam.holter.com/tests/runs/2026-12-11-gpt-6-3-astra-d4f80851-7493-4ace-9bc0-951872e244a3/pelican-bicycle-svg/result.png",
+    "path": "pelican-archive/research/2026-12-12-catchup/adam/result.png",
+    "sha256": "e67fc4835b678e82ed5e439b5991a898e875af0207fd2334a2a22b2988cbe36e",
+    "bytes": 1565492,
+    "bindings": [
+      {
+        "sourceUrl": "https://adam.holter.com/tests/model/gpt-6-3-astra/",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-pelican-bicycle-svg-comparison.png",
+    "path": "pelican-archive/research/2026-12-12-catchup/svg/originals/sulat-contact.png",
+    "sha256": "9f603c6a86c5b86875a8fcc0af3a49a2111117a746e9f0b57ed8202ccf7ad2ab",
+    "bytes": 1074878,
+    "bindings": [
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+        "model": "GPT-6.3 Astra"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+        "model": "GPT-6.2 Astra"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+        "model": "Kimi K3.1 Pro"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+        "model": "DeepSeek V4.1 Flash"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+        "model": "Claude Opus 5.5"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+        "model": "Gemini 4 Neon"
+      },
+      {
+        "sourceUrl": "https://news.sulat.com/2026/12/12/gpt-6-3-astra/",
+        "model": "GLM 5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://www.svgviewer.dev/static-svgs/628503/F8wAW35u.svg",
+    "path": "pelican-archive/research/2026-12-12-catchup/svg/originals/can-tailwind.svg",
+    "sha256": "46ec3430a1f963faba4fa7f9f9c69c989c41023bba1d8fd7e0904ec8e86eeccc",
+    "bytes": 140912,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/marmaduke091/status/2131485828270661888",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://pbs.twimg.com/media/HZSOx6uWkAEOplN.jpg?name=orig",
+    "path": "pelican-archive/research/2026-12-12-catchup/svg/originals/can-source-image.jpg",
+    "sha256": "db930686bb69536a81707d4053abb3ec402311bd8aff4f07d5d1065718beee3e",
+    "bytes": 923320,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/marmaduke091/status/2131485828270661888",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://huggingface.co/Shokou1/Looped-Qwen4-35B-A3B-2x-q4/resolve/3206c3b700b5a82c4eb2065b30fb05aac2967b7b/examples/pelican-bicycle.svg",
+    "path": "pelican-archive/research/2026-12-12-catchup/svg/originals/shokou1-looped-qwen4-pelican.svg",
+    "sha256": "70064e9174207e5e1bc7e35e5a343cf1d6b70d410651c9466dbd1c9f7943b9ce",
+    "bytes": 7066,
+    "bindings": [
+      {
+        "sourceUrl": "https://huggingface.co/Shokou1/Looped-Qwen4-35B-A3B-2x-q4/commit/3206c3b700b5a82c4eb2065b30fb05aac2967b7b",
+        "model": "Looped Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://pbs.twimg.com/media/HZL7bdfX0AAzIXq.jpg?name=orig",
+    "path": "pelican-archive/research/2026-12-12-catchup/svg/originals/intius-post.jpg",
+    "sha256": "9244425f6e701db036daa43843d1c0e847f86b656d6fcd1b707b2df3126633e7",
+    "bytes": 547575,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/kdnbmb/status/2131042224645304827",
+        "model": "GPT-6.3 Astra（疑似预览）"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2131480694484594689/vid/avc1/3024x1536/pfxe_2YADFh9svFv.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-12-catchup/motion/chetas-illusion.mp4",
+    "sha256": "946acf6d671a65734e0ac89909aac6b7df1d4e4cc54596d12b51e0c962dc62f1",
+    "bytes": 17703242,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/chetaslua/status/2131480885203710069",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2131569153316450305/vid/avc1/1280x800/44UWhd_1KiDYkYEX.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-12-catchup/motion/0xyang-original.mp4",
+    "sha256": "a47ff629b5c0e7be47232557d91a5688e089a0b596d3b3048f2c22cf533fdc67",
+    "bytes": 3253125,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/Cryptoyangx/status/2131569953522561074",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/6/a/6/6a655941938c5b8d9d173880661c2007b7bb2e7b.webp",
+    "path": "pelican-archive/research/2026-12-12-catchup/motion/supero-snow.webp",
+    "sha256": "653e8498a532637fc6fd65f1349286c841821c69ef61ac5f318e640b38fc4c44",
+    "bytes": 2770708,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3347050/1",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/b/e/0/be06af071ae526229d306460069124c56eba7956.webp",
+    "path": "pelican-archive/research/2026-12-12-catchup/motion/supero-tornado.webp",
+    "sha256": "51a9d426f7e64d4f91e0952c44661e8053b681a60839f1ddb5d1407d9711eb61",
+    "bytes": 3089682,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3347050/1",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/1/d/7/1d7ec8890abb0c5b279eabeabbd906583d035c87.webp",
+    "path": "pelican-archive/research/2026-12-12-catchup/motion/supero-hail.webp",
+    "sha256": "9d893880a898a16c677599013eee696c09bc8bcc0cc838bb20984001bf744de3",
+    "bytes": 3212110,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3347050/1",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/e/3/9/e392ed7ebc84594204c3624a51d1cd65af9c335c.webp",
+    "path": "pelican-archive/research/2026-12-12-catchup/motion/supero-rain.webp",
+    "sha256": "b4cc3767ef9281e923211c46ff08eb7fcdc308694ab5ec7d1fa866002c414e4a",
+    "bytes": 3297230,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3347050/1",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/b/a/d/bad503bca2ec41891d6902e56c0ca1987cdb0ee4.jpeg",
+    "path": "pelican-archive/research/2026-12-12-catchup/motion/gpt1-astra63-a.jpeg",
+    "sha256": "571bcc52dec9063a3036bbe36473ebecf101eb43ac4fb5b7f2e535afe74f3143",
+    "bytes": 550317,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3346325/1",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/7/1/e/71e6dbb0f455be0db9524c5db802c66b41138e8b.jpeg",
+    "path": "pelican-archive/research/2026-12-12-catchup/motion/gpt1-astra63-b.jpeg",
+    "sha256": "268a9028701362f976e4d8012d301ce4975be95cc85d5281800057e897e99101",
+    "bytes": 496245,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3346325/1",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/6/7/1/671f34c540119205b6eda2dcf2dc5ea32a9a66be.jpeg",
+    "path": "pelican-archive/research/2026-12-12-catchup/motion/gpt1-astra63-c.jpeg",
+    "sha256": "5849cfde611f5cd75f5a06000fc647b98769d723294c5f22776a498ad70d88fb",
+    "bytes": 561377,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3346325/1",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/8/f/2/8f2d08f228c9ddbb2e9c774b513a71c90e8939fd.jpeg",
+    "path": "pelican-archive/research/2026-12-12-catchup/motion/gpt1-astra63-d.jpeg",
+    "sha256": "c190e6af5bf8efbe349fa31a6f4db7b5713d123a99c1930d398494f810b36e84",
+    "bytes": 551590,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3346325/1",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/0/0/5/00593e4ba92b5293d70be178159577f1fbd114b2.jpeg",
+    "path": "pelican-archive/research/2026-12-12-catchup/motion/gpt1-astra62-a.jpeg",
+    "sha256": "10ef6e72cfff9d71722c3cfd8022108d8c4910a202253c59d78b524e8c013eb0",
+    "bytes": 425146,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3346325/1",
+        "model": "GPT-6.2 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/leightonlabs/pelican-on-a-bicycle/cb8282d67e6208ab1265a3f002985f4e150c91be/doubao/pelican-bicycle.html",
+    "path": "pelican-archive/research/2026-12-12-catchup/interactive/upstream/leighton/pelican-bicycle.html",
+    "sha256": "838a8a4f3b1af4521e3d8a9c7a3c02503c000cbd321ca29e076ca0e03beb1561",
+    "bytes": 5459,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/leightonlabs/pelican-on-a-bicycle/blob/cb8282d67e6208ab1265a3f002985f4e150c91be/doubao/pelican-bicycle.html",
+        "model": "豆包 (Doubao)"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/xiaxinkai/pelican/6262d9d0f35a4bd4b0d61c1797021b4e07acd91e/index.html",
+    "path": "pelican-archive/research/2026-12-12-catchup/interactive/upstream/xiaxinkai/index.html",
+    "sha256": "709b73caf52b16f4d24580fde099e2e6e5aa28d843940352c461c0b690c41738",
+    "bytes": 51329,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/xiaxinkai/pelican/blob/6262d9d0f35a4bd4b0d61c1797021b4e07acd91e/index.html",
+        "model": "GPT-6"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/298f0e70b03e2e8bd7ca53e91d569898f3cd180d/film/preview.mp4",
+    "path": "pelican-archive/research/2026-12-12-catchup/interactive/upstream/mhsj/preview-v2.mp4",
+    "sha256": "d120a56da02030ada4e2f978201ead1937765062015f0841bc9a930129ebbbe9",
+    "bytes": 84617856,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/mhsj894/The-Road-We-Drew-Generated-by-GPT-6.3-Astra/blob/298f0e70b03e2e8bd7ca53e91d569898f3cd180d/README.md",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
   }
 ]

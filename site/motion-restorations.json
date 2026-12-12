@@ -1281,5 +1281,27 @@
       "zh": "作者 12 月 5 日日记记录在 llama.cpp 启用思考后，让 Qwen4 从零生成并修正 Canvas 动画，12 月 6 日提交四个步骤的原码和原响应。以最终版展示，保留首版漏车座、后续遮挡修正及四次实际请求。隔离浏览器实测车轮、腿和背景持续变化。",
       "en": "The author's December 5 diary records an animation generated and revised by Qwen4 with thinking enabled in llama.cpp. The four HTML revisions and raw responses were committed on December 6. The final version represents the same evolving work, including the initial missing saddle and later layer fixes. Isolated Chromium confirmed ongoing wheel, leg and background motion."
     }
+  },
+  "github-leightonlabs-doubao-onward-2026-12-12": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/leightonlabs/pelican-on-a-bicycle/blob/cb8282d67e6208ab1265a3f002985f4e150c91be/doubao/pelican-bicycle.html",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/leightonlabs/pelican-on-a-bicycle/cb8282d67e6208ab1265a3f002985f4e150c91be/doubao/pelican-bicycle.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-leightonlabs-doubao-onward-2026-12-12/",
+    "sha256": "838a8a4f3b1af4521e3d8a9c7a3c02503c000cbd321ca29e076ca0e03beb1561",
+    "sourceBytes": 5459,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-12-catchup/interactive/approved-runtime.json",
+    "safety": "Full source and dependencies reviewed in an accountless sandboxed Chromium context. Observed actual work motion on two distinct rendered frames with the network denied. The pinned source is self-contained."
+  },
+  "github-xiaxinkai-gpt6-coast-2026-12-12": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/xiaxinkai/pelican/blob/6262d9d0f35a4bd4b0d61c1797021b4e07acd91e/index.html",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/xiaxinkai/pelican/6262d9d0f35a4bd4b0d61c1797021b4e07acd91e/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-xiaxinkai-gpt6-coast-2026-12-12/",
+    "sha256": "709b73caf52b16f4d24580fde099e2e6e5aa28d843940352c461c0b690c41738",
+    "sourceBytes": 51329,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-12-catchup/interactive/approved-runtime.json",
+    "safety": "Full source and dependencies reviewed in an accountless sandboxed Chromium context. Observed actual work motion on two distinct rendered frames with the network denied. The pinned source is self-contained."
   }
 }
