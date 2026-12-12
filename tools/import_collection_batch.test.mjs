@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {safeName,validateImageExtension,validateSvg,extractTranscriptSvg,extractHardPromptsSvg,validateCandidate,canonicalUrl,duplicateOf,makeRecord,faithfulCrop,assertSafeCapturePath,assertSafeDemoPath,ASTRALYN_ARENA_URL} from './import_collection_batch.mjs';
+import {extractDiscussionSvg,safeName,validateImageExtension,validateSvg,extractTranscriptSvg,extractHardPromptsSvg,validateCandidate,canonicalUrl,duplicateOf,makeRecord,faithfulCrop,assertSafeCapturePath,assertSafeDemoPath,ASTRALYN_ARENA_URL} from './import_collection_batch.mjs';
 
 test('HTML-dependent animations cannot be silently reduced to static or partial SVG',()=>{
   const outerCss=Buffer.from('<style>.wheel{animation:spin 1s infinite}@keyframes spin{to{transform:rotate(360deg)}}</style><svg><g class="wheel"><circle r="20"/></g></svg>');
@@ -523,3 +523,22 @@ test('pelicanbenchmark media validation enforces reviewed result page, direct HT
   assert.throws(()=>validateCandidate({...pbCandidate,evidence:['https://pelicanbenchmark.com/results/abc123xyz']}),/browserCapture source URL must be included in evidence/);
 });
 
+
+test('discussion attachment selects the exact reviewed SVG and rejects substitution', async () => {
+  const {execFileSync} = await import('node:child_process');
+  const {createHash} = await import('node:crypto');
+  const hash = bytes => createHash('sha256').update(bytes).digest('hex');
+  const svg = '<svg xmlns="http://www.w3.org/2000/svg"><circle r="8"/></svg>';
+  const archive = execFileSync('python', ['-I', '-c', [
+    'import io, sys, zipfile',
+    'buf = io.BytesIO()',
+    'with zipfile.ZipFile(buf, "w") as z:',
+    '    z.writestr("A.svg", sys.stdin.buffer.read())',
+    '    z.writestr("B.svg", "<svg></svg>")',
+    'sys.stdout.buffer.write(buf.getvalue())'
+  ].join('\n')], {input: svg});
+  const media = {discussionSvg:'A.svg', reviewedSourceAsset:{sha256:hash(archive)}, sha256:hash(svg)};
+  assert.equal(extractDiscussionSvg(archive, media).toString(), svg);
+  assert.throws(() => extractDiscussionSvg(archive, {...media, discussionSvg:'B.svg'}));
+  assert.throws(() => extractDiscussionSvg(archive.subarray(1), media));
+});

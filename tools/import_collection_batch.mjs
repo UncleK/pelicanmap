@@ -1,3 +1,4 @@
+import {reviewedSourceAsset} from './reviewed_source_assets.mjs';
 // Import an explicitly reviewed batch. This is not an unattended web crawler.
 // Preserve original assets, archive evidence, and never execute upstream code.
 import fs from 'node:fs/promises';
@@ -93,6 +94,29 @@ export function validateSvg(bytes,{allowAnimation=false}={}) {
     if (!match[1].trim().replace(/^['"]|['"]$/g,'').startsWith('#')) throw Error('External SVG style');
   }
   return text;
+}
+
+
+export function extractDiscussionSvg(archive, media) {
+  if (archive.length > 16 * 1024 * 1024 || digest(archive) !== media.reviewedSourceAsset.sha256)
+    throw Error('Discussion ZIP size or hash mismatch');
+  // Read one exact member in memory. Never materialize archive paths.
+  const result = spawnSync('python', ['-I', '-c', [
+    'import io, stat, sys, zipfile',
+    'with zipfile.ZipFile(io.BytesIO(sys.stdin.buffer.read())) as archive:',
+    '    entries = archive.infolist()',
+    '    matches = [entry for entry in entries if entry.orig_filename == sys.argv[1]]',
+    '    if len(entries) > 256 or len(matches) != 1:',
+    '        raise ValueError("Missing or ambiguous member")',
+    '    entry = matches[0]',
+    '    if entry.flag_bits & 1 or stat.S_ISLNK(entry.external_attr >> 16) or entry.file_size > 4194304:',
+    '        raise ValueError("Unsupported ZIP member")',
+    '    sys.stdout.buffer.write(archive.read(entry))'
+  ].join('\n'), media.discussionSvg], {input: archive, maxBuffer: 5 * 1024 * 1024, timeout: 15000, windowsHide: true});
+  if (result.status !== 0 || digest(result.stdout) !== media.sha256)
+    throw Error('Invalid discussion ZIP member or SVG hash');
+  validateSvg(result.stdout, {allowAnimation: true});
+  return result.stdout;
 }
 
 export function extractTranscriptSvg(bytes,selection={}) {
@@ -229,7 +253,18 @@ export function validateCandidate(c) {
        c.format!=='animation' || m.allowAnimation!==true || !m.filename.endsWith('.svg') ||
        !/^[a-f0-9]{64}$/.test(m.sha256||'') || !c.evidence.includes(m.url) || !c.evidence.includes(c.sourceUrl)))
       throw Error('OpenPaths media requires the reviewed animation article, exact original SVG URL and pinned hash');
-    if(new URL(m.url).hostname==='github.com'){
+    if (m.discussionSvg !== undefined) {
+      const binding = reviewedSourceAsset(m)?.bindings.find(b =>
+        b.sourceUrl === c.sourceUrl && b.model === c.model && b.members?.[m.discussionSvg] === m.sha256);
+      if (!binding || !/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/discussions\/[1-9]\d*$/.test(c.sourceUrl) ||
+          !/^https:\/\/github\.com\/user-attachments\/files\/[1-9]\d*\/[\w.-]+\.zip$/.test(m.url) ||
+          typeof m.discussionSvg !== 'string' || !/^[\w-][\w. -]*\.svg$/i.test(m.discussionSvg) ||
+          !/^[a-f0-9]{64}$/.test(m.sha256) || !m.filename.endsWith('.svg') ||
+          c.media.length !== 1 || c.format !== 'animation' || c.sourceCodeUrl !== m.url ||
+          m.browserCapture || m.crop || m.hls || m.svgFromTranscript || m.svgFromHardPrompts ||
+          m.reviewedVideoSegment || m.reviewedVideoCrop || m.reviewedVideoPanel)
+        throw Error('Invalid reviewed GitHub discussion ZIP selection');
+    } else if(new URL(m.url).hostname==='github.com'){
       const pinnedRepoPreview=/^https:\/\/github\.com\/[^/?#]+\/[^/?#]+(?:\/blob\/[a-f0-9]{40}\/README\.md)?$/.test(c.sourceUrl) &&
         /\.(png|jpe?g|webp)$/i.test(m.filename) &&
         c.evidence.some(x=>/^https:\/\/github\.com\/[^/]+\/[^/]+\/(?:commit|blob)\/[a-f0-9]{40}(?:\/|$)/.test(x));
@@ -361,6 +396,7 @@ export function duplicateOf(c, assets, existing) {
     // is not an image identity; compare the reviewed extraction selector.
     if(a.extraction || m.extraction) {
       if(!a.extraction || !m.extraction || a.extraction.kind!==m.extraction.kind)return false;
+      if(a.extraction.kind==='discussion-zip-svg')return a.extraction.member===m.extraction.member && a.extraction.sourceSha256===m.extraction.sourceSha256;
       if(a.extraction.kind==='source-html-code')return a.extraction.model===m.extraction.model && String(a.extraction.run)===String(m.extraction.run) && a.extraction.sourceSha256===m.extraction.sourceSha256;
       return a.extraction.responseIndex===m.extraction.responseIndex && a.extraction.svgIndex===m.extraction.svgIndex && a.extraction.sourceSha256===m.extraction.sourceSha256;
     }
@@ -535,7 +571,7 @@ export async function archiveAsset(m,mediaDir,relativeDir,format,evidence) {
   const videoCrop=m.reviewedVideoCrop ? await readReviewedVideoCrop(m,original,ROOT) : null;
   const videoPanel=m.reviewedVideoPanel ? await readReviewedVideoPanel(m,original,ROOT) : null;
   const crop=m.crop ? await faithfulCrop(original,m) : null;
-  const bytes=videoPanel ? videoPanel.bytes : videoCrop ? videoCrop.bytes : segment ? segment.bytes : crop ? crop.bytes : m.svgFromHardPrompts ? extractHardPromptsSvg(original,m.sourceModel,m.sourceRun) : m.svgFromTranscript ? extractTranscriptSvg(original,{...m,allowAnimation:format==='animation'}) : original,sha256=digest(bytes);
+  const bytes=m.discussionSvg ? extractDiscussionSvg(original,m) : videoPanel ? videoPanel.bytes : videoCrop ? videoCrop.bytes : segment ? segment.bytes : crop ? crop.bytes : m.svgFromHardPrompts ? extractHardPromptsSvg(original,m.sourceModel,m.sourceRun) : m.svgFromTranscript ? extractTranscriptSvg(original,{...m,allowAnimation:format==='animation'}) : original,sha256=digest(bytes);
   if(m.sha256 && sha256!==m.sha256.toLowerCase())throw Error('Source hash mismatch');
   const file=path.join(mediaDir,safeName(m.filename));
   const ext=path.extname(file).toLowerCase();
@@ -609,7 +645,7 @@ export async function archiveAsset(m,mediaDir,relativeDir,format,evidence) {
     if(!meta.width || !meta.height || meta.width<10 || meta.height<10 || stats.channels.every(x=>x.stdev<0.5))throw Error('Blank or invalid image');
     await writeOriginal(file,bytes);
   }
-  const extraction=videoPanel ? videoPanel.extraction : videoCrop ? videoCrop.extraction : segment ? segment.extraction : crop?{kind:'faithful-crop',sourceSha256:digest(original),box:crop.box,pixelSha256:crop.pixelSha256}:hls ? {...hls.extraction,sources:hls.extraction.sources.map(x=>({...x,src:relativeDir+'/'+m.filename+'-hls/'+x.filename}))} : m.svgFromHardPrompts?{kind:'source-html-code',sourceSha256:digest(original),model:m.sourceModel,run:m.sourceRun}:m.svgFromTranscript?{kind:'transcript-response',sourceSha256:digest(original),responseIndex:m.responseIndex ?? 'last',svgIndex:m.svgIndex ?? 0}:null;
+  const extraction=m.discussionSvg ? {kind:'discussion-zip-svg',member:m.discussionSvg,sourceSha256:digest(original)} : videoPanel ? videoPanel.extraction : videoCrop ? videoCrop.extraction : segment ? segment.extraction : crop?{kind:'faithful-crop',sourceSha256:digest(original),box:crop.box,pixelSha256:crop.pixelSha256}:hls ? {...hls.extraction,sources:hls.extraction.sources.map(x=>({...x,src:relativeDir+'/'+m.filename+'-hls/'+x.filename}))} : m.svgFromHardPrompts?{kind:'source-html-code',sourceSha256:digest(original),model:m.sourceModel,run:m.sourceRun}:m.svgFromTranscript?{kind:'transcript-response',sourceSha256:digest(original),responseIndex:m.responseIndex ?? 'last',svgIndex:m.svgIndex ?? 0}:null;
   return {src:relativeDir+'/'+m.filename,source:m.url,sha256,poster,bytes:bytes.length,...(posterProvenance?{posterProvenance}:{}),...(extraction?{extraction}:{})};
 }
 
