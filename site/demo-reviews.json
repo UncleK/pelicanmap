@@ -256,5 +256,82 @@
       "Right arrow changed cycling speed from 22 to 24 and the crank rotated continuously"
     ],
     "safety": "The complete exact-byte standalone author HTML was reviewed and executed in Chromium with every outbound request denied. No external scripts, dependencies, persistent storage, form submission or navigation. Source rights are retained as stated on the case."
+  },
+  "linuxdo-liuguang-gpt-63-astra-pelican-west-2026-12-12": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-liuguang-gpt-63-astra-pelican-west-2026-12-12/",
+    "sourceUrl": "https://linux.do/t/topic/3348649/1",
+    "sourceSha256": "a9cb1b495340b02af2f7b0162684539fa0c7495a75f3807dace209e9473c6a4d",
+    "controls": {
+      "zh": "可切换美国西部四处场景和六种天气，改变动画中的地貌、降水与道路效果。",
+      "en": "Select one of four Western landscapes and six weather conditions to change the scene, precipitation, and road effects."
+    }
+  },
+  "linuxdo-l-blackhole-astra63-headwind-2026-12-12": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-l-blackhole-astra63-headwind-2026-12-12/",
+    "controls": {
+      "zh": "点「开始骑行」，W/A/S/D 踩踏、转向与减速，T 切换白天和黄昏，G 开关自动追鱼。",
+      "en": "Click Start riding. Use W/A/S/D for pedaling, steering and braking, T for daylight/dusk and G for automatic fish pursuit."
+    },
+    "reviewedAt": "2026-12-12",
+    "sourceUrl": "https://linux.do/t/topic/3346146/1",
+    "sourceSha256": "72221865793a58baa9cdb779c17143f552c8d721a71266043dcedbbdd5b86516",
+    "license": "Original work as publicly shared by its author. Embedded Three.js MIT, credited CC0 recordings and textures, and SIL OFL font notices retained.",
+    "verifiedActions": [
+      "Clicked start and entered the riding HUD",
+      "Held W/D and verified pedal/steer interactions, route fraction moved 0.000992901 to 0.00345308",
+      "Pressed T and toggled day/dusk",
+      "Pressed G and enabled automatic fish pursuit"
+    ],
+    "safety": "Exact original and bundled assets reviewed. No outgoing requests, storage or dynamic code execution. Browser tested with the original in an isolated iframe. Original app preserves user-initiated fullscreen, playback and local snapshot download."
+  },
+  "linuxdo-mrchen-hero-astra63-pelican-3d-2026-12-12": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-mrchen-hero-astra63-pelican-3d-2026-12-12/",
+    "controls": {
+      "zh": "拖动 3D 画面调整视角，点相机按钮切换观察角度。",
+      "en": "Drag the 3D scene to orbit or click the camera button to switch views."
+    },
+    "reviewedAt": "2026-12-12",
+    "sourceUrl": "https://linux.do/t/topic/3347766/1",
+    "sourceSha256": "79d17026f22ee7050e78e5c8c1e8d2a90ce3aa86526bde4b4edb4a10b184b427",
+    "license": "Original as shared by MrChen-hero. Bundled Three.js MIT and OFL font notices are retained.",
+    "verifiedActions": [
+      "Paused pedalling, then dragged on the 3D canvas and verified camera view changed",
+      "Clicked the camera button and verified a distinct view"
+    ],
+    "safety": "Complete original file matches the author gallery hash and was rendered in an isolated iframe; no external requests or storage. The 3D library and license are embedded. The 2D file includes the complete SVG and animation script."
+  },
+  "linuxdo-shijun-zhou-astra63-cape-pelican-2026-12-11": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-shijun-zhou-astra63-cape-pelican-2026-12-11/",
+    "controls": {
+      "zh": "拖动可绕鹈鹕查看，滚轮或双指可缩放。点击重置视角回到默认方向。",
+      "en": "Drag to orbit the rider. Use the scroll wheel or pinch to zoom, and click the reset button to return to the starting view."
+    },
+    "reviewedAt": "2026-12-12",
+    "sourceUrl": "https://linux.do/t/topic/3346068/1",
+    "sourceSha256": "9a9a1f4f0d70ef1686a85a4f561d3e03f2ecea3c01795186a6b65d6b967200c8",
+    "license": "Three.js MIT (embedded notice); no separate author license specified",
+    "verifiedActions": [
+      "Pointer drag changed camera view in the offline run",
+      "Reset button restored the original perspective",
+      "Pause control changed to Resume"
+    ],
+    "safety": "Original single-file WebGL scene with network blocked, opaque sandbox and no action outside the original iframe."
+  },
+  "linuxdo-irovin-astra63-neon-coast-2026-12-12": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-irovin-astra63-neon-coast-2026-12-12/",
+    "controls": {
+      "zh": "A/D 或方向键转向，按空格或点 TURBO 冲刺，可以切换雨夜和镜头。",
+      "en": "Steer with A/D or arrow keys. Hold Space or click TURBO to boost, and switch the weather or camera."
+    },
+    "reviewedAt": "2026-12-12",
+    "sourceUrl": "https://linux.do/t/topic/3347615/1",
+    "sourceSha256": "120cf6e88aef358c6fb80be032934bbba3fb8455743bad969bf5e0fb25054c86",
+    "license": "Original as shared by Irovin. Three.js r170 MIT notice preserved.",
+    "verifiedActions": [
+      "Switched from sunset to cyber rain",
+      "Selected the low camera view",
+      "Triggered TURBO and observed speed increase from 32 to 43"
+    ],
+    "safety": "Exact HTML member from the checksummed public ZIP. Only pinned jsDelivr Three.js r170 JavaScript, fully archived with 14 module hashes and MIT license. Verified outdoors render, weather, view and boost in isolated Chromium with the complete pinned dependency set and all other networking denied."
   }
 }

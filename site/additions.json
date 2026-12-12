@@ -422890,5 +422890,886 @@
       "sourceOriginalSha256": "fda95539fbaa74ca9e36324dd20193b84ace0e3656dc651fcf4dc309062927a6"
     },
     "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "linuxdo-shijun-zhou-astra63-cape-pelican-2026-12-11",
+    "originalId": "linuxdo-shijun-zhou-astra63-cape-pelican-2026-12-11",
+    "kind": "timeline",
+    "title": "顺风海岸 · Cape Pelican · Astra 6.3 High",
+    "model": "GPT-6.3 Astra",
+    "author": "SHIJUN_ZHOU",
+    "date": "2026-12-11",
+    "month": "2026-12",
+    "notes": "作者用同一题面让 Astra 6.3 和 6.2 各生成一份离线 3D 海岸骑行，两次都是 High。此件对应左图和原 ZIP 中的 6.3 HTML，3D 双脚跟随踏板。已实测拖动绕主角旋转与重置视角。保留原 ZIP、其中未修改的 6.3 HTML 及完整作者对照图。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3346068/1",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "high",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-shijun-zhou-astra63-cape-pelican-2026-12-11.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/a/3/5/a35d0fc5f1937a8432b44dea435f059f27bffe73.jpeg",
+        "sha256": "fc0d50f8fe285e66fe4bb81c1cedd929fe2c0a4ce84078f674984594c51120c7",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "7675f6991a5ac267fad5d1acff5fe03b4b84cea330c89f35f59de41603c317f8",
+          "box": [
+            5,
+            55,
+            895,
+            638
+          ],
+          "pixelSha256": "b7fa76e08c1f316e64df8f1692d53781aa2c6b193872191d9788e317b938b0c4"
+        },
+        "caption": "作者对照图左侧完整 6.3 画面",
+        "captionEn": "Complete 6.3 panel from the author’s comparison",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-shijun-zhou-astra63-cape-pelican-2026-12-11-full-comparison.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/a/3/5/a35d0fc5f1937a8432b44dea435f059f27bffe73.jpeg",
+        "sha256": "7675f6991a5ac267fad5d1acff5fe03b4b84cea330c89f35f59de41603c317f8",
+        "detailOnly": true,
+        "caption": "作者发布的 6.3 与 6.2 完整对照图",
+        "captionEn": "The author’s intact 6.3 and 6.2 comparison",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-astra63-featured/linuxdo-shijun-zhou-astra63-cape-pelican-2026-12-11.png",
+    "demoUrl": "",
+    "externalUrl": "https://myailoc.com/3446068.html",
+    "sourceCodeUrl": "https://linux.do/uploads/short-url/yoyZX0Zzo5U6ixOpt9UUmNgKq4D.zip",
+    "path": "/specimens/linuxdo-shijun-zhou-astra63-cape-pelican-2026-12-11/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-shijun-zhou-astra63-cape-pelican-2026-12-11/",
+    "markdown": "/specimens/linuxdo-shijun-zhou-astra63-cape-pelican-2026-12-11/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者公开下载文件的署名和出处。页面内含 Three.js 的 MIT 许可。原帖未另列作品许可。",
+    "i18n": {
+      "en": {
+        "title": "Cape Pelican · Astra 6.3 High",
+        "model": "GPT-6.3 Astra",
+        "notes": "The author ran Astra 6.3 and 6.2 at High on the same offline 3D coastal-riding task. This record matches the left panel and original 6.3 document in the supplied ZIP. The scene includes synchronized pedaling; orbiting and resetting the camera were verified. The archive keeps the complete source ZIP, unchanged 6.3 HTML and author comparison.",
+        "rights": "Author attribution and the public source download are retained. The document includes the Three.js MIT license. The post lists no separate artwork license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3346068/1",
+        "https://linux.do/t/topic/3346068?tl=en",
+        "https://myailoc.com/3446068.html",
+        "https://linux.do/uploads/short-url/yoyZX0Zzo5U6ixOpt9UUmNgKq4D.zip",
+        "https://cdn.myailoc.com/linuxdo/files/597e66d7ea35-astra-pelican-offline.zip",
+        "https://cdn3.ldstatic.com/original/4X/a/3/5/a35d0fc5f1937a8432b44dea435f059f27bffe73.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3346068/1",
+      "https://linux.do/t/topic/3346068?tl=en",
+      "https://myailoc.com/3446068.html",
+      "https://linux.do/uploads/short-url/yoyZX0Zzo5U6ixOpt9UUmNgKq4D.zip",
+      "https://cdn.myailoc.com/linuxdo/files/597e66d7ea35-astra-pelican-offline.zip"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "reasoningEffort": "high",
+      "tool": "WebGL / Three.js",
+      "sourceCodeAvailable": true,
+      "sourceArchiveSha256": "0f56c1a891c9ee4846fa553acd90d25f7abaa05aa4112a8b20693fd4199be992",
+      "sourceArchiveMember": "pelican-gpt-6.3-astra.html",
+      "sourceArchiveMemberSha256": "9a9a1f4f0d70ef1686a85a4f561d3e03f2ecea3c01795186a6b65d6b967200c8"
+    },
+    "sourcePublicationDate": "2026-12-11",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-12-astra63-featured/linuxdo-shijun-zhou-astra63-cape-pelican-2026-12-11-full-comparison.jpeg",
+      "crop": "/media/collected/2026-12-12-astra63-featured/linuxdo-shijun-zhou-astra63-cape-pelican-2026-12-11.png",
+      "box": [
+        5,
+        55,
+        895,
+        638
+      ],
+      "sourceSha256": "7675f6991a5ac267fad5d1acff5fe03b4b84cea330c89f35f59de41603c317f8",
+      "cropSha256": "fc0d50f8fe285e66fe4bb81c1cedd929fe2c0a4ce84078f674984594c51120c7",
+      "pixelSha256": "b7fa76e08c1f316e64df8f1692d53781aa2c6b193872191d9788e317b938b0c4"
+    }
+  },
+  {
+    "id": "linuxdo-zhangyang911102-astra-63-seabreeze-2026-12-12",
+    "originalId": "linuxdo-zhangyang911102-astra-63-seabreeze-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · 海风骑行 · 鹈鹕的夏日",
+    "model": "GPT-6.3 Astra",
+    "author": "张杨 (zhangyang911102)",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "红帽鹈鹕沿海边骑行，车轮、围巾和背景随动画运动。作者原帖标注 GPT-6.3 Astra，附有提示词和生成文件截图。完整保存原帖 GIF，暂未取得原 HTML。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3347586/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "创建一个HTML，内容是SVG绘制一个鹈鹕骑自行车的2D动画，你不需要任何测试",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-zhangyang911102-astra-63-seabreeze-2026-12-12.gif",
+        "source": "https://cdn3.ldstatic.com/original/4X/7/8/0/7804cdb81263488520121b1434291933f6da76c2.gif",
+        "sha256": "c32bf17c34fd2f74740bb4babeb5df684219c68e97dbe6f4eed4b65c54715fde",
+        "caption": "作者发布的完整 GIF",
+        "captionEn": "Full GIF as published by the creator",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-zhangyang911102-astra-63-seabreeze-2026-12-12-prompt.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/8/a/1/8a191cfacc81ee91556bcabea4be074d8f469bfe.png",
+        "sha256": "83bb01e77fde07899d12a9642df57bee7218bda238414c1d3c7872db6e339fb1",
+        "detailOnly": true,
+        "caption": "作者的提示词及生成文件截图",
+        "captionEn": "Creator’s prompt and generated file screenshot",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-astra63-featured/linuxdo-zhangyang911102-astra-63-seabreeze-2026-12-12.gif",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-zhangyang911102-astra-63-seabreeze-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-zhangyang911102-astra-63-seabreeze-2026-12-12/",
+    "markdown": "/specimens/linuxdo-zhangyang911102-astra-63-seabreeze-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者署名及原帖出处。公开帖中未见单独的再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Sea Breeze Ride, a Pelican’s Summer",
+        "model": "GPT-6.3 Astra",
+        "notes": "A red-capped pelican cycles along the coast as the wheels, scarf and scenery move. The creator identifies GPT-6.3 Astra and includes a screenshot of the prompt and generated file. The full posted GIF is archived. The original HTML has not been obtained.",
+        "rights": "The creator and original post are credited. No separate reuse license was stated in the public source.",
+        "promptStatus": "创建一个HTML，内容是SVG绘制一个鹈鹕骑自行车的2D动画，你不需要任何测试",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3347586/1",
+        "https://cdn3.ldstatic.com/original/4X/7/8/0/7804cdb81263488520121b1434291933f6da76c2.gif",
+        "https://cdn3.ldstatic.com/original/4X/8/a/1/8a191cfacc81ee91556bcabea4be074d8f469bfe.png",
+        "https://myailoc.com/3447586.html"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3347586/1",
+      "https://cdn3.ldstatic.com/original/4X/8/a/1/8a191cfacc81ee91556bcabea4be074d8f469bfe.png"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3 Astra",
+      "sourceCodeAvailable": false,
+      "sourceArtifactFormat": "Complete author-posted GIF of the SVG animation in a local HTML file.",
+      "sourcePublicationTimezone": "UTC",
+      "sourcePublicationTimePrecision": "minute",
+      "sourcePublicationTimeObserved": "2026-12-12T04:42Z"
+    },
+    "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "linuxdo-waffing-astra-63-daisy-basket-2026-12-11",
+    "originalId": "linuxdo-waffing-astra-63-daisy-basket-2026-12-11",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · 雏菊花篮的海边骑行",
+    "model": "GPT-6.3 Astra",
+    "author": "Waffing",
+    "date": "2026-12-11",
+    "month": "2026-12",
+    "notes": "蓝帽、红围巾的鹈鹕骑着带雏菊花篮的红色自行车。作者公开了画面、创建 HTML 文件及系列代码编辑的截图。原帖标题和会话名写 Max，正文写 ultra fast。当前原帖仅有静帧，HTML 和动画未取得。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3346074/1",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，你不需要任何测试，不要有任何限制",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-waffing-astra-63-daisy-basket-2026-12-11.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/f/a/e/fae6c399d63ce75580605c46f66d4fbdaf4d1734.png",
+        "sha256": "b2ede17dd57d739b076c96e0b5aedda6f800f38a417a0adad2b9065c96faabca",
+        "caption": "作者公布的画面",
+        "captionEn": "The creator’s published preview",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-waffing-astra-63-daisy-basket-2026-12-11-prompt.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/f/6/6/f66e0f1921893ef98334f606503e45eb084cc462.png",
+        "sha256": "88a9a72048f56f7c7b52120c0c9cdbb2e248bd9e9c8fb94e044ad5cfd8a5d658",
+        "detailOnly": true,
+        "caption": "提示词与建档截图",
+        "captionEn": "Prompt and initial HTML creation",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-waffing-astra-63-daisy-basket-2026-12-11-edits.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/2/8/5/2856f7be60405f5a35990586af6cba1aedf12898.png",
+        "sha256": "665512776e12331d4c2a112c3597150d092d588c7e06b70f6f54460f5919ef5f",
+        "detailOnly": true,
+        "caption": "作者公布的程序编辑过程",
+        "captionEn": "The creator’s published program edit sequence",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-astra63-featured/linuxdo-waffing-astra-63-daisy-basket-2026-12-11.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-waffing-astra-63-daisy-basket-2026-12-11/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-waffing-astra-63-daisy-basket-2026-12-11/",
+    "markdown": "/specimens/linuxdo-waffing-astra-63-daisy-basket-2026-12-11/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者署名及原帖出处。公开帖中未见单独的再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Coastal Ride with a Daisy Basket",
+        "model": "GPT-6.3 Astra",
+        "notes": "A blue-capped, red-scarfed pelican rides a red bicycle with a daisy basket. The post shows the artwork, the creation of the HTML file and subsequent code edits. The title and session say Max; the text says ultra fast. The post offers stills; the HTML and animation have not been obtained.",
+        "rights": "The creator and original post are credited. No separate reuse license was stated in the public source.",
+        "promptStatus": "创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，你不需要任何测试，不要有任何限制",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3346074/1",
+        "https://cdn3.ldstatic.com/original/4X/f/a/e/fae6c399d63ce75580605c46f66d4fbdaf4d1734.png",
+        "https://cdn3.ldstatic.com/original/4X/f/6/6/f66e0f1921893ef98334f606503e45eb084cc462.png",
+        "https://cdn3.ldstatic.com/original/4X/2/8/5/2856f7be60405f5a35990586af6cba1aedf12898.png",
+        "https://linux.do/t/topic/3346074/10"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3346074/1",
+      "https://cdn3.ldstatic.com/original/4X/f/6/6/f66e0f1921893ef98334f606503e45eb084cc462.png",
+      "https://cdn3.ldstatic.com/original/4X/2/8/5/2856f7be60405f5a35990586af6cba1aedf12898.png"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3 Astra",
+      "sourceCodeAvailable": false,
+      "previewOnly": true,
+      "sourceArtifactFormat": "Original posted PNG of a generated SVG/HTML animation. Original runtime unavailable.",
+      "reasoningSettingEvidence": "Source title/session Max; body ultra fast"
+    },
+    "sourcePublicationDate": "2026-12-11"
+  },
+  {
+    "id": "linuxdo-liuguang-gpt-63-astra-pelican-west-2026-12-12",
+    "originalId": "linuxdo-liuguang-gpt-63-astra-pelican-west-2026-12-12",
+    "kind": "timeline",
+    "title": "鹈鹕西行记",
+    "model": "GPT-6.3 Astra",
+    "author": "LIUGUANG（广）",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "LIUGUANG 用 Astra 6.3 制作的 Canvas 2D 动画。鹈鹕骑过美国西部地貌，可切换场景和天气，雨中可见路面积水、倒影和轮胎水花。作者公开的 ZIP 内是完整自包含 HTML，附原帖两张展示图。论坛给出参考题面，作者未确认逐字沿用。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3348649/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-liuguang-gpt-63-astra-pelican-west-2026-12-12-author-1.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/3/5/f/35f5001bd975657975fa4c33a684968eb955cde9.jpeg",
+        "sha256": "b14ae6dd6812dee3b9b0950ebc79089c374a6f02eade03681b9e6abb5e6407ac",
+        "caption": "作者发布的原始展示图",
+        "captionEn": "Still published by the creator",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-liuguang-gpt-63-astra-pelican-west-2026-12-12-author-2.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/7/5/8/7585bee2a3229c377c0260683ba6b726d5bc5839.jpeg",
+        "sha256": "0f856b3e9d4c417ecd5ab83bea83abb318553441282b95cb20577b7510f1c6b1",
+        "detailOnly": true,
+        "caption": "作者发布的原始展示图",
+        "captionEn": "Still published by the creator",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-astra63-featured/linuxdo-liuguang-gpt-63-astra-pelican-west-2026-12-12-author-1.jpeg",
+    "demoUrl": "",
+    "externalUrl": "https://pelican-west-film.isguang.chatgpt.site/",
+    "sourceCodeUrl": "https://cdn.myailoc.com/linuxdo/files/31ac2e60eb50-pelican-film.zip",
+    "path": "/specimens/linuxdo-liuguang-gpt-63-astra-pelican-west-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-liuguang-gpt-63-astra-pelican-west-2026-12-12/",
+    "markdown": "/specimens/linuxdo-liuguang-gpt-63-astra-pelican-west-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留 LIUGUANG 的署名和发布出处。作者公开提供原件下载，未标独立开源许可。",
+    "i18n": {
+      "en": {
+        "title": "Pelican West",
+        "model": "GPT-6.3 Astra",
+        "notes": "LIUGUANG’s Astra 6.3 Canvas 2D film follows a cycling pelican across the American West. Landscape and weather controls change the artwork, with puddles, reflections and wheel spray in rain. The author distributed the full self-contained HTML as a ZIP and posted two stills. The discussion gives the inspiration prompt.",
+        "rights": "Original creator and publication are credited. The author publicly distributed the source archive and did not state a separate open-source license.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3348649/1",
+        "https://pelican-west-film.isguang.chatgpt.site/",
+        "https://myailoc.com/3448649.html",
+        "https://cdn.myailoc.com/linuxdo/files/31ac2e60eb50-pelican-film.zip",
+        "https://linux.do/t/topic/3348649/2",
+        "https://linux.do/t/topic/3347050/1",
+        "https://cdn3.ldstatic.com/original/4X/3/5/f/35f5001bd975657975fa4c33a684968eb955cde9.jpeg",
+        "https://cdn3.ldstatic.com/original/4X/7/5/8/7585bee2a3229c377c0260683ba6b726d5bc5839.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3348649/1",
+      "https://pelican-west-film.isguang.chatgpt.site/",
+      "https://myailoc.com/3448649.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "6.3Astra",
+      "sourcePublicationTimestamp": "2026-12-12T07:56:15.399Z",
+      "sourceCodeAvailable": true,
+      "sourceArtifactFormat": "Self-contained Canvas 2D HTML with procedural sound",
+      "sourceArchiveSha256": "7be0760b4282df3eb4a7e71688f97c1f8fea62a7ed1039d883d20ea9114b98b9",
+      "sourceArchiveMember": "pelican-film.html",
+      "sourceArchiveMemberSha256": "a9cb1b495340b02af2f7b0162684539fa0c7495a75f3807dace209e9473c6a4d"
+    },
+    "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "linuxdo-l-blackhole-astra63-headwind-2026-12-12",
+    "originalId": "linuxdo-l-blackhole-astra63-headwind-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · 逆风海岸",
+    "model": "GPT-6.3 Astra",
+    "author": "L-BlackHole",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "作者报告使用 Persistent 持续推理与 Fast 档，途中调整两次。作品含海滨骑行、追鱼计分和日落切换。归档与作者网页字节一致，独立实测踩踏、转向和状态切换。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3346146/1",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "Persistent · Fast",
+    "promptCategory": "derivative",
+    "promptStatus": "请尽最大能力完成一个可本地浏览器直接打开运行的 3D 项目，主题是一只鹈鹕骑自行车。整体效果尽量有趣但无需幽默感、完整、可玩，并具备电影感的镜头表现。\n\n真实电影级，不要卡通 3D。\n\n你可以自主选择最合适的技术方案、项目结构、资源组织方式和实现路径，以最终可运行、可体验、视觉效果尽你最大能力为目标。\n\n请重点关注以下目标：\n\n- 本地浏览器直接打开运行，依赖清晰，启动简单；\n- 3D 场景、主角、动作和整体表现尽可能完整；\n- 周围场景要真实、精细和亮眼；\n- 镜头语言有电影感，而不是普通静态视角；\n- 具备适当的可玩性和交互性，而不只是观看；\n- 可玩性，加入吃鱼加分、提速的玩法；\n- 有白天和黄昏切换；\n- 整体风格统一，体验流畅。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-l-blackhole-astra63-headwind-2026-12-12-frame.png",
+        "source": "https://tihu.4564hkg7jt.workers.dev/",
+        "sha256": "7c2c67bb94ae2af5ba1e31ef6e05f37c28a2ae45d4f1889dc02c6d0597baab1c",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "72221865793a58baa9cdb779c17143f552c8d721a71266043dcedbbdd5b86516",
+          "frameSha256": "7c2c67bb94ae2af5ba1e31ef6e05f37c28a2ae45d4f1889dc02c6d0597baab1c",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact-WebGL-or-SVG"
+        },
+        "caption": "完整原始 HTML 实际运行截帧",
+        "captionEn": "Frame captured from the complete original HTML",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-l-blackhole-astra63-headwind-2026-12-12-author.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/3/3/9/339ae828f613c25f58a432cd363c3b85cfcfccf5.jpeg",
+        "sha256": "d154cd447b0800f9db8e34af602bff05d885ad6993e1d1f46611ae81113385c3",
+        "detailOnly": true,
+        "caption": "原帖发布画面",
+        "captionEn": "Author-published screenshot",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-astra63-featured/linuxdo-l-blackhole-astra63-headwind-2026-12-12-frame.png",
+    "demoUrl": "",
+    "externalUrl": "https://tihu.4564hkg7jt.workers.dev/",
+    "sourceCodeUrl": "https://tihu.4564hkg7jt.workers.dev/",
+    "path": "/specimens/linuxdo-l-blackhole-astra63-headwind-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-l-blackhole-astra63-headwind-2026-12-12/",
+    "markdown": "/specimens/linuxdo-l-blackhole-astra63-headwind-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留 L-BlackHole 署名与原作出处。项目本身未注明独立许可。Three.js、音频、材质、字体的作者声明及原许可随原件保留。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · HEADWIND",
+        "model": "GPT-6.3 Astra",
+        "notes": "The creator reports Persistent reasoning, Fast mode and two revisions. The coastal stage includes riding, scoring through fish pursuit and a sunset setting. The exact live HTML was archived and tested for pedaling, steering and state changes.",
+        "rights": "Credits L-BlackHole and the original source. No separate license is stated for the work itself. Original library, audio, material and font notices accompany the entire document.",
+        "promptStatus": "请尽最大能力完成一个可本地浏览器直接打开运行的 3D 项目，主题是一只鹈鹕骑自行车。整体效果尽量有趣但无需幽默感、完整、可玩，并具备电影感的镜头表现。\n\n真实电影级，不要卡通 3D。\n\n你可以自主选择最合适的技术方案、项目结构、资源组织方式和实现路径，以最终可运行、可体验、视觉效果尽你最大能力为目标。\n\n请重点关注以下目标：\n\n- 本地浏览器直接打开运行，依赖清晰，启动简单；\n- 3D 场景、主角、动作和整体表现尽可能完整；\n- 周围场景要真实、精细和亮眼；\n- 镜头语言有电影感，而不是普通静态视角；\n- 具备适当的可玩性和交互性，而不只是观看；\n- 可玩性，加入吃鱼加分、提速的玩法；\n- 有白天和黄昏切换；\n- 整体风格统一，体验流畅。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3346146/1",
+        "https://tihu.4564hkg7jt.workers.dev/",
+        "https://myailoc.com/3446146.html",
+        "https://linux.do/t/topic/3346146/12",
+        "https://cdn3.ldstatic.com/original/4X/3/3/9/339ae828f613c25f58a432cd363c3b85cfcfccf5.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3346146/1",
+      "https://tihu.4564hkg7jt.workers.dev/",
+      "https://myailoc.com/3446146.html",
+      "https://linux.do/t/topic/3346146/12"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "6.3 Astra",
+      "reasoningEffort": "Persistent",
+      "serviceTier": "Fast",
+      "authorReportedRevisions": 2,
+      "sourcePublicationTimestamp": "2026-12-11T22:16:44.401Z",
+      "sourceArtifactFormat": "offline Three.js HTML with embedded dependencies"
+    },
+    "sourcePublicationDate": "2026-12-12",
+    "frameProvenance": {
+      "sourceHtml": "https://tihu.4564hkg7jt.workers.dev/",
+      "sourceHtmlSha256": "72221865793a58baa9cdb779c17143f552c8d721a71266043dcedbbdd5b86516",
+      "frameSha256": "7c2c67bb94ae2af5ba1e31ef6e05f37c28a2ae45d4f1889dc02c6d0597baab1c",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact-WebGL-or-SVG"
+    }
+  },
+  {
+    "id": "linuxdo-mrchen-hero-astra63-pelican-3d-2026-12-12",
+    "originalId": "linuxdo-mrchen-hero-astra63-pelican-3d-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · 鹈鹕的海滨骑行 3D",
+    "model": "GPT-6.3 Astra",
+    "author": "MrChen-hero",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "用作者图库提供的原始 Three.js 单文件保留 3D 骑行场景。独立实测暂停后拖动及切换镜头，均改变实际视角。帖子示例写 SVG，作者图库此文件对应题面写 Three.js，实际依赖为 Three.js。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3347766/1",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "创建一个HTML，内容是three.js绘制一个鹈鹕骑自行车的3D动画",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-mrchen-hero-astra63-pelican-3d-2026-12-12-frame.png",
+        "source": "https://summer-disk-3930.chjwlive247.workers.dev/works/gpt63-astra/pelican.html",
+        "sha256": "8628d1cf6a949c82bef7c821424dc268aa437d53cdc9c5b1471163b0f301e87f",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "79d17026f22ee7050e78e5c8c1e8d2a90ce3aa86526bde4b4edb4a10b184b427",
+          "frameSha256": "8628d1cf6a949c82bef7c821424dc268aa437d53cdc9c5b1471163b0f301e87f",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact-WebGL-or-SVG"
+        },
+        "caption": "完整原始 HTML 实际运行截帧",
+        "captionEn": "Frame captured from the complete original HTML",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-mrchen-hero-astra63-pelican-3d-2026-12-12-author.jpg",
+        "source": "https://summer-disk-3930.chjwlive247.workers.dev/previews/gpt63-astra--pelican.jpg",
+        "sha256": "1040562e51dbee793f78c65969a6982c96a8d5d13d0141c14885316c33551220",
+        "detailOnly": true,
+        "caption": "作者图库原始预览图",
+        "captionEn": "Author gallery original preview",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-astra63-featured/linuxdo-mrchen-hero-astra63-pelican-3d-2026-12-12-frame.png",
+    "demoUrl": "",
+    "externalUrl": "https://summer-disk-3930.chjwlive247.workers.dev/works/gpt63-astra/pelican.html",
+    "sourceCodeUrl": "https://summer-disk-3930.chjwlive247.workers.dev/works/gpt63-astra/pelican.html",
+    "path": "/specimens/linuxdo-mrchen-hero-astra63-pelican-3d-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-mrchen-hero-astra63-pelican-3d-2026-12-12/",
+    "markdown": "/specimens/linuxdo-mrchen-hero-astra63-pelican-3d-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者及原址；未见整件原作独立许可。原件含有的依赖许可原样保留。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Coastal Pelican Ride 3D",
+        "model": "GPT-6.3 Astra",
+        "notes": "Exact standalone Three.js scene from the creator gallery. A paused drag and the camera selector both changed the actual viewpoint. The forum shorthand says SVG, while the catalog entry prompt and implementation specify Three.js.",
+        "rights": "Creator and source are preserved. No separate license is stated for the whole work. Dependencies retain their original notices.",
+        "promptStatus": "创建一个HTML，内容是three.js绘制一个鹈鹕骑自行车的3D动画",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3347766/1",
+        "https://summer-disk-3930.chjwlive247.workers.dev/works/gpt63-astra/pelican.html",
+        "https://myailoc.com/3447766.html",
+        "https://linux.do/t/topic/3347766/3",
+        "https://summer-disk-3930.chjwlive247.workers.dev/",
+        "https://summer-disk-3930.chjwlive247.workers.dev/catalog.js",
+        "https://summer-disk-3930.chjwlive247.workers.dev/prompts/gpt63-astra/pelican.html",
+        "https://summer-disk-3930.chjwlive247.workers.dev/previews/gpt63-astra--pelican.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3347766/1",
+      "https://summer-disk-3930.chjwlive247.workers.dev/works/gpt63-astra/pelican.html",
+      "https://myailoc.com/3447766.html",
+      "https://linux.do/t/topic/3347766/3",
+      "https://summer-disk-3930.chjwlive247.workers.dev/",
+      "https://summer-disk-3930.chjwlive247.workers.dev/catalog.js",
+      "https://summer-disk-3930.chjwlive247.workers.dev/prompts/gpt63-astra/pelican.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3-Astra",
+      "sourcePublicationTimestamp": "2026-12-12T05:21:11.370Z",
+      "sourceArtifactFormat": "3d",
+      "runMode": "single-shot"
+    },
+    "sourcePublicationDate": "2026-12-12",
+    "frameProvenance": {
+      "sourceHtml": "https://summer-disk-3930.chjwlive247.workers.dev/works/gpt63-astra/pelican.html",
+      "sourceHtmlSha256": "79d17026f22ee7050e78e5c8c1e8d2a90ce3aa86526bde4b4edb4a10b184b427",
+      "frameSha256": "8628d1cf6a949c82bef7c821424dc268aa437d53cdc9c5b1471163b0f301e87f",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact-WebGL-or-SVG"
+    }
+  },
+  {
+    "id": "linuxdo-mrchen-hero-astra63-pelican-2d-2026-12-12",
+    "originalId": "linuxdo-mrchen-hero-astra63-pelican-2d-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · 鹈鹕的海滨骑行 2D",
+    "model": "GPT-6.3 Astra",
+    "author": "MrChen-hero",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "作者同一展览里的另一组单次输出，路面、车轮、围巾和踩踏由原 HTML 的 SVG 与脚本驱动。源作首次布局报出 SVG 数值警告，随后自行恢复，保留原样。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3347766/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "创建一个HTML，内容是SVG绘制一个鹈鹕骑自行车的2D动画",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-mrchen-hero-astra63-pelican-2d-2026-12-12-frame.png",
+        "source": "https://summer-disk-3930.chjwlive247.workers.dev/works/gpt63-astra/pelican2d.html",
+        "sha256": "1a4c5bd45d9fe0e124627bb37c85d904d8b4d0192e461415509769731b539af3",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "38ccdd042af11121c5d7e9e90992381fae2e4042a67941e66b5176a15bb76943",
+          "frameSha256": "1a4c5bd45d9fe0e124627bb37c85d904d8b4d0192e461415509769731b539af3",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact-WebGL-or-SVG"
+        },
+        "caption": "完整原始 HTML 实际运行截帧",
+        "captionEn": "Frame captured from the complete original HTML",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-mrchen-hero-astra63-pelican-2d-2026-12-12-author.jpg",
+        "source": "https://summer-disk-3930.chjwlive247.workers.dev/previews/gpt63-astra--pelican2d.jpg",
+        "sha256": "6a7ac6fb0998cd2dfffca96d4d2dfb913c9ad6ea4eaa193865756a57d57c505e",
+        "detailOnly": true,
+        "caption": "作者图库原始预览图",
+        "captionEn": "Author gallery original preview",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-astra63-featured/linuxdo-mrchen-hero-astra63-pelican-2d-2026-12-12-frame.png",
+    "demoUrl": "",
+    "externalUrl": "https://summer-disk-3930.chjwlive247.workers.dev/works/gpt63-astra/pelican2d.html",
+    "sourceCodeUrl": "https://summer-disk-3930.chjwlive247.workers.dev/works/gpt63-astra/pelican2d.html",
+    "path": "/specimens/linuxdo-mrchen-hero-astra63-pelican-2d-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-mrchen-hero-astra63-pelican-2d-2026-12-12/",
+    "markdown": "/specimens/linuxdo-mrchen-hero-astra63-pelican-2d-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留作者及原址；未见整件原作独立许可。原件含有的依赖许可原样保留。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Coastal Pelican Ride 2D",
+        "model": "GPT-6.3 Astra",
+        "notes": "Separate single-shot run in the creator gallery. The original SVG and its surrounding JavaScript animate the cycling, scarf and scrolling scene. The original emits SVG geometry warnings on its first layout and then recovers without modification.",
+        "rights": "Creator and source are preserved. No separate license is stated for the whole work. Dependencies retain their original notices.",
+        "promptStatus": "创建一个HTML，内容是SVG绘制一个鹈鹕骑自行车的2D动画",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3347766/1",
+        "https://summer-disk-3930.chjwlive247.workers.dev/works/gpt63-astra/pelican2d.html",
+        "https://myailoc.com/3447766.html",
+        "https://linux.do/t/topic/3347766/3",
+        "https://summer-disk-3930.chjwlive247.workers.dev/",
+        "https://summer-disk-3930.chjwlive247.workers.dev/catalog.js",
+        "https://summer-disk-3930.chjwlive247.workers.dev/prompts/gpt63-astra/pelican2d.html",
+        "https://summer-disk-3930.chjwlive247.workers.dev/previews/gpt63-astra--pelican2d.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3347766/1",
+      "https://summer-disk-3930.chjwlive247.workers.dev/works/gpt63-astra/pelican2d.html",
+      "https://myailoc.com/3447766.html",
+      "https://linux.do/t/topic/3347766/3",
+      "https://summer-disk-3930.chjwlive247.workers.dev/",
+      "https://summer-disk-3930.chjwlive247.workers.dev/catalog.js",
+      "https://summer-disk-3930.chjwlive247.workers.dev/prompts/gpt63-astra/pelican2d.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3-Astra",
+      "sourcePublicationTimestamp": "2026-12-12T05:21:11.370Z",
+      "sourceArtifactFormat": "animation",
+      "runMode": "single-shot"
+    },
+    "sourcePublicationDate": "2026-12-12",
+    "frameProvenance": {
+      "sourceHtml": "https://summer-disk-3930.chjwlive247.workers.dev/works/gpt63-astra/pelican2d.html",
+      "sourceHtmlSha256": "38ccdd042af11121c5d7e9e90992381fae2e4042a67941e66b5176a15bb76943",
+      "frameSha256": "1a4c5bd45d9fe0e124627bb37c85d904d8b4d0192e461415509769731b539af3",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact-WebGL-or-SVG"
+    }
+  },
+  {
+    "id": "linuxdo-irovin-astra63-neon-coast-2026-12-12",
+    "originalId": "linuxdo-irovin-astra63-neon-coast-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · 霓虹海岸：极速鹈鹕 3D",
+    "model": "GPT-6.3 Astra",
+    "author": "Irovin",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "作者发布三张原图和完整单文件压缩包。原论坛附件的公开转载副本正常解包，校验通过；已核真实原作动画，并实测切换雨夜、视角及氮气冲刺。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3347615/1",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "请生成一个完整的、开箱即用的单文件 HTML，使用 Three.js（ES Module）打造一个电影级、可交互可操控的 3D 实时渲染作品：《霓虹海岸：极速鹈鹕 3D (NEON COAST TURBO PELICAN)》。 【技术规范（确保一次运行无报错）】 - 通过  引入\n[email protected]\n： - “three”: “\ncdn.jsdelivr.net/npm/\n[email protected]\n…\n” - “three/addons/”: “\ncdn.jsdelivr.net/npm/\n[email protected]\n…\n” - 严禁加载任何外部模型、贴图或音频文件，所有 3D 几何体、材质纹理、GLSL Shader、音效全部纯代码程序化生成。 - 启用 ACESFilmicToneMapping 色调映射、实时阴影（PCFSoftShadowMap）和后期处理管线（EffectComposer + RenderPass + UnrealBloomPass），让霓虹光源拥有高级克制的电影感辉光，画面绝不能过曝发白。 【一、高精度程序化 3D 建模（核心考题）】 1. 3D 自行车（要求结构严谨、拓扑精准）： - 必须使用 TubeGeometry / 圆柱精准构建完整的钻石双三角车架、前叉、弯把（带刹车把与发光把带）、皮质车座、链轮牙盘、链条、曲柄与可水平自稳的左右脚踏。 - 前后轮包含轮胎（TorusGeometry）、金属轮圈、发光霓虹轮毂灯环、多根放射状金属辐条以及车轴。 - 车头装有带体积光锥的 LED 前灯，车尾装有发光尾灯；前车筐里放着 2~3 条散发全息青光的 3D 电子鱼。 2. 3D 鹈鹕（要求高辨识度与灵动卡通质感，严禁粗糙方块堆砌）： - 用 LatheGeometry / 缩放球体组合塑造流线型丰满身躯、优雅弯曲的长脖颈、层次分明的尾羽。 - 标志性头部：细长微弯的上喙、饱满且略带半透明弹性质感的粉橙色下垂大喉囊、有神的大眼睛，以及一副酷炫的发光赛博护目镜；脖子上系着一条由多节网格组成的红色动态飘动围巾。 - 双翅自然前伸，翅尖稳稳搭在车把上；背部和翅膀有分层羽毛细节。 【二、真实 3D 运动学与物理手感（关键区分点）】 1. 双骨骼逆向运动学（2-Bone IK）蹬车： - 左右脚踏绕牙盘中心匀速旋转，通过解析几何 IK 实时计算鹈鹕左右腿的大腿、膝盖、小腿角度，确保两只带蹼的 3D 脚掌\n始终精准贴合在旋转的脚踏上\n，绝不脱节、错位或穿模。 - 车轮角速度与地面行进速度严格匹配；鹈鹕身体随踩踏有轻微的上下起伏与左右律动，喉囊与围巾有自然的次级弹性摆动。 2. 可操控骑行物理： - 支持 A / D 或 ← / → 键盘左右变道转向：转向时车身与鹈鹕整体顺滑压弯倾斜（Roll），前叉与车把联动偏转，鹈鹕头部微转向弯心。 - 按住 Space（空格）或点击加速按钮触发 TURBO 氮气冲刺：速度飙升、相机 FOV 动态拉宽、屏幕边缘出现高速星光/流光速度线、后轮喷射等离子火花粒子、鹈鹕身体压低并张开大嘴（嘴里的发光电子鱼颠簸跳动）。 【三、极致视觉场景与自定义 GLSL Shader】 - 打造一条无限循环滚动的沿海霓虹高架公路： - 路面：带潮湿镜面反光质感与动态发光车道线、两侧发光护栏。 - 右侧大海：用自定义 GLSL Fragment/Vertex Shader 渲染波光粼粼、反射落日金红与霓虹紫光的动态海面。 - 左侧风景：飞速掠过的低多边形霓虹棕榈树、发光拱门与远景线框山脉。 - 天空与落日：自定义 Shader 天空盒 + 地平线上巨大的蒸汽波横纹渐变落日 + 星空。 - 支持一键实时切换两种氛围光影模式：\n【落日蒸汽波】\n与\n【赛博雨夜】\n（雨夜模式下启用 3D 动态雨丝粒子、路面高反光与深蓝紫霓虹灯效）。 【四、电影级镜头、交互 HUD 与程序化音效】 1. 右下角提供精致的极简毛玻璃控制栏（不遮挡主体）： - 实时时速表（km/h）与氮气能量条。 - 4 种镜头一键切换（平滑插值过渡）： 1. 电影追随（弹簧阻尼动态侧后方视角） 2. 自由环绕（OrbitControls 360° 审视细节） 3. 轮毂低拍（贴近地面与曲柄的硬核机械特写视角） 4. 鹈鹕视角（第一人称越过巨型长喙与车把看公路！） - 场景模式切换按钮（落日蒸汽波 / 赛博雨夜）与音效开关。 2. Web Audio API 程序化音频（首次交互后激活，可静音）： - 合成一段带节奏感的极简 Synthwave 贝斯循环、氮气加速时的涡轮啸叫，以及按 H 键触发的“清脆车铃 + 鹈鹕嘎嘎叫”彩蛋。 请注重代码架构清晰、帧率流畅（60fps）、构图开场即惊艳，直接输出完整可运行的单文件 HTML 代码。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-irovin-astra63-neon-coast-2026-12-12-1.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/1/a/1/1a13390cb726d6b60c769484c5b3dcfb5a2294f4.jpeg",
+        "sha256": "ea9c093631e3f0c9a80a78b3d1c20deb6e60a5a6f8dc072175ffe9be87c21a65",
+        "caption": "原帖发布画面",
+        "captionEn": "Author-published screenshot",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-irovin-astra63-neon-coast-2026-12-12-2.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/1/1/a/11aaed531f15105c977310f2fa2274c5c98a3b2d.jpeg",
+        "sha256": "ce09c2dcfeab278adcacf272e0231c68785e1ab1c34a738c5a04d88d230d5a80",
+        "detailOnly": true,
+        "caption": "原帖发布画面",
+        "captionEn": "Author-published screenshot",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-12-astra63-featured/linuxdo-irovin-astra63-neon-coast-2026-12-12-3.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/4/4/9/44992034b06817b267014334267f2a1f39390228.jpeg",
+        "sha256": "80f8f777901ff17713642a51a65a3169c0eed8aa27bc99c238975edb1a4da7d9",
+        "detailOnly": true,
+        "caption": "原帖发布画面",
+        "captionEn": "Author-published screenshot",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-12-astra63-featured/linuxdo-irovin-astra63-neon-coast-2026-12-12-1.jpeg",
+    "demoUrl": "",
+    "externalUrl": "https://cdn.myailoc.com/linuxdo/files/1a524b25a537-%E9%9C%93%E8%99%B9%E6%B5%B7%E5%B2%B8-%E6%9E%81%E9%80%9F%E9%B9%88%E9%B9%953D.html.zip",
+    "sourceCodeUrl": "https://cdn.myailoc.com/linuxdo/files/1a524b25a537-%E9%9C%93%E8%99%B9%E6%B5%B7%E5%B2%B8-%E6%9E%81%E9%80%9F%E9%B9%88%E9%B9%953D.html.zip",
+    "path": "/specimens/linuxdo-irovin-astra63-neon-coast-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-irovin-astra63-neon-coast-2026-12-12/",
+    "markdown": "/specimens/linuxdo-irovin-astra63-neon-coast-2026-12-12/index.md",
+    "updated": "2026-12-12",
+    "rights": "保留 Irovin 署名、原帖和完整原压缩包。作品未另列开放许可，唯一依赖 Three.js r170 采用 MIT，完整许可及固定版本依赖已归档。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Neon Coast Turbo Pelican",
+        "model": "GPT-6.3 Astra",
+        "notes": "The author published three screenshots and the original single-file program archive. A publicly served mirror copy was validated and extracted. The scene, rain setting, view change and nitro boost were tested using the exact app.",
+        "rights": "Credits Irovin and preserves the original post and archive. The work has no separate license stated. Its only library dependency, Three.js r170, is archived with its MIT notice.",
+        "promptStatus": "请生成一个完整的、开箱即用的单文件 HTML，使用 Three.js（ES Module）打造一个电影级、可交互可操控的 3D 实时渲染作品：《霓虹海岸：极速鹈鹕 3D (NEON COAST TURBO PELICAN)》。 【技术规范（确保一次运行无报错）】 - 通过  引入\n[email protected]\n： - “three”: “\ncdn.jsdelivr.net/npm/\n[email protected]\n…\n” - “three/addons/”: “\ncdn.jsdelivr.net/npm/\n[email protected]\n…\n” - 严禁加载任何外部模型、贴图或音频文件，所有 3D 几何体、材质纹理、GLSL Shader、音效全部纯代码程序化生成。 - 启用 ACESFilmicToneMapping 色调映射、实时阴影（PCFSoftShadowMap）和后期处理管线（EffectComposer + RenderPass + UnrealBloomPass），让霓虹光源拥有高级克制的电影感辉光，画面绝不能过曝发白。 【一、高精度程序化 3D 建模（核心考题）】 1. 3D 自行车（要求结构严谨、拓扑精准）： - 必须使用 TubeGeometry / 圆柱精准构建完整的钻石双三角车架、前叉、弯把（带刹车把与发光把带）、皮质车座、链轮牙盘、链条、曲柄与可水平自稳的左右脚踏。 - 前后轮包含轮胎（TorusGeometry）、金属轮圈、发光霓虹轮毂灯环、多根放射状金属辐条以及车轴。 - 车头装有带体积光锥的 LED 前灯，车尾装有发光尾灯；前车筐里放着 2~3 条散发全息青光的 3D 电子鱼。 2. 3D 鹈鹕（要求高辨识度与灵动卡通质感，严禁粗糙方块堆砌）： - 用 LatheGeometry / 缩放球体组合塑造流线型丰满身躯、优雅弯曲的长脖颈、层次分明的尾羽。 - 标志性头部：细长微弯的上喙、饱满且略带半透明弹性质感的粉橙色下垂大喉囊、有神的大眼睛，以及一副酷炫的发光赛博护目镜；脖子上系着一条由多节网格组成的红色动态飘动围巾。 - 双翅自然前伸，翅尖稳稳搭在车把上；背部和翅膀有分层羽毛细节。 【二、真实 3D 运动学与物理手感（关键区分点）】 1. 双骨骼逆向运动学（2-Bone IK）蹬车： - 左右脚踏绕牙盘中心匀速旋转，通过解析几何 IK 实时计算鹈鹕左右腿的大腿、膝盖、小腿角度，确保两只带蹼的 3D 脚掌\n始终精准贴合在旋转的脚踏上\n，绝不脱节、错位或穿模。 - 车轮角速度与地面行进速度严格匹配；鹈鹕身体随踩踏有轻微的上下起伏与左右律动，喉囊与围巾有自然的次级弹性摆动。 2. 可操控骑行物理： - 支持 A / D 或 ← / → 键盘左右变道转向：转向时车身与鹈鹕整体顺滑压弯倾斜（Roll），前叉与车把联动偏转，鹈鹕头部微转向弯心。 - 按住 Space（空格）或点击加速按钮触发 TURBO 氮气冲刺：速度飙升、相机 FOV 动态拉宽、屏幕边缘出现高速星光/流光速度线、后轮喷射等离子火花粒子、鹈鹕身体压低并张开大嘴（嘴里的发光电子鱼颠簸跳动）。 【三、极致视觉场景与自定义 GLSL Shader】 - 打造一条无限循环滚动的沿海霓虹高架公路： - 路面：带潮湿镜面反光质感与动态发光车道线、两侧发光护栏。 - 右侧大海：用自定义 GLSL Fragment/Vertex Shader 渲染波光粼粼、反射落日金红与霓虹紫光的动态海面。 - 左侧风景：飞速掠过的低多边形霓虹棕榈树、发光拱门与远景线框山脉。 - 天空与落日：自定义 Shader 天空盒 + 地平线上巨大的蒸汽波横纹渐变落日 + 星空。 - 支持一键实时切换两种氛围光影模式：\n【落日蒸汽波】\n与\n【赛博雨夜】\n（雨夜模式下启用 3D 动态雨丝粒子、路面高反光与深蓝紫霓虹灯效）。 【四、电影级镜头、交互 HUD 与程序化音效】 1. 右下角提供精致的极简毛玻璃控制栏（不遮挡主体）： - 实时时速表（km/h）与氮气能量条。 - 4 种镜头一键切换（平滑插值过渡）： 1. 电影追随（弹簧阻尼动态侧后方视角） 2. 自由环绕（OrbitControls 360° 审视细节） 3. 轮毂低拍（贴近地面与曲柄的硬核机械特写视角） 4. 鹈鹕视角（第一人称越过巨型长喙与车把看公路！） - 场景模式切换按钮（落日蒸汽波 / 赛博雨夜）与音效开关。 2. Web Audio API 程序化音频（首次交互后激活，可静音）： - 合成一段带节奏感的极简 Synthwave 贝斯循环、氮气加速时的涡轮啸叫，以及按 H 键触发的“清脆车铃 + 鹈鹕嘎嘎叫”彩蛋。 请注重代码架构清晰、帧率流畅（60fps）、构图开场即惊艳，直接输出完整可运行的单文件 HTML 代码。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3347615/1",
+        "https://cdn.myailoc.com/linuxdo/files/1a524b25a537-%E9%9C%93%E8%99%B9%E6%B5%B7%E5%B2%B8-%E6%9E%81%E9%80%9F%E9%B9%88%E9%B9%953D.html.zip",
+        "https://myailoc.com/3447615.html",
+        "https://linux.do/uploads/short-url/5p5vqIBo6iYrpEVlp2YP5ypqOlh.zip",
+        "https://cdn.jsdelivr.net/npm/three@0.170.0/LICENSE",
+        "https://cdn3.ldstatic.com/original/4X/1/a/1/1a13390cb726d6b60c769484c5b3dcfb5a2294f4.jpeg",
+        "https://cdn3.ldstatic.com/original/4X/1/1/a/11aaed531f15105c977310f2fa2274c5c98a3b2d.jpeg",
+        "https://cdn3.ldstatic.com/original/4X/4/4/9/44992034b06817b267014334267f2a1f39390228.jpeg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3347615/1",
+      "https://cdn.myailoc.com/linuxdo/files/1a524b25a537-%E9%9C%93%E8%99%B9%E6%B5%B7%E5%B2%B8-%E6%9E%81%E9%80%9F%E9%B9%88%E9%B9%953D.html.zip",
+      "https://myailoc.com/3447615.html",
+      "https://linux.do/uploads/short-url/5p5vqIBo6iYrpEVlp2YP5ypqOlh.zip",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/LICENSE"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3 Astra",
+      "sourcePublicationTimestamp": "2026-12-12T04:49:46.006Z",
+      "sourceArtifactFormat": "Original single HTML extracted from public author ZIP mirror",
+      "originalZipSha256": "f704f355d4641cab091594ef07ae06fd228a7443aaf4c431a67f66163f80ad83",
+      "originalHtmlSha256": "120cf6e88aef358c6fb80be032934bbba3fb8455743bad969bf5e0fb25054c86"
+    },
+    "sourcePublicationDate": "2026-12-12"
   }
 ]

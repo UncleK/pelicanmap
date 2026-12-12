@@ -1303,5 +1303,71 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-12-catchup/interactive/approved-runtime.json",
     "safety": "Full source and dependencies reviewed in an accountless sandboxed Chromium context. Observed actual work motion on two distinct rendered frames with the network denied. The pinned source is self-contained."
+  },
+  "linuxdo-liuguang-gpt-63-astra-pelican-west-2026-12-12": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3348649/1",
+    "sourceCodeUrl": "https://cdn.myailoc.com/linuxdo/files/31ac2e60eb50-pelican-film.zip",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-liuguang-gpt-63-astra-pelican-west-2026-12-12/",
+    "sourceBytes": 136249,
+    "sha256": "a9cb1b495340b02af2f7b0162684539fa0c7495a75f3807dace209e9473c6a4d",
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-12-astra63-featured/motion/approved-runtime.json",
+    "safety": "Exact stand-alone HTML member of the published source ZIP. No third-party dependencies. Full source reviewed and exercised with all network blocked: motion, scene and weather selection, and pause passed."
+  },
+  "linuxdo-l-blackhole-astra63-headwind-2026-12-12": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3346146/1",
+    "sourceCodeUrl": "https://tihu.4564hkg7jt.workers.dev/",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-l-blackhole-astra63-headwind-2026-12-12/",
+    "sha256": "72221865793a58baa9cdb779c17143f552c8d721a71266043dcedbbdd5b86516",
+    "sourceBytes": 13917100,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-12-astra63-featured/interactive/headwind-runtime.json",
+    "safety": "Exact original and bundled assets reviewed. No outgoing requests, storage or dynamic code execution. Browser tested with the original in an isolated iframe. Original app preserves user-initiated fullscreen, playback and local snapshot download."
+  },
+  "linuxdo-mrchen-hero-astra63-pelican-3d-2026-12-12": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3347766/1",
+    "sourceCodeUrl": "https://summer-disk-3930.chjwlive247.workers.dev/works/gpt63-astra/pelican.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-mrchen-hero-astra63-pelican-3d-2026-12-12/",
+    "sha256": "79d17026f22ee7050e78e5c8c1e8d2a90ce3aa86526bde4b4edb4a10b184b427",
+    "sourceBytes": 589755,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-12-astra63-featured/interactive/mrchen-3d-runtime.json",
+    "safety": "Complete original file matches the author gallery hash and was rendered in an isolated iframe; no external requests or storage. The 3D library and license are embedded. The 2D file includes the complete SVG and animation script."
+  },
+  "linuxdo-mrchen-hero-astra63-pelican-2d-2026-12-12": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3347766/1",
+    "sourceCodeUrl": "https://summer-disk-3930.chjwlive247.workers.dev/works/gpt63-astra/pelican2d.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-mrchen-hero-astra63-pelican-2d-2026-12-12/",
+    "sha256": "38ccdd042af11121c5d7e9e90992381fae2e4042a67941e66b5176a15bb76943",
+    "sourceBytes": 23575,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-12-astra63-featured/interactive/mrchen-2d-runtime.json",
+    "safety": "Complete original file matches the author gallery hash and was rendered in an isolated iframe; no external requests or storage. The 3D library and license are embedded. The 2D file includes the complete SVG and animation script."
+  },
+  "linuxdo-shijun-zhou-astra63-cape-pelican-2026-12-11": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3346068/1",
+    "sourceCodeUrl": "https://linux.do/uploads/short-url/yoyZX0Zzo5U6ixOpt9UUmNgKq4D.zip",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-shijun-zhou-astra63-cape-pelican-2026-12-11/",
+    "sha256": "9a9a1f4f0d70ef1686a85a4f561d3e03f2ecea3c01795186a6b65d6b967200c8",
+    "sourceBytes": 531235,
+    "fullDocument": true,
+    "safety": "The original member of the exact author archive was reviewed with its inline Three.js MIT notice, then executed with network blocked in an opaque iframe. Motion and orbit/reset controls were exercised. No changes to the original HTML.",
+    "reviewEvidence": "2026-12-12-astra63-featured/forum/cape-runtime.json"
+  },
+  "linuxdo-irovin-astra63-neon-coast-2026-12-12": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3347615/1",
+    "sourceCodeUrl": "https://cdn.myailoc.com/linuxdo/files/1a524b25a537-%E9%9C%93%E8%99%B9%E6%B5%B7%E5%B2%B8-%E6%9E%81%E9%80%9F%E9%B9%88%E9%B9%953D.html.zip",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-irovin-astra63-neon-coast-2026-12-12/",
+    "sha256": "120cf6e88aef358c6fb80be032934bbba3fb8455743bad969bf5e0fb25054c86",
+    "sourceBytes": 76306,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-12-astra63-featured/interactive/neon-runtime.json",
+    "safety": "Exact HTML member from the checksummed public ZIP. Only pinned jsDelivr Three.js r170 JavaScript, fully archived with 14 module hashes and MIT license. Verified outdoors render, weather, view and boost in isolated Chromium with the complete pinned dependency set and all other networking denied."
   }
 }
