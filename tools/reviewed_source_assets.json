@@ -42430,5 +42430,89 @@
         }
       }
     ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2130182079476621312/vid/avc1/1920x1080/bX2O-UYpK6Yw_3ki.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-12-astra63-featured/motion/upstream/vekn-1080.mp4",
+    "sha256": "9122b57b46a72e8c32fc4e30920b8d019b203526578d0393335eb82668271135",
+    "bytes": 43867283,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/VeknQAQ/status/2130182468838039883",
+        "model": "GPT-6.3 Astra（疑似路由）"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/8/d/3/8d37f05ab812640f744ade2f5c575fce2a22001d.svg",
+    "path": "pelican-archive/research/2026-12-13-1500-daily/svg/originals/1.svg",
+    "sha256": "68a25f04470ce2d4172d883e64f2bebb54d2c6eb57027f1d0b27c24af6fa11f7",
+    "bytes": 163734,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3347361/1",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/d/d/a/dda0640da82585a99620e9bca9c9a5a4d4e34634.svg",
+    "path": "pelican-archive/research/2026-12-13-1500-daily/svg/originals/2.svg",
+    "sha256": "08673cd0172689c3fb215834d86b71a6951c6ec99f7fa2d2c5e5313907d86367",
+    "bytes": 101050,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3347361/1",
+        "model": "GPT-6.2 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/1/5/c/15c6a837483041e9fd5a8c07c0185a8ce16eeb97.svg",
+    "path": "pelican-archive/research/2026-12-13-1500-daily/svg/originals/3.svg",
+    "sha256": "ebc2a552e4140ba871ea07c27b5548f2b1b0876aae0c16caee990663a68d57a5",
+    "bytes": 53007,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3347361/1",
+        "model": "GPT-6 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/0/e/c/0ec85d708e87ab98a8b514b071286db2c84e1c92.svg",
+    "path": "pelican-archive/research/2026-12-13-1500-daily/svg/originals/4.svg",
+    "sha256": "296238dfed867ac4ad824f8f135e8996dbdf058137225af2aa1ed59fccba6efd",
+    "bytes": 51245,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3347361/1",
+        "model": "GPT-6.2 Sol"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/3/b/a/3bac9e1fafb96b7eef107dd6ca83b1de5864e3ca.svg",
+    "path": "pelican-archive/research/2026-12-13-1500-daily/svg/originals/6.svg",
+    "sha256": "5dcf8c181ef9445d7bdd0ddc25262729a1f1aa8e3499a200a15e665f86577919",
+    "bytes": 25596,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3347361/1",
+        "model": "GPT-6 Sol"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/3/8/7/3870ff984c43abe80d5d9e59a5592857d834d039.svg",
+    "path": "pelican-archive/research/2026-12-13-1500-daily/svg/originals/8.svg",
+    "sha256": "db44407a1c315ab128d7238f461500d0df6eae48c775f42c9ab3534497ff26d3",
+    "bytes": 32996,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3347361/1",
+        "model": "GPT-6.1 Terra"
+      }
+    ]
   }
 ]

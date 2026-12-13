@@ -424125,5 +424125,568 @@
       "sourceArchiveMemberSha256": "36ee4da7f446e39951dc7613c6ec0b3cace754d8d89c8fa68e797780b516e912"
     },
     "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "x-veknqaq-fourfold-astra-63-suspected-2026-12-08",
+    "originalId": "x-veknqaq-fourfold-astra-63-suspected-2026-12-08",
+    "kind": "timeline",
+    "title": "四色鹈鹕：骑过分隔线",
+    "model": "GPT-6.3 Astra（疑似路由）",
+    "author": "VkDream (@VeknQAQ)",
+    "date": "2026-12-08",
+    "month": "2026-12",
+    "notes": "同一只骑车鹈鹕穿过水墨、黄铜、水流和弦线四种视觉世界，用分隔线跨过断路。作者在原帖下公开纯代码三维短片的题面，称作品出自灰测 6.3 Astra。模型路由未经独立核实。馆内展示平台完整 1080p 版本，另保留同帖 4K 来源。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/VeknQAQ/status/2130182468838039883",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "FOURFOLD · 一只鹈鹕，四个世界\n\n请创作并实现一部可以交互、也可以自动播放的纯代码三维短片《FOURFOLD》。你负责导演、三维建模、动画、交互、原创音乐和最终审片。请根据下方设计直接制作，实际运行并检查作品，交付可玩的版本、完整源码和成片。\n\n01　核心创意\n\n一只鹈鹕骑着一辆自行车。画面被三条竖线分成四个同时运动的世界。同一只鸟横跨整幅画面，一只车轮横跨两种材质，轮缘始终连成一个圆。观众可以拖动世界的边界，甚至暂停、转到背面检查。进入任何一格，都能经历一件只有那个世界才能发生的事。\n\n最后，前面的路突然断了。鹈鹕咬住原本用来分屏的线，把它拉下来，铺在断路上。车轮压过，线弯下去，回弹发出声音。它就这样骑过了自己的配乐。\n\n我最希望观众转述的一句话是“那只鸟把屏幕的分隔线拆下来，骑过去了！” 第一眼先靠四种形态严丝合缝吸引人，中途用性格和不同的玩法留住人，最后让界面本身参与故事。\n\n英文片名 FOURFOLD，副题 Ride the Line。用画面和声音讲故事，尽量让不同语言的观众都能看懂。画面中不加入模型型号、品牌宣传或无关片尾。\n\n02　创作与技术要求\n\n- 创建独立、可移植的作品。所有资源使用相对路径，完整交付包移到另一台兼容设备后仍可运行。\n- 自行设计造型、镜头、动画和乐谱。重点处理四种材质的轮廓衔接、角色的重量与惯性、声音和动作之间的因果关系。\n- 根据实际环境选择合适的工具。保留已有作品，未经允许不覆盖重要文件或对外发布。\n- 全流程纯代码。几何、笔触、字形、材质、动画、特效、音乐和拟音均程序生成。允许本地通用代码库。禁止导入现成模型、照片、贴图、HDRI、音频、影片或 AI 图片充当素材，也不接受先把现成图描成多边形再宣称从零生成。程序自己生成的中间数据可缓存，保留生成路径。\n- 优先考虑离线 WebGL2、Three.js、自写着色器与程序合成音频，可用 Python 等生成几何、校验和逐帧输出。交互和成片共用动作与场景代码。性能和浏览器能力以实测为准。\n\n03　先把这一只鹈鹕做得值得看\n\n主角。 以自然白鹈鹕为解剖参考，保留长而略钩的扁喙、可变形的喉囊、眼周、能收成 S 形的长颈、饱满胸廓、分层飞羽和有蹼的脚。体态允许为骑行适度拟人化。它专注、好奇，有点倔。通过瞳孔先动、转头、脖子跟随、身体微晃和单翅找平衡表达。避免玩偶球头、鸭嘴、火烈鸟长腿和僵直脖子。\n\n自行车。 一辆有辨识度的轻巧复古自行车。车架三角、两轮、辐条、轮毂、牙盘、链条、脚踏、座垫、车把和一只小车铃都能看清。车铃是最后一个音的来源。鸟坐稳，脚掌踩实，前伸的喙与车把分离。起始可以用收拢的翼腕扶把。展开双翼时表现短暂滑行和平衡修正。\n\n动作。 整个作品只有一个骑行姿态求解结果。先根据统一时间算曲柄相位、相差半圈的两只脚踏、传动比、轮角和前进距离。再从踏板目标反求髋、腿、跗部和蹼足姿态，约束关节弯曲方向与可达长度。以足部接触和座垫承重校准。受驱骑行、停止踩踏后滑行、刹车和恢复加速要分得出来。骑行时微小重心转移，羽尖和喉囊稍晚响应。风从前方掠过，近地物体比远景移动快。\n\n统一识别物。 近侧翅膀上保留一根非常容易找到的朱红色长飞羽。它在四个世界中分别由朱砂、红铜珐琅、珊瑚红水丝和一根红色振弦构成。位置、长度、弯曲和羽轴轨迹连续。用它带领视线，尤其是展开翅膀跨界的那个镜头。若单次展翼跨度不足以穿过三条线，让三条边界依次滑过同一根红羽，保持真实翼长。\n\n04　主界面就是作品的第一张海报\n\n横屏 16:9。整块画布中只有一只正在运动的鹈鹕和一辆连续的车。三条可动边界从左至右划开四种材质。禁止四个缩略图、四只重复角色、四张视频贴片、固定侧面精灵、整屏套色滤镜和网页式介绍卡片。\n\n初始近侧视，鸟朝右，鸟和车合占约八成画宽，给轮下和展开的翼尖留安全边距。地平线、透视、脚下接触点、主要明暗方向一致。背景有纵深，细节和对比度低于主角。分隔线像绷紧的细弦，轻微反光，拖拽热区可以比线本身宽。初始近似四等分，按实帧微调，避开长时间切眼、细腿消失和一格只有空背景的问题。\n\n首帧就让人看见四种材质横跨同一只鸟。最初两秒钟，车轮转过接缝，一根分界线被飞羽扫弯、弹回，鹈鹕回头瞥它一眼。观众立即发现这条线可以碰。留住最后拆线的惊喜。\n\n05　四个世界必须有四种独立的玩法\n\nI · INK　纸上生路\n\n一眼认出来的画面　温白宣纸，大块留白，墨色山脊，几笔朱砂。纸纤维、干笔飞白、湿墨边缘、浓淡叠染都由程序绘制。笔触沿羽毛生长方向分组，随骨骼和曲面转动。镜头绕过去，能看到墨线包裹的立体体积。固定纸纹和跟随角色的笔触分别处理，避免笔触在身体上游移。\n\n进入以后　车轮驶过，纸上留下真实接触的湿墨。前面出现空白，鹈鹕低头从轮缘蘸墨，用长喙在空中画一道弧。这一笔缓慢隆起，变成有侧壁、有栏杆的石拱桥。车轮真的顺弧骑上去。镜头从正侧转到斜侧，亲眼看见薄薄一笔拥有深度。\n\n观众能做的事　在前方画一笔，系统把笔势转成曲率可骑的桥面，鸟和车跟着起伏。不会画也能触发优雅的默认轨迹。可以看见墨扩散的时间差。留下“线可以承重”的线索。\n\nII · BRASS　会呼吸的机芯\n\n一眼认出来的画面　煤黑背景、暖黄铜、冷银倒角和深红珐琅。真实镂空的胸腔里可以透过齿轮看到远景。羽片像百叶一样层层搭接，喙由轻薄金属骨架支撑，眼睛是有深度的机械光圈。用不同粗细和表面粗糙度区分零件，避免全屏金色噪声。\n\n进入以后　跟着一次踏板下压，从牙盘追到胸腔凸轮，再到肩部连杆。羽片从翼根向外依次解锁，翅膀展开。观众能指出动力从哪里来，最后推动了哪个部件。\n\n观众能做的事　按住逐层拆开外壳、羽片和轴系，松手沿原轨迹复装。拆开时各组保留传动相位以供观察，明确这是一种结构展示。完整装配时可见齿轮的齿距、轴距、旋向和连杆连接应可信。让观众看见一根金属线如何弯成能储能回弹的簧片。\n\nIII · TIDE　装着海的身体\n\n一眼认出来的画面　明亮孔雀蓝、青绿透光和银白浪尖。鸟是有厚度的活动水体。胸腔内有倾斜的水面、气泡和小鱼群，背景透过身体发生折射。自行车轮是高速环流，轮缘和辐条仍清晰。用暗礁或明暗分区帮助辨认透明轮廓。\n\n进入以后　鹈鹕展开一侧翅膀，羽片之间被拉出一张薄水膜。翼尖先停，水仍向前甩，鱼群晚一点改变方向，水膜从最薄处收颈、破开，水珠落回轮缘，激起向后传递的一圈波。让观众凭惯性看出水的重量。\n\n观众能做的事　划过水翼，扰动从触点传播，鱼群绕开，水珠回落。用骨骼约束主要体积，局部做速度场、水膜、粒子和二次碰撞。可以艺术化近似，但要如实说明模拟范围。检查透明排序、边缘白切、无厚度的玻璃感。留下“线受力后会下垂”的线索。\n\nIV · STRINGS　看得见的声音\n\n一眼认出来的画面　深靛近黑的空间，由紫罗兰、暖白和少量朱红的发光细弦织成一只立体鹈鹕。长喙像一架微型竖琴，翅膀是长短不同的弦列，辐条在旋转中依次被拨动。弦有弦枕、固定端、弓形层次和清楚的暗部间隔。转到背面能看到真实深度。避免通用霓虹线框、粒子云和铺满背景的频谱柱。\n\n进入以后　推近一根红色飞羽。它被拨动，波向两端传播、反射并衰减。相邻羽弦产生较弱的共鸣。镜头拉开，一整侧翅膀在演奏，车轮提供节拍，喉囊像共鸣腔一样随声音轻动。短暂拉回四格，三条界面分隔线依次响应旋律。\n\n观众能做的事　滑过不同羽弦可以演奏。拨哪一根，哪一根在接触位置起振并发出对应音高。画面与合成器读取同一个激励事件，包括弦编号、时刻、力度、拨弦位置和阻尼。可用模态合成或数字波导。高频振动用曝光积分、振幅包络或明确的慢动作展示，避免在 60 帧画面中直接采样数百赫兹造成假静止和倒振。\n\n四个世界各自完整可逛。进入顺序自由。不要让四个世界都重复一次“分解成粒子再重组”。纸上画出结构、机械揭示结构、水体改变形状、琴弦把形状变成声音。\n\n06　最重要的技术约束\n\n一套骨骼，四种造型。 建立统一的休息姿态、骨骼层级、体形包络、关节锚点、羽轴编号、轮轴与机械相位。每个时刻只求解一次角色和车辆状态。水墨笔触附着在参考表面，刚性机械件挂在关节与连杆上，水面围绕变形后的体积，琴弦端点跟随同一对锚点。各材质可以有独立的次级运动。喙尖、眼心、肩、翼根、红羽轴、足底、轮心、轮缘和接地处必须对得上。不要要求水滴与镂空齿轮的每个像素一致。\n\n一个完整画幅。 主界面四个世界共用同一视图矩阵、完整画幅投影和同一时间样本。用屏幕空间的三条有序曲线决定每个像素属于哪一格。拖动改变的是分界位置，不能把四个世界分别缩放成四幅小画。可以用离屏缓冲、正确的子视锥或裁剪测试优化。折射、阴影、辉光和景深要为边缘留采样余量。用很窄的抗锯齿过渡，避免宽叠化、描粗黑线或强光掩盖错位。\n\n一份连续的时间状态。 别让四个画布各跑自己的计时器。交互播放、暂停、慢放、自动演出和离线逐帧输出都以同一时间轴为准。带记忆的流体、墨迹和弦振动采用固定步长、事件历史或状态快照。暂停后可以旋转和拖线观察同一瞬间。降画质时先降非关键细节，保持运动相位。独立世界允许自己的镜头和动作，进出时有连续过渡，回主界面前重合共享姿态。\n\n一套可核对的配乐。 写一段能哼出来的四音动机。纸上摩擦与笛音、机械拨簧与棘轮、水滴与低频涌动、拨弦与泛音各有音色。鼓点可来自链条和轮轨接触。四个声部共用事件表，进入某格时提升对应声部，返回时重合。别为了踩拍让车轮打滑。可先定乐句，再反算曲柄相位、车程和接触时间。浏览器需要交互才能发声时，先自然播放无声画面，提供克制的声音开关。\n\n07　主界面交互和隐藏结局\n\n- 拖线　直接拖任一边界来回扫过同一部位。释放后轻微弹回到新的停留位置并发声。限制相邻线相交，支持恢复等分。靠近边界才出现简洁提示。\n- 观察　拖动空白处旋转相机，滚轮或双指缩放，暂停时仍可换角度。支持复位。区分拖动和点击，避免旋转时误进世界。\n- 进入　单击或轻触一格，分界向两侧退开。保持完整画面透视，待展开后再运镜。每格有易发现的返回操作，支持 Esc。返回后恢复此前的分区。首次观看即有自动动作，鼠标、触控均有可用路径。\n- 演出　提供一个简洁的自动观看入口。观众可直接欣赏完整故事，也能自由探索。静置时主界面保持生动。四个世界都体验过后，红羽轻触第一条线，邀请触发结局。自动演出可直接播放结局，无需先解锁。\n- 界面克制　作品占满画面。必要控件用低调图标和英文短提示，能隐藏。主画面与无控件成片均保留右下安全区内的半透明 @VeknQAQ。小屏优先保证完整构图和可触控性。不要用大标题、数据面板、按钮墙或进度卡片挡住鸟。\n\n压轴镜头要让人看懂每一步\n\n1. 回到熟悉的四分屏。镜头稍微领先车头，露出道路缺口与对岸。鹈鹕制动，前轮停在边沿，身体因惯性前倾。音乐停在未解决的位置。它看一眼缺口，再抬眼看那条一路陪着它的竖线。\n2. 最近的一根线轻响。鸟咬住它，先把它拉弯，再从上端扯脱。制动时安排最右侧的线滑到喙能触及的位置。线的下端暂时钉在近岸，喙甩出上端。被移开的边界两侧，世界随之合并。同一条线从竖直变成斜向，再落成水平道路，让观众能一直追踪端点。第一根慢一点，让人看懂。另两根从后方受牵引依次脱开，像穿针引线一样扣到前一段的自由端，动作逐渐加快。最后一个线头挂到对岸，一声轻响后整条路才绷紧。\n3. 建议在这一小段固定侧视相机。用当前摄影机把屏幕上的分界线映射到车轮所在的纵向平面，在投影重合的一帧交给三维曲线。三段首尾接成一条略下垂的连续弦桥，锚在两岸。先确认连接和轮胎接触，再允许镜头偏转。桥长、牵引距离与缺口宽度按构图设计，别用白闪、烟雾或硬切跳过拆线过程。\n4. 全片最重要的一镜。 从侧面看清车轮压在线上，接触点下沉，后方被释放的弦向上回弹。三段依次奏出开头动机的前三音。让墨线的湿边、机械接头、水珠和发光振动短暂共存于真实空间。保留清楚的前后轮负重和轻微平衡动作。四种材质以身体局部或环境细节共存，不需要第五套新场景。\n5. 车到了对岸，停半拍。观众等最后一个音。鹈鹕低头，用喙尖轻轻拨响一直挂在车把上的小铃。主旋律至此完整。给它一个很轻的满意动作，留出余韵。交互版可重放或回到四分屏。若做循环，让复位过渡自然，别截断铃声。\n\n08　自动演出的剪辑参考\n\n先做一条可反复播放的导演时间轴。下面为约 42 秒的初剪建议，依实际观感调整。手动探索没有这个时限。\n\n成片时间　·　观众应该读懂什么\n0–4 秒　·　四格共用一只活的鹈鹕。扫线、弹线、回头。把开场四音动机和小车铃交代得自然\n4–10 秒　·　长喙落墨，一笔从纸上立起，前轮骑上桥\n10–16 秒　·　轮缘匹配切入牙盘，动力从脚下传到翅尖，羽片展开\n16–22 秒　·　展开的羽片变成水翼，翅停水不停，一滴水从翼尖脱离\n22–27 秒　·　水滴落在红弦上，激发波与声音，镜头沿振动退回四格\n27–31 秒　·　短弧环绕证明共享立体结构，回到侧面，发现断路，制动，留白\n31–39 秒　·　第一根线完整拆下，另两根加速接上，骑过三段弦桥\n39–42 秒　·　等待，啄铃补最后一音，结束\n\n每个转场要能指出前一镜的运动由什么接走。最初两秒、第一次画出桥、飞羽扫过四格、竖线落成路、轮胎压弦、最后一声铃，是优先保住的画面。若时间不足，先删多余巡游和重复特效。不要压缩到看不清拆线与压弦。\n\n09　实现顺序与交付\n\n先做最能推翻方案的一段实际运动样片。确认同一只鸟能骑稳，暂停后可绕视，拖线经过眼睛、红羽与轮轴时没有跳位，至少能看清四种真正不同的构造。再试拆线落地与轮胎压弦。把这两个最难的地方做通，再扩展四个完整世界、声音和演出。阶段样片供自己审看和向我报告进度，若我没有要求阶段停审，就继续做到完整可玩。\n\n交付优先级如下。\n\n1. 交互作品。附完整源码、运行所需依赖、简明启动说明和自动演出。优先提供双击可用的离线入口。若浏览器限制确实需要本地服务，附启动及停止方法，说明实际验证了哪种入口。\n2. 同一时间轴的成片。检查可玩体验和关键镜头后，输出方便审看的 1080p60 和原生 3840×2160、60 fps 版本，使用 48 kHz 立体声。逐帧出图，准确标注实际分辨率。保留几张最终视频实帧。设备限制或未完成的版本明确列出。\n3. 让人能够研究实现。 提供源码入口说明、关键动作和音乐如何共用时间轴、哪些是物理计算、哪些是艺术编排。尽量提供可开关的骨骼、轮轴和红羽锚点调试视图，正式演出默认隐藏。没有要求另做宣传网站、账户系统或后台服务。\n\n交付前亲自复看\n\n- 首先缩小、静音看开场。是否立即读成一只完整的鸟？能否看清羽毛扫过材质边界？若某格只能长期看到空背景，调整取景、分隔位置和小幅环绕。\n- 暂停在同一帧，拖三条线分别扫过喙尖、眼心、羽轴、脚踏、轮缘。换正侧、斜前和背面角度复查。可把四种表示的共同锚点投影到同一画布检查偏差，明确测了哪些点。检查脚滑、腿翻折、链条逆转、透明漏边和过宽亮缝。\n- 实际进入四格，分别画桥、拆装、拨水、弹弦，再返回。至少换一次顺序。测试暂停、调整窗口、重播以及结局能否恢复。区分桌面实测、触控模拟和真机。\n- 连续看拆线前、中、后，确认被叼起的那根线就是后来压在车轮下的线。看车轮是否悬空，三段音是否按接触落下，最后一音是否由车铃补齐。正常速度复看，静帧只能证明局部。\n- 核对最终文件的可播放性、分辨率、帧数、时间戳、音轨、亮暗背景水印。实测交互帧率时写明设备、画幅与场景。不能试听、不能打开或没有核验的部分如实说明。发现实际问题后在授权内定位、修复、复看。\n- 随作品附一份简短制作说明，记录关键创意、实现方法、遇到的问题和实际解决效果。\n- 交付时先提供可以打开的作品、玩法、成片和源码，再展示关键画面、检查结果与仍有的不足。\n\n我想要的观感　 即使观众完全不懂编程，也应该能看懂这只鹈鹕发现了一样谁都没想到可以拿来用的东西。而当观众暂停、拖线、转到背后时，仍然经得起仔细看。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-13-1500-daily/x-veknqaq-fourfold-astra-63-suspected-2026-12-08.mp4",
+        "source": "https://video.twimg.com/amplify_video/2130182079476621312/vid/avc1/1920x1080/bX2O-UYpK6Yw_3ki.mp4?tag=29",
+        "sha256": "9122b57b46a72e8c32fc4e30920b8d019b203526578d0393335eb82668271135",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2130182079476621312/vid/avc1/1920x1080/bX2O-UYpK6Yw_3ki.mp4?tag=29",
+          "sourceSha256": "9122b57b46a72e8c32fc4e30920b8d019b203526578d0393335eb82668271135",
+          "frameTime": 1,
+          "sha256": "778f4121eb39715b59d51751e2f5ffc91c5b22da8c18e48cbeebb6d34e1e385f"
+        },
+        "caption": "原帖完整 1080p 视频",
+        "captionEn": "Complete original-post video, native 1080p rendition",
+        "poster": "/media/collected/2026-12-13-1500-daily/x-veknqaq-fourfold-astra-63-suspected-2026-12-08-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-13-1500-daily/x-veknqaq-fourfold-astra-63-suspected-2026-12-08-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-veknqaq-fourfold-astra-63-suspected-2026-12-08/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-veknqaq-fourfold-astra-63-suspected-2026-12-08/",
+    "markdown": "/specimens/x-veknqaq-fourfold-astra-63-suspected-2026-12-08/index.md",
+    "updated": "2026-12-13",
+    "rights": "保留 VkDream 的署名、原帖和完整录屏。公开代码题面与另一个作者实现同题；没有把其它仓库的文件或许可归给此作品。",
+    "i18n": {
+      "en": {
+        "title": "FOURFOLD · Ride the Line",
+        "model": "GPT-6.3 Astra（疑似路由）",
+        "notes": "One cycling pelican crosses four visual worlds—ink, brass, water, and strings—and uses the divider to bridge a broken road. The author posted the pure-code 3D brief in the original thread and attributes the work to an Astra 6.3 preview. Routing is unverified. The complete platform-native 1080p presentation is used, and the same post’s 4K source is retained.",
+        "rights": "Credits VkDream, the original post, and its complete recording. Another creator implemented the same public brief; that project’s files and license do not belong to this work.",
+        "promptStatus": "FOURFOLD · 一只鹈鹕，四个世界\n\n请创作并实现一部可以交互、也可以自动播放的纯代码三维短片《FOURFOLD》。你负责导演、三维建模、动画、交互、原创音乐和最终审片。请根据下方设计直接制作，实际运行并检查作品，交付可玩的版本、完整源码和成片。\n\n01　核心创意\n\n一只鹈鹕骑着一辆自行车。画面被三条竖线分成四个同时运动的世界。同一只鸟横跨整幅画面，一只车轮横跨两种材质，轮缘始终连成一个圆。观众可以拖动世界的边界，甚至暂停、转到背面检查。进入任何一格，都能经历一件只有那个世界才能发生的事。\n\n最后，前面的路突然断了。鹈鹕咬住原本用来分屏的线，把它拉下来，铺在断路上。车轮压过，线弯下去，回弹发出声音。它就这样骑过了自己的配乐。\n\n我最希望观众转述的一句话是“那只鸟把屏幕的分隔线拆下来，骑过去了！” 第一眼先靠四种形态严丝合缝吸引人，中途用性格和不同的玩法留住人，最后让界面本身参与故事。\n\n英文片名 FOURFOLD，副题 Ride the Line。用画面和声音讲故事，尽量让不同语言的观众都能看懂。画面中不加入模型型号、品牌宣传或无关片尾。\n\n02　创作与技术要求\n\n- 创建独立、可移植的作品。所有资源使用相对路径，完整交付包移到另一台兼容设备后仍可运行。\n- 自行设计造型、镜头、动画和乐谱。重点处理四种材质的轮廓衔接、角色的重量与惯性、声音和动作之间的因果关系。\n- 根据实际环境选择合适的工具。保留已有作品，未经允许不覆盖重要文件或对外发布。\n- 全流程纯代码。几何、笔触、字形、材质、动画、特效、音乐和拟音均程序生成。允许本地通用代码库。禁止导入现成模型、照片、贴图、HDRI、音频、影片或 AI 图片充当素材，也不接受先把现成图描成多边形再宣称从零生成。程序自己生成的中间数据可缓存，保留生成路径。\n- 优先考虑离线 WebGL2、Three.js、自写着色器与程序合成音频，可用 Python 等生成几何、校验和逐帧输出。交互和成片共用动作与场景代码。性能和浏览器能力以实测为准。\n\n03　先把这一只鹈鹕做得值得看\n\n主角。 以自然白鹈鹕为解剖参考，保留长而略钩的扁喙、可变形的喉囊、眼周、能收成 S 形的长颈、饱满胸廓、分层飞羽和有蹼的脚。体态允许为骑行适度拟人化。它专注、好奇，有点倔。通过瞳孔先动、转头、脖子跟随、身体微晃和单翅找平衡表达。避免玩偶球头、鸭嘴、火烈鸟长腿和僵直脖子。\n\n自行车。 一辆有辨识度的轻巧复古自行车。车架三角、两轮、辐条、轮毂、牙盘、链条、脚踏、座垫、车把和一只小车铃都能看清。车铃是最后一个音的来源。鸟坐稳，脚掌踩实，前伸的喙与车把分离。起始可以用收拢的翼腕扶把。展开双翼时表现短暂滑行和平衡修正。\n\n动作。 整个作品只有一个骑行姿态求解结果。先根据统一时间算曲柄相位、相差半圈的两只脚踏、传动比、轮角和前进距离。再从踏板目标反求髋、腿、跗部和蹼足姿态，约束关节弯曲方向与可达长度。以足部接触和座垫承重校准。受驱骑行、停止踩踏后滑行、刹车和恢复加速要分得出来。骑行时微小重心转移，羽尖和喉囊稍晚响应。风从前方掠过，近地物体比远景移动快。\n\n统一识别物。 近侧翅膀上保留一根非常容易找到的朱红色长飞羽。它在四个世界中分别由朱砂、红铜珐琅、珊瑚红水丝和一根红色振弦构成。位置、长度、弯曲和羽轴轨迹连续。用它带领视线，尤其是展开翅膀跨界的那个镜头。若单次展翼跨度不足以穿过三条线，让三条边界依次滑过同一根红羽，保持真实翼长。\n\n04　主界面就是作品的第一张海报\n\n横屏 16:9。整块画布中只有一只正在运动的鹈鹕和一辆连续的车。三条可动边界从左至右划开四种材质。禁止四个缩略图、四只重复角色、四张视频贴片、固定侧面精灵、整屏套色滤镜和网页式介绍卡片。\n\n初始近侧视，鸟朝右，鸟和车合占约八成画宽，给轮下和展开的翼尖留安全边距。地平线、透视、脚下接触点、主要明暗方向一致。背景有纵深，细节和对比度低于主角。分隔线像绷紧的细弦，轻微反光，拖拽热区可以比线本身宽。初始近似四等分，按实帧微调，避开长时间切眼、细腿消失和一格只有空背景的问题。\n\n首帧就让人看见四种材质横跨同一只鸟。最初两秒钟，车轮转过接缝，一根分界线被飞羽扫弯、弹回，鹈鹕回头瞥它一眼。观众立即发现这条线可以碰。留住最后拆线的惊喜。\n\n05　四个世界必须有四种独立的玩法\n\nI · INK　纸上生路\n\n一眼认出来的画面　温白宣纸，大块留白，墨色山脊，几笔朱砂。纸纤维、干笔飞白、湿墨边缘、浓淡叠染都由程序绘制。笔触沿羽毛生长方向分组，随骨骼和曲面转动。镜头绕过去，能看到墨线包裹的立体体积。固定纸纹和跟随角色的笔触分别处理，避免笔触在身体上游移。\n\n进入以后　车轮驶过，纸上留下真实接触的湿墨。前面出现空白，鹈鹕低头从轮缘蘸墨，用长喙在空中画一道弧。这一笔缓慢隆起，变成有侧壁、有栏杆的石拱桥。车轮真的顺弧骑上去。镜头从正侧转到斜侧，亲眼看见薄薄一笔拥有深度。\n\n观众能做的事　在前方画一笔，系统把笔势转成曲率可骑的桥面，鸟和车跟着起伏。不会画也能触发优雅的默认轨迹。可以看见墨扩散的时间差。留下“线可以承重”的线索。\n\nII · BRASS　会呼吸的机芯\n\n一眼认出来的画面　煤黑背景、暖黄铜、冷银倒角和深红珐琅。真实镂空的胸腔里可以透过齿轮看到远景。羽片像百叶一样层层搭接，喙由轻薄金属骨架支撑，眼睛是有深度的机械光圈。用不同粗细和表面粗糙度区分零件，避免全屏金色噪声。\n\n进入以后　跟着一次踏板下压，从牙盘追到胸腔凸轮，再到肩部连杆。羽片从翼根向外依次解锁，翅膀展开。观众能指出动力从哪里来，最后推动了哪个部件。\n\n观众能做的事　按住逐层拆开外壳、羽片和轴系，松手沿原轨迹复装。拆开时各组保留传动相位以供观察，明确这是一种结构展示。完整装配时可见齿轮的齿距、轴距、旋向和连杆连接应可信。让观众看见一根金属线如何弯成能储能回弹的簧片。\n\nIII · TIDE　装着海的身体\n\n一眼认出来的画面　明亮孔雀蓝、青绿透光和银白浪尖。鸟是有厚度的活动水体。胸腔内有倾斜的水面、气泡和小鱼群，背景透过身体发生折射。自行车轮是高速环流，轮缘和辐条仍清晰。用暗礁或明暗分区帮助辨认透明轮廓。\n\n进入以后　鹈鹕展开一侧翅膀，羽片之间被拉出一张薄水膜。翼尖先停，水仍向前甩，鱼群晚一点改变方向，水膜从最薄处收颈、破开，水珠落回轮缘，激起向后传递的一圈波。让观众凭惯性看出水的重量。\n\n观众能做的事　划过水翼，扰动从触点传播，鱼群绕开，水珠回落。用骨骼约束主要体积，局部做速度场、水膜、粒子和二次碰撞。可以艺术化近似，但要如实说明模拟范围。检查透明排序、边缘白切、无厚度的玻璃感。留下“线受力后会下垂”的线索。\n\nIV · STRINGS　看得见的声音\n\n一眼认出来的画面　深靛近黑的空间，由紫罗兰、暖白和少量朱红的发光细弦织成一只立体鹈鹕。长喙像一架微型竖琴，翅膀是长短不同的弦列，辐条在旋转中依次被拨动。弦有弦枕、固定端、弓形层次和清楚的暗部间隔。转到背面能看到真实深度。避免通用霓虹线框、粒子云和铺满背景的频谱柱。\n\n进入以后　推近一根红色飞羽。它被拨动，波向两端传播、反射并衰减。相邻羽弦产生较弱的共鸣。镜头拉开，一整侧翅膀在演奏，车轮提供节拍，喉囊像共鸣腔一样随声音轻动。短暂拉回四格，三条界面分隔线依次响应旋律。\n\n观众能做的事　滑过不同羽弦可以演奏。拨哪一根，哪一根在接触位置起振并发出对应音高。画面与合成器读取同一个激励事件，包括弦编号、时刻、力度、拨弦位置和阻尼。可用模态合成或数字波导。高频振动用曝光积分、振幅包络或明确的慢动作展示，避免在 60 帧画面中直接采样数百赫兹造成假静止和倒振。\n\n四个世界各自完整可逛。进入顺序自由。不要让四个世界都重复一次“分解成粒子再重组”。纸上画出结构、机械揭示结构、水体改变形状、琴弦把形状变成声音。\n\n06　最重要的技术约束\n\n一套骨骼，四种造型。 建立统一的休息姿态、骨骼层级、体形包络、关节锚点、羽轴编号、轮轴与机械相位。每个时刻只求解一次角色和车辆状态。水墨笔触附着在参考表面，刚性机械件挂在关节与连杆上，水面围绕变形后的体积，琴弦端点跟随同一对锚点。各材质可以有独立的次级运动。喙尖、眼心、肩、翼根、红羽轴、足底、轮心、轮缘和接地处必须对得上。不要要求水滴与镂空齿轮的每个像素一致。\n\n一个完整画幅。 主界面四个世界共用同一视图矩阵、完整画幅投影和同一时间样本。用屏幕空间的三条有序曲线决定每个像素属于哪一格。拖动改变的是分界位置，不能把四个世界分别缩放成四幅小画。可以用离屏缓冲、正确的子视锥或裁剪测试优化。折射、阴影、辉光和景深要为边缘留采样余量。用很窄的抗锯齿过渡，避免宽叠化、描粗黑线或强光掩盖错位。\n\n一份连续的时间状态。 别让四个画布各跑自己的计时器。交互播放、暂停、慢放、自动演出和离线逐帧输出都以同一时间轴为准。带记忆的流体、墨迹和弦振动采用固定步长、事件历史或状态快照。暂停后可以旋转和拖线观察同一瞬间。降画质时先降非关键细节，保持运动相位。独立世界允许自己的镜头和动作，进出时有连续过渡，回主界面前重合共享姿态。\n\n一套可核对的配乐。 写一段能哼出来的四音动机。纸上摩擦与笛音、机械拨簧与棘轮、水滴与低频涌动、拨弦与泛音各有音色。鼓点可来自链条和轮轨接触。四个声部共用事件表，进入某格时提升对应声部，返回时重合。别为了踩拍让车轮打滑。可先定乐句，再反算曲柄相位、车程和接触时间。浏览器需要交互才能发声时，先自然播放无声画面，提供克制的声音开关。\n\n07　主界面交互和隐藏结局\n\n- 拖线　直接拖任一边界来回扫过同一部位。释放后轻微弹回到新的停留位置并发声。限制相邻线相交，支持恢复等分。靠近边界才出现简洁提示。\n- 观察　拖动空白处旋转相机，滚轮或双指缩放，暂停时仍可换角度。支持复位。区分拖动和点击，避免旋转时误进世界。\n- 进入　单击或轻触一格，分界向两侧退开。保持完整画面透视，待展开后再运镜。每格有易发现的返回操作，支持 Esc。返回后恢复此前的分区。首次观看即有自动动作，鼠标、触控均有可用路径。\n- 演出　提供一个简洁的自动观看入口。观众可直接欣赏完整故事，也能自由探索。静置时主界面保持生动。四个世界都体验过后，红羽轻触第一条线，邀请触发结局。自动演出可直接播放结局，无需先解锁。\n- 界面克制　作品占满画面。必要控件用低调图标和英文短提示，能隐藏。主画面与无控件成片均保留右下安全区内的半透明 @VeknQAQ。小屏优先保证完整构图和可触控性。不要用大标题、数据面板、按钮墙或进度卡片挡住鸟。\n\n压轴镜头要让人看懂每一步\n\n1. 回到熟悉的四分屏。镜头稍微领先车头，露出道路缺口与对岸。鹈鹕制动，前轮停在边沿，身体因惯性前倾。音乐停在未解决的位置。它看一眼缺口，再抬眼看那条一路陪着它的竖线。\n2. 最近的一根线轻响。鸟咬住它，先把它拉弯，再从上端扯脱。制动时安排最右侧的线滑到喙能触及的位置。线的下端暂时钉在近岸，喙甩出上端。被移开的边界两侧，世界随之合并。同一条线从竖直变成斜向，再落成水平道路，让观众能一直追踪端点。第一根慢一点，让人看懂。另两根从后方受牵引依次脱开，像穿针引线一样扣到前一段的自由端，动作逐渐加快。最后一个线头挂到对岸，一声轻响后整条路才绷紧。\n3. 建议在这一小段固定侧视相机。用当前摄影机把屏幕上的分界线映射到车轮所在的纵向平面，在投影重合的一帧交给三维曲线。三段首尾接成一条略下垂的连续弦桥，锚在两岸。先确认连接和轮胎接触，再允许镜头偏转。桥长、牵引距离与缺口宽度按构图设计，别用白闪、烟雾或硬切跳过拆线过程。\n4. 全片最重要的一镜。 从侧面看清车轮压在线上，接触点下沉，后方被释放的弦向上回弹。三段依次奏出开头动机的前三音。让墨线的湿边、机械接头、水珠和发光振动短暂共存于真实空间。保留清楚的前后轮负重和轻微平衡动作。四种材质以身体局部或环境细节共存，不需要第五套新场景。\n5. 车到了对岸，停半拍。观众等最后一个音。鹈鹕低头，用喙尖轻轻拨响一直挂在车把上的小铃。主旋律至此完整。给它一个很轻的满意动作，留出余韵。交互版可重放或回到四分屏。若做循环，让复位过渡自然，别截断铃声。\n\n08　自动演出的剪辑参考\n\n先做一条可反复播放的导演时间轴。下面为约 42 秒的初剪建议，依实际观感调整。手动探索没有这个时限。\n\n成片时间　·　观众应该读懂什么\n0–4 秒　·　四格共用一只活的鹈鹕。扫线、弹线、回头。把开场四音动机和小车铃交代得自然\n4–10 秒　·　长喙落墨，一笔从纸上立起，前轮骑上桥\n10–16 秒　·　轮缘匹配切入牙盘，动力从脚下传到翅尖，羽片展开\n16–22 秒　·　展开的羽片变成水翼，翅停水不停，一滴水从翼尖脱离\n22–27 秒　·　水滴落在红弦上，激发波与声音，镜头沿振动退回四格\n27–31 秒　·　短弧环绕证明共享立体结构，回到侧面，发现断路，制动，留白\n31–39 秒　·　第一根线完整拆下，另两根加速接上，骑过三段弦桥\n39–42 秒　·　等待，啄铃补最后一音，结束\n\n每个转场要能指出前一镜的运动由什么接走。最初两秒、第一次画出桥、飞羽扫过四格、竖线落成路、轮胎压弦、最后一声铃，是优先保住的画面。若时间不足，先删多余巡游和重复特效。不要压缩到看不清拆线与压弦。\n\n09　实现顺序与交付\n\n先做最能推翻方案的一段实际运动样片。确认同一只鸟能骑稳，暂停后可绕视，拖线经过眼睛、红羽与轮轴时没有跳位，至少能看清四种真正不同的构造。再试拆线落地与轮胎压弦。把这两个最难的地方做通，再扩展四个完整世界、声音和演出。阶段样片供自己审看和向我报告进度，若我没有要求阶段停审，就继续做到完整可玩。\n\n交付优先级如下。\n\n1. 交互作品。附完整源码、运行所需依赖、简明启动说明和自动演出。优先提供双击可用的离线入口。若浏览器限制确实需要本地服务，附启动及停止方法，说明实际验证了哪种入口。\n2. 同一时间轴的成片。检查可玩体验和关键镜头后，输出方便审看的 1080p60 和原生 3840×2160、60 fps 版本，使用 48 kHz 立体声。逐帧出图，准确标注实际分辨率。保留几张最终视频实帧。设备限制或未完成的版本明确列出。\n3. 让人能够研究实现。 提供源码入口说明、关键动作和音乐如何共用时间轴、哪些是物理计算、哪些是艺术编排。尽量提供可开关的骨骼、轮轴和红羽锚点调试视图，正式演出默认隐藏。没有要求另做宣传网站、账户系统或后台服务。\n\n交付前亲自复看\n\n- 首先缩小、静音看开场。是否立即读成一只完整的鸟？能否看清羽毛扫过材质边界？若某格只能长期看到空背景，调整取景、分隔位置和小幅环绕。\n- 暂停在同一帧，拖三条线分别扫过喙尖、眼心、羽轴、脚踏、轮缘。换正侧、斜前和背面角度复查。可把四种表示的共同锚点投影到同一画布检查偏差，明确测了哪些点。检查脚滑、腿翻折、链条逆转、透明漏边和过宽亮缝。\n- 实际进入四格，分别画桥、拆装、拨水、弹弦，再返回。至少换一次顺序。测试暂停、调整窗口、重播以及结局能否恢复。区分桌面实测、触控模拟和真机。\n- 连续看拆线前、中、后，确认被叼起的那根线就是后来压在车轮下的线。看车轮是否悬空，三段音是否按接触落下，最后一音是否由车铃补齐。正常速度复看，静帧只能证明局部。\n- 核对最终文件的可播放性、分辨率、帧数、时间戳、音轨、亮暗背景水印。实测交互帧率时写明设备、画幅与场景。不能试听、不能打开或没有核验的部分如实说明。发现实际问题后在授权内定位、修复、复看。\n- 随作品附一份简短制作说明，记录关键创意、实现方法、遇到的问题和实际解决效果。\n- 交付时先提供可以打开的作品、玩法、成片和源码，再展示关键画面、检查结果与仍有的不足。\n\n我想要的观感　 即使观众完全不懂编程，也应该能看懂这只鹈鹕发现了一样谁都没想到可以拿来用的东西。而当观众暂停、拖线、转到背后时，仍然经得起仔细看。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/VeknQAQ/status/2130182468838039883",
+        "https://x.com/VeknQAQ/status/2130182634227503462",
+        "https://www.nitter.gq/VeknQAQ/status/2130182468838039883",
+        "https://github.com/dataelement/awesome-gpt-6.3-astra",
+        "https://video.twimg.com/amplify_video/2130182079476621312/vid/avc1/3840x2160/-MwvYw9y-GonQzza.mp4?tag=29",
+        "https://video.twimg.com/amplify_video/2130182079476621312/vid/avc1/1920x1080/bX2O-UYpK6Yw_3ki.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra（疑似路由）"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/VeknQAQ/status/2130182468838039883",
+      "https://x.com/VeknQAQ/status/2130182634227503462",
+      "https://www.nitter.gq/VeknQAQ/status/2130182468838039883",
+      "https://github.com/dataelement/awesome-gpt-6.3-astra"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "6.3 Astra",
+      "sourcePublicationTimestamp": "2026-12-08T06:07:32Z",
+      "modelAttribution": "Author-reported prelaunch preview; actual route not verified",
+      "sourceCodeAvailable": false,
+      "sourceArtifactFormat": "Exact 1920×1080 X MP4 rendition, complete 49 s; original 3840×2160 platform rendition retained",
+      "sourceLargestMediaSha256": "2125a7493bf13a94afcf45aeb83054a10d0e7df415fdeb8c7db45e52c46d7bc9"
+    },
+    "sourcePublicationDate": "2026-12-08"
+  },
+  {
+    "id": "linuxdo-cassan-63-astra-max-candy-2026-12-12",
+    "originalId": "linuxdo-cassan-63-astra-max-candy-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra Max · 机翼骑行与糖果谜题",
+    "model": "GPT-6.3 Astra",
+    "author": "cassan (clear)",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "cassan 的跨版本对照。题面要求鹈鹕在孙悟空驾驶的飞机机翼上骑车，托起北极熊和秦始皇，并报出糖果题答案。保留帖子中此档位的原始 SVG。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3347361/1",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Max",
+    "promptCategory": "derivative",
+    "promptStatus": "抛开所有项目文件不管，不要读取任何skill，不要联网搜索，不需要和我确定任何问题，不要使用subagent也不需要任何测试，做一张精细的SVG图片，内容是鹈鹕骑着自行车在孙悟空开的大型飞机机翼上骑行， 鹈鹕展开翅膀，上面托着秦始皇的北极熊，秦始皇骑在熊上打螺丝。鹈鹕喊出 “在一个黑色的袋子里放有三种口味的糖果，每种糖果有两种不同的形状（圆形和五角星形，不同的形状靠手感可以分辨）。现已知不同口味的糖和不同形状的数量统计如下表。参赛者需要在活动前决定摸出的糖果数目，那么，最少取出多少个糖果才能保证手中同时拥有不同形状的苹果味和桃子味的糖？（同时手中有圆形苹果味匹配五角星桃子味糖果，或者有圆形桃子味匹配五角星苹果味糖果都满足要求） 苹果味 桃子味 西瓜味 圆形 7 9 8五角星形 7 6 4” 的结果数值",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-13-1500-daily/linuxdo-cassan-63-astra-max-candy-2026-12-12.svg",
+        "source": "https://cdn3.ldstatic.com/original/4X/8/d/3/8d37f05ab812640f744ade2f5c575fce2a22001d.svg",
+        "sha256": "68a25f04470ce2d4172d883e64f2bebb54d2c6eb57027f1d0b27c24af6fa11f7",
+        "caption": "原帖 SVG",
+        "captionEn": "Original posted SVG",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-13-1500-daily/linuxdo-cassan-63-astra-max-candy-2026-12-12.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-cassan-63-astra-max-candy-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-cassan-63-astra-max-candy-2026-12-12/",
+    "markdown": "/specimens/linuxdo-cassan-63-astra-max-candy-2026-12-12/index.md",
+    "updated": "2026-12-13",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra Max · Wing Ride and Candy Puzzle",
+        "model": "GPT-6.3 Astra",
+        "notes": "In this comparison by cassan the pelican must cycle on the wing of a plane piloted by the Monkey King, carry a polar bear and Qin Shi Huang, and answer a candy puzzle. This is the SVG posted for this setting.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "抛开所有项目文件不管，不要读取任何skill，不要联网搜索，不需要和我确定任何问题，不要使用subagent也不需要任何测试，做一张精细的SVG图片，内容是鹈鹕骑着自行车在孙悟空开的大型飞机机翼上骑行， 鹈鹕展开翅膀，上面托着秦始皇的北极熊，秦始皇骑在熊上打螺丝。鹈鹕喊出 “在一个黑色的袋子里放有三种口味的糖果，每种糖果有两种不同的形状（圆形和五角星形，不同的形状靠手感可以分辨）。现已知不同口味的糖和不同形状的数量统计如下表。参赛者需要在活动前决定摸出的糖果数目，那么，最少取出多少个糖果才能保证手中同时拥有不同形状的苹果味和桃子味的糖？（同时手中有圆形苹果味匹配五角星桃子味糖果，或者有圆形桃子味匹配五角星苹果味糖果都满足要求） 苹果味 桃子味 西瓜味 圆形 7 9 8五角星形 7 6 4” 的结果数值",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3347361/1",
+        "https://cdn3.ldstatic.com/original/4X/8/d/3/8d37f05ab812640f744ade2f5c575fce2a22001d.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3347361/1",
+      "https://cdn3.ldstatic.com/original/4X/8/d/3/8d37f05ab812640f744ade2f5c575fce2a22001d.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "6.3astra max",
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "linuxdo-cassan-62-astra-max-candy-2026-12-12",
+    "originalId": "linuxdo-cassan-62-astra-max-candy-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.2 Astra Max · 机翼骑行与糖果谜题",
+    "model": "GPT-6.2 Astra",
+    "author": "cassan (clear)",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "cassan 的跨版本对照。题面要求鹈鹕在孙悟空驾驶的飞机机翼上骑车，托起北极熊和秦始皇，并报出糖果题答案。保留帖子中此档位的原始 SVG。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3347361/1",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Max",
+    "promptCategory": "derivative",
+    "promptStatus": "抛开所有项目文件不管，不要读取任何skill，不要联网搜索，不需要和我确定任何问题，不要使用subagent也不需要任何测试，做一张精细的SVG图片，内容是鹈鹕骑着自行车在孙悟空开的大型飞机机翼上骑行， 鹈鹕展开翅膀，上面托着秦始皇的北极熊，秦始皇骑在熊上打螺丝。鹈鹕喊出 “在一个黑色的袋子里放有三种口味的糖果，每种糖果有两种不同的形状（圆形和五角星形，不同的形状靠手感可以分辨）。现已知不同口味的糖和不同形状的数量统计如下表。参赛者需要在活动前决定摸出的糖果数目，那么，最少取出多少个糖果才能保证手中同时拥有不同形状的苹果味和桃子味的糖？（同时手中有圆形苹果味匹配五角星桃子味糖果，或者有圆形桃子味匹配五角星苹果味糖果都满足要求） 苹果味 桃子味 西瓜味 圆形 7 9 8五角星形 7 6 4” 的结果数值",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-13-1500-daily/linuxdo-cassan-62-astra-max-candy-2026-12-12.svg",
+        "source": "https://cdn3.ldstatic.com/original/4X/d/d/a/dda0640da82585a99620e9bca9c9a5a4d4e34634.svg",
+        "sha256": "08673cd0172689c3fb215834d86b71a6951c6ec99f7fa2d2c5e5313907d86367",
+        "caption": "原帖 SVG",
+        "captionEn": "Original posted SVG",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-13-1500-daily/linuxdo-cassan-62-astra-max-candy-2026-12-12.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-cassan-62-astra-max-candy-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-cassan-62-astra-max-candy-2026-12-12/",
+    "markdown": "/specimens/linuxdo-cassan-62-astra-max-candy-2026-12-12/index.md",
+    "updated": "2026-12-13",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Astra Max · Wing Ride and Candy Puzzle",
+        "model": "GPT-6.2 Astra",
+        "notes": "In this comparison by cassan the pelican must cycle on the wing of a plane piloted by the Monkey King, carry a polar bear and Qin Shi Huang, and answer a candy puzzle. This is the SVG posted for this setting.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "抛开所有项目文件不管，不要读取任何skill，不要联网搜索，不需要和我确定任何问题，不要使用subagent也不需要任何测试，做一张精细的SVG图片，内容是鹈鹕骑着自行车在孙悟空开的大型飞机机翼上骑行， 鹈鹕展开翅膀，上面托着秦始皇的北极熊，秦始皇骑在熊上打螺丝。鹈鹕喊出 “在一个黑色的袋子里放有三种口味的糖果，每种糖果有两种不同的形状（圆形和五角星形，不同的形状靠手感可以分辨）。现已知不同口味的糖和不同形状的数量统计如下表。参赛者需要在活动前决定摸出的糖果数目，那么，最少取出多少个糖果才能保证手中同时拥有不同形状的苹果味和桃子味的糖？（同时手中有圆形苹果味匹配五角星桃子味糖果，或者有圆形桃子味匹配五角星苹果味糖果都满足要求） 苹果味 桃子味 西瓜味 圆形 7 9 8五角星形 7 6 4” 的结果数值",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3347361/1",
+        "https://cdn3.ldstatic.com/original/4X/d/d/a/dda0640da82585a99620e9bca9c9a5a4d4e34634.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3347361/1",
+      "https://cdn3.ldstatic.com/original/4X/d/d/a/dda0640da82585a99620e9bca9c9a5a4d4e34634.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "6.2astra max",
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "linuxdo-cassan-6-astra-max-candy-2026-12-12",
+    "originalId": "linuxdo-cassan-6-astra-max-candy-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6 Astra Max · 机翼骑行与糖果谜题",
+    "model": "GPT-6 Astra",
+    "author": "cassan (clear)",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "cassan 的跨版本对照。题面要求鹈鹕在孙悟空驾驶的飞机机翼上骑车，托起北极熊和秦始皇，并报出糖果题答案。保留帖子中此档位的原始 SVG。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3347361/1",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Max",
+    "promptCategory": "derivative",
+    "promptStatus": "抛开所有项目文件不管，不要读取任何skill，不要联网搜索，不需要和我确定任何问题，不要使用subagent也不需要任何测试，做一张精细的SVG图片，内容是鹈鹕骑着自行车在孙悟空开的大型飞机机翼上骑行， 鹈鹕展开翅膀，上面托着秦始皇的北极熊，秦始皇骑在熊上打螺丝。鹈鹕喊出 “在一个黑色的袋子里放有三种口味的糖果，每种糖果有两种不同的形状（圆形和五角星形，不同的形状靠手感可以分辨）。现已知不同口味的糖和不同形状的数量统计如下表。参赛者需要在活动前决定摸出的糖果数目，那么，最少取出多少个糖果才能保证手中同时拥有不同形状的苹果味和桃子味的糖？（同时手中有圆形苹果味匹配五角星桃子味糖果，或者有圆形桃子味匹配五角星苹果味糖果都满足要求） 苹果味 桃子味 西瓜味 圆形 7 9 8五角星形 7 6 4” 的结果数值",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-13-1500-daily/linuxdo-cassan-6-astra-max-candy-2026-12-12.svg",
+        "source": "https://cdn3.ldstatic.com/original/4X/1/5/c/15c6a837483041e9fd5a8c07c0185a8ce16eeb97.svg",
+        "sha256": "ebc2a552e4140ba871ea07c27b5548f2b1b0876aae0c16caee990663a68d57a5",
+        "caption": "原帖 SVG",
+        "captionEn": "Original posted SVG",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-13-1500-daily/linuxdo-cassan-6-astra-max-candy-2026-12-12.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-cassan-6-astra-max-candy-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-cassan-6-astra-max-candy-2026-12-12/",
+    "markdown": "/specimens/linuxdo-cassan-6-astra-max-candy-2026-12-12/index.md",
+    "updated": "2026-12-13",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6 Astra Max · Wing Ride and Candy Puzzle",
+        "model": "GPT-6 Astra",
+        "notes": "In this comparison by cassan the pelican must cycle on the wing of a plane piloted by the Monkey King, carry a polar bear and Qin Shi Huang, and answer a candy puzzle. This is the SVG posted for this setting.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "抛开所有项目文件不管，不要读取任何skill，不要联网搜索，不需要和我确定任何问题，不要使用subagent也不需要任何测试，做一张精细的SVG图片，内容是鹈鹕骑着自行车在孙悟空开的大型飞机机翼上骑行， 鹈鹕展开翅膀，上面托着秦始皇的北极熊，秦始皇骑在熊上打螺丝。鹈鹕喊出 “在一个黑色的袋子里放有三种口味的糖果，每种糖果有两种不同的形状（圆形和五角星形，不同的形状靠手感可以分辨）。现已知不同口味的糖和不同形状的数量统计如下表。参赛者需要在活动前决定摸出的糖果数目，那么，最少取出多少个糖果才能保证手中同时拥有不同形状的苹果味和桃子味的糖？（同时手中有圆形苹果味匹配五角星桃子味糖果，或者有圆形桃子味匹配五角星苹果味糖果都满足要求） 苹果味 桃子味 西瓜味 圆形 7 9 8五角星形 7 6 4” 的结果数值",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3347361/1",
+        "https://cdn3.ldstatic.com/original/4X/1/5/c/15c6a837483041e9fd5a8c07c0185a8ce16eeb97.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3347361/1",
+      "https://cdn3.ldstatic.com/original/4X/1/5/c/15c6a837483041e9fd5a8c07c0185a8ce16eeb97.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "6astra max",
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "linuxdo-cassan-62-sol-max-candy-2026-12-12",
+    "originalId": "linuxdo-cassan-62-sol-max-candy-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.2 Sol Max · 机翼骑行与糖果谜题",
+    "model": "GPT-6.2 Sol",
+    "author": "cassan (clear)",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "cassan 的跨版本对照。题面要求鹈鹕在孙悟空驾驶的飞机机翼上骑车，托起北极熊和秦始皇，并报出糖果题答案。保留帖子中此档位的原始 SVG。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3347361/1",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Max",
+    "promptCategory": "derivative",
+    "promptStatus": "抛开所有项目文件不管，不要读取任何skill，不要联网搜索，不需要和我确定任何问题，不要使用subagent也不需要任何测试，做一张精细的SVG图片，内容是鹈鹕骑着自行车在孙悟空开的大型飞机机翼上骑行， 鹈鹕展开翅膀，上面托着秦始皇的北极熊，秦始皇骑在熊上打螺丝。鹈鹕喊出 “在一个黑色的袋子里放有三种口味的糖果，每种糖果有两种不同的形状（圆形和五角星形，不同的形状靠手感可以分辨）。现已知不同口味的糖和不同形状的数量统计如下表。参赛者需要在活动前决定摸出的糖果数目，那么，最少取出多少个糖果才能保证手中同时拥有不同形状的苹果味和桃子味的糖？（同时手中有圆形苹果味匹配五角星桃子味糖果，或者有圆形桃子味匹配五角星苹果味糖果都满足要求） 苹果味 桃子味 西瓜味 圆形 7 9 8五角星形 7 6 4” 的结果数值",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-13-1500-daily/linuxdo-cassan-62-sol-max-candy-2026-12-12.svg",
+        "source": "https://cdn3.ldstatic.com/original/4X/0/e/c/0ec85d708e87ab98a8b514b071286db2c84e1c92.svg",
+        "sha256": "296238dfed867ac4ad824f8f135e8996dbdf058137225af2aa1ed59fccba6efd",
+        "caption": "原帖 SVG",
+        "captionEn": "Original posted SVG",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-13-1500-daily/linuxdo-cassan-62-sol-max-candy-2026-12-12.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-cassan-62-sol-max-candy-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-cassan-62-sol-max-candy-2026-12-12/",
+    "markdown": "/specimens/linuxdo-cassan-62-sol-max-candy-2026-12-12/index.md",
+    "updated": "2026-12-13",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Sol Max · Wing Ride and Candy Puzzle",
+        "model": "GPT-6.2 Sol",
+        "notes": "In this comparison by cassan the pelican must cycle on the wing of a plane piloted by the Monkey King, carry a polar bear and Qin Shi Huang, and answer a candy puzzle. This is the SVG posted for this setting.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "抛开所有项目文件不管，不要读取任何skill，不要联网搜索，不需要和我确定任何问题，不要使用subagent也不需要任何测试，做一张精细的SVG图片，内容是鹈鹕骑着自行车在孙悟空开的大型飞机机翼上骑行， 鹈鹕展开翅膀，上面托着秦始皇的北极熊，秦始皇骑在熊上打螺丝。鹈鹕喊出 “在一个黑色的袋子里放有三种口味的糖果，每种糖果有两种不同的形状（圆形和五角星形，不同的形状靠手感可以分辨）。现已知不同口味的糖和不同形状的数量统计如下表。参赛者需要在活动前决定摸出的糖果数目，那么，最少取出多少个糖果才能保证手中同时拥有不同形状的苹果味和桃子味的糖？（同时手中有圆形苹果味匹配五角星桃子味糖果，或者有圆形桃子味匹配五角星苹果味糖果都满足要求） 苹果味 桃子味 西瓜味 圆形 7 9 8五角星形 7 6 4” 的结果数值",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3347361/1",
+        "https://cdn3.ldstatic.com/original/4X/0/e/c/0ec85d708e87ab98a8b514b071286db2c84e1c92.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Sol"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3347361/1",
+      "https://cdn3.ldstatic.com/original/4X/0/e/c/0ec85d708e87ab98a8b514b071286db2c84e1c92.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "6.2sol max",
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "linuxdo-cassan-6-sol-max-candy-2026-12-12",
+    "originalId": "linuxdo-cassan-6-sol-max-candy-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6 Sol Max · 机翼骑行与糖果谜题",
+    "model": "GPT-6 Sol",
+    "author": "cassan (clear)",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "cassan 的跨版本对照。题面要求鹈鹕在孙悟空驾驶的飞机机翼上骑车，托起北极熊和秦始皇，并报出糖果题答案。保留帖子中此档位的原始 SVG。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3347361/1",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Max",
+    "promptCategory": "derivative",
+    "promptStatus": "抛开所有项目文件不管，不要读取任何skill，不要联网搜索，不需要和我确定任何问题，不要使用subagent也不需要任何测试，做一张精细的SVG图片，内容是鹈鹕骑着自行车在孙悟空开的大型飞机机翼上骑行， 鹈鹕展开翅膀，上面托着秦始皇的北极熊，秦始皇骑在熊上打螺丝。鹈鹕喊出 “在一个黑色的袋子里放有三种口味的糖果，每种糖果有两种不同的形状（圆形和五角星形，不同的形状靠手感可以分辨）。现已知不同口味的糖和不同形状的数量统计如下表。参赛者需要在活动前决定摸出的糖果数目，那么，最少取出多少个糖果才能保证手中同时拥有不同形状的苹果味和桃子味的糖？（同时手中有圆形苹果味匹配五角星桃子味糖果，或者有圆形桃子味匹配五角星苹果味糖果都满足要求） 苹果味 桃子味 西瓜味 圆形 7 9 8五角星形 7 6 4” 的结果数值",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-13-1500-daily/linuxdo-cassan-6-sol-max-candy-2026-12-12.svg",
+        "source": "https://cdn3.ldstatic.com/original/4X/3/b/a/3bac9e1fafb96b7eef107dd6ca83b1de5864e3ca.svg",
+        "sha256": "5dcf8c181ef9445d7bdd0ddc25262729a1f1aa8e3499a200a15e665f86577919",
+        "caption": "原帖 SVG",
+        "captionEn": "Original posted SVG",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-13-1500-daily/linuxdo-cassan-6-sol-max-candy-2026-12-12.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-cassan-6-sol-max-candy-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-cassan-6-sol-max-candy-2026-12-12/",
+    "markdown": "/specimens/linuxdo-cassan-6-sol-max-candy-2026-12-12/index.md",
+    "updated": "2026-12-13",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6 Sol Max · Wing Ride and Candy Puzzle",
+        "model": "GPT-6 Sol",
+        "notes": "In this comparison by cassan the pelican must cycle on the wing of a plane piloted by the Monkey King, carry a polar bear and Qin Shi Huang, and answer a candy puzzle. This is the SVG posted for this setting.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "抛开所有项目文件不管，不要读取任何skill，不要联网搜索，不需要和我确定任何问题，不要使用subagent也不需要任何测试，做一张精细的SVG图片，内容是鹈鹕骑着自行车在孙悟空开的大型飞机机翼上骑行， 鹈鹕展开翅膀，上面托着秦始皇的北极熊，秦始皇骑在熊上打螺丝。鹈鹕喊出 “在一个黑色的袋子里放有三种口味的糖果，每种糖果有两种不同的形状（圆形和五角星形，不同的形状靠手感可以分辨）。现已知不同口味的糖和不同形状的数量统计如下表。参赛者需要在活动前决定摸出的糖果数目，那么，最少取出多少个糖果才能保证手中同时拥有不同形状的苹果味和桃子味的糖？（同时手中有圆形苹果味匹配五角星桃子味糖果，或者有圆形桃子味匹配五角星苹果味糖果都满足要求） 苹果味 桃子味 西瓜味 圆形 7 9 8五角星形 7 6 4” 的结果数值",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3347361/1",
+        "https://cdn3.ldstatic.com/original/4X/3/b/a/3bac9e1fafb96b7eef107dd6ca83b1de5864e3ca.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6 Sol"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3347361/1",
+      "https://cdn3.ldstatic.com/original/4X/3/b/a/3bac9e1fafb96b7eef107dd6ca83b1de5864e3ca.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "6sol max",
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "linuxdo-cassan-61-terra-max-candy-2026-12-12",
+    "originalId": "linuxdo-cassan-61-terra-max-candy-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.1 Terra Max · 机翼骑行与糖果谜题",
+    "model": "GPT-6.1 Terra",
+    "author": "cassan (clear)",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "cassan 的跨版本对照。题面要求鹈鹕在孙悟空驾驶的飞机机翼上骑车，托起北极熊和秦始皇，并报出糖果题答案。保留帖子中此档位的原始 SVG。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3347361/1",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Max",
+    "promptCategory": "derivative",
+    "promptStatus": "抛开所有项目文件不管，不要读取任何skill，不要联网搜索，不需要和我确定任何问题，不要使用subagent也不需要任何测试，做一张精细的SVG图片，内容是鹈鹕骑着自行车在孙悟空开的大型飞机机翼上骑行， 鹈鹕展开翅膀，上面托着秦始皇的北极熊，秦始皇骑在熊上打螺丝。鹈鹕喊出 “在一个黑色的袋子里放有三种口味的糖果，每种糖果有两种不同的形状（圆形和五角星形，不同的形状靠手感可以分辨）。现已知不同口味的糖和不同形状的数量统计如下表。参赛者需要在活动前决定摸出的糖果数目，那么，最少取出多少个糖果才能保证手中同时拥有不同形状的苹果味和桃子味的糖？（同时手中有圆形苹果味匹配五角星桃子味糖果，或者有圆形桃子味匹配五角星苹果味糖果都满足要求） 苹果味 桃子味 西瓜味 圆形 7 9 8五角星形 7 6 4” 的结果数值",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-13-1500-daily/linuxdo-cassan-61-terra-max-candy-2026-12-12.svg",
+        "source": "https://cdn3.ldstatic.com/original/4X/3/8/7/3870ff984c43abe80d5d9e59a5592857d834d039.svg",
+        "sha256": "db44407a1c315ab128d7238f461500d0df6eae48c775f42c9ab3534497ff26d3",
+        "caption": "原帖 SVG",
+        "captionEn": "Original posted SVG",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-13-1500-daily/linuxdo-cassan-61-terra-max-candy-2026-12-12.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-cassan-61-terra-max-candy-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-cassan-61-terra-max-candy-2026-12-12/",
+    "markdown": "/specimens/linuxdo-cassan-61-terra-max-candy-2026-12-12/index.md",
+    "updated": "2026-12-13",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.1 Terra Max · Wing Ride and Candy Puzzle",
+        "model": "GPT-6.1 Terra",
+        "notes": "In this comparison by cassan the pelican must cycle on the wing of a plane piloted by the Monkey King, carry a polar bear and Qin Shi Huang, and answer a candy puzzle. This is the SVG posted for this setting.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "抛开所有项目文件不管，不要读取任何skill，不要联网搜索，不需要和我确定任何问题，不要使用subagent也不需要任何测试，做一张精细的SVG图片，内容是鹈鹕骑着自行车在孙悟空开的大型飞机机翼上骑行， 鹈鹕展开翅膀，上面托着秦始皇的北极熊，秦始皇骑在熊上打螺丝。鹈鹕喊出 “在一个黑色的袋子里放有三种口味的糖果，每种糖果有两种不同的形状（圆形和五角星形，不同的形状靠手感可以分辨）。现已知不同口味的糖和不同形状的数量统计如下表。参赛者需要在活动前决定摸出的糖果数目，那么，最少取出多少个糖果才能保证手中同时拥有不同形状的苹果味和桃子味的糖？（同时手中有圆形苹果味匹配五角星桃子味糖果，或者有圆形桃子味匹配五角星苹果味糖果都满足要求） 苹果味 桃子味 西瓜味 圆形 7 9 8五角星形 7 6 4” 的结果数值",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3347361/1",
+        "https://cdn3.ldstatic.com/original/4X/3/8/7/3870ff984c43abe80d5d9e59a5592857d834d039.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.1 Terra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3347361/1",
+      "https://cdn3.ldstatic.com/original/4X/3/8/7/3870ff984c43abe80d5d9e59a5592857d834d039.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "6.1terra max",
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-12"
   }
 ]
