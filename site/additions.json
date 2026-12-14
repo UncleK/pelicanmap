@@ -424688,5 +424688,426 @@
       "sourceCodeAvailable": true
     },
     "sourcePublicationDate": "2026-12-12"
+  },
+  {
+    "id": "github-johnsontamiwt-astra63-coastal-ride-2026-12-12",
+    "originalId": "github-johnsontamiwt-astra63-coastal-ride-2026-12-12",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · 塘鵝的海岸單車遊",
+    "model": "GPT-6.3 Astra",
+    "author": "johnsontamiwt",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "notes": "作者称用相同提示词让 GPT-6.3 Astra 重做。红帽鹈鹕沿海岸骑行，灯塔和帆船从身后掠过。作者标注时长 16 秒，日期取自 HTML 提交。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/johnsontamiwt/pelican_bike_test/blob/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e/README.md",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-14-1500-daily/github-johnsontamiwt-astra63-coastal-ride-2026-12-12-frame.png",
+        "source": "https://raw.githubusercontent.com/johnsontamiwt/pelican_bike_test/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e/index.html",
+        "sha256": "4000167a53c725985c6313f2b506d01d583fdf390e81f7cb0cb9c7ae295c34b8",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "83f3a4980263c92e173dd82075ff471326653b65675d1e80ef484db90359adca",
+          "frameSha256": "4000167a53c725985c6313f2b506d01d583fdf390e81f7cb0cb9c7ae295c34b8",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact-WebGL"
+        },
+        "caption": "原始 HTML 在隔离浏览器中的运行截帧",
+        "captionEn": "Frame captured from the original HTML in an isolated browser",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-14-1500-daily/github-johnsontamiwt-astra63-coastal-ride-2026-12-12-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/johnsontamiwt/pelican_bike_test/blob/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e/index.html",
+    "path": "/specimens/github-johnsontamiwt-astra63-coastal-ride-2026-12-12/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-johnsontamiwt-astra63-coastal-ride-2026-12-12/",
+    "markdown": "/specimens/github-johnsontamiwt-astra63-coastal-ride-2026-12-12/index.md",
+    "updated": "2026-12-14",
+    "rights": "保留 johnsontamiwt 署名与出处。原作未注明独立许可，内嵌 Three.js 许可随原件保留。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · A Pelican’s Day Out",
+        "model": "GPT-6.3 Astra",
+        "notes": "The creator reports rerunning the same prompt with GPT-6.3 Astra. A pelican in a red cap rides along the coast past a lighthouse and sailboats. The creator lists a duration of 16 seconds. Date follows the HTML commit.",
+        "rights": "Credit to johnsontamiwt. No separate project license stated. The embedded Three.js license is preserved.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/johnsontamiwt/pelican_bike_test/blob/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e/README.md",
+        "https://github.com/johnsontamiwt/pelican_bike_test/blob/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e/index.html",
+        "https://github.com/johnsontamiwt/pelican_bike_test/commit/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e",
+        "https://raw.githubusercontent.com/johnsontamiwt/pelican_bike_test/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e/index.html",
+        "https://youtu.be/XULPx8z1tVM"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/johnsontamiwt/pelican_bike_test/blob/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e/README.md",
+      "https://github.com/johnsontamiwt/pelican_bike_test/blob/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e/index.html",
+      "https://github.com/johnsontamiwt/pelican_bike_test/commit/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e",
+      "https://raw.githubusercontent.com/johnsontamiwt/pelican_bike_test/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e/index.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3 Astra",
+      "sourcePublicationTimestamp": "2026-12-12T15:11:41Z",
+      "sourceArtifactFormat": "single-file Three.js WebGL HTML",
+      "sourceCommit": "20ea26ec5ede7ccd90f509e891fc14d765ab5a2e"
+    },
+    "sourcePublicationDate": "2026-12-12",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/johnsontamiwt/pelican_bike_test/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e/index.html",
+      "sourceHtmlSha256": "83f3a4980263c92e173dd82075ff471326653b65675d1e80ef484db90359adca",
+      "frameSha256": "4000167a53c725985c6313f2b506d01d583fdf390e81f7cb0cb9c7ae295c34b8",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact-WebGL"
+    }
+  },
+  {
+    "id": "linuxdo-brelove-huihui-qwen4-oq6e-sunset-2026-12-13",
+    "originalId": "linuxdo-brelove-huihui-qwen4-oq6e-sunset-2026-12-13",
+    "kind": "timeline",
+    "title": "Huihui-Qwen4-35B-A3B-abliterated-oQ6e-mtp · 落日海岸骑行",
+    "model": "mix-community/Huihui-Qwen4-35B-A3B-abliterated-oQ6e-mtp",
+    "author": "BreLove (BretLove)",
+    "date": "2026-12-13",
+    "month": "2026-12",
+    "notes": "BreLove 以同一 HTML 与 SVG 动画题面比较四次首轮输出，重点观察脚与踏板的联动。保留作者发布的缩略动图，未取得 HTML 源文件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3354597/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "extra High",
+    "promptCategory": "classic",
+    "promptStatus": "Create a single, self-contained HTML file containing a detailed and visually beautiful SVG animation of a pelican riding a vintage bicycle along a coastal road at sunset.\n\nRequirements:\n  * Anatomically recognizable pelican with detailed feathers, a long bill, and a throat pouch.\n  * Mechanically accurate bicycle with frame, spokes, pedals, crank, chain, and handlebars.\n  * The pelican’s feet must follow the rotating pedals.\n  * Both wheels must rotate naturally.\n  * Moving scenery with parallax effects.\n  * Smooth, seamless looping animation.\n  * High-quality lighting, shadows, and artistic composition.\n  * No external images, libraries, fonts, or other dependencies.\n  * Output only the complete HTML code.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-14-1500-daily/linuxdo-brelove-huihui-qwen4-oq6e-sunset-2026-12-13.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/a/b/f/abf42ed8216b7d17f2bed6f119649c441e6b9f6c.webp",
+        "sha256": "74651989c32f4109349d480632b6f73048a160c0695081d4262543aeabf1f3d6",
+        "caption": "原帖动图",
+        "captionEn": "Animation as posted",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-14-1500-daily/linuxdo-brelove-huihui-qwen4-oq6e-sunset-2026-12-13.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-brelove-huihui-qwen4-oq6e-sunset-2026-12-13/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-brelove-huihui-qwen4-oq6e-sunset-2026-12-13/",
+    "markdown": "/specimens/linuxdo-brelove-huihui-qwen4-oq6e-sunset-2026-12-13/index.md",
+    "updated": "2026-12-14",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "Huihui-Qwen4-35B-A3B-abliterated-oQ6e-mtp · Sunset Coast Ride",
+        "model": "mix-community/Huihui-Qwen4-35B-A3B-abliterated-oQ6e-mtp",
+        "notes": "BreLove compared four first attempts on the same HTML and SVG animation prompt, focusing on foot and pedal synchronization. This is the posted downsized animation. The HTML was unavailable.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "Create a single, self-contained HTML file containing a detailed and visually beautiful SVG animation of a pelican riding a vintage bicycle along a coastal road at sunset.\n\nRequirements:\n  * Anatomically recognizable pelican with detailed feathers, a long bill, and a throat pouch.\n  * Mechanically accurate bicycle with frame, spokes, pedals, crank, chain, and handlebars.\n  * The pelican’s feet must follow the rotating pedals.\n  * Both wheels must rotate naturally.\n  * Moving scenery with parallax effects.\n  * Smooth, seamless looping animation.\n  * High-quality lighting, shadows, and artistic composition.\n  * No external images, libraries, fonts, or other dependencies.\n  * Output only the complete HTML code.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3354597/1",
+        "https://linux.do/t/topic/3354597/4",
+        "https://cdn3.ldstatic.com/original/4X/a/b/f/abf42ed8216b7d17f2bed6f119649c441e6b9f6c.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "mix-community/Huihui-Qwen4-35B-A3B-abliterated-oQ6e-mtp"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3354597/1",
+      "https://linux.do/t/topic/3354597/4"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "mix-community/Huihui-Qwen4-35B-A3B-abliterated-oQ6e-mtp",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-13"
+  },
+  {
+    "id": "linuxdo-brelove-nokeepai-qwen4-6bit-sunset-2026-12-13",
+    "originalId": "linuxdo-brelove-nokeepai-qwen4-6bit-sunset-2026-12-13",
+    "kind": "timeline",
+    "title": "Qwen4-35B-A3B-Unbound-MLX-6bit · 落日海岸骑行",
+    "model": "nokeepai/Qwen4-35B-A3B-Unbound-MLX-6bit",
+    "author": "BreLove (BretLove)",
+    "date": "2026-12-13",
+    "month": "2026-12",
+    "notes": "BreLove 以同一 HTML 与 SVG 动画题面比较四次首轮输出，重点观察脚与踏板的联动。保留作者发布的缩略动图，未取得 HTML 源文件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3354597/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "extra High",
+    "promptCategory": "classic",
+    "promptStatus": "Create a single, self-contained HTML file containing a detailed and visually beautiful SVG animation of a pelican riding a vintage bicycle along a coastal road at sunset.\n\nRequirements:\n  * Anatomically recognizable pelican with detailed feathers, a long bill, and a throat pouch.\n  * Mechanically accurate bicycle with frame, spokes, pedals, crank, chain, and handlebars.\n  * The pelican’s feet must follow the rotating pedals.\n  * Both wheels must rotate naturally.\n  * Moving scenery with parallax effects.\n  * Smooth, seamless looping animation.\n  * High-quality lighting, shadows, and artistic composition.\n  * No external images, libraries, fonts, or other dependencies.\n  * Output only the complete HTML code.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-14-1500-daily/linuxdo-brelove-nokeepai-qwen4-6bit-sunset-2026-12-13.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/3/6/6/3668550a1f5549311dcb99a174902a17d815455b.webp",
+        "sha256": "389abafaeb1f2baa1381258724016350487983ccbb4eaf4af50ba11a1dc11c62",
+        "caption": "原帖动图",
+        "captionEn": "Animation as posted",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-14-1500-daily/linuxdo-brelove-nokeepai-qwen4-6bit-sunset-2026-12-13.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-brelove-nokeepai-qwen4-6bit-sunset-2026-12-13/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-brelove-nokeepai-qwen4-6bit-sunset-2026-12-13/",
+    "markdown": "/specimens/linuxdo-brelove-nokeepai-qwen4-6bit-sunset-2026-12-13/index.md",
+    "updated": "2026-12-14",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-35B-A3B-Unbound-MLX-6bit · Sunset Coast Ride",
+        "model": "nokeepai/Qwen4-35B-A3B-Unbound-MLX-6bit",
+        "notes": "BreLove compared four first attempts on the same HTML and SVG animation prompt, focusing on foot and pedal synchronization. This is the posted downsized animation. The HTML was unavailable.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "Create a single, self-contained HTML file containing a detailed and visually beautiful SVG animation of a pelican riding a vintage bicycle along a coastal road at sunset.\n\nRequirements:\n  * Anatomically recognizable pelican with detailed feathers, a long bill, and a throat pouch.\n  * Mechanically accurate bicycle with frame, spokes, pedals, crank, chain, and handlebars.\n  * The pelican’s feet must follow the rotating pedals.\n  * Both wheels must rotate naturally.\n  * Moving scenery with parallax effects.\n  * Smooth, seamless looping animation.\n  * High-quality lighting, shadows, and artistic composition.\n  * No external images, libraries, fonts, or other dependencies.\n  * Output only the complete HTML code.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3354597/1",
+        "https://linux.do/t/topic/3354597/4",
+        "https://cdn3.ldstatic.com/original/4X/3/6/6/3668550a1f5549311dcb99a174902a17d815455b.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "nokeepai/Qwen4-35B-A3B-Unbound-MLX-6bit"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3354597/1",
+      "https://linux.do/t/topic/3354597/4"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "nokeepai/Qwen4-35B-A3B-Unbound-MLX-6bit",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-13"
+  },
+  {
+    "id": "linuxdo-brelove-qwen4-4bit-sunset-2026-12-13",
+    "originalId": "linuxdo-brelove-qwen4-4bit-sunset-2026-12-13",
+    "kind": "timeline",
+    "title": "Qwen4-4bit · 落日海岸骑行",
+    "model": "Qwen4-4bit",
+    "author": "BreLove (BretLove)",
+    "date": "2026-12-13",
+    "month": "2026-12",
+    "notes": "BreLove 以同一 HTML 与 SVG 动画题面比较四次首轮输出，重点观察脚与踏板的联动。保留作者发布的缩略动图，未取得 HTML 源文件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3354597/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "extra High",
+    "promptCategory": "classic",
+    "promptStatus": "Create a single, self-contained HTML file containing a detailed and visually beautiful SVG animation of a pelican riding a vintage bicycle along a coastal road at sunset.\n\nRequirements:\n  * Anatomically recognizable pelican with detailed feathers, a long bill, and a throat pouch.\n  * Mechanically accurate bicycle with frame, spokes, pedals, crank, chain, and handlebars.\n  * The pelican’s feet must follow the rotating pedals.\n  * Both wheels must rotate naturally.\n  * Moving scenery with parallax effects.\n  * Smooth, seamless looping animation.\n  * High-quality lighting, shadows, and artistic composition.\n  * No external images, libraries, fonts, or other dependencies.\n  * Output only the complete HTML code.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-14-1500-daily/linuxdo-brelove-qwen4-4bit-sunset-2026-12-13.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/e/a/0/ea005b49d240de6e676232ee5d4ab8ff1fd78a84.webp",
+        "sha256": "5a432bed085594f604f5c3df3ffede8dce0ee295ac2dd705f4242e786bc9937d",
+        "caption": "原帖动图",
+        "captionEn": "Animation as posted",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-14-1500-daily/linuxdo-brelove-qwen4-4bit-sunset-2026-12-13.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-brelove-qwen4-4bit-sunset-2026-12-13/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-brelove-qwen4-4bit-sunset-2026-12-13/",
+    "markdown": "/specimens/linuxdo-brelove-qwen4-4bit-sunset-2026-12-13/index.md",
+    "updated": "2026-12-14",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen4-4bit · Sunset Coast Ride",
+        "model": "Qwen4-4bit",
+        "notes": "BreLove compared four first attempts on the same HTML and SVG animation prompt, focusing on foot and pedal synchronization. This is the posted downsized animation. The HTML was unavailable.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "Create a single, self-contained HTML file containing a detailed and visually beautiful SVG animation of a pelican riding a vintage bicycle along a coastal road at sunset.\n\nRequirements:\n  * Anatomically recognizable pelican with detailed feathers, a long bill, and a throat pouch.\n  * Mechanically accurate bicycle with frame, spokes, pedals, crank, chain, and handlebars.\n  * The pelican’s feet must follow the rotating pedals.\n  * Both wheels must rotate naturally.\n  * Moving scenery with parallax effects.\n  * Smooth, seamless looping animation.\n  * High-quality lighting, shadows, and artistic composition.\n  * No external images, libraries, fonts, or other dependencies.\n  * Output only the complete HTML code.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3354597/1",
+        "https://linux.do/t/topic/3354597/4",
+        "https://cdn3.ldstatic.com/original/4X/e/a/0/ea005b49d240de6e676232ee5d4ab8ff1fd78a84.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen4-4bit"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3354597/1",
+      "https://linux.do/t/topic/3354597/4"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen4-4bit",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-13"
+  },
+  {
+    "id": "linuxdo-brelove-gpt-62-astra-sunset-2026-12-13",
+    "originalId": "linuxdo-brelove-gpt-62-astra-sunset-2026-12-13",
+    "kind": "timeline",
+    "title": "GPT-6.2 Astra · 落日海岸骑行",
+    "model": "GPT-6.2 Astra",
+    "author": "BreLove (BretLove)",
+    "date": "2026-12-13",
+    "month": "2026-12",
+    "notes": "BreLove 以同一 HTML 与 SVG 动画题面比较四次首轮输出，重点观察脚与踏板的联动。保留作者发布的缩略动图，未取得 HTML 源文件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3354597/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "xhigh",
+    "promptCategory": "classic",
+    "promptStatus": "Create a single, self-contained HTML file containing a detailed and visually beautiful SVG animation of a pelican riding a vintage bicycle along a coastal road at sunset.\n\nRequirements:\n  * Anatomically recognizable pelican with detailed feathers, a long bill, and a throat pouch.\n  * Mechanically accurate bicycle with frame, spokes, pedals, crank, chain, and handlebars.\n  * The pelican’s feet must follow the rotating pedals.\n  * Both wheels must rotate naturally.\n  * Moving scenery with parallax effects.\n  * Smooth, seamless looping animation.\n  * High-quality lighting, shadows, and artistic composition.\n  * No external images, libraries, fonts, or other dependencies.\n  * Output only the complete HTML code.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-14-1500-daily/linuxdo-brelove-gpt-62-astra-sunset-2026-12-13.gif",
+        "source": "https://cdn3.ldstatic.com/original/4X/5/8/0/580a48b5e5ffaf14e4ed50a74b0b12bd270cce1c.gif",
+        "sha256": "1aa14631f099dc5688c5e87be4c1d40b44a5ab5ad3111a193c48430e4d1f4bf0",
+        "caption": "原帖动图",
+        "captionEn": "Animation as posted",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-14-1500-daily/linuxdo-brelove-gpt-62-astra-sunset-2026-12-13.gif",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-brelove-gpt-62-astra-sunset-2026-12-13/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-brelove-gpt-62-astra-sunset-2026-12-13/",
+    "markdown": "/specimens/linuxdo-brelove-gpt-62-astra-sunset-2026-12-13/index.md",
+    "updated": "2026-12-14",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Astra · Sunset Coast Ride",
+        "model": "GPT-6.2 Astra",
+        "notes": "BreLove compared four first attempts on the same HTML and SVG animation prompt, focusing on foot and pedal synchronization. This is the posted downsized animation. The HTML was unavailable.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "Create a single, self-contained HTML file containing a detailed and visually beautiful SVG animation of a pelican riding a vintage bicycle along a coastal road at sunset.\n\nRequirements:\n  * Anatomically recognizable pelican with detailed feathers, a long bill, and a throat pouch.\n  * Mechanically accurate bicycle with frame, spokes, pedals, crank, chain, and handlebars.\n  * The pelican’s feet must follow the rotating pedals.\n  * Both wheels must rotate naturally.\n  * Moving scenery with parallax effects.\n  * Smooth, seamless looping animation.\n  * High-quality lighting, shadows, and artistic composition.\n  * No external images, libraries, fonts, or other dependencies.\n  * Output only the complete HTML code.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3354597/1",
+        "https://linux.do/t/topic/3354597/4",
+        "https://cdn3.ldstatic.com/original/4X/5/8/0/580a48b5e5ffaf14e4ed50a74b0b12bd270cce1c.gif"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3354597/1",
+      "https://linux.do/t/topic/3354597/4"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.2 Astra",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-13"
   }
 ]

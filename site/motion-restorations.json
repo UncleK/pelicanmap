@@ -1369,5 +1369,16 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-12-astra63-featured/interactive/neon-runtime.json",
     "safety": "Exact HTML member from the checksummed public ZIP. Only pinned jsDelivr Three.js r170 JavaScript, fully archived with 14 module hashes and MIT license. Verified outdoors render, weather, view and boost in isolated Chromium with the complete pinned dependency set and all other networking denied."
+  },
+  "github-johnsontamiwt-astra63-coastal-ride-2026-12-12": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/johnsontamiwt/pelican_bike_test/blob/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e/README.md",
+    "sourceCodeUrl": "https://github.com/johnsontamiwt/pelican_bike_test/blob/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-johnsontamiwt-astra63-coastal-ride-2026-12-12/",
+    "sha256": "83f3a4980263c92e173dd82075ff471326653b65675d1e80ef484db90359adca",
+    "sourceBytes": 576012,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-14-1500-daily/interactive/runtime.json",
+    "safety": "Bundled Three.js with MIT notice. Isolated cross-origin iframe, two frames differ, no external network attempts or browser errors. Playback, sound and fullscreen controls only."
   }
 }

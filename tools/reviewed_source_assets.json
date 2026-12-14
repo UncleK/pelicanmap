@@ -42514,5 +42514,65 @@
         "model": "GPT-6.1 Terra"
       }
     ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-14-1500-daily/interactive/index.html",
+    "sha256": "83f3a4980263c92e173dd82075ff471326653b65675d1e80ef484db90359adca",
+    "bytes": 576012,
+    "url": "https://raw.githubusercontent.com/johnsontamiwt/pelican_bike_test/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e/index.html",
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/johnsontamiwt/pelican_bike_test/blob/20ea26ec5ede7ccd90f509e891fc14d765ab5a2e/README.md",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/a/b/f/abf42ed8216b7d17f2bed6f119649c441e6b9f6c.webp",
+    "path": "pelican-archive/research/2026-12-14-1500-daily/svg/abf42ed8216b7d17f2bed6f119649c441e6b9f6c.webp",
+    "sha256": "74651989c32f4109349d480632b6f73048a160c0695081d4262543aeabf1f3d6",
+    "bytes": 3418500,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3354597/1",
+        "model": "mix-community/Huihui-Qwen4-35B-A3B-abliterated-oQ6e-mtp"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/3/6/6/3668550a1f5549311dcb99a174902a17d815455b.webp",
+    "path": "pelican-archive/research/2026-12-14-1500-daily/svg/3668550a1f5549311dcb99a174902a17d815455b.webp",
+    "sha256": "389abafaeb1f2baa1381258724016350487983ccbb4eaf4af50ba11a1dc11c62",
+    "bytes": 3661014,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3354597/1",
+        "model": "nokeepai/Qwen4-35B-A3B-Unbound-MLX-6bit"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/e/a/0/ea005b49d240de6e676232ee5d4ab8ff1fd78a84.webp",
+    "path": "pelican-archive/research/2026-12-14-1500-daily/svg/ea005b49d240de6e676232ee5d4ab8ff1fd78a84.webp",
+    "sha256": "5a432bed085594f604f5c3df3ffede8dce0ee295ac2dd705f4242e786bc9937d",
+    "bytes": 3322286,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3354597/1",
+        "model": "Qwen4-4bit"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/5/8/0/580a48b5e5ffaf14e4ed50a74b0b12bd270cce1c.gif",
+    "path": "pelican-archive/research/2026-12-14-1500-daily/svg/580a48b5e5ffaf14e4ed50a74b0b12bd270cce1c.gif",
+    "sha256": "1aa14631f099dc5688c5e87be4c1d40b44a5ab5ad3111a193c48430e4d1f4bf0",
+    "bytes": 3565477,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3354597/1",
+        "model": "GPT-6.2 Astra"
+      }
+    ]
   }
 ]
