@@ -1380,5 +1380,49 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-14-1500-daily/interactive/runtime.json",
     "safety": "Bundled Three.js with MIT notice. Isolated cross-origin iframe, two frames differ, no external network attempts or browser errors. Playback, sound and fullscreen controls only."
+  },
+  "linuxdo-mrchen-hero-ds1214-2d-2026-12-14": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3362318/1",
+    "sourceCodeUrl": "https://summer-disk-3930.chjwlive247.workers.dev/works/deepseek-v4-1-1214/pelican2d",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-mrchen-hero-ds1214-2d-2026-12-14/",
+    "sha256": "2768b12a01a04c1c8f087ea7e212df615de70be702e25ba4a03c323d33a43f97",
+    "sourceBytes": 24353,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-15-1500-daily/motion/0runtime.json",
+    "safety": "Sandboxed cross-origin frame, distinct captures, no network attempts or errors."
+  },
+  "linuxdo-dewsage-neon-diamond-2026-12-14": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3361508/10",
+    "sourceCodeUrl": "https://tihu.lyntrix.ccwu.cc/pelican_diamond_bicycle",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-dewsage-neon-diamond-2026-12-14/",
+    "sha256": "8b587cedfa14436e36bff437a36f94995ebb0044b1a2a9b19058b3d5bb62fa4d",
+    "sourceBytes": 663106,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-15-1500-daily/motion/7runtime.json",
+    "safety": "Sandboxed cross-origin frame, distinct captures, no network attempts or errors."
+  },
+  "linuxdo-liruitao-ds41-coast-2026-12-14": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3360190/1",
+    "sourceCodeUrl": "https://qq540491950.github.io/pelican-coast-ride/",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-liruitao-ds41-coast-2026-12-14/",
+    "sha256": "684eaa0b2c210fecbc923e5f49a9afbb2db50989622d1fe37c517d0c949227bf",
+    "sourceBytes": 670437,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-15-1500-daily/motion/9runtime.json",
+    "safety": "Sandboxed cross-origin frame, distinct captures, no network attempts or errors."
+  },
+  "github-passerggg-deepseek-v41-flash-1214-sunset-2026-12-14": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/passerggg/test-demo-dsv41flash-1214/blob/83cf284902105e06bc66a4988b7e15e9c6482149/README.md",
+    "sourceCodeUrl": "https://github.com/passerggg/test-demo-dsv41flash-1214/blob/83cf284902105e06bc66a4988b7e15e9c6482149/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-passerggg-deepseek-v41-flash-1214-sunset-2026-12-14/",
+    "sha256": "3bb4484f77ec9934b90598c779d80c1f45571f1e883661665c9dc8b9ff95d651",
+    "sourceBytes": 876963,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-15-1500-daily/interactive/passerggg-index.html-runtime.json",
+    "safety": "Isolated cross-origin iframe. Two distinct frames. No external network attempts or browser errors."
   }
 }
