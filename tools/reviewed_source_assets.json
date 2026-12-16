@@ -43330,5 +43330,101 @@
         "model": "Hy4 Flash"
       }
     ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-16-1500-daily/interactive/wxtsky-index.html",
+    "sha256": "e96591f294892493f0cbb6530b717a80045e6609b2c245ff20bb1ee944a20f25",
+    "bytes": 699910,
+    "url": "https://raw.githubusercontent.com/wxtsky/pelican-bicycle/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/index.html",
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/wxtsky/pelican-bicycle/blob/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/README.md",
+        "model": "Claude Opus 5.5"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-16-1500-daily/svg/0.png",
+    "sha256": "b6314060dfee2885ca6c5def791b78fed43c77a265a3d2ba880d4dd1f5efd8c5",
+    "bytes": 109137,
+    "url": "https://cdn3.ldstatic.com/original/4X/3/4/2/342c4da2facd7bd4aa7550a9443cddf6438ba357.png",
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3367887/1",
+        "model": "Gemini Neon"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-16-1500-daily/svg/1.png",
+    "sha256": "4b578cc21bd2e4f291d3ad597851671873609e1c50ec54c8a3a8e320d77893e3",
+    "bytes": 141315,
+    "url": "https://cdn3.ldstatic.com/original/4X/b/b/e/bbe5b979410609026d9eb0ab3054713e94a0e605.png",
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3367887/1",
+        "model": "Gemini Carbon"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-16-1500-daily/svg/2.png",
+    "sha256": "a70c265a8e9e7fc3318ff3b6da81ee2c4301454bcb1e5d4763b1ce0adaf4da1c",
+    "bytes": 83773,
+    "url": "https://cdn3.ldstatic.com/original/4X/a/7/4/a748258f8b0436667e4ddedb9f49e76e5c1eb338.png",
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3367887/1",
+        "model": "Gemini Carbon"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-16-1500-daily/svg/3.png",
+    "sha256": "13ba87fddc5ce788009b898108ef872b30f9a5d02fd9fd4de5d98f9b405aed3b",
+    "bytes": 154108,
+    "url": "https://cdn3.ldstatic.com/original/4X/c/8/0/c8004a1b578bf4b5d536a61a13d3fce1d7bbffa0.png",
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3367887/1",
+        "model": "DeepSeek"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/6/8/1/68118541b8a9b0e2865b24c82e8897fe94f31737.webp",
+    "path": "pelican-archive/research/2026-12-16-1500-daily/motion/3.webp",
+    "sha256": "a56ebbd7a4d785c5e34ee1e01bb19b517e292fb5d64f083d7bc73f7a4bff35d6",
+    "bytes": 1120326,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3362027/1",
+        "model": "ds 1214"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/b/9/c/b9caa97a6110276c5ebeb2fda967023dba8b17a6.webp",
+    "path": "pelican-archive/research/2026-12-16-1500-daily/motion/4.webp",
+    "sha256": "76de2f10201bf4d620f55d3c3dbf7893848a48fe8d440aff1c54869c4692471c",
+    "bytes": 1726856,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3362027/1",
+        "model": "minimax M4"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/1/9/f/19fe6ffb192b46ace051a5697502653355fca496.webp",
+    "path": "pelican-archive/research/2026-12-16-1500-daily/motion/5.webp",
+    "sha256": "ccbb16f5225b845af52d6ddc599268f5e7a2decc220e1f418bec86f897fedf14",
+    "bytes": 2138872,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3362027/1",
+        "model": "opus 5.5"
+      }
+    ]
   }
 ]

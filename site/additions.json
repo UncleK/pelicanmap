@@ -431416,5 +431416,791 @@
       "effort": "default"
     },
     "sourceResponseTimestamp": "2026-12-14T10:49:43Z"
+  },
+  {
+    "id": "github-wxtsky-opus55-moonflight-2026-12-16",
+    "originalId": "github-wxtsky-opus55-moonflight-2026-12-16",
+    "kind": "timeline",
+    "title": "Claude Opus 5.5 · 月下飞行",
+    "model": "Claude Opus 5.5",
+    "author": "wxtsky",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "notes": "首发提交列 Claude Opus 5.5 为共同作者。鹈鹕沿海岸骑行，按空格键起飞，按 B 响铃喂鱼。未找到原提示词。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/wxtsky/pelican-bicycle/blob/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/README.md",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-16-1500-daily/github-wxtsky-opus55-moonflight-2026-12-16-frame.png",
+        "source": "https://raw.githubusercontent.com/wxtsky/pelican-bicycle/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/index.html",
+        "sha256": "e413f0a2ce350c9269e9f046c5bcdaaf903b17e8151346b3c842035777878327",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "e96591f294892493f0cbb6530b717a80045e6609b2c245ff20bb1ee944a20f25",
+          "frameSha256": "e413f0a2ce350c9269e9f046c5bcdaaf903b17e8151346b3c842035777878327",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact-WebGL"
+        },
+        "caption": "原始网页运行截帧",
+        "captionEn": "Frame from the original HTML",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-16-1500-daily/github-wxtsky-opus55-moonflight-2026-12-16-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/wxtsky/pelican-bicycle/blob/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/index.html",
+    "path": "/specimens/github-wxtsky-opus55-moonflight-2026-12-16/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-wxtsky-opus55-moonflight-2026-12-16/",
+    "markdown": "/specimens/github-wxtsky-opus55-moonflight-2026-12-16/index.md",
+    "updated": "2026-12-16",
+    "rights": "wxtsky 和 Three.js 的 MIT 许可已分别保留。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.5 · Moonlight Flight",
+        "model": "Claude Opus 5.5",
+        "notes": "The initial commit credits Claude Opus 5.5 as co-author. Press Space to fly above the coast or B to ring the bell and feed fish. No original prompt was found.",
+        "rights": "MIT notices for wxtsky and Three.js are preserved.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/wxtsky/pelican-bicycle/blob/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/README.md",
+        "https://github.com/wxtsky/pelican-bicycle/blob/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/index.html",
+        "https://github.com/wxtsky/pelican-bicycle/commit/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df",
+        "https://raw.githubusercontent.com/wxtsky/pelican-bicycle/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/index.html",
+        "https://github.com/wxtsky/pelican-bicycle/commit/0ad6a0f7f03729889ca1eed50251ccddd63d62dd",
+        "https://github.com/wxtsky/pelican-bicycle/blob/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/LICENSE",
+        "https://github.com/wxtsky/pelican-bicycle/blob/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/THREE-LICENSE.txt"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/wxtsky/pelican-bicycle/blob/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/README.md",
+      "https://github.com/wxtsky/pelican-bicycle/blob/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/index.html",
+      "https://github.com/wxtsky/pelican-bicycle/commit/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df",
+      "https://raw.githubusercontent.com/wxtsky/pelican-bicycle/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/index.html",
+      "https://github.com/wxtsky/pelican-bicycle/commit/0ad6a0f7f03729889ca1eed50251ccddd63d62dd",
+      "https://github.com/wxtsky/pelican-bicycle/blob/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/LICENSE",
+      "https://github.com/wxtsky/pelican-bicycle/blob/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/THREE-LICENSE.txt"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.5",
+      "commit": "8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df"
+    },
+    "sourcePublicationDate": "2026-12-16",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/wxtsky/pelican-bicycle/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/index.html",
+      "sourceHtmlSha256": "e96591f294892493f0cbb6530b717a80045e6609b2c245ff20bb1ee944a20f25",
+      "frameSha256": "e413f0a2ce350c9269e9f046c5bcdaaf903b17e8151346b3c842035777878327",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact-WebGL"
+    }
+  },
+  {
+    "id": "linuxdo-pactrick-latex-neon-2026-12-15",
+    "originalId": "linuxdo-pactrick-latex-neon-2026-12-15",
+    "kind": "timeline",
+    "title": "Gemini Neon · LaTeX 骑行 · 一次生成",
+    "model": "Gemini Neon",
+    "author": "Pactrick",
+    "date": "2026-12-15",
+    "month": "2026-12",
+    "notes": "Pactrick 用 LaTeX 公式在 Markdown 中画骑车的鹈鹕。一次生成。预览取自作者截图左侧，保留完整截图。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3367887/1",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "medium",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑自行车，要用latex画，保证在markdown的$$里能渲染。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-neon-2026-12-15.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/3/4/2/342c4da2facd7bd4aa7550a9443cddf6438ba357.png",
+        "sha256": "18afa3cf644302f1311513644ef1b88c71d1b6f53d0924130fd04e624ca95a17",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "b6314060dfee2885ca6c5def791b78fed43c77a265a3d2ba880d4dd1f5efd8c5",
+          "box": [
+            200,
+            285,
+            630,
+            541
+          ],
+          "pixelSha256": "7631f5709202a1f7915a1aa3e3230009a212458549137635e2bdcaadac2e89a9"
+        },
+        "caption": "作者渲染的公式画面",
+        "captionEn": "Author-rendered formula",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-neon-2026-12-15-original.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/3/4/2/342c4da2facd7bd4aa7550a9443cddf6438ba357.png",
+        "sha256": "b6314060dfee2885ca6c5def791b78fed43c77a265a3d2ba880d4dd1f5efd8c5",
+        "detailOnly": true,
+        "caption": "原帖完整截图",
+        "captionEn": "Full posted screenshot",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-neon-2026-12-15.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-pactrick-latex-neon-2026-12-15/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-pactrick-latex-neon-2026-12-15/",
+    "markdown": "/specimens/linuxdo-pactrick-latex-neon-2026-12-15/index.md",
+    "updated": "2026-12-16",
+    "rights": "保留作者署名及出处，未见独立许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini Neon · LaTeX ride · First attempt",
+        "model": "Gemini Neon",
+        "notes": "Pactrick drew a cycling pelican in Markdown with LaTeX. First attempt. Preview from the left panel of the preserved screenshot.",
+        "rights": "Author credited. No separate license stated.",
+        "promptStatus": "画一个鹈鹕骑自行车，要用latex画，保证在markdown的$$里能渲染。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3367887/1",
+        "https://cdn3.ldstatic.com/original/4X/3/4/2/342c4da2facd7bd4aa7550a9443cddf6438ba357.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini Neon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3367887/1"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceCodeAvailable": true,
+      "sourceModelLabel": "Gemini Neon",
+      "latexSource": "\\begin{array}{l}\n\\hspace{5.8em} \\widehat{\\,\\bullet\\,}\\!{\\color{orange}\\rule[0.25em]{3.2em}{0.16em}\\!\\blacktriangleright} \\\\[-0.35em]\n\\hspace{5.3em} \\Big/ \\hspace{0.55em} {\\color{orange}\\big\\backslash\\!\\underline{\\hspace{2.1em}}\\!\\big/} \\\\[-0.25em]\n\\hspace{1.8em} \\triangleleft\\!\\Big(\\!\\underline{\\;\\widetilde{\\hspace{1.8em}}\\;}\\!\\Big) \\hspace{0.9em} {\\color{gray}\\overline{\\hspace{1.2em}}\\!\\urcorner} \\\\[-0.3em]\n\\hspace{3.0em} \\rule[0.15em]{1.2em}{0.22em}\\!{\\color{red}\\rule[0.05em]{3.4em}{0.14em}}\\!{\\color{gray}\\rule[0.05em]{0.14em}{0.65em}} \\\\[-0.25em]\n\\hspace{2.5em} {\\color{red}\\Big/} \\hspace{0.6em} {\\color{red}\\Big\\backslash} \\hspace{0.15em} {\\color{orange}\\Big\\backslash} \\hspace{1.05em} {\\color{red}\\Big/} \\hspace{0.55em} {\\color{red}\\Big\\backslash} \\\\[-0.45em]\n\\hspace{1.1em} {\\Huge\\bigoplus}\\!{\\color{red}\\rule[0.55em]{1.6em}{0.14em}}\\!{\\large\\odot}\\!{\\color{orange}\\rule[0.25em]{0.45em}{0.14em}} \\hspace{0.95em} {\\Huge\\bigoplus} \\\\[-0.25em]\n{\\color{gray}\\rule{1.4em}{0.08em}\\;\\rule{1.4em}{0.08em}\\;\\rule{1.4em}{0.08em}\\;\\rule{1.4em}{0.08em}\\;\\rule{1.4em}{0.08em}\\;\\rule{1.4em}{0.08em}\\;\\rule{1.4em}{0.08em}}\n\\end{array}\n"
+    },
+    "sourcePublicationDate": "2026-12-15",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-neon-2026-12-15-original.png",
+      "crop": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-neon-2026-12-15.png",
+      "box": [
+        200,
+        285,
+        630,
+        541
+      ],
+      "sourceSha256": "b6314060dfee2885ca6c5def791b78fed43c77a265a3d2ba880d4dd1f5efd8c5",
+      "cropSha256": "18afa3cf644302f1311513644ef1b88c71d1b6f53d0924130fd04e624ca95a17",
+      "pixelSha256": "7631f5709202a1f7915a1aa3e3230009a212458549137635e2bdcaadac2e89a9"
+    }
+  },
+  {
+    "id": "linuxdo-pactrick-latex-carbon-retry-2026-12-15",
+    "originalId": "linuxdo-pactrick-latex-carbon-retry-2026-12-15",
+    "kind": "timeline",
+    "title": "Gemini Carbon · LaTeX 骑行 · 修正后渲染",
+    "model": "Gemini Carbon",
+    "author": "Pactrick",
+    "date": "2026-12-15",
+    "month": "2026-12",
+    "notes": "Pactrick 用 LaTeX 公式在 Markdown 中画骑车的鹈鹕。修正后渲染。预览取自作者截图左侧，保留完整截图。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3367887/1",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "medium",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑自行车，要用latex画，保证在markdown的$$里能渲染。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-carbon-retry-2026-12-15.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/b/b/e/bbe5b979410609026d9eb0ab3054713e94a0e605.png",
+        "sha256": "d583128a26bd93d8fc8260d83b1904c1b07cec9fb521f4e04b50ca882ea0ce24",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "4b578cc21bd2e4f291d3ad597851671873609e1c50ec54c8a3a8e320d77893e3",
+          "box": [
+            219,
+            270,
+            559,
+            530
+          ],
+          "pixelSha256": "c15ec614258dea799a8922f2f64ed71a2f9f46b13f1a3f445646d0fd2ca82ed9"
+        },
+        "caption": "作者渲染的公式画面",
+        "captionEn": "Author-rendered formula",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-carbon-retry-2026-12-15-original.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/b/b/e/bbe5b979410609026d9eb0ab3054713e94a0e605.png",
+        "sha256": "4b578cc21bd2e4f291d3ad597851671873609e1c50ec54c8a3a8e320d77893e3",
+        "detailOnly": true,
+        "caption": "原帖完整截图",
+        "captionEn": "Full posted screenshot",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-carbon-retry-2026-12-15.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-pactrick-latex-carbon-retry-2026-12-15/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-pactrick-latex-carbon-retry-2026-12-15/",
+    "markdown": "/specimens/linuxdo-pactrick-latex-carbon-retry-2026-12-15/index.md",
+    "updated": "2026-12-16",
+    "rights": "保留作者署名及出处，未见独立许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini Carbon · LaTeX ride · Second attempt",
+        "model": "Gemini Carbon",
+        "notes": "Pactrick drew a cycling pelican in Markdown with LaTeX. Second attempt. Preview from the left panel of the preserved screenshot.",
+        "rights": "Author credited. No separate license stated.",
+        "promptStatus": "画一个鹈鹕骑自行车，要用latex画，保证在markdown的$$里能渲染。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3367887/1",
+        "https://cdn3.ldstatic.com/original/4X/b/b/e/bbe5b979410609026d9eb0ab3054713e94a0e605.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini Carbon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3367887/1"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceCodeAvailable": true,
+      "sourceModelLabel": "Gemini Carbon",
+      "latexSource": "\\def\\R#1#2#3#4#5{\\rlap{\\kern#1em{\\color{#5}{\\rule[#2em]{#3em}{#4em}}}}}\n\\def\\W#1#2#3#4{\\rlap{\\kern#1em{\\color{white}{\\rule[#2em]{#3em}{#4em}}}}}\n\\def\\F#1#2#3#4{\\rlap{\\kern#1em{\\color{red}{\\rule[#2em]{#3em}{#4em}}}}}\n\\def\\O#1#2#3#4{\\rlap{\\kern#1em{\\color{orange}{\\rule[#2em]{#3em}{#4em}}}}}\n\\def\\L#1#2#3#4{\\rlap{\\kern#1em{\\color{lightgray}{\\rule[#2em]{#3em}{#4em}}}}}\n\\def\\P#1#2#3#4{\\rlap{\\overset{\\textstyle\\rlap{\\kern#1em{\\color{#3}{#4}}}}{\\rule{0pt}{#2em}}}}\n\\R{0}{1.35}{16.4}{11.45}{teal}\\R{0}{0.9}{16.4}{0.48}{green}\\R{0}{0.05}{16.4}{0.88}{gray}\n\\R{1}{0.43}{1.8}{0.13}{yellow}\\R{5}{0.43}{1.8}{0.13}{yellow}\\R{9}{0.43}{1.8}{0.13}{yellow}\\R{13}{0.43}{1.8}{0.13}{yellow}\n\\O{13.85}{10.75}{1.2}{0.75}\\O{14.05}{10.55}{0.8}{1.15}\\R{14}{10.82}{0.9}{0.6}{yellow}\\R{14.12}{10.68}{0.66}{0.88}{yellow}\n\\W{1.2}{10.85}{2.4}{0.42}\\W{1.55}{11.15}{1.7}{0.45}\n\\R{0.9}{7.1}{1.6}{0.09}{cyan}\\R{0.6}{5.2}{1.4}{0.09}{cyan}\\R{1}{3.3}{1.2}{0.09}{cyan}\n\\R{2.7}{0.44}{2.75}{0.13}{black}\\R{9.4}{0.44}{2.75}{0.13}{black}\n\\R{6.88}{1.8}{0.22}{0.65}{brown}\\R{6.82}{2.4}{0.22}{0.75}{brown}\\R{6.65}{3.1}{0.24}{0.85}{brown}\\R{6.45}{3.9}{0.24}{0.95}{brown}\n\\R{6.75}{1.72}{0.58}{0.16}{brown}\\R{6.72}{1.58}{0.55}{0.14}{black}\n\\P{2.2}{0.38}{lightgray}{\\Huge\\displaystyle\\rlap{\\bigoplus}{\\bigotimes}}\\P{2.2}{0.38}{black}{\\Huge\\displaystyle\\bigodot}\n\\P{8.9}{0.38}{lightgray}{\\Huge\\displaystyle\\rlap{\\bigoplus}{\\bigotimes}}\\P{8.9}{0.38}{black}{\\Huge\\displaystyle\\bigodot}\n\\F{4.08}{2.28}{3.22}{0.18}\\F{6.25}{4.88}{3.58}{0.2}\n\\F{7.15}{2.35}{0.26}{0.5}\\F{6.97}{2.78}{0.26}{0.5}\\F{6.79}{3.21}{0.26}{0.5}\\F{6.61}{3.64}{0.26}{0.5}\\F{6.43}{4.07}{0.26}{0.5}\\F{6.25}{4.5}{0.26}{0.5}\n\\F{10.68}{2.35}{0.28}{0.54}\\F{10.48}{2.81}{0.28}{0.54}\\F{10.28}{3.27}{0.28}{0.54}\\F{10.08}{3.73}{0.28}{0.54}\\F{9.88}{4.19}{0.28}{0.54}\\F{9.68}{4.65}{0.28}{0.54}\n\\F{7.28}{2.4}{0.52}{0.44}\\F{7.72}{2.76}{0.52}{0.44}\\F{8.16}{3.12}{0.52}{0.44}\\F{8.6}{3.48}{0.52}{0.44}\\F{9.04}{3.84}{0.52}{0.44}\\F{9.48}{4.2}{0.52}{0.44}\n\\F{4.1}{2.4}{0.44}{0.48}\\F{4.48}{2.82}{0.44}{0.48}\\F{4.86}{3.24}{0.44}{0.48}\\F{5.24}{3.66}{0.44}{0.48}\\F{5.62}{4.08}{0.44}{0.48}\\F{6}{4.5}{0.44}{0.48}\n\\L{6.14}{5.05}{0.18}{0.48}\\R{5.48}{5.48}{0.85}{0.26}{black}\\R{6.15}{5.52}{0.58}{0.16}{black}\n\\L{9.62}{5.18}{0.18}{0.52}\\L{9.52}{5.65}{0.18}{0.46}\\L{9.25}{6.06}{0.45}{0.18}\\R{8.9}{6.1}{0.48}{0.22}{black}\n\\R{6.95}{2.08}{0.62}{0.54}{black}\\L{7.06}{2.18}{0.4}{0.34}\n\\L{7.38}{2.42}{0.22}{0.32}\\L{7.56}{2.68}{0.22}{0.3}\\R{7.52}{2.92}{0.6}{0.15}{black}\n\\W{4}{6.95}{0.65}{0.32}\\W{3.72}{7.15}{0.55}{0.26}\\R{3.52}{7.3}{0.35}{0.18}{black}\n\\L{5.25}{5.72}{2.25}{0.35}\\W{4.8}{6}{3.1}{0.48}\\W{4.5}{6.4}{3.65}{0.55}\\W{4.38}{6.88}{3.92}{0.55}\\W{4.68}{7.35}{3.68}{0.48}\\W{5.25}{7.75}{3.15}{0.42}\\W{6.15}{8.08}{2.2}{0.32}\n\\O{6.7}{5.32}{0.38}{0.45}\\O{7.04}{4.92}{0.38}{0.45}\\O{7.38}{4.52}{0.38}{0.45}\\O{7.68}{4.12}{0.36}{0.45}\\O{7.74}{3.58}{0.24}{0.58}\\O{7.7}{3.12}{0.24}{0.5}\\O{7.52}{3.05}{0.66}{0.18}\n\\L{7.25}{8.32}{0.18}{0.9}\\W{7.38}{8.32}{0.98}{0.52}\\W{7.52}{8.78}{0.92}{0.52}\\W{7.66}{9.24}{0.9}{0.52}\\W{7.76}{9.7}{0.96}{0.52}\n\\W{7.32}{10.95}{0.52}{0.2}\\L{7.12}{11.08}{0.38}{0.16}\\W{7.72}{10.15}{1.48}{0.42}\\W{7.62}{10.5}{1.66}{0.48}\\W{7.7}{10.9}{1.55}{0.4}\\W{7.92}{11.22}{1.15}{0.26}\n\\R{8.62}{10.68}{0.4}{0.38}{yellow}\\R{8.74}{10.76}{0.2}{0.22}{black}\\W{8.82}{10.88}{0.08}{0.08}\n\\O{10.5}{8.68}{1.2}{0.22}\\O{10.05}{8.86}{2}{0.28}\\O{9.68}{9.1}{2.72}{0.32}\\R{9.38}{9.38}{3.35}{0.35}{yellow}\\R{9.18}{9.68}{3.82}{0.36}{yellow}\\R{9.08}{10}{4.22}{0.42}{yellow}\n\\R{13.3}{10.28}{0.45}{0.16}{cyan}\\R{13.7}{10.4}{0.3}{0.16}{cyan}\\R{13.7}{10.14}{0.3}{0.16}{blue}\n\\R{9.12}{10.42}{4.25}{0.08}{brown}\\O{9.08}{10.49}{4.35}{0.28}\\R{9.15}{10.72}{4.18}{0.1}{yellow}\\F{13.35}{10.32}{0.26}{0.44}\n\\L{5.85}{6.72}{1.35}{0.52}\\L{6.95}{6.44}{1.2}{0.45}\\L{7.95}{6.2}{1.05}{0.38}\n\\W{5.88}{6.84}{1.35}{0.54}\\W{6.98}{6.55}{1.2}{0.46}\\W{7.98}{6.3}{1.02}{0.38}\\R{8.85}{6.16}{0.48}{0.26}{gray}\\R{9.1}{6.1}{0.32}{0.22}{black}\n\\rule{16.4em}{0pt}\\rule{0pt}{12.9em}\n"
+    },
+    "sourcePublicationDate": "2026-12-15",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-carbon-retry-2026-12-15-original.png",
+      "crop": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-carbon-retry-2026-12-15.png",
+      "box": [
+        219,
+        270,
+        559,
+        530
+      ],
+      "sourceSha256": "4b578cc21bd2e4f291d3ad597851671873609e1c50ec54c8a3a8e320d77893e3",
+      "cropSha256": "d583128a26bd93d8fc8260d83b1904c1b07cec9fb521f4e04b50ca882ea0ce24",
+      "pixelSha256": "c15ec614258dea799a8922f2f64ed71a2f9f46b13f1a3f445646d0fd2ca82ed9"
+    }
+  },
+  {
+    "id": "linuxdo-pactrick-latex-carbon-constrained-2026-12-15",
+    "originalId": "linuxdo-pactrick-latex-carbon-constrained-2026-12-15",
+    "kind": "timeline",
+    "title": "Gemini Carbon · LaTeX 骑行 · 限制字符画",
+    "model": "Gemini Carbon",
+    "author": "Pactrick",
+    "date": "2026-12-15",
+    "month": "2026-12",
+    "notes": "Pactrick 用 LaTeX 公式在 Markdown 中画骑车的鹈鹕。限制字符画。预览取自作者截图左侧，保留完整截图。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3367887/1",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "medium",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑自行车，要用latex画，保证在markdown的$$里能渲染。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-carbon-constrained-2026-12-15.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/a/7/4/a748258f8b0436667e4ddedb9f49e76e5c1eb338.png",
+        "sha256": "317d49e20e903440254293a8db66a1dc7117108a174fa0ff2ade7d07aec0d43e",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "a70c265a8e9e7fc3318ff3b6da81ee2c4301454bcb1e5d4763b1ce0adaf4da1c",
+          "box": [
+            208,
+            255,
+            494,
+            643
+          ],
+          "pixelSha256": "64fa28f775e05d50531a19b2f313f1bc6f098c67bfdc8981452c12db558b9093"
+        },
+        "caption": "作者渲染的公式画面",
+        "captionEn": "Author-rendered formula",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-carbon-constrained-2026-12-15-original.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/a/7/4/a748258f8b0436667e4ddedb9f49e76e5c1eb338.png",
+        "sha256": "a70c265a8e9e7fc3318ff3b6da81ee2c4301454bcb1e5d4763b1ce0adaf4da1c",
+        "detailOnly": true,
+        "caption": "原帖完整截图",
+        "captionEn": "Full posted screenshot",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-carbon-constrained-2026-12-15.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-pactrick-latex-carbon-constrained-2026-12-15/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-pactrick-latex-carbon-constrained-2026-12-15/",
+    "markdown": "/specimens/linuxdo-pactrick-latex-carbon-constrained-2026-12-15/index.md",
+    "updated": "2026-12-16",
+    "rights": "保留作者署名及出处，未见独立许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini Carbon · LaTeX ride · No character art requested",
+        "model": "Gemini Carbon",
+        "notes": "Pactrick drew a cycling pelican in Markdown with LaTeX. No character art requested. Preview from the left panel of the preserved screenshot.",
+        "rights": "Author credited. No separate license stated.",
+        "promptStatus": "画一个鹈鹕骑自行车，要用latex画，保证在markdown的$$里能渲染。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3367887/1",
+        "https://cdn3.ldstatic.com/original/4X/a/7/4/a748258f8b0436667e4ddedb9f49e76e5c1eb338.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini Carbon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3367887/1"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceCodeAvailable": true,
+      "sourceModelLabel": "Gemini Carbon",
+      "latexSource": "\\begin{array}{l}\n\\smash{\\mathrlap{\\mkern 78mu {\\large \\leftharpoonup}}} \\\\[-0.65em]\n\\smash{\\mathrlap{\\mkern 91mu {\\LARGE \\odot}}} \\\\[-0.98em]\n\\smash{\\mathrlap{\\mkern 112mu {\\color{orange}\\Huge \\rightharpoondown}}} \\\\[-1.02em]\n\\smash{\\mathrlap{\\mkern 128mu {\\color{teal}\\small \\propto}}} \\\\[-1.10em]\n\\smash{\\mathrlap{\\mkern 112mu {\\color{orange}\\Huge \\smile}}} \\\\[-0.13em]\n\\smash{\\mathrlap{\\mkern 79mu {\\huge \\textstyle \\iint}}} \\\\[-0.42em]\n\\smash{\\mathrlap{\\mkern 4mu {\\color{gray}\\small \\approx}}\\mathrlap{\\mkern 43mu {\\Huge \\frown}}} \\\\[-0.95em]\n\\smash{\\mathrlap{\\mkern 23mu {\\LARGE \\succ}}\\mathrlap{\\mkern 53mu {\\Large \\widetilde{\\approx}}}} \\\\[-0.95em]\n\\smash{\\mathrlap{\\mkern 76mu {\\Large \\searrow}}} \\\\[-1.05em]\n\\smash{\\mathrlap{\\mkern 43mu {\\Huge \\smile}}} \\\\[-0.65em]\n\\smash{\\mathrlap{\\mkern 48mu {\\LARGE \\sim}}\\mathrlap{\\mkern 92mu {\\Large \\supset}}} \\\\[-0.90em]\n\\smash{\\mathrlap{\\mkern 2mu {\\color{gray}\\small \\sim}}\\mathrlap{\\mkern 68mu {\\color{orange}\\large \\backslash}}} \\\\[-0.67em]\n\\smash{\\mathrlap{\\mkern 91mu {\\color{teal}\\huge \\backslash}}} \\\\[-1.03em]\n\\smash{\\mathrlap{\\mkern 77mu {\\color{orange}\\normalsize \\angle}}} \\\\[-0.78em]\n\\smash{\\mathrlap{\\mkern 40mu {\\color{teal}\\Huge \\bigtriangleup}}\\mathrlap{\\mkern 58mu {\\color{teal}\\Huge \\bigtriangledown}}\\mathrlap{\\mkern 64mu {\\color{orange}\\large \\angle}}} \\\\[-0.97em]\n\\smash{\\mathrlap{\\mkern 70mu {\\color{darkgray}\\large \\circledast}}} \\\\[-1.14em]\n\\smash{\\mathrlap{\\mkern 22mu {\\color{darkgray}\\Large \\displaystyle \\bigoplus}}\\mathrlap{\\mkern 22mu {\\color{darkgray}\\Large \\displaystyle \\bigotimes}}\\mathrlap{\\mkern 88mu {\\color{darkgray}\\Large \\displaystyle \\bigoplus}}\\mathrlap{\\mkern 88mu {\\color{darkgray}\\Large \\displaystyle \\bigotimes}}} \\\\[-0.28em]\n{\\color{gray}\\underset{\\scriptstyle s(t) \\,=\\, \\int_{0}^{t} \\omega(\\tau)\\,R\\,d\\tau}{\\xrightarrow{\\mkern 175mu}}}\n\\end{array}\n"
+    },
+    "sourcePublicationDate": "2026-12-15",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-carbon-constrained-2026-12-15-original.png",
+      "crop": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-carbon-constrained-2026-12-15.png",
+      "box": [
+        208,
+        255,
+        494,
+        643
+      ],
+      "sourceSha256": "a70c265a8e9e7fc3318ff3b6da81ee2c4301454bcb1e5d4763b1ce0adaf4da1c",
+      "cropSha256": "317d49e20e903440254293a8db66a1dc7117108a174fa0ff2ade7d07aec0d43e",
+      "pixelSha256": "64fa28f775e05d50531a19b2f313f1bc6f098c67bfdc8981452c12db558b9093"
+    }
+  },
+  {
+    "id": "linuxdo-pactrick-latex-deepseek-2026-12-15",
+    "originalId": "linuxdo-pactrick-latex-deepseek-2026-12-15",
+    "kind": "timeline",
+    "title": "DeepSeek · LaTeX 骑行 · 修正后渲染",
+    "model": "DeepSeek",
+    "author": "Pactrick",
+    "date": "2026-12-15",
+    "month": "2026-12",
+    "notes": "Pactrick 用 LaTeX 公式在 Markdown 中画骑车的鹈鹕。修正后渲染。预览取自作者截图左侧，保留完整截图。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3367887/1",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑自行车，要用latex画，保证在markdown的$$里能渲染。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-deepseek-2026-12-15.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/c/8/0/c8004a1b578bf4b5d536a61a13d3fce1d7bbffa0.png",
+        "sha256": "f20aa3babf6b847bb85f2e9772e51c61ec315d4a881b35b54481f1d60a30f8e7",
+        "extraction": {
+          "kind": "faithful-crop",
+          "sourceSha256": "13ba87fddc5ce788009b898108ef872b30f9a5d02fd9fd4de5d98f9b405aed3b",
+          "box": [
+            218,
+            305,
+            553,
+            591
+          ],
+          "pixelSha256": "3ed47d659458d101fa82d57701fd5ff9baf99ee62854ea7b840d6a2ba4835e71"
+        },
+        "caption": "作者渲染的公式画面",
+        "captionEn": "Author-rendered formula",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-deepseek-2026-12-15-original.png",
+        "source": "https://cdn3.ldstatic.com/original/4X/c/8/0/c8004a1b578bf4b5d536a61a13d3fce1d7bbffa0.png",
+        "sha256": "13ba87fddc5ce788009b898108ef872b30f9a5d02fd9fd4de5d98f9b405aed3b",
+        "detailOnly": true,
+        "caption": "原帖完整截图",
+        "captionEn": "Full posted screenshot",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-deepseek-2026-12-15.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-pactrick-latex-deepseek-2026-12-15/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-pactrick-latex-deepseek-2026-12-15/",
+    "markdown": "/specimens/linuxdo-pactrick-latex-deepseek-2026-12-15/index.md",
+    "updated": "2026-12-16",
+    "rights": "保留作者署名及出处，未见独立许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek · LaTeX ride · Second attempt",
+        "model": "DeepSeek",
+        "notes": "Pactrick drew a cycling pelican in Markdown with LaTeX. Second attempt. Preview from the left panel of the preserved screenshot.",
+        "rights": "Author credited. No separate license stated.",
+        "promptStatus": "画一个鹈鹕骑自行车，要用latex画，保证在markdown的$$里能渲染。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3367887/1",
+        "https://cdn3.ldstatic.com/original/4X/c/8/0/c8004a1b578bf4b5d536a61a13d3fce1d7bbffa0.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3367887/1"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceCodeAvailable": true,
+      "sourceModelLabel": "DeepSeek",
+      "latexSource": "\\begin{array}{@{}c@{}c@{}c@{}c@{}c@{}c@{}c@{}c@{}c@{}c@{}c@{}c@{}c@{}}\n& & & & & & & & {\\color{orange}\\blacktriangleleft} & & & & \\\\\n& & & & & & & {\\color{orange}/} & {\\color{orange}\\odot} & & & & \\\\\n& & & & & & & {\\color{orange}|} & {\\color{orange}\\underset{\\smile}{\\longrightarrow}} & & & & \\\\\n& & & & & & {\\color{orange}/} & {\\color{gray}\\smile} & & & & & \\\\\n& & {\\color{orange}\\blacktriangleleft} & {\\color{orange}\\blacksquare} & {\\color{orange}\\blacksquare} & {\\color{orange}\\blacksquare} & {\\color{gray}\\smile} & & & & & & \\\\\n& & & & {\\color{brown}-} & {\\color{orange}\\backslash} & {\\color{gray}=} & & & & & & \\\\\n& & {\\color{blue}/} & {\\color{blue}-} & {\\color{blue}-} & {\\color{blue}-} & {\\color{blue}-} & {\\color{blue}-} & {\\color{blue}-} & {\\color{blue}\\backslash} & {\\color{gray}/} & {\\color{gray}-} & \\\\\n& & {\\color{black}\\bigcirc} & & & & & & & & {\\color{black}\\bigcirc} & & \\\\\n\\end{array}\n"
+    },
+    "sourcePublicationDate": "2026-12-15",
+    "cropProvenance": {
+      "original": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-deepseek-2026-12-15-original.png",
+      "crop": "/media/collected/2026-12-16-1500-daily/linuxdo-pactrick-latex-deepseek-2026-12-15.png",
+      "box": [
+        218,
+        305,
+        553,
+        591
+      ],
+      "sourceSha256": "13ba87fddc5ce788009b898108ef872b30f9a5d02fd9fd4de5d98f9b405aed3b",
+      "cropSha256": "f20aa3babf6b847bb85f2e9772e51c61ec315d4a881b35b54481f1d60a30f8e7",
+      "pixelSha256": "3ed47d659458d101fa82d57701fd5ff9baf99ee62854ea7b840d6a2ba4835e71"
+    }
+  },
+  {
+    "id": "linuxdo-trader-3d-ds1214-2026-12-14",
+    "originalId": "linuxdo-trader-3d-ds1214-2026-12-14",
+    "kind": "timeline",
+    "title": "ds 1214 · 3D 骑行对照",
+    "model": "ds 1214",
+    "author": "trader (赚钱钱)",
+    "date": "2026-12-14",
+    "month": "2026-12",
+    "notes": "作者在同一 HTML 题面下对比三种模型，保留原帖动态 WebP，未公开 HTML。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3362027/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "创建一个 HTML，做一个真实鹈鹕骑自行车的 3D 动画。不要参考已有的文件，不要使用技能。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-16-1500-daily/linuxdo-trader-3d-ds1214-2026-12-14.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/6/8/1/68118541b8a9b0e2865b24c82e8897fe94f31737.webp",
+        "sha256": "a56ebbd7a4d785c5e34ee1e01bb19b517e292fb5d64f083d7bc73f7a4bff35d6",
+        "caption": "原帖动图",
+        "captionEn": "Animation as posted",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-16-1500-daily/linuxdo-trader-3d-ds1214-2026-12-14.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-trader-3d-ds1214-2026-12-14/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-trader-3d-ds1214-2026-12-14/",
+    "markdown": "/specimens/linuxdo-trader-3d-ds1214-2026-12-14/index.md",
+    "updated": "2026-12-16",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "ds 1214 · 3D cycling comparison",
+        "model": "ds 1214",
+        "notes": "One of three outputs compared using the same HTML prompt. The posted WebP animation is preserved. No HTML was linked.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "创建一个 HTML，做一个真实鹈鹕骑自行车的 3D 动画。不要参考已有的文件，不要使用技能。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3362027/1",
+        "https://cdn3.ldstatic.com/original/4X/6/8/1/68118541b8a9b0e2865b24c82e8897fe94f31737.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "ds 1214"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3362027/1",
+      "https://cdn3.ldstatic.com/original/4X/6/8/1/68118541b8a9b0e2865b24c82e8897fe94f31737.webp"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "ds 1214",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-14"
+  },
+  {
+    "id": "linuxdo-trader-3d-minimax-m4-2026-12-14",
+    "originalId": "linuxdo-trader-3d-minimax-m4-2026-12-14",
+    "kind": "timeline",
+    "title": "minimax M4 · 3D 骑行对照",
+    "model": "minimax M4",
+    "author": "trader (赚钱钱)",
+    "date": "2026-12-14",
+    "month": "2026-12",
+    "notes": "作者在同一 HTML 题面下对比三种模型，保留原帖动态 WebP，未公开 HTML。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3362027/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "创建一个 HTML，做一个真实鹈鹕骑自行车的 3D 动画。不要参考已有的文件，不要使用技能。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-16-1500-daily/linuxdo-trader-3d-minimax-m4-2026-12-14.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/b/9/c/b9caa97a6110276c5ebeb2fda967023dba8b17a6.webp",
+        "sha256": "76de2f10201bf4d620f55d3c3dbf7893848a48fe8d440aff1c54869c4692471c",
+        "caption": "原帖动图",
+        "captionEn": "Animation as posted",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-16-1500-daily/linuxdo-trader-3d-minimax-m4-2026-12-14.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-trader-3d-minimax-m4-2026-12-14/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-trader-3d-minimax-m4-2026-12-14/",
+    "markdown": "/specimens/linuxdo-trader-3d-minimax-m4-2026-12-14/index.md",
+    "updated": "2026-12-16",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "minimax M4 · 3D cycling comparison",
+        "model": "minimax M4",
+        "notes": "One of three outputs compared using the same HTML prompt. The posted WebP animation is preserved. No HTML was linked.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "创建一个 HTML，做一个真实鹈鹕骑自行车的 3D 动画。不要参考已有的文件，不要使用技能。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3362027/1",
+        "https://cdn3.ldstatic.com/original/4X/b/9/c/b9caa97a6110276c5ebeb2fda967023dba8b17a6.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "minimax M4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3362027/1",
+      "https://cdn3.ldstatic.com/original/4X/b/9/c/b9caa97a6110276c5ebeb2fda967023dba8b17a6.webp"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "minimax M4",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-14"
+  },
+  {
+    "id": "linuxdo-trader-3d-opus55-2026-12-14",
+    "originalId": "linuxdo-trader-3d-opus55-2026-12-14",
+    "kind": "timeline",
+    "title": "opus 5.5 · 3D 骑行对照",
+    "model": "opus 5.5",
+    "author": "trader (赚钱钱)",
+    "date": "2026-12-14",
+    "month": "2026-12",
+    "notes": "作者在同一 HTML 题面下对比三种模型，保留原帖动态 WebP，未公开 HTML。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3362027/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "创建一个 HTML，做一个真实鹈鹕骑自行车的 3D 动画。不要参考已有的文件，不要使用技能。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-16-1500-daily/linuxdo-trader-3d-opus55-2026-12-14.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/1/9/f/19fe6ffb192b46ace051a5697502653355fca496.webp",
+        "sha256": "ccbb16f5225b845af52d6ddc599268f5e7a2decc220e1f418bec86f897fedf14",
+        "caption": "原帖动图",
+        "captionEn": "Animation as posted",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-16-1500-daily/linuxdo-trader-3d-opus55-2026-12-14.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-trader-3d-opus55-2026-12-14/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-trader-3d-opus55-2026-12-14/",
+    "markdown": "/specimens/linuxdo-trader-3d-opus55-2026-12-14/index.md",
+    "updated": "2026-12-16",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "opus 5.5 · 3D cycling comparison",
+        "model": "opus 5.5",
+        "notes": "One of three outputs compared using the same HTML prompt. The posted WebP animation is preserved. No HTML was linked.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "创建一个 HTML，做一个真实鹈鹕骑自行车的 3D 动画。不要参考已有的文件，不要使用技能。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3362027/1",
+        "https://cdn3.ldstatic.com/original/4X/1/9/f/19fe6ffb192b46ace051a5697502653355fca496.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "opus 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3362027/1",
+      "https://cdn3.ldstatic.com/original/4X/1/9/f/19fe6ffb192b46ace051a5697502653355fca496.webp"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "opus 5.5",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-14"
   }
 ]

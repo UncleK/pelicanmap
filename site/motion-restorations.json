@@ -1424,5 +1424,16 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-15-1500-daily/interactive/passerggg-index.html-runtime.json",
     "safety": "Isolated cross-origin iframe. Two distinct frames. No external network attempts or browser errors."
+  },
+  "github-wxtsky-opus55-moonflight-2026-12-16": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/wxtsky/pelican-bicycle/blob/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/README.md",
+    "sourceCodeUrl": "https://github.com/wxtsky/pelican-bicycle/blob/8c4bff5aba53d6f05c34d9a60d757bd1dbdbb1df/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-wxtsky-opus55-moonflight-2026-12-16/",
+    "sha256": "e96591f294892493f0cbb6530b717a80045e6609b2c245ff20bb1ee944a20f25",
+    "sourceBytes": 699910,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-16-1500-daily/interactive/wxtsky-index.html-runtime.json",
+    "safety": "Isolated cross-origin iframe. Two distinct frames. No external network attempts or browser errors."
   }
 }
