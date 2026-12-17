@@ -432202,5 +432202,1062 @@
       "sourceCodeAvailable": false
     },
     "sourcePublicationDate": "2026-12-14"
+  },
+  {
+    "id": "github-octyspace-pelican-rider-2077-2026-12-15",
+    "originalId": "github-octyspace-pelican-rider-2077-2026-12-15",
+    "kind": "timeline",
+    "title": "鹈鹕超频 2077",
+    "model": "DeepSeek-V4.1-Flash-1214",
+    "author": "octyspace",
+    "date": "2026-12-15",
+    "month": "2026-12",
+    "notes": "作者称用 ZCode 和 DeepSeek 制作了霓虹赛道、鹈鹕和加速特效。展示作者录制的四机位巡游及氮气加速片段，未取得原提示词。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/octyspace/pelican-ride/blob/9f21d22884a9f560c02ce16eec055c06803f0bd3/README.md",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-17-1500-daily/github-octyspace-pelican-rider-2077-2026-12-15-orbit.webp",
+        "source": "https://raw.githubusercontent.com/octyspace/pelican-ride/9f21d22884a9f560c02ce16eec055c06803f0bd3/assets/orbit.webp",
+        "sha256": "ad5c115dbd54ad8b4d9cb55ab471e89b835de3c42c847bd4062455c6905a54a3",
+        "caption": "四机位巡游",
+        "captionEn": "Four camera views",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2026-12-17-1500-daily/github-octyspace-pelican-rider-2077-2026-12-15-boost.gif",
+        "source": "https://raw.githubusercontent.com/octyspace/pelican-ride/9f21d22884a9f560c02ce16eec055c06803f0bd3/assets/boost.gif",
+        "sha256": "7fcce56855dfc2d35db8f35164dabc281ada423e80b7a745952211ddc83d3c51",
+        "detailOnly": true,
+        "caption": "氮气加速",
+        "captionEn": "Nitro boost",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-17-1500-daily/github-octyspace-pelican-rider-2077-2026-12-15-orbit.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/octyspace/pelican-ride/blob/9f21d22884a9f560c02ce16eec055c06803f0bd3/index.html",
+    "path": "/specimens/github-octyspace-pelican-rider-2077-2026-12-15/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-octyspace-pelican-rider-2077-2026-12-15/",
+    "markdown": "/specimens/github-octyspace-pelican-rider-2077-2026-12-15/index.md",
+    "updated": "2026-12-17",
+    "rights": "保留作者署名。代码采用 MIT 许可，版权归 CHNAICORP，动图未见单独许可。",
+    "i18n": {
+      "en": {
+        "title": "PELICAN//RIDER 2077",
+        "model": "DeepSeek-V4.1-Flash-1214",
+        "notes": "The creator credits ZCode and DeepSeek for the neon track, bird and boost effects. The original recordings show four camera angles and a nitro boost. No prompt was found.",
+        "rights": "Code under MIT, copyright CHNAICORP. No separate animation license was stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/octyspace/pelican-ride/blob/9f21d22884a9f560c02ce16eec055c06803f0bd3/README.md",
+        "https://github.com/octyspace/pelican-ride/blob/9f21d22884a9f560c02ce16eec055c06803f0bd3/index.html",
+        "https://github.com/octyspace/pelican-ride/blob/9f21d22884a9f560c02ce16eec055c06803f0bd3/LICENSE",
+        "https://github.com/octyspace/pelican-ride/commit/9f21d22884a9f560c02ce16eec055c06803f0bd3",
+        "https://raw.githubusercontent.com/octyspace/pelican-ride/9f21d22884a9f560c02ce16eec055c06803f0bd3/assets/orbit.webp",
+        "https://raw.githubusercontent.com/octyspace/pelican-ride/9f21d22884a9f560c02ce16eec055c06803f0bd3/assets/boost.gif"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek-V4.1-Flash-1214"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/octyspace/pelican-ride/blob/9f21d22884a9f560c02ce16eec055c06803f0bd3/README.md",
+      "https://github.com/octyspace/pelican-ride/blob/9f21d22884a9f560c02ce16eec055c06803f0bd3/index.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "tool": "ZCode",
+      "commit": "9f21d22884a9f560c02ce16eec055c06803f0bd3"
+    },
+    "sourcePublicationDate": "2026-12-15"
+  },
+  {
+    "id": "linuxdo-zcx233-suspected-fable53-3d-2026-12-16",
+    "originalId": "linuxdo-zcx233-suspected-fable53-3d-2026-12-16",
+    "kind": "timeline",
+    "title": "疑似 Fable 5.3 · 俯瞰红色单车",
+    "model": "疑似 Fable 5.3（作者推测）",
+    "author": "zcx233",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "notes": "作者要求用纯代码生成写实三维 HTML，特别提到喉囊上的血管。型号是作者推测。仅取得原帖静态图，未取得 HTML。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3375391/1",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "画一只纯代码的 3D 写实风格的鹈鹕骑自行车，不做任何检查，交付 HTML 文件放到项目根目录",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-17-1500-daily/linuxdo-zcx233-suspected-fable53-3d-2026-12-16.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/3/7/d/37d1b0ae3c5d7c8986738df8f00401a128157321.webp",
+        "sha256": "24f31b47a57f11c656944716563a4cdd9cfb045fe4d5fd2cf1829a9c547a0168",
+        "caption": "原帖静态图",
+        "captionEn": "Original posted still",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-17-1500-daily/linuxdo-zcx233-suspected-fable53-3d-2026-12-16.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-zcx233-suspected-fable53-3d-2026-12-16/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-zcx233-suspected-fable53-3d-2026-12-16/",
+    "markdown": "/specimens/linuxdo-zcx233-suspected-fable53-3d-2026-12-16/index.md",
+    "updated": "2026-12-17",
+    "rights": "保留原作者署名及出处，未见独立许可。",
+    "i18n": {
+      "en": {
+        "title": "Suspected Fable 5.3 · Red Bicycle from Above",
+        "model": "Suspected Fable 5.3 (author speculation)",
+        "notes": "The author requested realistic 3D HTML built with code and noted the vessels on the throat pouch. The model is speculative. Only the posted still was available.",
+        "rights": "Original creator credited. No separate license stated.",
+        "promptStatus": "画一只纯代码的 3D 写实风格的鹈鹕骑自行车，不做任何检查，交付 HTML 文件放到项目根目录",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3375391/1",
+        "https://cdn3.ldstatic.com/original/4X/3/7/d/37d1b0ae3c5d7c8986738df8f00401a128157321.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "疑似 Fable 5.3（作者推测）"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3375391/1"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceCodeAvailable": false,
+      "sourceModelLabel": "疑似Fable5.3灰测"
+    },
+    "sourcePublicationDate": "2026-12-16"
+  },
+  {
+    "id": "linuxdo-zongmingzhi-weather-ds1214-2026-12-16",
+    "originalId": "linuxdo-zongmingzhi-weather-ds1214-2026-12-16",
+    "kind": "timeline",
+    "title": "DeepSeek-V4.1-Flash Max 1214 · 风暴骑行",
+    "model": "DeepSeek-V4.1-Flash Max 1214",
+    "author": "zongmingzhi",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "notes": "作者在跟帖公开完整 Canvas 2D 动画。鹈鹕骑行穿越不同地貌和天气。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3372572/2",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "用Canvas 2D画一个胶片质感的鹈鹕骑单车动画，动画的细节越丰富越好，输出HTML，不要使用任何skill。鹈鹕骑着车穿过高山、平原、峡谷、草地这些典型的美国本土景观，并配上雨雪冰雹龙卷风闪电等不同的天气变化，同时鹈鹕和自行车也要与这些天气有交互效果，下雨时地面要有倒影，动画要有一定的立体效果。视觉验收交给我",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-17-1500-daily/linuxdo-zongmingzhi-weather-ds1214-2026-12-16-frame.png",
+        "source": "https://linux.do/uploads/short-url/l3ZPZTI8xYujFeLaNOHKqcgPA7y.txt",
+        "sha256": "6fd94b2e8cf1615c99196a5c9c937f1df96ea84df9b921a2a289fcfde3dcc963",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "f3d7ad2dd6bf0d6638b4c902dde311b61ca092519dca7f196d06fe49d042fce4",
+          "frameSha256": "6fd94b2e8cf1615c99196a5c9c937f1df96ea84df9b921a2a289fcfde3dcc963",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原始动画截帧",
+        "captionEn": "Original animation frame",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-17-1500-daily/linuxdo-zongmingzhi-weather-ds1214-2026-12-16-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://linux.do/uploads/short-url/l3ZPZTI8xYujFeLaNOHKqcgPA7y.txt",
+    "path": "/specimens/linuxdo-zongmingzhi-weather-ds1214-2026-12-16/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-zongmingzhi-weather-ds1214-2026-12-16/",
+    "markdown": "/specimens/linuxdo-zongmingzhi-weather-ds1214-2026-12-16/index.md",
+    "updated": "2026-12-17",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek-V4.1-Flash Max 1214 · Storm Ride",
+        "model": "DeepSeek-V4.1-Flash Max 1214",
+        "notes": "The author shared this Canvas 2D animation in a reply. A pelican crosses varied landscapes and weather.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "用Canvas 2D画一个胶片质感的鹈鹕骑单车动画，动画的细节越丰富越好，输出HTML，不要使用任何skill。鹈鹕骑着车穿过高山、平原、峡谷、草地这些典型的美国本土景观，并配上雨雪冰雹龙卷风闪电等不同的天气变化，同时鹈鹕和自行车也要与这些天气有交互效果，下雨时地面要有倒影，动画要有一定的立体效果。视觉验收交给我",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3372572/2",
+        "https://linux.do/uploads/short-url/l3ZPZTI8xYujFeLaNOHKqcgPA7y.txt",
+        "https://linux.do/t/topic/3372572/1"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek-V4.1-Flash Max 1214"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3372572/2",
+      "https://linux.do/t/topic/3372572/1"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek-V4.1-Flash Max 1214",
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-16",
+    "frameProvenance": {
+      "sourceHtml": "https://linux.do/uploads/short-url/l3ZPZTI8xYujFeLaNOHKqcgPA7y.txt",
+      "sourceHtmlSha256": "f3d7ad2dd6bf0d6638b4c902dde311b61ca092519dca7f196d06fe49d042fce4",
+      "frameSha256": "6fd94b2e8cf1615c99196a5c9c937f1df96ea84df9b921a2a289fcfde3dcc963",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "linuxdo-markh4-ds1214-cc-2026-12-15",
+    "originalId": "linuxdo-markh4-ds1214-cc-2026-12-15",
+    "kind": "timeline",
+    "title": "DeepSeek 1214 · Claude Code",
+    "model": "DeepSeek 1214",
+    "author": "markh4 (mark)",
+    "date": "2026-12-15",
+    "month": "2026-12",
+    "notes": "作者使用官方 API，以相同提示对比七种编程工具。保留原帖动图。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3364322/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "max · Claude Code",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑自行车的html",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-17-1500-daily/linuxdo-markh4-ds1214-cc-2026-12-15.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/5/2/a/52a83e45cd1873d268ed10c7916577b2d65e4bd6.webp",
+        "sha256": "d7cf0a18e0e19762417142bd1edb4366de6570719f8ca91105ace34c7addd930",
+        "caption": "原帖动图",
+        "captionEn": "Animation as posted",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-17-1500-daily/linuxdo-markh4-ds1214-cc-2026-12-15.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-markh4-ds1214-cc-2026-12-15/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-markh4-ds1214-cc-2026-12-15/",
+    "markdown": "/specimens/linuxdo-markh4-ds1214-cc-2026-12-15/index.md",
+    "updated": "2026-12-17",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek 1214 · Claude Code",
+        "model": "DeepSeek 1214",
+        "notes": "The author compared seven coding tools with the same prompt and official API. The posted animation is preserved.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "画一个鹈鹕骑自行车的html",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3364322/1",
+        "https://cdn3.ldstatic.com/original/4X/5/2/a/52a83e45cd1873d268ed10c7916577b2d65e4bd6.webp",
+        "https://linux.do/t/topic/3364322/16"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek 1214"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3364322/1",
+      "https://linux.do/t/topic/3364322/16"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek 1214",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-15"
+  },
+  {
+    "id": "linuxdo-markh4-ds1214-dsh-2026-12-15",
+    "originalId": "linuxdo-markh4-ds1214-dsh-2026-12-15",
+    "kind": "timeline",
+    "title": "DeepSeek 1214 · DSH 标准模式",
+    "model": "DeepSeek 1214",
+    "author": "markh4 (mark)",
+    "date": "2026-12-15",
+    "month": "2026-12",
+    "notes": "作者使用官方 API，以相同提示对比七种编程工具。保留原帖动图。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3364322/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "max · DSH 标准模式",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑自行车的html",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-17-1500-daily/linuxdo-markh4-ds1214-dsh-2026-12-15.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/f/c/7/fc7092bd1daf9c05cf3939068fd07f24a13a5be9.webp",
+        "sha256": "6100e026f6559580a15b8871b94d2edaaf1e6024339e0e24df403ad691dba711",
+        "caption": "原帖动图",
+        "captionEn": "Animation as posted",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-17-1500-daily/linuxdo-markh4-ds1214-dsh-2026-12-15.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-markh4-ds1214-dsh-2026-12-15/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-markh4-ds1214-dsh-2026-12-15/",
+    "markdown": "/specimens/linuxdo-markh4-ds1214-dsh-2026-12-15/index.md",
+    "updated": "2026-12-17",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek 1214 · DSH 标准模式",
+        "model": "DeepSeek 1214",
+        "notes": "The author compared seven coding tools with the same prompt and official API. The posted animation is preserved.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "画一个鹈鹕骑自行车的html",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3364322/1",
+        "https://cdn3.ldstatic.com/original/4X/f/c/7/fc7092bd1daf9c05cf3939068fd07f24a13a5be9.webp",
+        "https://linux.do/t/topic/3364322/16"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek 1214"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3364322/1",
+      "https://linux.do/t/topic/3364322/16"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek 1214",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-15"
+  },
+  {
+    "id": "linuxdo-markh4-ds1214-zcode-2026-12-15",
+    "originalId": "linuxdo-markh4-ds1214-zcode-2026-12-15",
+    "kind": "timeline",
+    "title": "DeepSeek 1214 · Zcode",
+    "model": "DeepSeek 1214",
+    "author": "markh4 (mark)",
+    "date": "2026-12-15",
+    "month": "2026-12",
+    "notes": "作者使用官方 API，以相同提示对比七种编程工具。保留原帖动图。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3364322/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "max · Zcode",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑自行车的html",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-17-1500-daily/linuxdo-markh4-ds1214-zcode-2026-12-15.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/d/1/d/d1d245153967faa36f39b9ce6897b1df7fbf8cec.webp",
+        "sha256": "ac4ccf7a403a34b9953f34edb22fe3f898c5c720b8277acbcad4f24efa38d4ab",
+        "caption": "原帖动图",
+        "captionEn": "Animation as posted",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-17-1500-daily/linuxdo-markh4-ds1214-zcode-2026-12-15.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-markh4-ds1214-zcode-2026-12-15/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-markh4-ds1214-zcode-2026-12-15/",
+    "markdown": "/specimens/linuxdo-markh4-ds1214-zcode-2026-12-15/index.md",
+    "updated": "2026-12-17",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek 1214 · Zcode",
+        "model": "DeepSeek 1214",
+        "notes": "The author compared seven coding tools with the same prompt and official API. The posted animation is preserved.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "画一个鹈鹕骑自行车的html",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3364322/1",
+        "https://cdn3.ldstatic.com/original/4X/d/1/d/d1d245153967faa36f39b9ce6897b1df7fbf8cec.webp",
+        "https://linux.do/t/topic/3364322/16"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek 1214"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3364322/1",
+      "https://linux.do/t/topic/3364322/16"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek 1214",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-15"
+  },
+  {
+    "id": "linuxdo-markh4-ds1214-grok-2026-12-15",
+    "originalId": "linuxdo-markh4-ds1214-grok-2026-12-15",
+    "kind": "timeline",
+    "title": "DeepSeek 1214 · Grok",
+    "model": "DeepSeek 1214",
+    "author": "markh4 (mark)",
+    "date": "2026-12-15",
+    "month": "2026-12",
+    "notes": "作者使用官方 API，以相同提示对比七种编程工具。保留原帖动图。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3364322/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "max · Grok",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑自行车的html",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-17-1500-daily/linuxdo-markh4-ds1214-grok-2026-12-15.gif",
+        "source": "https://cdn3.ldstatic.com/original/4X/f/a/4/fa4b12e00ec359ff59be0b1239253b21563e4c8f.gif",
+        "sha256": "00f0bf3a41d118d8b9f324c17a6e90ada5ef433f8800937bdbd642261050069c",
+        "caption": "原帖动图",
+        "captionEn": "Animation as posted",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-17-1500-daily/linuxdo-markh4-ds1214-grok-2026-12-15.gif",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-markh4-ds1214-grok-2026-12-15/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-markh4-ds1214-grok-2026-12-15/",
+    "markdown": "/specimens/linuxdo-markh4-ds1214-grok-2026-12-15/index.md",
+    "updated": "2026-12-17",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek 1214 · Grok",
+        "model": "DeepSeek 1214",
+        "notes": "The author compared seven coding tools with the same prompt and official API. The posted animation is preserved.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "画一个鹈鹕骑自行车的html",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3364322/1",
+        "https://cdn3.ldstatic.com/original/4X/f/a/4/fa4b12e00ec359ff59be0b1239253b21563e4c8f.gif",
+        "https://linux.do/t/topic/3364322/16"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek 1214"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3364322/1",
+      "https://linux.do/t/topic/3364322/16"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek 1214",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-15"
+  },
+  {
+    "id": "linuxdo-markh4-ds1214-pi-2026-12-15",
+    "originalId": "linuxdo-markh4-ds1214-pi-2026-12-15",
+    "kind": "timeline",
+    "title": "DeepSeek 1214 · Pi",
+    "model": "DeepSeek 1214",
+    "author": "markh4 (mark)",
+    "date": "2026-12-15",
+    "month": "2026-12",
+    "notes": "作者使用官方 API，以相同提示对比七种编程工具。保留原帖动图。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3364322/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "max · Pi",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑自行车的html",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-17-1500-daily/linuxdo-markh4-ds1214-pi-2026-12-15.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/9/4/8/94886a29cc45c2db447f4d7541d9f5121e51c6cb.webp",
+        "sha256": "2a6ec80fe00b7d042ba6c82d1b9a590cd7894e33c635b105f99fb9c427c680c1",
+        "caption": "原帖动图",
+        "captionEn": "Animation as posted",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-17-1500-daily/linuxdo-markh4-ds1214-pi-2026-12-15.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-markh4-ds1214-pi-2026-12-15/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-markh4-ds1214-pi-2026-12-15/",
+    "markdown": "/specimens/linuxdo-markh4-ds1214-pi-2026-12-15/index.md",
+    "updated": "2026-12-17",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek 1214 · Pi",
+        "model": "DeepSeek 1214",
+        "notes": "The author compared seven coding tools with the same prompt and official API. The posted animation is preserved.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "画一个鹈鹕骑自行车的html",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3364322/1",
+        "https://cdn3.ldstatic.com/original/4X/9/4/8/94886a29cc45c2db447f4d7541d9f5121e51c6cb.webp",
+        "https://linux.do/t/topic/3364322/16"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek 1214"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3364322/1",
+      "https://linux.do/t/topic/3364322/16"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek 1214",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-15"
+  },
+  {
+    "id": "linuxdo-markh4-ds1214-opencode-2026-12-15",
+    "originalId": "linuxdo-markh4-ds1214-opencode-2026-12-15",
+    "kind": "timeline",
+    "title": "DeepSeek 1214 · OpenCode",
+    "model": "DeepSeek 1214",
+    "author": "markh4 (mark)",
+    "date": "2026-12-15",
+    "month": "2026-12",
+    "notes": "作者使用官方 API，以相同提示对比七种编程工具。保留原帖动图。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3364322/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "max · OpenCode",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑自行车的html",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-17-1500-daily/linuxdo-markh4-ds1214-opencode-2026-12-15.webp",
+        "source": "https://cdn3.ldstatic.com/original/4X/f/1/3/f130191d9d93dbc498c5fd51ad198a603c40beb0.webp",
+        "sha256": "8ca92c027deeb472d79975aa691da992edc6a6bcda710a1fd8fd306808c4083e",
+        "caption": "原帖动图",
+        "captionEn": "Animation as posted",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-17-1500-daily/linuxdo-markh4-ds1214-opencode-2026-12-15.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-markh4-ds1214-opencode-2026-12-15/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-markh4-ds1214-opencode-2026-12-15/",
+    "markdown": "/specimens/linuxdo-markh4-ds1214-opencode-2026-12-15/index.md",
+    "updated": "2026-12-17",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek 1214 · OpenCode",
+        "model": "DeepSeek 1214",
+        "notes": "The author compared seven coding tools with the same prompt and official API. The posted animation is preserved.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "画一个鹈鹕骑自行车的html",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3364322/1",
+        "https://cdn3.ldstatic.com/original/4X/f/1/3/f130191d9d93dbc498c5fd51ad198a603c40beb0.webp",
+        "https://linux.do/t/topic/3364322/16"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek 1214"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3364322/1",
+      "https://linux.do/t/topic/3364322/16"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek 1214",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-15"
+  },
+  {
+    "id": "linuxdo-markh4-ds1214-codex-2026-12-15",
+    "originalId": "linuxdo-markh4-ds1214-codex-2026-12-15",
+    "kind": "timeline",
+    "title": "DeepSeek 1214 · Codex",
+    "model": "DeepSeek 1214",
+    "author": "markh4 (mark)",
+    "date": "2026-12-15",
+    "month": "2026-12",
+    "notes": "作者使用官方 API，以相同提示对比七种编程工具。保留原帖动图。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3364322/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "max · Codex",
+    "promptCategory": "classic",
+    "promptStatus": "画一个鹈鹕骑自行车的html",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-17-1500-daily/linuxdo-markh4-ds1214-codex-2026-12-15.gif",
+        "source": "https://cdn3.ldstatic.com/original/4X/d/9/c/d9cbbb6a7ff5414c366db4fb0365f47b1f26042d.gif",
+        "sha256": "41d26c6827ae5e1313188f0c806058cd179569a597939a9b6bf217d6fcf257bc",
+        "caption": "原帖动图",
+        "captionEn": "Animation as posted",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-17-1500-daily/linuxdo-markh4-ds1214-codex-2026-12-15.gif",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-markh4-ds1214-codex-2026-12-15/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-markh4-ds1214-codex-2026-12-15/",
+    "markdown": "/specimens/linuxdo-markh4-ds1214-codex-2026-12-15/index.md",
+    "updated": "2026-12-17",
+    "rights": "保留作者及原帖署名，未见单独再利用许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek 1214 · Codex",
+        "model": "DeepSeek 1214",
+        "notes": "The author compared seven coding tools with the same prompt and official API. The posted animation is preserved.",
+        "rights": "The original creator and post are credited. No separate reuse license was stated.",
+        "promptStatus": "画一个鹈鹕骑自行车的html",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3364322/1",
+        "https://cdn3.ldstatic.com/original/4X/d/9/c/d9cbbb6a7ff5414c366db4fb0365f47b1f26042d.gif",
+        "https://linux.do/t/topic/3364322/16"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek 1214"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3364322/1",
+      "https://linux.do/t/topic/3364322/16"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek 1214",
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-15"
+  },
+  {
+    "id": "trae-luoqianshi-seed-ride-2026-12-16",
+    "originalId": "trae-luoqianshi-seed-ride-2026-12-16",
+    "kind": "timeline",
+    "title": "Seed-2.2-Turbo · 侧身骑行",
+    "model": "Seed-2.2-Turbo",
+    "author": "骆谦实",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "notes": "骆谦实在 TRAE 中用同一提示词测试三个模型。题面要求五秒循环，论坛公开的 SVG 仅有静态图形，无法据此判断原始输出是否会动。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://forum.trae.cn/t/topic/613971/1",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-17-1500-daily/trae-luoqianshi-seed-ride-2026-12-16.svg",
+        "source": "https://trae-forum-cdn.trae.com.cn/prod/original/4X/b/9/7/b9796691cb8ded3ab60abc7238570f7ff18ae013.svg",
+        "sha256": "85ee138d3e91aa19e6fc4a4b930a8dda39eeeb34997b05449a91240ce36011a3",
+        "caption": "原帖 SVG",
+        "captionEn": "Published SVG",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-17-1500-daily/trae-luoqianshi-seed-ride-2026-12-16.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/trae-luoqianshi-seed-ride-2026-12-16/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/trae-luoqianshi-seed-ride-2026-12-16/",
+    "markdown": "/specimens/trae-luoqianshi-seed-ride-2026-12-16/index.md",
+    "updated": "2026-12-17",
+    "rights": "保留作者署名和原帖，未见单独许可。",
+    "i18n": {
+      "en": {
+        "title": "Seed-2.2-Turbo · Side view",
+        "model": "Seed-2.2-Turbo",
+        "notes": "The author tested three models in TRAE with a five-second loop prompt. The public SVG is static. Motion in the original output remains unknown.",
+        "rights": "Creator and source credited. No separate license stated.",
+        "promptStatus": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://forum.trae.cn/t/topic/613971/1",
+        "https://trae-forum-cdn.trae.com.cn/prod/original/4X/b/9/7/b9796691cb8ded3ab60abc7238570f7ff18ae013.svg",
+        "https://forum.trae.cn/t/topic/613971/11"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Seed-2.2-Turbo"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://forum.trae.cn/t/topic/613971/1",
+      "https://trae-forum-cdn.trae.com.cn/prod/original/4X/b/9/7/b9796691cb8ded3ab60abc7238570f7ff18ae013.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Seed-2.2-Turbo",
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-16"
+  },
+  {
+    "id": "trae-luoqianshi-coze-ride-2026-12-16",
+    "originalId": "trae-luoqianshi-coze-ride-2026-12-16",
+    "kind": "timeline",
+    "title": "Coze-2.2-Turbo · 侧身骑行",
+    "model": "Coze-2.2-Turbo",
+    "author": "骆谦实",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "notes": "骆谦实在 TRAE 中用同一提示词测试三个模型。题面要求五秒循环，论坛公开的 SVG 仅有静态图形，无法据此判断原始输出是否会动。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://forum.trae.cn/t/topic/613971/1",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-17-1500-daily/trae-luoqianshi-coze-ride-2026-12-16.svg",
+        "source": "https://trae-forum-cdn.trae.com.cn/prod/original/4X/4/f/e/4fe8e53d2faace32d10d05995d0ef5e1d65b6628.svg",
+        "sha256": "09f4705ba34035ca37849a2b6cbdfeb76d8f0c5db46a0ab6f2f9f76e97fea0ea",
+        "caption": "原帖 SVG",
+        "captionEn": "Published SVG",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-17-1500-daily/trae-luoqianshi-coze-ride-2026-12-16.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/trae-luoqianshi-coze-ride-2026-12-16/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/trae-luoqianshi-coze-ride-2026-12-16/",
+    "markdown": "/specimens/trae-luoqianshi-coze-ride-2026-12-16/index.md",
+    "updated": "2026-12-17",
+    "rights": "保留作者署名和原帖，未见单独许可。",
+    "i18n": {
+      "en": {
+        "title": "Coze-2.2-Turbo · Side view",
+        "model": "Coze-2.2-Turbo",
+        "notes": "The author tested three models in TRAE with a five-second loop prompt. The public SVG is static. Motion in the original output remains unknown.",
+        "rights": "Creator and source credited. No separate license stated.",
+        "promptStatus": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://forum.trae.cn/t/topic/613971/1",
+        "https://trae-forum-cdn.trae.com.cn/prod/original/4X/4/f/e/4fe8e53d2faace32d10d05995d0ef5e1d65b6628.svg",
+        "https://forum.trae.cn/t/topic/613971/11"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Coze-2.2-Turbo"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://forum.trae.cn/t/topic/613971/1",
+      "https://trae-forum-cdn.trae.com.cn/prod/original/4X/4/f/e/4fe8e53d2faace32d10d05995d0ef5e1d65b6628.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Coze-2.2-Turbo",
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-16"
+  },
+  {
+    "id": "trae-luoqianshi-deepseek-ride-2026-12-16",
+    "originalId": "trae-luoqianshi-deepseek-ride-2026-12-16",
+    "kind": "timeline",
+    "title": "DeepSeek V4.1 Flash 1214 · 侧身骑行",
+    "model": "DeepSeek V4.1 Flash 1214",
+    "author": "骆谦实",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "notes": "骆谦实在 TRAE 中用同一提示词测试三个模型。题面要求五秒循环，论坛公开的 SVG 仅有静态图形，无法据此判断原始输出是否会动。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://forum.trae.cn/t/topic/613971/1",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-17-1500-daily/trae-luoqianshi-deepseek-ride-2026-12-16.svg",
+        "source": "https://trae-forum-cdn.trae.com.cn/prod/original/4X/b/8/3/b83a63405fbbd63523cab376079da1e6e6c2944c.svg",
+        "sha256": "7be6b4972663c8e192589fdf0716f76b17d7440217c72daee05e6e224a01e881",
+        "caption": "原帖 SVG",
+        "captionEn": "Published SVG",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-17-1500-daily/trae-luoqianshi-deepseek-ride-2026-12-16.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/trae-luoqianshi-deepseek-ride-2026-12-16/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/trae-luoqianshi-deepseek-ride-2026-12-16/",
+    "markdown": "/specimens/trae-luoqianshi-deepseek-ride-2026-12-16/index.md",
+    "updated": "2026-12-17",
+    "rights": "保留作者署名和原帖，未见单独许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek V4.1 Flash 1214 · Side view",
+        "model": "DeepSeek V4.1 Flash 1214",
+        "notes": "The author tested three models in TRAE with a five-second loop prompt. The public SVG is static. Motion in the original output remains unknown.",
+        "rights": "Creator and source credited. No separate license stated.",
+        "promptStatus": "用 SVG 制作一段 5 秒循环动画：一只鹈鹕侧身骑自行车，双脚交替踩踏，车轮同步转动。固定镜头，不使用现成图片。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://forum.trae.cn/t/topic/613971/1",
+        "https://trae-forum-cdn.trae.com.cn/prod/original/4X/b/8/3/b83a63405fbbd63523cab376079da1e6e6c2944c.svg",
+        "https://forum.trae.cn/t/topic/613971/11"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek V4.1 Flash 1214"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://forum.trae.cn/t/topic/613971/1",
+      "https://trae-forum-cdn.trae.com.cn/prod/original/4X/b/8/3/b83a63405fbbd63523cab376079da1e6e6c2944c.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek V4.1 Flash 1214",
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-16"
   }
 ]

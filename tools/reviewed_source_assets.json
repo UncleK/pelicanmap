@@ -43426,5 +43426,173 @@
         "model": "opus 5.5"
       }
     ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-17-1500-daily/interactive/octy-orbit.webp",
+    "sha256": "ad5c115dbd54ad8b4d9cb55ab471e89b835de3c42c847bd4062455c6905a54a3",
+    "url": "https://raw.githubusercontent.com/octyspace/pelican-ride/9f21d22884a9f560c02ce16eec055c06803f0bd3/assets/orbit.webp",
+    "bytes": 3466060,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/octyspace/pelican-ride/blob/9f21d22884a9f560c02ce16eec055c06803f0bd3/README.md",
+        "model": "DeepSeek-V4.1-Flash-1214"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-17-1500-daily/interactive/octy-boost.gif",
+    "sha256": "7fcce56855dfc2d35db8f35164dabc281ada423e80b7a745952211ddc83d3c51",
+    "url": "https://raw.githubusercontent.com/octyspace/pelican-ride/9f21d22884a9f560c02ce16eec055c06803f0bd3/assets/boost.gif",
+    "bytes": 6863435,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/octyspace/pelican-ride/blob/9f21d22884a9f560c02ce16eec055c06803f0bd3/README.md",
+        "model": "DeepSeek-V4.1-Flash-1214"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-17-1500-daily/svg/fable.webp",
+    "sha256": "24f31b47a57f11c656944716563a4cdd9cfb045fe4d5fd2cf1829a9c547a0168",
+    "bytes": 383956,
+    "url": "https://cdn3.ldstatic.com/original/4X/3/7/d/37d1b0ae3c5d7c8986738df8f00401a128157321.webp",
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3375391/1",
+        "model": "疑似 Fable 5.3（作者推测）"
+      }
+    ]
+  },
+  {
+    "url": "https://linux.do/uploads/short-url/l3ZPZTI8xYujFeLaNOHKqcgPA7y.txt",
+    "path": "pelican-archive/research/2026-12-17-1500-daily/motion/work1.html",
+    "bytes": 360703,
+    "sha256": "f3d7ad2dd6bf0d6638b4c902dde311b61ca092519dca7f196d06fe49d042fce4",
+    "bindings": [
+      {
+        "model": "DeepSeek-V4.1-Flash Max 1214",
+        "sourceUrl": "https://linux.do/t/topic/3372572/2"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/5/2/a/52a83e45cd1873d268ed10c7916577b2d65e4bd6.webp",
+    "path": "pelican-archive/research/2026-12-17-1500-daily/motion/4.webp",
+    "bytes": 1415770,
+    "sha256": "d7cf0a18e0e19762417142bd1edb4366de6570719f8ca91105ace34c7addd930",
+    "bindings": [
+      {
+        "model": "DeepSeek 1214",
+        "sourceUrl": "https://linux.do/t/topic/3364322/1"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/f/c/7/fc7092bd1daf9c05cf3939068fd07f24a13a5be9.webp",
+    "path": "pelican-archive/research/2026-12-17-1500-daily/motion/5.webp",
+    "bytes": 1325256,
+    "sha256": "6100e026f6559580a15b8871b94d2edaaf1e6024339e0e24df403ad691dba711",
+    "bindings": [
+      {
+        "model": "DeepSeek 1214",
+        "sourceUrl": "https://linux.do/t/topic/3364322/1"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/d/1/d/d1d245153967faa36f39b9ce6897b1df7fbf8cec.webp",
+    "path": "pelican-archive/research/2026-12-17-1500-daily/motion/6.webp",
+    "bytes": 1577914,
+    "sha256": "ac4ccf7a403a34b9953f34edb22fe3f898c5c720b8277acbcad4f24efa38d4ab",
+    "bindings": [
+      {
+        "model": "DeepSeek 1214",
+        "sourceUrl": "https://linux.do/t/topic/3364322/1"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/f/a/4/fa4b12e00ec359ff59be0b1239253b21563e4c8f.gif",
+    "path": "pelican-archive/research/2026-12-17-1500-daily/motion/7.gif",
+    "bytes": 1790143,
+    "sha256": "00f0bf3a41d118d8b9f324c17a6e90ada5ef433f8800937bdbd642261050069c",
+    "bindings": [
+      {
+        "model": "DeepSeek 1214",
+        "sourceUrl": "https://linux.do/t/topic/3364322/1"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/9/4/8/94886a29cc45c2db447f4d7541d9f5121e51c6cb.webp",
+    "path": "pelican-archive/research/2026-12-17-1500-daily/motion/8.webp",
+    "bytes": 1091464,
+    "sha256": "2a6ec80fe00b7d042ba6c82d1b9a590cd7894e33c635b105f99fb9c427c680c1",
+    "bindings": [
+      {
+        "model": "DeepSeek 1214",
+        "sourceUrl": "https://linux.do/t/topic/3364322/1"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/f/1/3/f130191d9d93dbc498c5fd51ad198a603c40beb0.webp",
+    "path": "pelican-archive/research/2026-12-17-1500-daily/motion/9.webp",
+    "bytes": 1738110,
+    "sha256": "8ca92c027deeb472d79975aa691da992edc6a6bcda710a1fd8fd306808c4083e",
+    "bindings": [
+      {
+        "model": "DeepSeek 1214",
+        "sourceUrl": "https://linux.do/t/topic/3364322/1"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/d/9/c/d9cbbb6a7ff5414c366db4fb0365f47b1f26042d.gif",
+    "path": "pelican-archive/research/2026-12-17-1500-daily/motion/10.gif",
+    "bytes": 1607619,
+    "sha256": "41d26c6827ae5e1313188f0c806058cd179569a597939a9b6bf217d6fcf257bc",
+    "bindings": [
+      {
+        "model": "DeepSeek 1214",
+        "sourceUrl": "https://linux.do/t/topic/3364322/1"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-17-1500-daily/forum/b9796691cb8ded3ab60abc7238570f7ff18ae013.svg",
+    "sha256": "85ee138d3e91aa19e6fc4a4b930a8dda39eeeb34997b05449a91240ce36011a3",
+    "url": "https://trae-forum-cdn.trae.com.cn/prod/original/4X/b/9/7/b9796691cb8ded3ab60abc7238570f7ff18ae013.svg",
+    "bytes": 11264,
+    "bindings": [
+      {
+        "sourceUrl": "https://forum.trae.cn/t/topic/613971/1",
+        "model": "Seed-2.2-Turbo"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-17-1500-daily/forum/4fe8e53d2faace32d10d05995d0ef5e1d65b6628.svg",
+    "sha256": "09f4705ba34035ca37849a2b6cbdfeb76d8f0c5db46a0ab6f2f9f76e97fea0ea",
+    "url": "https://trae-forum-cdn.trae.com.cn/prod/original/4X/4/f/e/4fe8e53d2faace32d10d05995d0ef5e1d65b6628.svg",
+    "bytes": 16191,
+    "bindings": [
+      {
+        "sourceUrl": "https://forum.trae.cn/t/topic/613971/1",
+        "model": "Coze-2.2-Turbo"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-17-1500-daily/forum/b83a63405fbbd63523cab376079da1e6e6c2944c.svg",
+    "sha256": "7be6b4972663c8e192589fdf0716f76b17d7440217c72daee05e6e224a01e881",
+    "url": "https://trae-forum-cdn.trae.com.cn/prod/original/4X/b/8/3/b83a63405fbbd63523cab376079da1e6e6c2944c.svg",
+    "bytes": 23968,
+    "bindings": [
+      {
+        "sourceUrl": "https://forum.trae.cn/t/topic/613971/1",
+        "model": "DeepSeek V4.1 Flash 1214"
+      }
+    ]
   }
 ]

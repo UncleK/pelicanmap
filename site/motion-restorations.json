@@ -1435,5 +1435,16 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-16-1500-daily/interactive/wxtsky-index.html-runtime.json",
     "safety": "Isolated cross-origin iframe. Two distinct frames. No external network attempts or browser errors."
+  },
+  "linuxdo-zongmingzhi-weather-ds1214-2026-12-16": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3372572/2",
+    "sourceCodeUrl": "https://linux.do/uploads/short-url/l3ZPZTI8xYujFeLaNOHKqcgPA7y.txt",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-zongmingzhi-weather-ds1214-2026-12-16/",
+    "sha256": "f3d7ad2dd6bf0d6638b4c902dde311b61ca092519dca7f196d06fe49d042fce4",
+    "sourceBytes": 360703,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-17-1500-daily/motion/work1runtime.json",
+    "safety": "Sandboxed Chrome, distinct frames and no external requests."
   }
 }
