@@ -1446,5 +1446,49 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-17-1500-daily/motion/work1runtime.json",
     "safety": "Sandboxed Chrome, distinct frames and no external requests."
+  },
+  "tendcode-zcode-seaside-2026-12-15": {
+    "reviewed": true,
+    "sourceUrl": "https://tendcode.com/evolution/pelican-bike-2026-12-15-deepseek-v4.1-flash/",
+    "sourceCodeUrl": "https://tendcode.com/evolution/pelican-bike-2026-12-15-deepseek-v4.1-flash/",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/tendcode-zcode-seaside-2026-12-15/",
+    "sha256": "fef9eac184d7286c153c1ca2248a363eaa39a0b496da7a4ea07158fe82a30301",
+    "sourceBytes": 44612,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-18-1500-daily/motion/tendcoderuntime.json",
+    "safety": "Sandboxed Chrome, distinct nonblank frames, no external requests."
+  },
+  "tendcode-opencode-seaside-2026-12-16": {
+    "reviewed": true,
+    "sourceUrl": "https://tendcode.com/evolution/pelican-bike-2026-12-16-deepseek-v4.1-flash-free/",
+    "sourceCodeUrl": "https://tendcode.com/evolution/pelican-bike-2026-12-16-deepseek-v4.1-flash-free/",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/tendcode-opencode-seaside-2026-12-16/",
+    "sha256": "044f13e1b79d80766e7a1cff14414f92b08de73551757081eeeb801ba13882b8",
+    "sourceBytes": 63248,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-18-1500-daily/motion/freeruntime.json",
+    "safety": "Sandboxed Chrome, distinct nonblank frames, no external requests."
+  },
+  "linuxdo-dogovo-instant62-lighthouse-2026-12-17": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3377744/1",
+    "sourceCodeUrl": "https://linux.do/uploads/short-url/42I5eHEIUSehnn3tLBAHas2mSIe.zip",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-dogovo-instant62-lighthouse-2026-12-17/",
+    "sha256": "00032b93e90c874bb4182779cbd99bc8f4d416f29de89263135d9bb207174fb5",
+    "sourceBytes": 63563,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-18-1500-daily/svg/work0runtime.json",
+    "safety": "Sandboxed Chrome. Different frames, no blocked requests or page errors."
+  },
+  "linuxdo-dogovo-astra63-lighthouse-2026-12-17": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3377744/1",
+    "sourceCodeUrl": "https://linux.do/uploads/short-url/42I5eHEIUSehnn3tLBAHas2mSIe.zip",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-dogovo-astra63-lighthouse-2026-12-17/",
+    "sha256": "b75b09ec93a692f887e577cdcfcb223044e865de07b3ad0c5e66b873258a7317",
+    "sourceBytes": 90988,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-18-1500-daily/svg/work1runtime.json",
+    "safety": "Sandboxed Chrome. Different frames, no blocked requests or page errors."
   }
 }

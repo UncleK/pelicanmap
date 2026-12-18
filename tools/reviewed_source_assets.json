@@ -43594,5 +43594,101 @@
         "model": "DeepSeek V4.1 Flash 1214"
       }
     ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-18-1500-daily/interactive/theogravity_white-whale-pelican-bicycle.svg",
+    "sha256": "1bf800a51b8a168e401fb3ee54e9010d0183a8bf411b6d16a6115f7303202671",
+    "url": "https://raw.githubusercontent.com/theogravity/white-whale/e646599fa26709003789b6a4bd6498aef2181a26/showcase/pelican/pelican-bicycle.svg",
+    "bytes": 20032,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/theogravity/white-whale/blob/e646599fa26709003789b6a4bd6498aef2181a26/showcase/pelican/README.md",
+        "model": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-18-1500-daily/interactive/theogravity_white-whale-pelican-bicycle.png",
+    "sha256": "712ba3f61ac787f193c00092e91d5a22f720106563a6bc898345bfe8cf2b93bf",
+    "url": "https://raw.githubusercontent.com/theogravity/white-whale/e646599fa26709003789b6a4bd6498aef2181a26/showcase/pelican/pelican-bicycle.png",
+    "bytes": 446993,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/theogravity/white-whale/blob/e646599fa26709003789b6a4bd6498aef2181a26/showcase/pelican/README.md",
+        "model": "diffbot/DeepSeek-V4.1-Flash-1214-EXL3-3bpw-2x-RTX-PRO-6000"
+      }
+    ]
+  },
+  {
+    "url": "https://tendcode.com/evolution/pelican-bike-2026-12-15-deepseek-v4.1-flash/",
+    "path": "pelican-archive/research/2026-12-18-1500-daily/motion/tendcode.html",
+    "bytes": 44612,
+    "sha256": "fef9eac184d7286c153c1ca2248a363eaa39a0b496da7a4ea07158fe82a30301",
+    "bindings": [
+      {
+        "model": "deepseek-v4.1-flash",
+        "sourceUrl": "https://tendcode.com/evolution/pelican-bike-2026-12-15-deepseek-v4.1-flash/"
+      }
+    ]
+  },
+  {
+    "url": "https://tendcode.com/evolution/pelican-bike-2026-12-16-deepseek-v4.1-flash-free/",
+    "path": "pelican-archive/research/2026-12-18-1500-daily/motion/free.html",
+    "bytes": 63248,
+    "sha256": "044f13e1b79d80766e7a1cff14414f92b08de73551757081eeeb801ba13882b8",
+    "bindings": [
+      {
+        "model": "deepseek-v4.1-flash-free",
+        "sourceUrl": "https://tendcode.com/evolution/pelican-bike-2026-12-16-deepseek-v4.1-flash-free/"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-18-1500-daily/motion/extra/film.mp4",
+    "url": "https://video.twimg.com/amplify_video/2132481077499555840/vid/avc1/1888x1106/MasrsGl59cS6NvpC.mp4?tag=29",
+    "bytes": 57757912,
+    "sha256": "9d9ef61992b5981f450ac5f05cb5c3b50651a78974440a219441950b3edcfbaa",
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/hiwise_aigc/status/2132481179412726071",
+        "model": "DeepSeek V4.1 Flash (1214)"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-18-1500-daily/svg/acfd18e85a3b445efa5101f78a70dc2229baa6e0.jpeg",
+    "sha256": "55083c99dd6bfa23434db9921fb4f13494737915d86822f6a65ced5cf3738c7f",
+    "bytes": 454631,
+    "url": "https://cdn3.ldstatic.com/original/4X/a/c/f/acfd18e85a3b445efa5101f78a70dc2229baa6e0.jpeg",
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3377744/1",
+        "model": "GPT6.2 即时"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-18-1500-daily/svg/fe9962be32c23cf4f19dd5e17a45c3f2792445e9.jpeg",
+    "sha256": "5f6520179d1db52d9b1ba0547e783a1984976dd65c26425dc7dc08d87773ba72",
+    "bytes": 179957,
+    "url": "https://cdn3.ldstatic.com/original/4X/f/e/9/fe9962be32c23cf4f19dd5e17a45c3f2792445e9.jpeg",
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3377744/1",
+        "model": "GPT6.2 即时"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-18-1500-daily/svg/64b796ee5a8261d187d2145b74bfa88ddb48493b.jpeg",
+    "sha256": "3f09ea62b05e7b7f45d4ca373f9131e42de0f5ca1a956f67b11523795bb1a138",
+    "bytes": 530432,
+    "url": "https://cdn3.ldstatic.com/original/4X/6/4/b/64b796ee5a8261d187d2145b74bfa88ddb48493b.jpeg",
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3377744/1",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
   }
 ]
