@@ -433815,5 +433815,768 @@
     },
     "sourcePublicationDate": "2026-12-17",
     "task": "pelican_bicycle"
+  },
+  {
+    "id": "mrgips-bobxr-pelican-886-2026-12-14",
+    "originalId": "mrgips-bobxr-pelican-886-2026-12-14",
+    "kind": "timeline",
+    "title": "GPT-6.3 astra · 鹈鹕骑行",
+    "model": "GPT-6.3 astra",
+    "author": "@BOBXR",
+    "date": "2026-12-14",
+    "month": "2026-12",
+    "notes": "@BOBXR 在 Prompt Warehouse 提交的独立作品 #886。模型与工具按投稿标注，使用 Chat gpt work 生成内嵌 SVG 的单页 HTML。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://mrgips.online/en/tests/886-gpt-6-3-astra",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "xhigh",
+    "promptCategory": "classic",
+    "promptStatus": "Create svg image of a pelican riding a bicycle\n\nReturn a single complete HTML file with the SVG embedded inline and any CSS or JavaScript included in the same file. The HTML must open directly in a browser.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-19-1500-daily/mrgips-bobxr-pelican-886-2026-12-14-frame.png",
+        "source": "https://mrgips.online/tests/886/download",
+        "sha256": "ae2edf21f015fc77a3cab129adbc0fed5e0ccd2c05fd40e4b903c72e787997ed",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "f94739e8e8dad02f68aa27a360cd47b4d45296d2b455d5f1fb83db7bd1d8502b",
+          "frameSha256": "ae2edf21f015fc77a3cab129adbc0fed5e0ccd2c05fd40e4b903c72e787997ed",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原始 HTML 实播截帧",
+        "captionEn": "Frame from the original HTML",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-19-1500-daily/mrgips-bobxr-pelican-886-2026-12-14-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/886-gpt-6-3-astra?view=source",
+    "path": "/specimens/mrgips-bobxr-pelican-886-2026-12-14/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/mrgips-bobxr-pelican-886-2026-12-14/",
+    "markdown": "/specimens/mrgips-bobxr-pelican-886-2026-12-14/index.md",
+    "updated": "2026-12-19",
+    "rights": "保留投稿者署名和出处，未见独立许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 astra · Pelican Ride",
+        "model": "GPT-6.3 astra",
+        "notes": "Prompt Warehouse submission #886 by @BOBXR. Model and tool (Chat gpt work) as reported by the contributor. The HTML contains the original inline SVG.",
+        "rights": "Contributor and source credited. No separate license stated.",
+        "promptStatus": "Create svg image of a pelican riding a bicycle\n\nReturn a single complete HTML file with the SVG embedded inline and any CSS or JavaScript included in the same file. The HTML must open directly in a browser.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://mrgips.online/en/tests/886-gpt-6-3-astra",
+        "https://mrgips.online/en/tests/886-gpt-6-3-astra?view=source",
+        "https://mrgips.online/tests/886/download"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://mrgips.online/en/tests/886-gpt-6-3-astra",
+      "https://mrgips.online/en/tests/886-gpt-6-3-astra?view=source",
+      "https://mrgips.online/tests/886/download"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "agent": "Chat gpt work",
+      "sourceModelLabel": "GPT-6.3 astra"
+    },
+    "sourcePublicationDate": "2026-12-14",
+    "frameProvenance": {
+      "sourceHtml": "https://mrgips.online/tests/886/download",
+      "sourceHtmlSha256": "f94739e8e8dad02f68aa27a360cd47b4d45296d2b455d5f1fb83db7bd1d8502b",
+      "frameSha256": "ae2edf21f015fc77a3cab129adbc0fed5e0ccd2c05fd40e4b903c72e787997ed",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "mrgips-cyberboy-pelican-898-2026-12-14",
+    "originalId": "mrgips-cyberboy-pelican-898-2026-12-14",
+    "kind": "timeline",
+    "title": "DeepSeek V4.1 Flash 1017 · 鹈鹕骑行",
+    "model": "DeepSeek V4.1 Flash 1017",
+    "author": "@cyberboy",
+    "date": "2026-12-14",
+    "month": "2026-12",
+    "notes": "@cyberboy 在 Prompt Warehouse 提交的独立作品 #898。模型与工具按投稿标注，使用 Claude Code 生成内嵌 SVG 的单页 HTML。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://mrgips.online/en/tests/898-deepseek-v4-1-flash-1017",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "Create svg image of a pelican riding a bicycle\n\nReturn a single complete HTML file with the SVG embedded inline and any CSS or JavaScript included in the same file. The HTML must open directly in a browser.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-19-1500-daily/mrgips-cyberboy-pelican-898-2026-12-14-frame.png",
+        "source": "https://mrgips.online/tests/898/download",
+        "sha256": "1c07bc61f61122623cf4892d5eae6099c18b8b0584dcfb8bb16da3d872c3d8fe",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "0adbb9748e833381256b52a894283acde5d070233c16a76a9eecd070d2c4ed6c",
+          "frameSha256": "1c07bc61f61122623cf4892d5eae6099c18b8b0584dcfb8bb16da3d872c3d8fe",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原始 HTML 实播截帧",
+        "captionEn": "Frame from the original HTML",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-19-1500-daily/mrgips-cyberboy-pelican-898-2026-12-14-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/898-deepseek-v4-1-flash-1017?view=source",
+    "path": "/specimens/mrgips-cyberboy-pelican-898-2026-12-14/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/mrgips-cyberboy-pelican-898-2026-12-14/",
+    "markdown": "/specimens/mrgips-cyberboy-pelican-898-2026-12-14/index.md",
+    "updated": "2026-12-19",
+    "rights": "保留投稿者署名和出处，未见独立许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek V4.1 Flash 1017 · Pelican Ride",
+        "model": "DeepSeek V4.1 Flash 1017",
+        "notes": "Prompt Warehouse submission #898 by @cyberboy. Model and tool (Claude Code) as reported by the contributor. The HTML contains the original inline SVG.",
+        "rights": "Contributor and source credited. No separate license stated.",
+        "promptStatus": "Create svg image of a pelican riding a bicycle\n\nReturn a single complete HTML file with the SVG embedded inline and any CSS or JavaScript included in the same file. The HTML must open directly in a browser.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://mrgips.online/en/tests/898-deepseek-v4-1-flash-1017",
+        "https://mrgips.online/en/tests/898-deepseek-v4-1-flash-1017?view=source",
+        "https://mrgips.online/tests/898/download"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek V4.1 Flash 1017"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://mrgips.online/en/tests/898-deepseek-v4-1-flash-1017",
+      "https://mrgips.online/en/tests/898-deepseek-v4-1-flash-1017?view=source",
+      "https://mrgips.online/tests/898/download"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "agent": "Claude Code",
+      "sourceModelLabel": "DeepSeek V4.1 Flash 1017"
+    },
+    "sourcePublicationDate": "2026-12-14",
+    "frameProvenance": {
+      "sourceHtml": "https://mrgips.online/tests/898/download",
+      "sourceHtmlSha256": "0adbb9748e833381256b52a894283acde5d070233c16a76a9eecd070d2c4ed6c",
+      "frameSha256": "1c07bc61f61122623cf4892d5eae6099c18b8b0584dcfb8bb16da3d872c3d8fe",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "mrgips-cyberboy-pelican-899-2026-12-14",
+    "originalId": "mrgips-cyberboy-pelican-899-2026-12-14",
+    "kind": "timeline",
+    "title": "DeepSeek V4.1 Flash 1214 · 鹈鹕骑行",
+    "model": "DeepSeek V4.1 Flash 1214",
+    "author": "@cyberboy",
+    "date": "2026-12-14",
+    "month": "2026-12",
+    "notes": "@cyberboy 在 Prompt Warehouse 提交的独立作品 #899。模型与工具按投稿标注，使用 Deepseek Harness 生成内嵌 SVG 的单页 HTML。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://mrgips.online/en/tests/899-deepseek-v4-1-flash-1214",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "high",
+    "promptCategory": "classic",
+    "promptStatus": "Create svg image of a pelican riding a bicycle\n\nReturn a single complete HTML file with the SVG embedded inline and any CSS or JavaScript included in the same file. The HTML must open directly in a browser.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-19-1500-daily/mrgips-cyberboy-pelican-899-2026-12-14-frame.png",
+        "source": "https://mrgips.online/tests/899/download",
+        "sha256": "61efd66aa7b82cfdaa407bcf675972fc3ea3b2e51df4ee1dc08c484a99279309",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "f0c108281c06dc8b28ffac85e4ca42fb54f8938d8a73f1604984f07d2cd93fcf",
+          "frameSha256": "61efd66aa7b82cfdaa407bcf675972fc3ea3b2e51df4ee1dc08c484a99279309",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原始 HTML 实播截帧",
+        "captionEn": "Frame from the original HTML",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-19-1500-daily/mrgips-cyberboy-pelican-899-2026-12-14-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/899-deepseek-v4-1-flash-1214?view=source",
+    "path": "/specimens/mrgips-cyberboy-pelican-899-2026-12-14/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/mrgips-cyberboy-pelican-899-2026-12-14/",
+    "markdown": "/specimens/mrgips-cyberboy-pelican-899-2026-12-14/index.md",
+    "updated": "2026-12-19",
+    "rights": "保留投稿者署名和出处，未见独立许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek V4.1 Flash 1214 · Pelican Ride",
+        "model": "DeepSeek V4.1 Flash 1214",
+        "notes": "Prompt Warehouse submission #899 by @cyberboy. Model and tool (Deepseek Harness) as reported by the contributor. The HTML contains the original inline SVG.",
+        "rights": "Contributor and source credited. No separate license stated.",
+        "promptStatus": "Create svg image of a pelican riding a bicycle\n\nReturn a single complete HTML file with the SVG embedded inline and any CSS or JavaScript included in the same file. The HTML must open directly in a browser.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://mrgips.online/en/tests/899-deepseek-v4-1-flash-1214",
+        "https://mrgips.online/en/tests/899-deepseek-v4-1-flash-1214?view=source",
+        "https://mrgips.online/tests/899/download"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek V4.1 Flash 1214"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://mrgips.online/en/tests/899-deepseek-v4-1-flash-1214",
+      "https://mrgips.online/en/tests/899-deepseek-v4-1-flash-1214?view=source",
+      "https://mrgips.online/tests/899/download"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "agent": "Deepseek Harness",
+      "sourceModelLabel": "DeepSeek V4.1 Flash 1214"
+    },
+    "sourcePublicationDate": "2026-12-14",
+    "frameProvenance": {
+      "sourceHtml": "https://mrgips.online/tests/899/download",
+      "sourceHtmlSha256": "f0c108281c06dc8b28ffac85e4ca42fb54f8938d8a73f1604984f07d2cd93fcf",
+      "frameSha256": "61efd66aa7b82cfdaa407bcf675972fc3ea3b2e51df4ee1dc08c484a99279309",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "mrgips-alexred-pelican-906-2026-12-15",
+    "originalId": "mrgips-alexred-pelican-906-2026-12-15",
+    "kind": "timeline",
+    "title": "Qwen3.8-27B · 鹈鹕骑行",
+    "model": "Qwen3.8-27B",
+    "author": "@AlexRed",
+    "date": "2026-12-15",
+    "month": "2026-12",
+    "notes": "@AlexRed 在 Prompt Warehouse 提交的独立作品 #906。模型与工具按投稿标注，使用 Pi Agent 生成内嵌 SVG 的单页 HTML。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://mrgips.online/en/tests/906-qwen3-8-27b",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "medium",
+    "promptCategory": "classic",
+    "promptStatus": "Create svg image of a pelican riding a bicycle\n\nReturn a single complete HTML file with the SVG embedded inline and any CSS or JavaScript included in the same file. The HTML must open directly in a browser.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-19-1500-daily/mrgips-alexred-pelican-906-2026-12-15-frame.png",
+        "source": "https://mrgips.online/tests/906/download",
+        "sha256": "88485d8f449b298ba755acf963d68b77be6595424d12f63deeea8a936a393920",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "b90c38ddd2f1f2230d3362bbb61bd248903bc168ff4a85f412ebb848c9689b05",
+          "frameSha256": "88485d8f449b298ba755acf963d68b77be6595424d12f63deeea8a936a393920",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原始 HTML 实播截帧",
+        "captionEn": "Frame from the original HTML",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-19-1500-daily/mrgips-alexred-pelican-906-2026-12-15-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/906-qwen3-8-27b?view=source",
+    "path": "/specimens/mrgips-alexred-pelican-906-2026-12-15/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/mrgips-alexred-pelican-906-2026-12-15/",
+    "markdown": "/specimens/mrgips-alexred-pelican-906-2026-12-15/index.md",
+    "updated": "2026-12-19",
+    "rights": "保留投稿者署名和出处，未见独立许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen3.8-27B · Pelican Ride",
+        "model": "Qwen3.8-27B",
+        "notes": "Prompt Warehouse submission #906 by @AlexRed. Model and tool (Pi Agent) as reported by the contributor. The HTML contains the original inline SVG.",
+        "rights": "Contributor and source credited. No separate license stated.",
+        "promptStatus": "Create svg image of a pelican riding a bicycle\n\nReturn a single complete HTML file with the SVG embedded inline and any CSS or JavaScript included in the same file. The HTML must open directly in a browser.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://mrgips.online/en/tests/906-qwen3-8-27b",
+        "https://mrgips.online/en/tests/906-qwen3-8-27b?view=source",
+        "https://mrgips.online/tests/906/download"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen3.8-27B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://mrgips.online/en/tests/906-qwen3-8-27b",
+      "https://mrgips.online/en/tests/906-qwen3-8-27b?view=source",
+      "https://mrgips.online/tests/906/download"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "agent": "Pi Agent",
+      "sourceModelLabel": "Qwen3.8-27B"
+    },
+    "sourcePublicationDate": "2026-12-15",
+    "frameProvenance": {
+      "sourceHtml": "https://mrgips.online/tests/906/download",
+      "sourceHtmlSha256": "b90c38ddd2f1f2230d3362bbb61bd248903bc168ff4a85f412ebb848c9689b05",
+      "frameSha256": "88485d8f449b298ba755acf963d68b77be6595424d12f63deeea8a936a393920",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "github-yangtze17-deepseek-1214-forest-2026-12-17",
+    "originalId": "github-yangtze17-deepseek-1214-forest-2026-12-17",
+    "kind": "timeline",
+    "title": "DeepSeek Flash 1214 · 林间四季",
+    "model": "DeepSeek Flash 1214",
+    "author": "yangtze17",
+    "date": "2026-12-17",
+    "month": "2026-12",
+    "notes": "作者记录了 WorkBuddy 中六轮迭代。鹈鹕在林间骑行，可切换季节和光照。保留完整 Three.js 单页。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/yangtze17/deepseek-flash-1214-3d-workbuddy-/blob/5977f75d47e8debd143e219be8846bb071be4deb/README.md",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-19-1500-daily/github-yangtze17-deepseek-1214-forest-2026-12-17-frame.png",
+        "source": "https://raw.githubusercontent.com/yangtze17/deepseek-flash-1214-3d-workbuddy-/5977f75d47e8debd143e219be8846bb071be4deb/index.html",
+        "sha256": "c903e66035734dfd7a8050710404363907cb1089aa6117339a84a9cc511a32cc",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "344ab72e59de2aaa9674372e74ae492352f799f3df3835961f7fde562141da93",
+          "frameSha256": "c903e66035734dfd7a8050710404363907cb1089aa6117339a84a9cc511a32cc",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原始动画截帧",
+        "captionEn": "Original animation frame",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-19-1500-daily/github-yangtze17-deepseek-1214-forest-2026-12-17-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/yangtze17/deepseek-flash-1214-3d-workbuddy-/blob/5977f75d47e8debd143e219be8846bb071be4deb/index.html",
+    "path": "/specimens/github-yangtze17-deepseek-1214-forest-2026-12-17/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-yangtze17-deepseek-1214-forest-2026-12-17/",
+    "markdown": "/specimens/github-yangtze17-deepseek-1214-forest-2026-12-17/index.md",
+    "updated": "2026-12-19",
+    "rights": "保留作者和内嵌 Three.js 署名，未见作品单独许可。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek Flash 1214 · Four Seasons in the Woods",
+        "model": "DeepSeek Flash 1214",
+        "notes": "The author documented six iterations in WorkBuddy. The original Three.js page shows a woodland ride with seasonal and lighting controls.",
+        "rights": "Creator and bundled Three.js credits retained. No separate work license stated.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/yangtze17/deepseek-flash-1214-3d-workbuddy-/blob/5977f75d47e8debd143e219be8846bb071be4deb/README.md",
+        "https://github.com/yangtze17/deepseek-flash-1214-3d-workbuddy-/blob/5977f75d47e8debd143e219be8846bb071be4deb/index.html",
+        "https://raw.githubusercontent.com/yangtze17/deepseek-flash-1214-3d-workbuddy-/5977f75d47e8debd143e219be8846bb071be4deb/index.html"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek Flash 1214"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/yangtze17/deepseek-flash-1214-3d-workbuddy-/blob/5977f75d47e8debd143e219be8846bb071be4deb/README.md",
+      "https://github.com/yangtze17/deepseek-flash-1214-3d-workbuddy-/blob/5977f75d47e8debd143e219be8846bb071be4deb/index.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "tool": "WorkBuddy",
+      "iterations": 6,
+      "commit": "5977f75d47e8debd143e219be8846bb071be4deb"
+    },
+    "sourcePublicationDate": "2026-12-17",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/yangtze17/deepseek-flash-1214-3d-workbuddy-/5977f75d47e8debd143e219be8846bb071be4deb/index.html",
+      "sourceHtmlSha256": "344ab72e59de2aaa9674372e74ae492352f799f3df3835961f7fde562141da93",
+      "frameSha256": "c903e66035734dfd7a8050710404363907cb1089aa6117339a84a9cc511a32cc",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "x-licoy-astra63-pelican-ride-2026-12-14",
+    "originalId": "x-licoy-astra63-pelican-ride-2026-12-14",
+    "kind": "timeline",
+    "title": "GPT 6.3 Astra · 鹈鹕骑车 3D 重写版",
+    "model": "GPT 6.3 Astra",
+    "author": "Licoy (@licoycn)",
+    "date": "2026-12-14",
+    "month": "2026-12",
+    "notes": "Licoy 称使用 GPT 6.3 Astra 从头重写了游戏。录像展示海岸骑行、地图与不同视角。作者提到碰撞和落水效果有所改善，仍有穿模。保留完整原帖录像，未核实交互部署。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/licoycn/status/2132323000884318627",
+    "format": "video",
+    "formatLabel": "视频",
+    "originalForm": "video",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-19-1500-daily/x-licoy-astra63-pelican-ride-2026-12-14.mp4",
+        "source": "https://video.twimg.com/amplify_video/2132321827620106240/vid/avc1/4096x1912/qgIvMvXa31MjGb2N.mp4?tag=29",
+        "sha256": "774fdfca1cf5ec1269f70e75effb9aeb6f11762a18a6ba7d660b2a33884a3d12",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2132321827620106240/vid/avc1/4096x1912/qgIvMvXa31MjGb2N.mp4?tag=29",
+          "sourceSha256": "774fdfca1cf5ec1269f70e75effb9aeb6f11762a18a6ba7d660b2a33884a3d12",
+          "frameTime": 1,
+          "sha256": "48b63ec0888b17def747757d94d39f86bc20935f1127c03490a491b80affa3ab"
+        },
+        "caption": "原帖完整录像",
+        "captionEn": "Original recording",
+        "poster": "/media/collected/2026-12-19-1500-daily/x-licoy-astra63-pelican-ride-2026-12-14-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-19-1500-daily/x-licoy-astra63-pelican-ride-2026-12-14-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/Licoy/tihuqiche/commit/fea7f20262592728869b40d5b0a80696f96cb65b",
+    "path": "/specimens/x-licoy-astra63-pelican-ride-2026-12-14/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-licoy-astra63-pelican-ride-2026-12-14/",
+    "markdown": "/specimens/x-licoy-astra63-pelican-ride-2026-12-14/index.md",
+    "updated": "2026-12-19",
+    "rights": "原帖录像归原作者，代码与素材许可见原仓库。",
+    "i18n": {
+      "en": {
+        "title": "GPT 6.3 Astra · Pelican Ride 3D rewrite",
+        "model": "GPT 6.3 Astra",
+        "notes": "Licoy reports a fresh GPT 6.3 Astra rewrite. The recording shows coastal cycling, a map and camera views. The creator notes improved collision and water behavior, with some clipping. Full recording preserved. Interactive deployment unverified.",
+        "rights": "Recording credited to the creator. See the repository for code and asset licenses.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/licoycn/status/2132323000884318627",
+        "https://github.com/Licoy/tihuqiche/commit/fea7f20262592728869b40d5b0a80696f96cb65b",
+        "https://video.twimg.com/amplify_video/2132321827620106240/vid/avc1/4096x1912/qgIvMvXa31MjGb2N.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT 6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/licoycn/status/2132323000884318627",
+      "https://github.com/Licoy/tihuqiche/commit/fea7f20262592728869b40d5b0a80696f96cb65b"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT 6.3 Astra",
+      "sourceCodeAvailable": true,
+      "sourcePublicationTimestamp": "2026-12-14T03:53:14Z",
+      "sourceCommit": "fea7f20262592728869b40d5b0a80696f96cb65b",
+      "sourceArchiveSha256": "087a44ba0510858801afa4f9fa00e190c081b76e1c4301a2c4b7c9c0c1eb9620"
+    },
+    "sourcePublicationDate": "2026-12-14"
+  },
+  {
+    "id": "linuxdo-lumosshy-claude-test-golden-hour-html-2026-12-18",
+    "originalId": "linuxdo-lumosshy-claude-test-golden-hour-html-2026-12-18",
+    "kind": "timeline",
+    "title": "暮色骑行 · HTML 动画",
+    "model": "Claude 内测模型（版本未确认）",
+    "author": "lumosshy (lumos)",
+    "date": "2026-12-18",
+    "month": "2026-12",
+    "notes": "作者只能看到内部代号，未确认具体版本。HTML 使用 High 档。原帖提示词末尾一处标签未显示，按可见内容记录。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3385824/1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "High",
+    "promptCategory": "classic",
+    "promptStatus": "I’m entering an SVG competition themed around a pelican riding a bicycle, and this competition means a great deal to me.\n\nI want a genuine work of art, filled with craftsmanship, originality, personality, and exceptional artistic direction.\n\nYou have complete creative freedom. Surprise me with your imagination, composition, color palette, and visual storytelling.\n\nCreate a beautiful animated SVG of a pelican riding a bicycle. The animation should be smooth, natural, mechanically convincing, and seamlessly looped.\n\nI trust your artistic sensibilities completely. Make every detail count. Create something unforgettable.\n\nSTRICT CONSTRAINTS:\n\n  * Keep the entire response under 6,000 tokens.\n  * Limit the source code to 15,000 characters.\n  * Deliver one complete, self-contained HTML file.\n  * Use inline SVG, CSS, and JavaScript.\n  * Use procedural generation and reusable elements to create rich visual details efficiently.\n  * Avoid repetitive SVG paths and unnecessary complexity.\n  * Do not use external assets or libraries.\n  * Do not run, preview, or test the code.\n  * Do not provide explanations or commentary.\n  * Output only the complete HTML code.\n  * Prioritize completion over additional details.\n  * Ensure the document ends with .\n\nMaximize artistic quality within this budget. Let creativity come from intelligent design rather than code volume.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-19-1500-daily/linuxdo-lumosshy-claude-test-golden-hour-html-2026-12-18-frame.png",
+        "source": "https://html.nachoneko.de/",
+        "sha256": "d7fd03637655b1d0bda5d940d76ae5b91f6b9a9655eeb5bb3c92abc6720aa0cd",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "50727f46a1921671a1906ed7b090d7153e1f1ee5d41b0828a8450414489b7f80",
+          "frameSha256": "d7fd03637655b1d0bda5d940d76ae5b91f6b9a9655eeb5bb3c92abc6720aa0cd",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原动画截帧",
+        "captionEn": "Original animation frame",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-19-1500-daily/linuxdo-lumosshy-claude-test-golden-hour-html-2026-12-18-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://html.nachoneko.de/",
+    "path": "/specimens/linuxdo-lumosshy-claude-test-golden-hour-html-2026-12-18/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-lumosshy-claude-test-golden-hour-html-2026-12-18/",
+    "markdown": "/specimens/linuxdo-lumosshy-claude-test-golden-hour-html-2026-12-18/index.md",
+    "updated": "2026-12-19",
+    "rights": "保留作者署名和出处，未见单独许可。",
+    "i18n": {
+      "en": {
+        "title": "Pelican at Golden Hour · HTML",
+        "model": "Claude test model (unconfirmed version)",
+        "notes": "The author saw only a codename. The version remains unconfirmed. High effort. One tag is missing from the displayed prompt, which is transcribed as shown.",
+        "rights": "Creator credited. No separate license stated.",
+        "promptStatus": "I’m entering an SVG competition themed around a pelican riding a bicycle, and this competition means a great deal to me.\n\nI want a genuine work of art, filled with craftsmanship, originality, personality, and exceptional artistic direction.\n\nYou have complete creative freedom. Surprise me with your imagination, composition, color palette, and visual storytelling.\n\nCreate a beautiful animated SVG of a pelican riding a bicycle. The animation should be smooth, natural, mechanically convincing, and seamlessly looped.\n\nI trust your artistic sensibilities completely. Make every detail count. Create something unforgettable.\n\nSTRICT CONSTRAINTS:\n\n  * Keep the entire response under 6,000 tokens.\n  * Limit the source code to 15,000 characters.\n  * Deliver one complete, self-contained HTML file.\n  * Use inline SVG, CSS, and JavaScript.\n  * Use procedural generation and reusable elements to create rich visual details efficiently.\n  * Avoid repetitive SVG paths and unnecessary complexity.\n  * Do not use external assets or libraries.\n  * Do not run, preview, or test the code.\n  * Do not provide explanations or commentary.\n  * Output only the complete HTML code.\n  * Prioritize completion over additional details.\n  * Ensure the document ends with .\n\nMaximize artistic quality within this budget. Let creativity come from intelligent design rather than code volume.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3385824/1",
+        "https://html.nachoneko.de/"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude 内测模型（版本未确认）"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3385824/1",
+      "https://html.nachoneko.de/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-18",
+    "frameProvenance": {
+      "sourceHtml": "https://html.nachoneko.de/",
+      "sourceHtmlSha256": "50727f46a1921671a1906ed7b090d7153e1f1ee5d41b0828a8450414489b7f80",
+      "frameSha256": "d7fd03637655b1d0bda5d940d76ae5b91f6b9a9655eeb5bb3c92abc6720aa0cd",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "linuxdo-lumosshy-claude-test-golden-hour-svg-2026-12-18",
+    "originalId": "linuxdo-lumosshy-claude-test-golden-hour-svg-2026-12-18",
+    "kind": "timeline",
+    "title": "暮色骑行 · 嘴里有鱼",
+    "model": "Claude 内测模型（版本未确认）",
+    "author": "lumosshy (lumos)",
+    "date": "2026-12-18",
+    "month": "2026-12",
+    "notes": "作者只能看到内部代号，未确认具体版本。独立 SVG 使用默认档位。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3385824/1",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "default",
+    "promptCategory": "classic",
+    "promptStatus": "I’m entering an SVG competition themed around a pelican riding a bicycle, and this competition means a great deal to me.\n\nI want to see a work of genuine craftsmanship, something that transcends a simple illustration and becomes a pure piece of art.\n\nI’m placing no restrictions on your creative freedom or token usage. I want to see something truly extraordinary, a one-of-a-kind masterpiece brimming with intentional design, artistic expression, and personality.\n\nLet your imagination run wild. Explore freely, experiment boldly, and push the boundaries of what’s possible with SVG. Pour your heart into every detail, and let’s create something genuinely beautiful together.\n\nShow me what you’re truly capable of. I trust your artistic sensibilities completely.\n\nHold nothing back.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-19-1500-daily/linuxdo-lumosshy-claude-test-golden-hour-svg-2026-12-18.svg",
+        "source": "https://svg.nachoneko.de/",
+        "sha256": "65b01ed778937122e0bf31ff9d6d9bde7d30ce68fe34ab774f3e1c68abb9984e",
+        "caption": "原帖 SVG",
+        "captionEn": "Original SVG",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-19-1500-daily/linuxdo-lumosshy-claude-test-golden-hour-svg-2026-12-18.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://svg.nachoneko.de/",
+    "path": "/specimens/linuxdo-lumosshy-claude-test-golden-hour-svg-2026-12-18/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-lumosshy-claude-test-golden-hour-svg-2026-12-18/",
+    "markdown": "/specimens/linuxdo-lumosshy-claude-test-golden-hour-svg-2026-12-18/index.md",
+    "updated": "2026-12-19",
+    "rights": "保留作者署名和出处，未见单独许可。",
+    "i18n": {
+      "en": {
+        "title": "Golden Hour Pelican · A Fish in the Bill",
+        "model": "Claude test model (unconfirmed version)",
+        "notes": "The author saw only a codename. The version remains unconfirmed. The standalone SVG used the default effort setting.",
+        "rights": "Creator credited. No separate license stated.",
+        "promptStatus": "I’m entering an SVG competition themed around a pelican riding a bicycle, and this competition means a great deal to me.\n\nI want to see a work of genuine craftsmanship, something that transcends a simple illustration and becomes a pure piece of art.\n\nI’m placing no restrictions on your creative freedom or token usage. I want to see something truly extraordinary, a one-of-a-kind masterpiece brimming with intentional design, artistic expression, and personality.\n\nLet your imagination run wild. Explore freely, experiment boldly, and push the boundaries of what’s possible with SVG. Pour your heart into every detail, and let’s create something genuinely beautiful together.\n\nShow me what you’re truly capable of. I trust your artistic sensibilities completely.\n\nHold nothing back.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3385824/1",
+        "https://svg.nachoneko.de/"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude 内测模型（版本未确认）"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3385824/1",
+      "https://svg.nachoneko.de/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-18"
   }
 ]

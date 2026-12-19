@@ -43690,5 +43690,101 @@
         "model": "GPT-6.3 Astra"
       }
     ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-19-1500-daily/forum/886.html",
+    "sha256": "f94739e8e8dad02f68aa27a360cd47b4d45296d2b455d5f1fb83db7bd1d8502b",
+    "bytes": 96927,
+    "url": "https://mrgips.online/tests/886/download",
+    "bindings": [
+      {
+        "sourceUrl": "https://mrgips.online/en/tests/886-gpt-6-3-astra",
+        "model": "GPT-6.3 astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-19-1500-daily/forum/898.html",
+    "sha256": "0adbb9748e833381256b52a894283acde5d070233c16a76a9eecd070d2c4ed6c",
+    "bytes": 12143,
+    "url": "https://mrgips.online/tests/898/download",
+    "bindings": [
+      {
+        "sourceUrl": "https://mrgips.online/en/tests/898-deepseek-v4-1-flash-1017",
+        "model": "DeepSeek V4.1 Flash 1017"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-19-1500-daily/forum/899.html",
+    "sha256": "f0c108281c06dc8b28ffac85e4ca42fb54f8938d8a73f1604984f07d2cd93fcf",
+    "bytes": 34180,
+    "url": "https://mrgips.online/tests/899/download",
+    "bindings": [
+      {
+        "sourceUrl": "https://mrgips.online/en/tests/899-deepseek-v4-1-flash-1214",
+        "model": "DeepSeek V4.1 Flash 1214"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-19-1500-daily/forum/906.html",
+    "sha256": "b90c38ddd2f1f2230d3362bbb61bd248903bc168ff4a85f412ebb848c9689b05",
+    "bytes": 8516,
+    "url": "https://mrgips.online/tests/906/download",
+    "bindings": [
+      {
+        "sourceUrl": "https://mrgips.online/en/tests/906-qwen3-8-27b",
+        "model": "Qwen3.8-27B"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-19-1500-daily/interactive/index.html",
+    "sha256": "344ab72e59de2aaa9674372e74ae492352f799f3df3835961f7fde562141da93",
+    "url": "https://raw.githubusercontent.com/yangtze17/deepseek-flash-1214-3d-workbuddy-/5977f75d47e8debd143e219be8846bb071be4deb/index.html",
+    "bytes": 1089171,
+    "bindings": [
+      {
+        "model": "DeepSeek Flash 1214",
+        "sourceUrl": "https://github.com/yangtze17/deepseek-flash-1214-3d-workbuddy-/blob/5977f75d47e8debd143e219be8846bb071be4deb/README.md"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-19-1500-daily/motion/licoy.mp4",
+    "url": "https://video.twimg.com/amplify_video/2132321827620106240/vid/avc1/4096x1912/qgIvMvXa31MjGb2N.mp4?tag=29",
+    "bytes": 184615658,
+    "sha256": "774fdfca1cf5ec1269f70e75effb9aeb6f11762a18a6ba7d660b2a33884a3d12",
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/licoycn/status/2132323000884318627",
+        "model": "GPT 6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://html.nachoneko.de/",
+    "path": "pelican-archive/research/2026-12-19-1500-daily/svg/work0.html",
+    "sha256": "50727f46a1921671a1906ed7b090d7153e1f1ee5d41b0828a8450414489b7f80",
+    "bytes": 13675,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3385824/1",
+        "model": "Claude 内测模型（版本未确认）"
+      }
+    ]
+  },
+  {
+    "url": "https://svg.nachoneko.de/",
+    "path": "pelican-archive/research/2026-12-19-1500-daily/svg/work1.svg",
+    "sha256": "65b01ed778937122e0bf31ff9d6d9bde7d30ce68fe34ab774f3e1c68abb9984e",
+    "bytes": 23920,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3385824/1",
+        "model": "Claude 内测模型（版本未确认）"
+      }
+    ]
   }
 ]

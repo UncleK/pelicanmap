@@ -1490,5 +1490,71 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-18-1500-daily/svg/work1runtime.json",
     "safety": "Sandboxed Chrome. Different frames, no blocked requests or page errors."
+  },
+  "github-yangtze17-deepseek-1214-forest-2026-12-17": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/yangtze17/deepseek-flash-1214-3d-workbuddy-/blob/5977f75d47e8debd143e219be8846bb071be4deb/README.md",
+    "sourceCodeUrl": "https://github.com/yangtze17/deepseek-flash-1214-3d-workbuddy-/blob/5977f75d47e8debd143e219be8846bb071be4deb/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-yangtze17-deepseek-1214-forest-2026-12-17/",
+    "sha256": "344ab72e59de2aaa9674372e74ae492352f799f3df3835961f7fde562141da93",
+    "sourceBytes": 1089171,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-19-1500-daily/interactive/indexruntime.json",
+    "safety": "Sandboxed Chrome, two different frames, no requests blocked or browser errors."
+  },
+  "mrgips-bobxr-pelican-886-2026-12-14": {
+    "reviewed": true,
+    "sourceUrl": "https://mrgips.online/en/tests/886-gpt-6-3-astra",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/886-gpt-6-3-astra?view=source",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/mrgips-bobxr-pelican-886-2026-12-14/",
+    "sha256": "f94739e8e8dad02f68aa27a360cd47b4d45296d2b455d5f1fb83db7bd1d8502b",
+    "sourceBytes": 96927,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-19-1500-daily/forum/886runtime.json",
+    "safety": "Local inline SVG. Isolated Chrome playback, no network or page errors."
+  },
+  "mrgips-cyberboy-pelican-898-2026-12-14": {
+    "reviewed": true,
+    "sourceUrl": "https://mrgips.online/en/tests/898-deepseek-v4-1-flash-1017",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/898-deepseek-v4-1-flash-1017?view=source",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/mrgips-cyberboy-pelican-898-2026-12-14/",
+    "sha256": "0adbb9748e833381256b52a894283acde5d070233c16a76a9eecd070d2c4ed6c",
+    "sourceBytes": 12143,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-19-1500-daily/forum/898runtime.json",
+    "safety": "Local inline SVG. Isolated Chrome playback, no network or page errors."
+  },
+  "mrgips-cyberboy-pelican-899-2026-12-14": {
+    "reviewed": true,
+    "sourceUrl": "https://mrgips.online/en/tests/899-deepseek-v4-1-flash-1214",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/899-deepseek-v4-1-flash-1214?view=source",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/mrgips-cyberboy-pelican-899-2026-12-14/",
+    "sha256": "f0c108281c06dc8b28ffac85e4ca42fb54f8938d8a73f1604984f07d2cd93fcf",
+    "sourceBytes": 34180,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-19-1500-daily/forum/899runtime.json",
+    "safety": "Local inline SVG. Isolated Chrome playback, no network or page errors."
+  },
+  "mrgips-alexred-pelican-906-2026-12-15": {
+    "reviewed": true,
+    "sourceUrl": "https://mrgips.online/en/tests/906-qwen3-8-27b",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/906-qwen3-8-27b?view=source",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/mrgips-alexred-pelican-906-2026-12-15/",
+    "sha256": "b90c38ddd2f1f2230d3362bbb61bd248903bc168ff4a85f412ebb848c9689b05",
+    "sourceBytes": 8516,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-19-1500-daily/forum/906runtime.json",
+    "safety": "Local inline SVG. Isolated Chrome playback, no network or page errors."
+  },
+  "linuxdo-lumosshy-claude-test-golden-hour-html-2026-12-18": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3385824/1",
+    "sourceCodeUrl": "https://html.nachoneko.de/",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-lumosshy-claude-test-golden-hour-html-2026-12-18/",
+    "sha256": "50727f46a1921671a1906ed7b090d7153e1f1ee5d41b0828a8450414489b7f80",
+    "sourceBytes": 13675,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-19-1500-daily/svg/work0runtime.json",
+    "safety": "Isolated Chrome, two distinct frames, no external requests or errors."
   }
 }
