@@ -43786,5 +43786,149 @@
         "model": "Claude 内测模型（版本未确认）"
       }
     ]
+  },
+  {
+    "url": "https://art.tihu.app/2026-12-19/gemini-helium/xhigh/1.svg",
+    "path": "pelican-archive/research/2026-12-20-1500-daily/benchmark/tihu-samples/tihu-2026-12-19-gemini-helium-xhigh-1.svg",
+    "sha256": "9f07b5b7f7ccf976467acb5f1c4f9b6a71c6c3179edbb3117ed78437aeb0dd26",
+    "bytes": 30467,
+    "bindings": [
+      {
+        "sourceUrl": "https://tihu.app/days/2026-12-19/gemini-helium/xhigh/1/",
+        "model": "Gemini Helium"
+      }
+    ]
+  },
+  {
+    "url": "https://art.tihu.app/2026-12-19/gemini-helium/high/3.svg",
+    "path": "pelican-archive/research/2026-12-20-1500-daily/benchmark/tihu-samples/tihu-2026-12-19-gemini-helium-high-3.svg",
+    "sha256": "b122a2a4747249baf6c319ec4dc217dce8c174fe84ea43d662943444ec1607a4",
+    "bytes": 22047,
+    "bindings": [
+      {
+        "sourceUrl": "https://tihu.app/days/2026-12-19/gemini-helium/high/3/",
+        "model": "Gemini Helium"
+      }
+    ]
+  },
+  {
+    "url": "https://art.tihu.app/2026-12-19/gemini-helium/medium/2.svg",
+    "path": "pelican-archive/research/2026-12-20-1500-daily/benchmark/tihu-samples/tihu-2026-12-19-gemini-helium-medium-2.svg",
+    "sha256": "0771d4581e1f12ff794d6e83d9ca08d62f3db4d2aa05c350467eb47c4dc5f9cf",
+    "bytes": 16287,
+    "bindings": [
+      {
+        "sourceUrl": "https://tihu.app/days/2026-12-19/gemini-helium/medium/2/",
+        "model": "Gemini Helium"
+      }
+    ]
+  },
+  {
+    "url": "https://art.tihu.app/2026-12-19/gemini-helium/low/2.svg",
+    "path": "pelican-archive/research/2026-12-20-1500-daily/benchmark/tihu-samples/tihu-2026-12-19-gemini-helium-low-2.svg",
+    "sha256": "d35ce9e02f0933cc14076ee3384d4fc98d211c35e2a1f7d72393739b54e11831",
+    "bytes": 9104,
+    "bindings": [
+      {
+        "sourceUrl": "https://tihu.app/days/2026-12-19/gemini-helium/low/2/",
+        "model": "Gemini Helium"
+      }
+    ]
+  },
+  {
+    "url": "https://art.tihu.app/2026-12-19/gemini-helium/xhigh/2.svg",
+    "path": "pelican-archive/research/2026-12-20-1500-daily/benchmark/tihu-samples/tihu-2026-12-19-gemini-helium-xhigh-2.svg",
+    "sha256": "e48e3f1380e2279d0083601dd6142cd53bf5a57caa52cb0861b62bab7945d90e",
+    "bytes": 28127,
+    "bindings": [
+      {
+        "sourceUrl": "https://tihu.app/days/2026-12-19/gemini-helium/xhigh/2/",
+        "model": "Gemini Helium"
+      }
+    ]
+  },
+  {
+    "url": "https://art.tihu.app/2026-12-19/gemini-helium/xhigh/3.svg",
+    "path": "pelican-archive/research/2026-12-20-1500-daily/benchmark/tihu-samples/tihu-2026-12-19-gemini-helium-xhigh-3.svg",
+    "sha256": "4a2d022ff1b9f45490dc082c461a2ac9e2bbe6a553c568c699398547581c54d7",
+    "bytes": 32447,
+    "bindings": [
+      {
+        "sourceUrl": "https://tihu.app/days/2026-12-19/gemini-helium/xhigh/3/",
+        "model": "Gemini Helium"
+      }
+    ]
+  },
+  {
+    "url": "https://art.tihu.app/2026-12-19/gemini-helium/high/2.svg",
+    "path": "pelican-archive/research/2026-12-20-1500-daily/benchmark/tihu-samples/tihu-2026-12-19-gemini-helium-high-2.svg",
+    "sha256": "a7ac62e79972920b032d218d42c714587331b3186f786dc52a89be6a2a23d513",
+    "bytes": 25285,
+    "bindings": [
+      {
+        "sourceUrl": "https://tihu.app/days/2026-12-19/gemini-helium/high/2/",
+        "model": "Gemini Helium"
+      }
+    ]
+  },
+  {
+    "url": "https://art.tihu.app/2026-12-19/gemini-helium/high/1.svg",
+    "path": "pelican-archive/research/2026-12-20-1500-daily/benchmark/tihu-samples/tihu-2026-12-19-gemini-helium-high-1.svg",
+    "sha256": "93056036491f9d8daaddae7c5c5acafb13b7b6839d21b1639712ce9f88695f59",
+    "bytes": 24037,
+    "bindings": [
+      {
+        "sourceUrl": "https://tihu.app/days/2026-12-19/gemini-helium/high/1/",
+        "model": "Gemini Helium"
+      }
+    ]
+  },
+  {
+    "url": "https://art.tihu.app/2026-12-19/gemini-helium/medium/3.svg",
+    "path": "pelican-archive/research/2026-12-20-1500-daily/benchmark/tihu-samples/tihu-2026-12-19-gemini-helium-medium-3.svg",
+    "sha256": "f87330ed813f992fa3e7a217cf81e0c824c7f0fb5b8f61ab123447a5ef0bf4b3",
+    "bytes": 14459,
+    "bindings": [
+      {
+        "sourceUrl": "https://tihu.app/days/2026-12-19/gemini-helium/medium/3/",
+        "model": "Gemini Helium"
+      }
+    ]
+  },
+  {
+    "url": "https://art.tihu.app/2026-12-19/gemini-helium/medium/1.svg",
+    "path": "pelican-archive/research/2026-12-20-1500-daily/benchmark/tihu-samples/tihu-2026-12-19-gemini-helium-medium-1.svg",
+    "sha256": "b82ea2ba35cc831e5e4f29ba92d29706df8525920b9dd0afaed1d1e1743cf859",
+    "bytes": 16507,
+    "bindings": [
+      {
+        "sourceUrl": "https://tihu.app/days/2026-12-19/gemini-helium/medium/1/",
+        "model": "Gemini Helium"
+      }
+    ]
+  },
+  {
+    "url": "https://art.tihu.app/2026-12-19/gemini-helium/low/3.svg",
+    "path": "pelican-archive/research/2026-12-20-1500-daily/benchmark/tihu-samples/tihu-2026-12-19-gemini-helium-low-3.svg",
+    "sha256": "2f9968d8cf0ddf3aafd0bb16c9d34c919bb1cd9f336ef5210d6428589256028e",
+    "bytes": 8566,
+    "bindings": [
+      {
+        "sourceUrl": "https://tihu.app/days/2026-12-19/gemini-helium/low/3/",
+        "model": "Gemini Helium"
+      }
+    ]
+  },
+  {
+    "url": "https://art.tihu.app/2026-12-19/gemini-helium/low/1.svg",
+    "path": "pelican-archive/research/2026-12-20-1500-daily/benchmark/tihu-samples/tihu-2026-12-19-gemini-helium-low-1.svg",
+    "sha256": "076a02adec5cf3ccb321140db8771a22f4ade709d8ebc37d93a7313d2607b791",
+    "bytes": 7000,
+    "bindings": [
+      {
+        "sourceUrl": "https://tihu.app/days/2026-12-19/gemini-helium/low/1/",
+        "model": "Gemini Helium"
+      }
+    ]
   }
 ]
