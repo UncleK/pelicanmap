@@ -435877,5 +435877,460 @@
       },
       "method": "reviewed-SVG-render-from-public-Gist-response"
     }
+  },
+  {
+    "id": "github-simonw-sonnet56-pelican-2026-12-21",
+    "originalId": "github-simonw-sonnet56-pelican-2026-12-21",
+    "kind": "timeline",
+    "title": "Claude Sonnet 5.6 · 经典鹈鹕骑车 SVG（low 代表）",
+    "model": "anthropic/claude-sonnet-5-6",
+    "author": "Simon Willison",
+    "date": "2026-12-21",
+    "month": "2026-12",
+    "notes": "Simon Willison 的公开 Gist 记录了 Claude Sonnet 5.6 在同一经典提示词下 low、medium、high、xhigh、max 五次生成。完整原始 Markdown 与五份 SVG 均保留，主馆藏建议按同一来源合并为一件，low 作为代表，档位差异在原件中保留。 五档完整 SVG 文件与变体元数据另存于本批 sonnet-variants.json。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/35201c001f50bc1557388036521083e1",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-22-1500-daily/sonnet56-low.png",
+        "source": "https://gist.github.com/simonw/35201c001f50bc1557388036521083e1/raw/7b72580ead1b789875de2a8e0f9877c27c928b0a/claude-sonnet-5.6-pelican-usage.md",
+        "sha256": "369b766dd250a68a36957624f454ff52883541cfa038fea85904775e682d3adb",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "1879d3b253029b62156d12f97fb161406bd57d4c67a761b9953efaba29c82096",
+          "frameSha256": "369b766dd250a68a36957624f454ff52883541cfa038fea85904775e682d3adb",
+          "viewport": {
+            "width": 800,
+            "height": 600
+          },
+          "method": "reviewed-SVG-render-from-public-Gist-response"
+        },
+        "caption": "low 档原始 SVG 的真实渲染",
+        "captionEn": "Rendered original low-effort SVG",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-22-1500-daily/sonnet56-low.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/github-simonw-sonnet56-pelican-2026-12-21/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-simonw-sonnet56-pelican-2026-12-21/",
+    "markdown": "/specimens/github-simonw-sonnet56-pelican-2026-12-21/index.md",
+    "updated": "2026-12-22",
+    "rights": "公开于 GitHub Gist，保留作者署名与原始出处。",
+    "i18n": {
+      "en": {
+        "title": "Claude Sonnet 5.6 · Pelican on a Bicycle SVG (low representative)",
+        "model": "anthropic/claude-sonnet-5-6",
+        "notes": "Simon Willison’s public Gist records five Claude Sonnet 5.6 generations (low, medium, high, xhigh, max) from the same classic prompt. The complete source Markdown and all five SVGs are preserved. Treat as one source-level case with low as representative while retaining all effort variants. The five complete SVG files and variant metadata are preserved in sonnet-variants.json in this batch.",
+        "rights": "Publicly shared on GitHub Gist; author attribution and original source are preserved.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/35201c001f50bc1557388036521083e1",
+        "https://gist.github.com/simonw/35201c001f50bc1557388036521083e1/raw/7b72580ead1b789875de2a8e0f9877c27c928b0a/claude-sonnet-5.6-pelican-usage.md"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "anthropic/claude-sonnet-5-6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/35201c001f50bc1557388036521083e1",
+      "https://gist.github.com/simonw/35201c001f50bc1557388036521083e1/raw/7b72580ead1b789875de2a8e0f9877c27c928b0a/claude-sonnet-5.6-pelican-usage.md"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "anthropic/claude-sonnet-5-6",
+      "prompt": "Generate an SVG of a pelican riding a bicycle",
+      "effortVariants": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "sourceCodeAvailable": true,
+      "sourceCommit": "7b72580ead1b789875de2a8e0f9877c27c928b0a"
+    },
+    "sourcePublicationDate": "2026-12-21",
+    "frameProvenance": {
+      "sourceHtml": "https://gist.github.com/simonw/35201c001f50bc1557388036521083e1/raw/7b72580ead1b789875de2a8e0f9877c27c928b0a/claude-sonnet-5.6-pelican-usage.md",
+      "sourceHtmlSha256": "1879d3b253029b62156d12f97fb161406bd57d4c67a761b9953efaba29c82096",
+      "frameSha256": "369b766dd250a68a36957624f454ff52883541cfa038fea85904775e682d3adb",
+      "viewport": {
+        "width": 800,
+        "height": 600
+      },
+      "method": "reviewed-SVG-render-from-public-Gist-response"
+    }
+  },
+  {
+    "id": "x-anikacodes-opus56-blender-pelican-hunt-2026-12-17",
+    "originalId": "x-anikacodes-opus56-blender-pelican-hunt-2026-12-17",
+    "kind": "timeline",
+    "title": "Claude Opus 5.6 · Blender 3D 鹈鹕追车短片",
+    "model": "Claude Opus 5.6",
+    "author": "Anika (@AnikaCodes)",
+    "date": "2026-12-17",
+    "month": "2026-12",
+    "notes": "作者公开称使用 Opus 5.6 + Blender 制作 3D 短片。红色自行车追逐鹈鹕，结尾鹈鹕骑车离开，属于衍生作品。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/AnikaCodes/status/2133470830927691969",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Opus 5.6 + Blender",
+    "promptCategory": "derivative",
+    "promptStatus": "Source post does not provide the full prompt.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-22-1500-daily/x-anikacodes-opus56-blender-pelican-hunt-2026-12-17.mp4",
+        "source": "https://video.twimg.com/amplify_video/2133470503239335936/vid/avc1/1920x1080/QkXUwvpvB-K1rQYz.mp4?tag=29",
+        "sha256": "0c9459313e0543d366f8b243aa4b7982e6c4daa94c6d908ba003f93f30df2c14",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2133470503239335936/vid/avc1/1920x1080/QkXUwvpvB-K1rQYz.mp4?tag=29",
+          "sourceSha256": "0c9459313e0543d366f8b243aa4b7982e6c4daa94c6d908ba003f93f30df2c14",
+          "frameTime": 2,
+          "sha256": "f4d14a8a6129269c73e5c1bfe4d4816c310396350b00e4210974e323488ca5a5"
+        },
+        "caption": "完整原帖视频",
+        "captionEn": "Complete original posted video",
+        "poster": "/media/collected/2026-12-22-1500-daily/x-anikacodes-opus56-blender-pelican-hunt-2026-12-17-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-22-1500-daily/x-anikacodes-opus56-blender-pelican-hunt-2026-12-17-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://x.com/AnikaCodes/status/2133470830927691969",
+    "path": "/specimens/x-anikacodes-opus56-blender-pelican-hunt-2026-12-17/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-anikacodes-opus56-blender-pelican-hunt-2026-12-17/",
+    "markdown": "/specimens/x-anikacodes-opus56-blender-pelican-hunt-2026-12-17/index.md",
+    "updated": "2026-12-22",
+    "rights": "保留作者署名、X 原帖和完整原始视频，不臆造开源许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.6 · Blender 3D Pelican Chase",
+        "model": "Claude Opus 5.6",
+        "notes": "The creator publicly attributes this Blender 3D short to Opus 5.6. A red bicycle chases a pelican, which eventually rides away. Classified as a derivative work.",
+        "rights": "Creator attribution, original X post and the complete original video are preserved. No open-source permission is claimed.",
+        "promptStatus": "Source post does not provide the full prompt.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/AnikaCodes/status/2133470830927691969",
+        "https://www.whatpeoplemade.com/i/a-3d-animated-short-where-a-bike-hunts-a-pelican-691969.html",
+        "https://video.twimg.com/amplify_video/2133470503239335936/vid/avc1/1920x1080/QkXUwvpvB-K1rQYz.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/AnikaCodes/status/2133470830927691969",
+      "https://www.whatpeoplemade.com/i/a-3d-animated-short-where-a-bike-hunts-a-pelican-691969.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.6",
+      "sourceCodeAvailable": false,
+      "sourceMotionAvailability": "complete-original-public-recording"
+    },
+    "sourcePublicationDate": "2026-12-17"
+  },
+  {
+    "id": "x-notjazii-opus56-pelican-promenade-2026-11-24",
+    "originalId": "x-notjazii-opus56-pelican-promenade-2026-11-24",
+    "kind": "timeline",
+    "title": "Claude Opus 5.6 · 鹈鹕沿海滨骑行短片",
+    "model": "Claude Opus 5.6",
+    "author": "J A Z I I (@notjazii)",
+    "date": "2026-11-24",
+    "month": "2026-11",
+    "notes": "作者公开称这是 Opus 5.6 的鹈鹕骑车作品，并描述为测试中的新模型路由。原帖视频包含多镜头海滨骑行，按衍生作品收录。聚合页将技术栈标为 SVG，原始源码未公开。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/notjazii/status/2125235869716287677",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Opus 5.6 routed / SVG",
+    "promptCategory": "derivative",
+    "promptStatus": "Generate a highly detailed standalone SVG of a pelican riding a bicycle with accurate wheel spokes, frame geometry, and layered feather shading.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-22-1500-daily/x-notjazii-opus56-pelican-promenade-2026-11-24.mp4",
+        "source": "https://video.twimg.com/amplify_video/2125235207796391936/vid/avc1/1920x1080/pz7cVwiy8rHv2HA7.mp4?tag=29",
+        "sha256": "f63da1db8a0569582cfcaa5cafcce286e8d993e0ec84bfac2848e14be7669001",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2125235207796391936/vid/avc1/1920x1080/pz7cVwiy8rHv2HA7.mp4?tag=29",
+          "sourceSha256": "f63da1db8a0569582cfcaa5cafcce286e8d993e0ec84bfac2848e14be7669001",
+          "frameTime": 2,
+          "sha256": "2d80c41c985d999a38bba68d5db0a685d90499b758d7110d42afe25d862e55aa"
+        },
+        "caption": "完整原帖视频",
+        "captionEn": "Complete original posted video",
+        "poster": "/media/collected/2026-12-22-1500-daily/x-notjazii-opus56-pelican-promenade-2026-11-24-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-22-1500-daily/x-notjazii-opus56-pelican-promenade-2026-11-24-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://x.com/notjazii/status/2125235869716287677",
+    "path": "/specimens/x-notjazii-opus56-pelican-promenade-2026-11-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-notjazii-opus56-pelican-promenade-2026-11-24/",
+    "markdown": "/specimens/x-notjazii-opus56-pelican-promenade-2026-11-24/index.md",
+    "updated": "2026-12-22",
+    "rights": "保留作者署名、X 原帖和完整原始视频，不臆造开源许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.6 · Pelican Cycling Along the Promenade",
+        "model": "Claude Opus 5.6",
+        "notes": "The creator identifies this as an Opus 5.6 pelican-riding test while describing a new-model route. The original video contains several promenade shots and is classified as a derivative work. A curator labels the stack SVG, but the original source code is not public.",
+        "rights": "Creator attribution, original X post and the complete original video are preserved. No open-source permission is claimed.",
+        "promptStatus": "Generate a highly detailed standalone SVG of a pelican riding a bicycle with accurate wheel spokes, frame geometry, and layered feather shading.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/notjazii/status/2125235869716287677",
+        "https://github.com/BeatAPI/awesome-opus-5-6-videos/blob/main/prompts/x-38.md",
+        "https://video.twimg.com/amplify_video/2125235207796391936/vid/avc1/1920x1080/pz7cVwiy8rHv2HA7.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/notjazii/status/2125235869716287677",
+      "https://github.com/BeatAPI/awesome-opus-5-6-videos/blob/main/prompts/x-38.md"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.6",
+      "sourceCodeAvailable": false,
+      "sourceMotionAvailability": "complete-original-public-recording"
+    },
+    "sourcePublicationDate": "2026-11-24"
+  },
+  {
+    "id": "x-chetaslua-opus56-threejs-pelican-market-2026-11-24",
+    "originalId": "x-chetaslua-opus56-threejs-pelican-market-2026-11-24",
+    "kind": "timeline",
+    "title": "Claude Opus 5.6 · Three.js 鹈鹕节庆骑行",
+    "model": "Claude Opus 5.6",
+    "author": "Chetaslua (@chetaslua)",
+    "date": "2026-11-24",
+    "month": "2026-11",
+    "notes": "Chetaslua 明确写出 Opus 5.6、Three.js 和无素材生成。视频展示鹈鹕穿过节庆集市并升入灯笼天空，属于扩展叙事衍生作品。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/chetaslua/status/2125253343480275008",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Opus 5.6 + Three.js",
+    "promptCategory": "derivative",
+    "promptStatus": "Source post does not provide the full prompt.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-22-1500-daily/x-chetaslua-opus56-threejs-pelican-market-2026-11-24.mp4",
+        "source": "https://video.twimg.com/amplify_video/2125253014906916864/vid/avc1/1920x1080/O9-21lK_qOdtFtG7.mp4?tag=29",
+        "sha256": "f4c68cb850ac3289b96a444d75306994c57e2d5ea4da028b6e1880bef7e3a784",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2125253014906916864/vid/avc1/1920x1080/O9-21lK_qOdtFtG7.mp4?tag=29",
+          "sourceSha256": "f4c68cb850ac3289b96a444d75306994c57e2d5ea4da028b6e1880bef7e3a784",
+          "frameTime": 2,
+          "sha256": "0f7d5af9f11db798cdc9d823429399a3f34514b8018f6ebada4bf91a2113d8d4"
+        },
+        "caption": "完整原帖视频",
+        "captionEn": "Complete original posted video",
+        "poster": "/media/collected/2026-12-22-1500-daily/x-chetaslua-opus56-threejs-pelican-market-2026-11-24-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-22-1500-daily/x-chetaslua-opus56-threejs-pelican-market-2026-11-24-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://x.com/chetaslua/status/2125253343480275008",
+    "path": "/specimens/x-chetaslua-opus56-threejs-pelican-market-2026-11-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-chetaslua-opus56-threejs-pelican-market-2026-11-24/",
+    "markdown": "/specimens/x-chetaslua-opus56-threejs-pelican-market-2026-11-24/index.md",
+    "updated": "2026-12-22",
+    "rights": "保留作者署名、X 原帖和完整原始视频，不臆造开源许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.6 · Three.js Pelican Festival Ride",
+        "model": "Claude Opus 5.6",
+        "notes": "Chetaslua explicitly names Opus 5.6, Three.js and an asset-free build. The video shows a pelican moving through a festival market and into a lantern sky, so it is a derivative narrative work.",
+        "rights": "Creator attribution, original X post and the complete original video are preserved. No open-source permission is claimed.",
+        "promptStatus": "Source post does not provide the full prompt.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/chetaslua/status/2125253343480275008",
+        "https://github.com/hideewsj-maker/awesome-opus-5-6-videos",
+        "https://video.twimg.com/amplify_video/2125253014906916864/vid/avc1/1920x1080/O9-21lK_qOdtFtG7.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/chetaslua/status/2125253343480275008",
+      "https://github.com/hideewsj-maker/awesome-opus-5-6-videos"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.6",
+      "sourceCodeAvailable": false,
+      "sourceMotionAvailability": "complete-original-public-recording"
+    },
+    "sourcePublicationDate": "2026-11-24"
+  },
+  {
+    "id": "x-alexboge-opus56-one-shot-pelican-2026-12-22",
+    "originalId": "x-alexboge-opus56-one-shot-pelican-2026-12-22",
+    "kind": "timeline",
+    "title": "Claude Opus 5.6 High · 鹈鹕骑车一镜到底",
+    "model": "Claude Opus 5.6",
+    "author": "Alex Boge (@alexboge)",
+    "date": "2026-12-22",
+    "month": "2026-12",
+    "notes": "作者公开给出单句题面、High 档和 one prompt/one shot。作品按“take it as far as it can possibly go”呈现扩展叙事，归入衍生作品。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/alexboge/status/2135183539247419886",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Opus 5.6 High · one prompt",
+    "promptCategory": "derivative",
+    "promptStatus": "A pelican riding a bicycle. Take it as far as it can possibly go.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-22-1500-daily/x-alexboge-opus56-one-shot-pelican-2026-12-22.mp4",
+        "source": "https://video.twimg.com/amplify_video/2135168125393944576/vid/avc1/1920x1080/RIkymtQWzRHhLa_b.mp4?tag=29",
+        "sha256": "246c45fca5658c7e840b8df9acde91015145eba468497713a1fc1552116ea2e5",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2135168125393944576/vid/avc1/1920x1080/RIkymtQWzRHhLa_b.mp4?tag=29",
+          "sourceSha256": "246c45fca5658c7e840b8df9acde91015145eba468497713a1fc1552116ea2e5",
+          "frameTime": 2,
+          "sha256": "33cc8f858f9c035cde9f88a0c248b135d3e14877b5f8204527f6644efb5d321a"
+        },
+        "caption": "完整原帖视频",
+        "captionEn": "Complete original posted video",
+        "poster": "/media/collected/2026-12-22-1500-daily/x-alexboge-opus56-one-shot-pelican-2026-12-22-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-22-1500-daily/x-alexboge-opus56-one-shot-pelican-2026-12-22-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://x.com/alexboge/status/2135183539247419886",
+    "path": "/specimens/x-alexboge-opus56-one-shot-pelican-2026-12-22/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-alexboge-opus56-one-shot-pelican-2026-12-22/",
+    "markdown": "/specimens/x-alexboge-opus56-one-shot-pelican-2026-12-22/index.md",
+    "updated": "2026-12-22",
+    "rights": "保留作者署名、X 原帖和完整原始视频，不臆造开源许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.6 High · One-Shot Pelican Ride",
+        "model": "Claude Opus 5.6",
+        "notes": "The creator publishes the one-line prompt, High effort and one-prompt/one-shot conditions. The work expands the basic ride into a longer narrative and is classified as a derivative work.",
+        "rights": "Creator attribution, original X post and the complete original video are preserved. No open-source permission is claimed.",
+        "promptStatus": "A pelican riding a bicycle. Take it as far as it can possibly go.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/alexboge/status/2135183539247419886",
+        "https://github.com/BeatAPI/awesome-opus-5-6-videos",
+        "https://video.twimg.com/amplify_video/2135168125393944576/vid/avc1/1920x1080/RIkymtQWzRHhLa_b.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/alexboge/status/2135183539247419886",
+      "https://github.com/BeatAPI/awesome-opus-5-6-videos"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.6",
+      "sourceCodeAvailable": false,
+      "sourceMotionAvailability": "complete-original-public-recording"
+    },
+    "sourcePublicationDate": "2026-12-22"
   }
 ]

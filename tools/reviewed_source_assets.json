@@ -43942,5 +43942,65 @@
         "model": "anthropic/claude-opus-5-6"
       }
     ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2133470503239335936/vid/avc1/1920x1080/QkXUwvpvB-K1rQYz.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-22-1500-daily/media/anika-opus56.mp4",
+    "sha256": "0c9459313e0543d366f8b243aa4b7982e6c4daa94c6d908ba003f93f30df2c14",
+    "bytes": 49835990,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/AnikaCodes/status/2133470830927691969",
+        "model": "Claude Opus 5.6"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2125235207796391936/vid/avc1/1920x1080/pz7cVwiy8rHv2HA7.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-22-1500-daily/media/notjazii-opus56-pelican.mp4",
+    "sha256": "f63da1db8a0569582cfcaa5cafcce286e8d993e0ec84bfac2848e14be7669001",
+    "bytes": 53112163,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/notjazii/status/2125235869716287677",
+        "model": "Claude Opus 5.6"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2125253014906916864/vid/avc1/1920x1080/O9-21lK_qOdtFtG7.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-22-1500-daily/media/chetaslua-opus56-pelican.mp4",
+    "sha256": "f4c68cb850ac3289b96a444d75306994c57e2d5ea4da028b6e1880bef7e3a784",
+    "bytes": 99201115,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/chetaslua/status/2125253343480275008",
+        "model": "Claude Opus 5.6"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2135168125393944576/vid/avc1/1920x1080/RIkymtQWzRHhLa_b.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-22-1500-daily/media/alexboge-opus56-pelican.mp4",
+    "sha256": "246c45fca5658c7e840b8df9acde91015145eba468497713a1fc1552116ea2e5",
+    "bytes": 62664138,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/alexboge/status/2135183539247419886",
+        "model": "Claude Opus 5.6"
+      }
+    ]
+  },
+  {
+    "url": "https://gist.github.com/simonw/35201c001f50bc1557388036521083e1/raw/7b72580ead1b789875de2a8e0f9877c27c928b0a/claude-sonnet-5.6-pelican-usage.md",
+    "path": "pelican-archive/research/2026-12-22-1500-daily/claude-sonnet-5.6-pelican-usage.md",
+    "sha256": "1879d3b253029b62156d12f97fb161406bd57d4c67a761b9953efaba29c82096",
+    "bytes": 46369,
+    "bindings": [
+      {
+        "sourceUrl": "https://gist.github.com/simonw/35201c001f50bc1557388036521083e1",
+        "model": "anthropic/claude-sonnet-5-6"
+      }
+    ]
   }
 ]
