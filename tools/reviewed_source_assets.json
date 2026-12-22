@@ -43930,5 +43930,17 @@
         "model": "Gemini Helium"
       }
     ]
+  },
+  {
+    "url": "https://gist.github.com/simonw/17e64608422a2c0e8296381c8a20e609/raw/185deba15cf4fb5716201d8a02bd47b3b4d46852/claude-opus-5.6-pelican-usage.md",
+    "path": "pelican-archive/research/2026-12-21-opus56-followup/opus56-usage.md",
+    "sha256": "b28317731c248894cab336707e112047c8b02f211c65016e5ca45196a24dfb32",
+    "bytes": 79058,
+    "bindings": [
+      {
+        "sourceUrl": "https://gist.github.com/simonw/17e64608422a2c0e8296381c8a20e609",
+        "model": "anthropic/claude-opus-5-6"
+      }
+    ]
   }
 ]

@@ -435778,5 +435778,104 @@
       "upstreamScoreText": "6.05 ± 0.57",
       "effort": "low"
     }
+  },
+  {
+    "id": "github-simonw-opus56-low-pelican-2026-12-21",
+    "originalId": "github-simonw-opus56-low-pelican-2026-12-21",
+    "kind": "timeline",
+    "title": "Claude Opus 5.6 · low 档 · 鹈鹕骑车",
+    "model": "anthropic/claude-opus-5-6",
+    "author": "Simon Willison",
+    "date": "2026-12-21",
+    "month": "2026-12",
+    "notes": "公开 Gist 中的 Claude Opus 5.6 low 档独立生成，完整 SVG 原文保留在同一 Gist 记录中。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/17e64608422a2c0e8296381c8a20e609",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "low",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-21-opus56-followup/github-simonw-opus56-low-pelican-2026-12-21.png",
+        "source": "https://gist.github.com/simonw/17e64608422a2c0e8296381c8a20e609/raw/185deba15cf4fb5716201d8a02bd47b3b4d46852/claude-opus-5.6-pelican-usage.md",
+        "sha256": "761df820af53dacf6ef04d8a77a00d5841e2ba1ccb536313c46949578db019e0",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "b28317731c248894cab336707e112047c8b02f211c65016e5ca45196a24dfb32",
+          "frameSha256": "761df820af53dacf6ef04d8a77a00d5841e2ba1ccb536313c46949578db019e0",
+          "viewport": {
+            "width": 800,
+            "height": 600
+          },
+          "method": "reviewed-SVG-render-from-public-Gist-response"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-21-opus56-followup/github-simonw-opus56-low-pelican-2026-12-21.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.github.com/simonw/17e64608422a2c0e8296381c8a20e609/raw/185deba15cf4fb5716201d8a02bd47b3b4d46852/claude-opus-5.6-pelican-usage.md",
+    "path": "/specimens/github-simonw-opus56-low-pelican-2026-12-21/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-simonw-opus56-low-pelican-2026-12-21/",
+    "markdown": "/specimens/github-simonw-opus56-low-pelican-2026-12-21/index.md",
+    "updated": "2026-12-22",
+    "rights": "保留 Simon Willison 署名、Gist 出处和原始 SVG。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.6 · low · Pelican on a Bicycle",
+        "model": "Claude Opus 5.6",
+        "notes": "Independent Claude Opus 5.6 low generation from the public Gist. The complete SVG response is preserved in the same Gist record.",
+        "rights": "Simon Willison, the Gist source and original SVG are preserved.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/17e64608422a2c0e8296381c8a20e609",
+        "https://gist.github.com/simonw/17e64608422a2c0e8296381c8a20e609/raw/185deba15cf4fb5716201d8a02bd47b3b4d46852/claude-opus-5.6-pelican-usage.md"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "anthropic/claude-opus-5-6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/17e64608422a2c0e8296381c8a20e609",
+      "https://gist.github.com/simonw/17e64608422a2c0e8296381c8a20e609/raw/185deba15cf4fb5716201d8a02bd47b3b4d46852/claude-opus-5.6-pelican-usage.md"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "anthropic/claude-opus-5-6",
+      "thinkingEffort": "low",
+      "sourceCodeAvailable": true
+    },
+    "sourcePublicationDate": "2026-12-21",
+    "frameProvenance": {
+      "sourceHtml": "https://gist.github.com/simonw/17e64608422a2c0e8296381c8a20e609/raw/185deba15cf4fb5716201d8a02bd47b3b4d46852/claude-opus-5.6-pelican-usage.md",
+      "sourceHtmlSha256": "b28317731c248894cab336707e112047c8b02f211c65016e5ca45196a24dfb32",
+      "frameSha256": "761df820af53dacf6ef04d8a77a00d5841e2ba1ccb536313c46949578db019e0",
+      "viewport": {
+        "width": 800,
+        "height": 600
+      },
+      "method": "reviewed-SVG-render-from-public-Gist-response"
+    }
   }
 ]
