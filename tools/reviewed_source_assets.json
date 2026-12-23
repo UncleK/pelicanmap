@@ -44002,5 +44002,65 @@
         "model": "anthropic/claude-sonnet-5-6"
       }
     ]
+  },
+  {
+    "url": "https://work-arena.com/api/playground/html/hb_6470565c0a9fdc4cd2814b79aeecc?lang=en&v=lF4txVd9xfe8-ept",
+    "path": "pelican-archive/research/2026-12-22-followup/gpt63-astra-pelican.html",
+    "sha256": "945e2dc5577dc5f7bcf9ea6db793d9b17f9c576b2c34ede10b08f0a774231463",
+    "bytes": 266881,
+    "bindings": [
+      {
+        "sourceUrl": "https://work-arena.com/playground/models/model-mxk205wx-0",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://work-arena.com/api/playground/html/hb_f1e7c3a1683a5dd83355e60cd97f1?lang=en&v=WT_XR5FxXjGyuj1I",
+    "path": "pelican-archive/research/2026-12-22-followup/gpt63-astra-fourier-pelican.html",
+    "sha256": "593fd74791715e31b2ba3d482055dcec9212d7aa57b9cd54fdc1e5a16b0e4d26",
+    "bytes": 25824,
+    "bindings": [
+      {
+        "sourceUrl": "https://work-arena.com/playground/models/model-mxk205wx-0",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2135192037980860416/vid/avc1/480x270/TVQUo-mxf1emTnfQ.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-22-followup/media/verysmallwoods-opus56-cycling-pelican-2026-12-22.mp4",
+    "sha256": "76af350c37abea97506ff7b4b476153b940a754ded44f063d97be6156db7b298",
+    "bytes": 8593350,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/verysmallwoods/status/2135199353669320844",
+        "model": "Claude Opus 5.6"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2135393799144718336/vid/avc1/480x270/hJm6QMI6v6RL_jnD.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-22-followup/media/deweytn-opus56-pelican-sunset-2026-12-22.mp4",
+    "sha256": "9630af848e7653498427f9ae442ee76036a234dbf65d0b921a1049eb9ecfd214",
+    "bytes": 1983235,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/deweytn/status/2135395248696078342",
+        "model": "Claude Opus 5.6"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2135116718471317504/vid/avc1/1920x1080/REPLACE.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-22-followup/media/harshith-sonnet56-pelican.mp4",
+    "sha256": "a89eaeac3a8dbb66c4f198b3de7415b84b241ee7e5368deee6a9545942ec167c",
+    "bytes": 6468809,
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/HarshithLucky3/status/2135117616910057749",
+        "model": "Claude Sonnet 5.6"
+      }
+    ]
   }
 ]

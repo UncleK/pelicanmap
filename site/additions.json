@@ -436332,5 +436332,260 @@
       "sourceMotionAvailability": "complete-original-public-recording"
     },
     "sourcePublicationDate": "2026-12-22"
+  },
+  {
+    "id": "x-verysmallwoods-opus56-cycling-pelican-2026-12-22",
+    "originalId": "x-verysmallwoods-opus56-cycling-pelican-2026-12-22",
+    "kind": "timeline",
+    "title": "Claude Opus 5.6 · Blender 六轮鹈鹕骑行",
+    "model": "Claude Opus 5.6",
+    "author": "verysmallwoods",
+    "date": "2026-12-22",
+    "month": "2026-12",
+    "notes": "作者中文原帖明确写 Opus 5.6、Blender、六轮修改和与 5.5 的 SVG 对比，完整视频保留，属于衍生作品。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/verysmallwoods/status/2135199353669320844",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Opus 5.6 + Blender · six revisions",
+    "promptCategory": "derivative",
+    "promptStatus": "Source post describes a pelican bicycle animation built with Opus 5.6 and Blender.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-22-followup/x-verysmallwoods-opus56-cycling-pelican-2026-12-22.mp4",
+        "source": "https://video.twimg.com/amplify_video/2135192037980860416/vid/avc1/480x270/TVQUo-mxf1emTnfQ.mp4?tag=29",
+        "sha256": "76af350c37abea97506ff7b4b476153b940a754ded44f063d97be6156db7b298",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2135192037980860416/vid/avc1/480x270/TVQUo-mxf1emTnfQ.mp4?tag=29",
+          "sourceSha256": "76af350c37abea97506ff7b4b476153b940a754ded44f063d97be6156db7b298",
+          "frameTime": 1,
+          "sha256": "509c91f2a5b31e29f71d55c79f1c245befd6a2958cbc4d7c549eaf11acd55d17"
+        },
+        "caption": "完整公开视频（480p 版本）",
+        "captionEn": "Complete public video (480p rendition)",
+        "poster": "/media/collected/2026-12-22-followup/x-verysmallwoods-opus56-cycling-pelican-2026-12-22-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-22-followup/x-verysmallwoods-opus56-cycling-pelican-2026-12-22-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://x.com/verysmallwoods/status/2135199353669320844",
+    "path": "/specimens/x-verysmallwoods-opus56-cycling-pelican-2026-12-22/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-verysmallwoods-opus56-cycling-pelican-2026-12-22/",
+    "markdown": "/specimens/x-verysmallwoods-opus56-cycling-pelican-2026-12-22/index.md",
+    "updated": "2026-12-23",
+    "rights": "保留作者署名、X 原帖和完整公开视频，未臆造开源许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.6 · Blender Cycling Pelican",
+        "model": "Claude Opus 5.6",
+        "notes": "The Chinese source post explicitly names Opus 5.6, Blender, six revisions and an Opus 5.5 SVG comparison. The complete video is preserved as a derivative work.",
+        "rights": "Creator attribution, original X post and the complete public video are preserved. No open-source permission is claimed.",
+        "promptStatus": "Source post describes a pelican bicycle animation built with Opus 5.6 and Blender.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/verysmallwoods/status/2135199353669320844",
+        "https://video.twimg.com/amplify_video/2135192037980860416/vid/avc1/480x270/TVQUo-mxf1emTnfQ.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/verysmallwoods/status/2135199353669320844"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.6",
+      "sourceCodeAvailable": false,
+      "sourceMotionAvailability": "complete-original-public-480p-recording"
+    },
+    "sourcePublicationDate": "2026-12-22"
+  },
+  {
+    "id": "x-deweytn-opus56-pelican-sunset-2026-12-22",
+    "originalId": "x-deweytn-opus56-pelican-sunset-2026-12-22",
+    "kind": "timeline",
+    "title": "Claude Opus 5.6 · 日落鹈鹕骑行",
+    "model": "Claude Opus 5.6",
+    "author": "deweytn",
+    "date": "2026-12-22",
+    "month": "2026-12",
+    "notes": "原帖公开完整开放题面，视频展示雨街骑行并冲出码头，按扩展叙事衍生作品收录。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/deweytn/status/2135395248696078342",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Opus 5.6 · open-ended narrative",
+    "promptCategory": "derivative",
+    "promptStatus": "A pelican riding a bicycle. Take it as far as it can possibly go.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-22-followup/x-deweytn-opus56-pelican-sunset-2026-12-22.mp4",
+        "source": "https://video.twimg.com/amplify_video/2135393799144718336/vid/avc1/480x270/hJm6QMI6v6RL_jnD.mp4?tag=29",
+        "sha256": "9630af848e7653498427f9ae442ee76036a234dbf65d0b921a1049eb9ecfd214",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2135393799144718336/vid/avc1/480x270/hJm6QMI6v6RL_jnD.mp4?tag=29",
+          "sourceSha256": "9630af848e7653498427f9ae442ee76036a234dbf65d0b921a1049eb9ecfd214",
+          "frameTime": 1,
+          "sha256": "fc330880547bef96d8a04ec41f1d9d935e07337145947606752b3f82b6416355"
+        },
+        "caption": "完整公开视频（480p 版本）",
+        "captionEn": "Complete public video (480p rendition)",
+        "poster": "/media/collected/2026-12-22-followup/x-deweytn-opus56-pelican-sunset-2026-12-22-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-22-followup/x-deweytn-opus56-pelican-sunset-2026-12-22-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://x.com/deweytn/status/2135395248696078342",
+    "path": "/specimens/x-deweytn-opus56-pelican-sunset-2026-12-22/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-deweytn-opus56-pelican-sunset-2026-12-22/",
+    "markdown": "/specimens/x-deweytn-opus56-pelican-sunset-2026-12-22/index.md",
+    "updated": "2026-12-23",
+    "rights": "保留作者署名、X 原帖和完整公开视频，未臆造开源许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.6 · Pelican at Sunset",
+        "model": "Claude Opus 5.6",
+        "notes": "The post publishes the complete open-ended prompt. The video shows a rainy ride and a launch from a pier, classified as a derivative narrative work.",
+        "rights": "Creator attribution, original X post and the complete public video are preserved. No open-source permission is claimed.",
+        "promptStatus": "A pelican riding a bicycle. Take it as far as it can possibly go.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/deweytn/status/2135395248696078342",
+        "https://video.twimg.com/amplify_video/2135393799144718336/vid/avc1/480x270/hJm6QMI6v6RL_jnD.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/deweytn/status/2135395248696078342"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.6",
+      "sourceCodeAvailable": false,
+      "sourceMotionAvailability": "complete-original-public-480p-recording"
+    },
+    "sourcePublicationDate": "2026-12-22"
+  },
+  {
+    "id": "x-harshith-sonnet56-high-pelican-2026-12-22",
+    "originalId": "x-harshith-sonnet56-high-pelican-2026-12-22",
+    "kind": "timeline",
+    "title": "Claude Sonnet 5.6 High · Claude Code 鹈鹕骑车 SVG",
+    "model": "Claude Sonnet 5.6",
+    "author": "Harshith (@HarshithLucky3)",
+    "date": "2026-12-22",
+    "month": "2026-12",
+    "notes": "作者明确写出 Sonnet 5.6 High in Claude Code，并发布了 SVG 鹈鹕骑车的完整 42 秒原视频。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/HarshithLucky3/status/2135117616910057749",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Sonnet 5.6 High · Claude Code",
+    "promptCategory": "classic",
+    "promptStatus": "SVG of why pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-22-followup/x-harshith-sonnet56-high-pelican-2026-12-22.mp4",
+        "source": "https://video.twimg.com/amplify_video/2135116718471317504/vid/avc1/1920x1080/REPLACE.mp4?tag=29",
+        "sha256": "e66cf19ec30664fa2b14403bfeff9700ab84e5dc98fcd5e6da600d86f7d4e294",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2135116718471317504/vid/avc1/1920x1080/REPLACE.mp4?tag=29",
+          "sourceSha256": "a89eaeac3a8dbb66c4f198b3de7415b84b241ee7e5368deee6a9545942ec167c",
+          "frameTime": 1,
+          "sha256": "e2d3681fe9b6760ebf10b23f63b0105bc0605655f98dd213b60e90619ed0dfc8"
+        },
+        "caption": "完整原始视频",
+        "captionEn": "Complete original video",
+        "poster": "/media/collected/2026-12-22-followup/x-harshith-sonnet56-high-pelican-2026-12-22-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-22-followup/x-harshith-sonnet56-high-pelican-2026-12-22-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://x.com/HarshithLucky3/status/2135117616910057749",
+    "path": "/specimens/x-harshith-sonnet56-high-pelican-2026-12-22/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-harshith-sonnet56-high-pelican-2026-12-22/",
+    "markdown": "/specimens/x-harshith-sonnet56-high-pelican-2026-12-22/index.md",
+    "updated": "2026-12-23",
+    "rights": "保留作者署名、X 原帖和完整公开视频。",
+    "i18n": {
+      "en": {
+        "title": "Claude Sonnet 5.6 High · Claude Code Pelican Bicycle SVG",
+        "model": "Claude Sonnet 5.6",
+        "notes": "The creator explicitly identifies Sonnet 5.6 High in Claude Code and posts the complete 42-second original video of the SVG pelican bicycle output.",
+        "rights": "Creator attribution, original X post and complete public video are preserved.",
+        "promptStatus": "SVG of why pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/HarshithLucky3/status/2135117616910057749",
+        "https://video.twimg.com/amplify_video/2135116718471317504/vid/avc1/1920x1080/REPLACE.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Sonnet 5.6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/HarshithLucky3/status/2135117616910057749"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Sonnet 5.6 High in Claude Code",
+      "sourceCodeAvailable": false,
+      "sourceMotionAvailability": "complete-original-public-recording"
+    },
+    "sourcePublicationDate": "2026-12-22"
   }
 ]
