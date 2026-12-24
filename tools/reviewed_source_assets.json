@@ -46851,5 +46851,41 @@
         "model": "Claude Opus 5.6"
       }
     ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-24-x-focus/2135700404037996815-0.mp4",
+    "bytes": 5538224,
+    "sha256": "2ee0bab4782ee23be2d59306159876fff22adeba7f59017f9625b137aa207caf",
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/budzbos/status/2135700404037996815",
+        "model": "Claude Sonnet 5.6"
+      },
+      {
+        "sourceUrl": "https://x.com/budzbos/status/2135700404037996815",
+        "model": "Claude Opus 5.6"
+      },
+      {
+        "sourceUrl": "https://x.com/budzbos/status/2135700404037996815",
+        "model": "Claude Sonnet 5.5"
+      },
+      {
+        "sourceUrl": "https://x.com/budzbos/status/2135700404037996815",
+        "model": "Claude Opus 5.5"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2135592979943567360/vid/avc1/1620x1080/-Dmc71tIF5-YbJts.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-24-x-focus/2135593279530099200-0.mp4",
+    "bytes": 15936333,
+    "sha256": "b6c0ca7698d13376afda420508ec7bee55c07e3d0c9e8e0631edfd4c47d5d77b",
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/JackyZhong0124/status/2135593279530099200",
+        "model": "Claude Opus 5.6"
+      }
+    ]
   }
 ]

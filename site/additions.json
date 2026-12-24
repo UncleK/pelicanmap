@@ -455343,5 +455343,575 @@
       "svgPaths": 11582
     },
     "sourcePublicationDate": "2026-12-22"
+  },
+  {
+    "id": "x-budzbos-sonnet56-sunset-2026-12-23",
+    "originalId": "x-budzbos-sonnet56-sunset-2026-12-23",
+    "kind": "timeline",
+    "title": "Claude Sonnet 5.6 · 海边落日骑行",
+    "model": "Claude Sonnet 5.6",
+    "author": "Budz (@budzbos)",
+    "date": "2026-12-23",
+    "month": "2026-12",
+    "notes": "Budz 用相同题面和 XHigh 档测试四款模型，要求用二维 SVG 描绘鹈鹕骑车。各自从空文件夹开始，可用 Node 和 Edge 测试。作者将 HTML 录屏拼成四格，此处按画面型号无损分离，保留完整对照。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/budzbos/status/2135700404037996815",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "XHigh",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-24-x-focus/x-budzbos-sonnet56-sunset-2026-12-23.mp4",
+        "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+        "sha256": "59baeda78eca1cabe979296909b05be161eea3ff3e57f2f36ed8b552aade685b",
+        "extraction": {
+          "kind": "reviewed-video-panel",
+          "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+          "sourceSha256": "2ee0bab4782ee23be2d59306159876fff22adeba7f59017f9625b137aa207caf",
+          "box": {
+            "left": 0,
+            "top": 0,
+            "width": 426,
+            "height": 360
+          },
+          "startFrame": 0,
+          "endFrame": 900,
+          "sourceFrames": 900,
+          "sourceFps": 30,
+          "method": "ffmpeg:lossless-panel-preserve-color-and-timing",
+          "decodedFrames": 900,
+          "decodedFrameHashesSha256": "cc2a98c23469965238971aeb6b3c0b5bea6b4109168ec75643cd13410be29255"
+        },
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+          "sourceSha256": "59baeda78eca1cabe979296909b05be161eea3ff3e57f2f36ed8b552aade685b",
+          "frameTime": 4,
+          "sha256": "4cf0b80961c0cac2123fe847180d12c4ebed75372d8127247b9389f28465c51e"
+        },
+        "caption": "原片无损分栏",
+        "captionEn": "Lossless panel extraction",
+        "poster": "/media/collected/2026-12-24-x-focus/x-budzbos-sonnet56-sunset-2026-12-23-poster.jpg"
+      },
+      {
+        "src": "/media/collected/2026-12-24-x-focus/budzbos-20261223-grid.mp4",
+        "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+        "sha256": "2ee0bab4782ee23be2d59306159876fff22adeba7f59017f9625b137aa207caf",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+          "sourceSha256": "2ee0bab4782ee23be2d59306159876fff22adeba7f59017f9625b137aa207caf",
+          "frameTime": 4,
+          "sha256": "bea1f7b92de80372535de911d956579b6804b97acc718348b94340121b8836bd"
+        },
+        "detailOnly": true,
+        "caption": "完整四格对照原片",
+        "captionEn": "Full comparison",
+        "poster": "/media/collected/2026-12-24-x-focus/budzbos-20261223-grid-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-24-x-focus/x-budzbos-sonnet56-sunset-2026-12-23-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-budzbos-sonnet56-sunset-2026-12-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-budzbos-sonnet56-sunset-2026-12-23/",
+    "markdown": "/specimens/x-budzbos-sonnet56-sunset-2026-12-23/index.md",
+    "updated": "2026-12-24",
+    "rights": "权利归原作者，保留原帖、署名和原片。",
+    "i18n": {
+      "en": {
+        "title": "Claude Sonnet 5.6 · Sunset ride",
+        "model": "Claude Sonnet 5.6",
+        "notes": "Budz tested four models at XHigh with the same 2D SVG riding task, starting in empty folders with Node and Edge available. Each labeled panel was extracted losslessly from the recorded HTML comparison. The full recording is retained.",
+        "rights": "Rights remain with the creator. Credit, post and video retained.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/budzbos/status/2135700404037996815",
+        "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Sonnet 5.6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/budzbos/status/2135700404037996815"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Sonnet 5.6",
+      "sourceTool": "SVG / HTML, Node, Edge",
+      "fullPromptKnown": false,
+      "sourceCodeAvailable": false,
+      "sourcePromptSummary": "asked for an impressive 2D SVG animation of a pelican riding a bicycle, featuring realistic movement, a beautiful background, lifelike lighting and shadows, and maximum visual detail. The goal was to create something spectacular enough to impress the entire Reddit community."
+    },
+    "sourcePublicationDate": "2026-12-23"
+  },
+  {
+    "id": "x-budzbos-opus56-sunset-2026-12-23",
+    "originalId": "x-budzbos-opus56-sunset-2026-12-23",
+    "kind": "timeline",
+    "title": "Claude Opus 5.6 · 海边落日骑行",
+    "model": "Claude Opus 5.6",
+    "author": "Budz (@budzbos)",
+    "date": "2026-12-23",
+    "month": "2026-12",
+    "notes": "Budz 用相同题面和 XHigh 档测试四款模型，要求用二维 SVG 描绘鹈鹕骑车。各自从空文件夹开始，可用 Node 和 Edge 测试。作者将 HTML 录屏拼成四格，此处按画面型号无损分离，保留完整对照。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/budzbos/status/2135700404037996815",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "XHigh",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-24-x-focus/x-budzbos-opus56-sunset-2026-12-23.mp4",
+        "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+        "sha256": "a25804ce275503a5f9f67eca0bdbc0093322941dd583f40e06d0d1b587764795",
+        "extraction": {
+          "kind": "reviewed-video-panel",
+          "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+          "sourceSha256": "2ee0bab4782ee23be2d59306159876fff22adeba7f59017f9625b137aa207caf",
+          "box": {
+            "left": 428,
+            "top": 0,
+            "width": 426,
+            "height": 360
+          },
+          "startFrame": 0,
+          "endFrame": 900,
+          "sourceFrames": 900,
+          "sourceFps": 30,
+          "method": "ffmpeg:lossless-panel-preserve-color-and-timing",
+          "decodedFrames": 900,
+          "decodedFrameHashesSha256": "51ce03c2c2e4b753b1e81536ec2504bb2d721021aab87a25898c92481d4a73a4"
+        },
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+          "sourceSha256": "a25804ce275503a5f9f67eca0bdbc0093322941dd583f40e06d0d1b587764795",
+          "frameTime": 4,
+          "sha256": "2abca22a8a14919edb74ae46c793d1629876594454cacfd3fe894f162eeccac2"
+        },
+        "caption": "原片无损分栏",
+        "captionEn": "Lossless panel extraction",
+        "poster": "/media/collected/2026-12-24-x-focus/x-budzbos-opus56-sunset-2026-12-23-poster.jpg"
+      },
+      {
+        "src": "/media/collected/2026-12-24-x-focus/budzbos-20261223-grid.mp4",
+        "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+        "sha256": "2ee0bab4782ee23be2d59306159876fff22adeba7f59017f9625b137aa207caf",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+          "sourceSha256": "2ee0bab4782ee23be2d59306159876fff22adeba7f59017f9625b137aa207caf",
+          "frameTime": 4,
+          "sha256": "bea1f7b92de80372535de911d956579b6804b97acc718348b94340121b8836bd"
+        },
+        "detailOnly": true,
+        "caption": "完整四格对照原片",
+        "captionEn": "Full comparison",
+        "poster": "/media/collected/2026-12-24-x-focus/budzbos-20261223-grid-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-24-x-focus/x-budzbos-opus56-sunset-2026-12-23-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-budzbos-opus56-sunset-2026-12-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-budzbos-opus56-sunset-2026-12-23/",
+    "markdown": "/specimens/x-budzbos-opus56-sunset-2026-12-23/index.md",
+    "updated": "2026-12-24",
+    "rights": "权利归原作者，保留原帖、署名和原片。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.6 · Sunset ride",
+        "model": "Claude Opus 5.6",
+        "notes": "Budz tested four models at XHigh with the same 2D SVG riding task, starting in empty folders with Node and Edge available. Each labeled panel was extracted losslessly from the recorded HTML comparison. The full recording is retained.",
+        "rights": "Rights remain with the creator. Credit, post and video retained.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/budzbos/status/2135700404037996815",
+        "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/budzbos/status/2135700404037996815"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Opus 5.6",
+      "sourceTool": "SVG / HTML, Node, Edge",
+      "fullPromptKnown": false,
+      "sourceCodeAvailable": false,
+      "sourcePromptSummary": "asked for an impressive 2D SVG animation of a pelican riding a bicycle, featuring realistic movement, a beautiful background, lifelike lighting and shadows, and maximum visual detail. The goal was to create something spectacular enough to impress the entire Reddit community."
+    },
+    "sourcePublicationDate": "2026-12-23"
+  },
+  {
+    "id": "x-budzbos-sonnet55-sunset-2026-12-23",
+    "originalId": "x-budzbos-sonnet55-sunset-2026-12-23",
+    "kind": "timeline",
+    "title": "Claude Sonnet 5.5 · 海边落日骑行",
+    "model": "Claude Sonnet 5.5",
+    "author": "Budz (@budzbos)",
+    "date": "2026-12-23",
+    "month": "2026-12",
+    "notes": "Budz 用相同题面和 XHigh 档测试四款模型，要求用二维 SVG 描绘鹈鹕骑车。各自从空文件夹开始，可用 Node 和 Edge 测试。作者将 HTML 录屏拼成四格，此处按画面型号无损分离，保留完整对照。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/budzbos/status/2135700404037996815",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "XHigh",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-24-x-focus/x-budzbos-sonnet55-sunset-2026-12-23.mp4",
+        "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+        "sha256": "7bf7d463c190e3fb976e8829b5ef74ca900cf98b6d27164d61ea6c9bba9705e6",
+        "extraction": {
+          "kind": "reviewed-video-panel",
+          "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+          "sourceSha256": "2ee0bab4782ee23be2d59306159876fff22adeba7f59017f9625b137aa207caf",
+          "box": {
+            "left": 0,
+            "top": 360,
+            "width": 426,
+            "height": 360
+          },
+          "startFrame": 0,
+          "endFrame": 900,
+          "sourceFrames": 900,
+          "sourceFps": 30,
+          "method": "ffmpeg:lossless-panel-preserve-color-and-timing",
+          "decodedFrames": 900,
+          "decodedFrameHashesSha256": "17a93908e1c83b44de252341a1dd67f79d9ebd4f1c43d513a4753996547c2490"
+        },
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+          "sourceSha256": "7bf7d463c190e3fb976e8829b5ef74ca900cf98b6d27164d61ea6c9bba9705e6",
+          "frameTime": 4,
+          "sha256": "914d7630d3a3b0fbe378ea441aa396d650dd8f1ad60351a825a2a847036d65e8"
+        },
+        "caption": "原片无损分栏",
+        "captionEn": "Lossless panel extraction",
+        "poster": "/media/collected/2026-12-24-x-focus/x-budzbos-sonnet55-sunset-2026-12-23-poster.jpg"
+      },
+      {
+        "src": "/media/collected/2026-12-24-x-focus/budzbos-20261223-grid.mp4",
+        "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+        "sha256": "2ee0bab4782ee23be2d59306159876fff22adeba7f59017f9625b137aa207caf",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+          "sourceSha256": "2ee0bab4782ee23be2d59306159876fff22adeba7f59017f9625b137aa207caf",
+          "frameTime": 4,
+          "sha256": "bea1f7b92de80372535de911d956579b6804b97acc718348b94340121b8836bd"
+        },
+        "detailOnly": true,
+        "caption": "完整四格对照原片",
+        "captionEn": "Full comparison",
+        "poster": "/media/collected/2026-12-24-x-focus/budzbos-20261223-grid-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-24-x-focus/x-budzbos-sonnet55-sunset-2026-12-23-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-budzbos-sonnet55-sunset-2026-12-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-budzbos-sonnet55-sunset-2026-12-23/",
+    "markdown": "/specimens/x-budzbos-sonnet55-sunset-2026-12-23/index.md",
+    "updated": "2026-12-24",
+    "rights": "权利归原作者，保留原帖、署名和原片。",
+    "i18n": {
+      "en": {
+        "title": "Claude Sonnet 5.5 · Sunset ride",
+        "model": "Claude Sonnet 5.5",
+        "notes": "Budz tested four models at XHigh with the same 2D SVG riding task, starting in empty folders with Node and Edge available. Each labeled panel was extracted losslessly from the recorded HTML comparison. The full recording is retained.",
+        "rights": "Rights remain with the creator. Credit, post and video retained.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/budzbos/status/2135700404037996815",
+        "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Sonnet 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/budzbos/status/2135700404037996815"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Sonnet 5.5",
+      "sourceTool": "SVG / HTML, Node, Edge",
+      "fullPromptKnown": false,
+      "sourceCodeAvailable": false,
+      "sourcePromptSummary": "asked for an impressive 2D SVG animation of a pelican riding a bicycle, featuring realistic movement, a beautiful background, lifelike lighting and shadows, and maximum visual detail. The goal was to create something spectacular enough to impress the entire Reddit community."
+    },
+    "sourcePublicationDate": "2026-12-23"
+  },
+  {
+    "id": "x-budzbos-opus55-sunset-2026-12-23",
+    "originalId": "x-budzbos-opus55-sunset-2026-12-23",
+    "kind": "timeline",
+    "title": "Claude Opus 5.5 · 海边落日骑行",
+    "model": "Claude Opus 5.5",
+    "author": "Budz (@budzbos)",
+    "date": "2026-12-23",
+    "month": "2026-12",
+    "notes": "Budz 用相同题面和 XHigh 档测试四款模型，要求用二维 SVG 描绘鹈鹕骑车。各自从空文件夹开始，可用 Node 和 Edge 测试。作者将 HTML 录屏拼成四格，此处按画面型号无损分离，保留完整对照。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/budzbos/status/2135700404037996815",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "XHigh",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-24-x-focus/x-budzbos-opus55-sunset-2026-12-23.mp4",
+        "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+        "sha256": "a2b200e855ec035eccf04a216417ca86960f8937637ac13ab955c7381063032d",
+        "extraction": {
+          "kind": "reviewed-video-panel",
+          "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+          "sourceSha256": "2ee0bab4782ee23be2d59306159876fff22adeba7f59017f9625b137aa207caf",
+          "box": {
+            "left": 428,
+            "top": 360,
+            "width": 426,
+            "height": 360
+          },
+          "startFrame": 0,
+          "endFrame": 900,
+          "sourceFrames": 900,
+          "sourceFps": 30,
+          "method": "ffmpeg:lossless-panel-preserve-color-and-timing",
+          "decodedFrames": 900,
+          "decodedFrameHashesSha256": "2affe860c234b4a2f912a651b842a1c55fb65607d0d83ddd52394dbecdc16991"
+        },
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+          "sourceSha256": "a2b200e855ec035eccf04a216417ca86960f8937637ac13ab955c7381063032d",
+          "frameTime": 4,
+          "sha256": "45977e8d5da9dd03b5d1ec145061a490326a5f3d33d60519b6354084eebe1f11"
+        },
+        "caption": "原片无损分栏",
+        "captionEn": "Lossless panel extraction",
+        "poster": "/media/collected/2026-12-24-x-focus/x-budzbos-opus55-sunset-2026-12-23-poster.jpg"
+      },
+      {
+        "src": "/media/collected/2026-12-24-x-focus/budzbos-20261223-grid.mp4",
+        "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+        "sha256": "2ee0bab4782ee23be2d59306159876fff22adeba7f59017f9625b137aa207caf",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29",
+          "sourceSha256": "2ee0bab4782ee23be2d59306159876fff22adeba7f59017f9625b137aa207caf",
+          "frameTime": 4,
+          "sha256": "bea1f7b92de80372535de911d956579b6804b97acc718348b94340121b8836bd"
+        },
+        "detailOnly": true,
+        "caption": "完整四格对照原片",
+        "captionEn": "Full comparison",
+        "poster": "/media/collected/2026-12-24-x-focus/budzbos-20261223-grid-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-24-x-focus/x-budzbos-opus55-sunset-2026-12-23-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-budzbos-opus55-sunset-2026-12-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-budzbos-opus55-sunset-2026-12-23/",
+    "markdown": "/specimens/x-budzbos-opus55-sunset-2026-12-23/index.md",
+    "updated": "2026-12-24",
+    "rights": "权利归原作者，保留原帖、署名和原片。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.5 · Sunset ride",
+        "model": "Claude Opus 5.5",
+        "notes": "Budz tested four models at XHigh with the same 2D SVG riding task, starting in empty folders with Node and Edge available. Each labeled panel was extracted losslessly from the recorded HTML comparison. The full recording is retained.",
+        "rights": "Rights remain with the creator. Credit, post and video retained.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/budzbos/status/2135700404037996815",
+        "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/budzbos/status/2135700404037996815"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Opus 5.5",
+      "sourceTool": "SVG / HTML, Node, Edge",
+      "fullPromptKnown": false,
+      "sourceCodeAvailable": false,
+      "sourcePromptSummary": "asked for an impressive 2D SVG animation of a pelican riding a bicycle, featuring realistic movement, a beautiful background, lifelike lighting and shadows, and maximum visual detail. The goal was to create something spectacular enough to impress the entire Reddit community."
+    },
+    "sourcePublicationDate": "2026-12-23"
+  },
+  {
+    "id": "x-jackyzhong0124-opus56-flight-2026-12-23",
+    "originalId": "x-jackyzhong0124-opus56-flight-2026-12-23",
+    "kind": "timeline",
+    "title": "Opus 5.6 · 从海岸公路飞向海面",
+    "model": "Claude Opus 5.6",
+    "author": "jacky zhong (@JackyZhong0124)",
+    "date": "2026-12-23",
+    "month": "2026-12",
+    "notes": "Jacky Zhong 让 Opus 5.6 制作鹈鹕骑车，画面由海岸骑行转为飞行。作者称动用了 69 个子代理，历时 9 小时，编写了约 1.3 万行 Python。未公开完整提示词和源码。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/JackyZhong0124/status/2135593279530099200",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-24-x-focus/x-jackyzhong0124-opus56-flight-2026-12-23.mp4",
+        "source": "https://video.twimg.com/amplify_video/2135592979943567360/vid/avc1/1620x1080/-Dmc71tIF5-YbJts.mp4?tag=29",
+        "sha256": "b6c0ca7698d13376afda420508ec7bee55c07e3d0c9e8e0631edfd4c47d5d77b",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2135592979943567360/vid/avc1/1620x1080/-Dmc71tIF5-YbJts.mp4?tag=29",
+          "sourceSha256": "b6c0ca7698d13376afda420508ec7bee55c07e3d0c9e8e0631edfd4c47d5d77b",
+          "frameTime": 4,
+          "sha256": "6f75f12fc5532f6e4090a6d65eb7d5a193d999c2c3f239a0ff19372a01f04594"
+        },
+        "caption": "完整原片",
+        "captionEn": "Original film",
+        "poster": "/media/collected/2026-12-24-x-focus/x-jackyzhong0124-opus56-flight-2026-12-23-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-24-x-focus/x-jackyzhong0124-opus56-flight-2026-12-23-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-jackyzhong0124-opus56-flight-2026-12-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-jackyzhong0124-opus56-flight-2026-12-23/",
+    "markdown": "/specimens/x-jackyzhong0124-opus56-flight-2026-12-23/index.md",
+    "updated": "2026-12-24",
+    "rights": "权利归原作者，保留原帖、署名和原片。",
+    "i18n": {
+      "en": {
+        "title": "Opus 5.6 · From the coast road to flight",
+        "model": "Claude Opus 5.6",
+        "notes": "The ride along the coast turns into flight. Jacky Zhong reports 69 subagents, nine hours and about 13,000 lines of Python. The full prompt and code were not provided.",
+        "rights": "Rights remain with the creator. Credit, post and video retained.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/JackyZhong0124/status/2135593279530099200",
+        "https://video.twimg.com/amplify_video/2135592979943567360/vid/avc1/1620x1080/-Dmc71tIF5-YbJts.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/JackyZhong0124/status/2135593279530099200"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Opus 5.6",
+      "sourceTool": "Python",
+      "fullPromptKnown": false,
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-23"
   }
 ]

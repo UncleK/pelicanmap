@@ -7,6 +7,7 @@ import {cropPath} from './reviewed_video_crop.mjs';
 
 const digest=b=>crypto.createHash('sha256').update(b).digest('hex');
 export const PANELS={
+  "https://x.com/budzbos/status/2135700404037996815": {"url": "https://video.twimg.com/amplify_video/2135700378687553538/vid/avc1/854x720/rPQgEVgSdEdlBk2b.mp4?tag=29", "sha256": "2ee0bab4782ee23be2d59306159876fff22adeba7f59017f9625b137aa207caf", "width": 854, "height": 720, "frames": 900, "fps": 30, "boxes": [[0, 0, 426, 360], [428, 0, 426, 360], [0, 360, 426, 360], [428, 360, 426, 360]], "ranges": [[0, 900]], "models": ["Claude Sonnet 5.6", "Claude Opus 5.6", "Claude Sonnet 5.5", "Claude Opus 5.5"], "format": "animation", "method": "ffmpeg:lossless-panel-preserve-color-and-timing", "presentationTimeBase": "1:15360"},
   "https://x.com/SUOHA_AI/status/2133985575669498119": {"url": "https://video.twimg.com/amplify_video/2133985306588119040/vid/avc1/1280x1444/dYQCl8rKhGBNQncK.mp4?tag=29", "sha256": "0df83aa803acc4b7c6ba5455b8536c2a500bfe7a338c04b6a46dd37621811bfd", "width": 1280, "height": 1444, "frames": 540, "fps": 30, "boxes": [[0, 0, 1280, 720], [0, 724, 1280, 720]], "ranges": [[0, 540]], "models": ["Gemini 4 Hydrogen", "Gemini Helium"], "format": "3d", "method": "ffmpeg:lossless-panel-preserve-color-and-timing", "presentationTimeBase": "1:15360"},
   'https://x.com/notjazii/status/2129223856821039248':{
     url:'https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29',
