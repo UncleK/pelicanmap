@@ -305,15 +305,28 @@ export function validateCandidate(c) {
       const publishedPng=/^https:\/\/gist\.github\.com\/[^/?#]+\/[a-f0-9]{32}(?:\?permalink_comment_id=\d+)?$/.test(c.sourceUrl) &&
         /^\/user-attachments\/assets\/[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/.test(new URL(m.url).pathname) &&
         m.filename.endsWith('.png') && /^[a-f0-9]{64}$/.test(m.sha256||'') && c.evidence.includes(m.url);
-      if(!reviewedHnSvg && !publishedPng)
-        throw Error('Gist previews need a reviewed original Gist, published attachment and pinned PNG hash');
+      // Select one response from a reviewed, immutable Gist transcript.
+      const transcript=reviewedSource && m.url.startsWith(c.sourceUrl+'/raw/') &&
+        /^https:\/\/gist\.github\.com\/simonw\/[a-f0-9]{32}\/raw\/[a-f0-9]{40}\/claude-(opus|sonnet)-5\.6-pelican-usage\.md$/.test(m.url) &&
+        c.media.length===1 && c.format==='svg' && m.svgFromTranscript===true && m.svgIndex===0 &&
+        Number.isInteger(m.responseIndex) && ['low','medium','high','xhigh','max'][m.responseIndex]===c.variant &&
+        c.variant && c.variant===c.generationConditions?.thinkingEffort && !m.browserCapture && !m.crop &&
+        !m.svgFromHardPrompts && !m.discussionSvg && /^[a-f0-9]{64}$/.test(m.sha256||'');
+      if(!reviewedHnSvg && !publishedPng && !transcript)
+        throw Error('Gist previews need a reviewed original Gist, published attachment and pinned PNG hash or reviewed response SVG');
     }
     if(new URL(m.url).hostname==='peterc.org' &&
       (c.sourceUrl!=='https://gist.github.com/peterc/7672e74ec1437945e5fca5ce2c1c95a8' ||
        m.url!=='https://peterc.org/misc/pelican.png' || !m.filename.endsWith('.png') ||
        !/^[a-f0-9]{64}$/.test(m.sha256||'') || !c.evidence.includes(m.url)))
       throw Error('Author preview needs the reviewed DiffusionGemma Gist, exact image URL and pinned PNG hash');
-    if(new URL(m.url).hostname==='cdn3.ldstatic.com' &&
+    const reviewedForumCopy=reviewedSource && m.detailOnly===true && m!==c.media[0] &&
+      c.sourceUrl==='https://x.com/leo114119/status/2132455217576939973' &&
+      c.evidence.includes('https://linux.do/t/topic/3395581/1') &&
+      c.media[0].sha256==='ed50681ae11e43bbe1f5e1e9d7bf260d5b7d15f38e1e8b13a076f41db8f4a208' &&
+      m.sha256==='3f93b004e63d0315179d8954e363cb6aec3c21cc869e55ff79dd77da162b9148' &&
+      m.reviewedSourceAsset.sha256===m.sha256 && m.filename.endsWith('.webp');
+    if(new URL(m.url).hostname==='cdn3.ldstatic.com' && !reviewedForumCopy &&
       (!/^https:\/\/linux\.do\/t\/topic\/\d+(?:\/\d+)?$/.test(c.sourceUrl) ||
        !/^\/original\/4X\/[a-f0-9]\/[a-f0-9]\/[a-f0-9]\/[a-f0-9]{40}\.(png|jpe?g|webp|gif|svg)$/.test(new URL(m.url).pathname) ||
        (new URL(m.url).pathname.endsWith('.svg') && !(reviewedSource && c.format==='svg' && m.filename.endsWith('.svg'))) ||
@@ -332,7 +345,9 @@ export function validateCandidate(c) {
       const asset=new URL(m.url);
       const html=resultId && m.url===`https://works.pelicanbenchmark.com/${resultId}.html` &&
         /\.(png|jpe?g|webp)$/i.test(m.filename) && m.browserCapture;
-      const svg=resultId && m.url===`https://works.pelicanbenchmark.com/${resultId}.svg` && c.format==='svg' &&
+      const svg=resultId && m.url===`https://works.pelicanbenchmark.com/${resultId}.svg` &&
+        (c.format==='svg' || (c.format==='animation' && m.allowAnimation===true && reviewedSource &&
+          m.reviewedSourceAsset.sha256===m.sha256 && !m.svgFromTranscript && !m.svgFromHardPrompts && !m.crop)) &&
         m.filename.endsWith('.svg') && !m.browserCapture && /^[a-f0-9]{64}$/.test(m.sha256||'');
       if((!html && !svg) || asset.search || asset.hash || !c.evidence.includes(m.url) || !c.evidence.includes(c.sourceUrl))
         throw Error('Pelican Benchmark media requires a reviewed matching result page and direct HTML capture or hashed original static SVG');

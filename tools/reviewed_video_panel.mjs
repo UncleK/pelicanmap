@@ -7,6 +7,7 @@ import {cropPath} from './reviewed_video_crop.mjs';
 
 const digest=b=>crypto.createHash('sha256').update(b).digest('hex');
 export const PANELS={
+  "https://x.com/SUOHA_AI/status/2133985575669498119": {"url": "https://video.twimg.com/amplify_video/2133985306588119040/vid/avc1/1280x1444/dYQCl8rKhGBNQncK.mp4?tag=29", "sha256": "0df83aa803acc4b7c6ba5455b8536c2a500bfe7a338c04b6a46dd37621811bfd", "width": 1280, "height": 1444, "frames": 540, "fps": 30, "boxes": [[0, 0, 1280, 720], [0, 724, 1280, 720]], "ranges": [[0, 540]], "models": ["Gemini 4 Hydrogen", "Gemini Helium"], "format": "3d", "method": "ffmpeg:lossless-panel-preserve-color-and-timing", "presentationTimeBase": "1:15360"},
   'https://x.com/notjazii/status/2129223856821039248':{
     url:'https://video.twimg.com/amplify_video/2129223800797732864/vid/avc1/720x932/KXwFcvUqHhBlGV9u.mp4?tag=29',
     sha256:'38ec62e73b3c00519ff60e21cab0603658ecfdac0377a71196fba1b0f38f388e',

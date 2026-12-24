@@ -542,3 +542,36 @@ test('discussion attachment selects the exact reviewed SVG and rejects substitut
   assert.throws(() => extractDiscussionSvg(archive, {...media, discussionSvg:'B.svg'}));
   assert.throws(() => extractDiscussionSvg(archive.subarray(1), media));
 });
+
+test('reviewed Gist effort uses the matching transcript response',()=>{
+  const url='https://gist.github.com/simonw/17e64608422a2c0e8296381c8a20e609';
+  const row=JSON.parse(readFileSync(new URL('./reviewed_source_assets.json',import.meta.url))).find(r=>r.url.startsWith(url+'/raw/'));
+  const c={...sample(),sourceUrl:url,model:'anthropic/claude-opus-5-6',variant:'medium',generationConditions:{thinkingEffort:'medium'},
+    evidence:[url,row.url],codeGenerationEvidence:[url],media:[{url:row.url,filename:'sample.svg',sha256:'b'.repeat(64),
+    reviewedSourceAsset:{path:row.path,sha256:row.sha256},svgFromTranscript:true,responseIndex:1,svgIndex:0}]};
+  validateCandidate(c);
+  for(const changes of [{responseIndex:0},{svgIndex:1},{svgFromTranscript:false},{sha256:''}]){
+    assert.throws(()=>validateCandidate({...c,media:[{...c.media[0],...changes}]}));
+  }
+});
+test('animated Classic SVG needs reviewed source and unchanged hash',()=>{
+  const url='https://pelicanbenchmark.com/results/SWJcGvK3a9mRirYe3OaGEA';
+  const row=JSON.parse(readFileSync(new URL('./reviewed_source_assets.json',import.meta.url))).find(r=>r.bindings.some(b=>b.sourceUrl===url));
+  const c={...sample(),sourceUrl:url,model:row.bindings[0].model,format:'animation',evidence:[url,row.url],
+    codeGenerationEvidence:[url],media:[{url:row.url,filename:'animated.svg',allowAnimation:true,sha256:row.sha256,
+    reviewedSourceAsset:{path:row.path,sha256:row.sha256}}]};
+  validateCandidate(c);
+  for(const changes of [{allowAnimation:false},{reviewedSourceAsset:null},{sha256:'d'.repeat(64)}]){
+    assert.throws(()=>validateCandidate({...c,media:[{...c.media[0],...changes}]}));
+  }
+});
+
+test('a cross-posted WebP is only an attachment to the exact reviewed X video',()=>{
+  const url='https://x.com/leo114119/status/2132455217576939973';
+  const rows=JSON.parse(readFileSync(new URL('./reviewed_source_assets.json',import.meta.url))).filter(r=>r.bindings.some(b=>b.sourceUrl===url));
+  const media=rows.map(r=>({url:r.url,sha256:r.sha256,filename:r.url.split('/').pop(),detailOnly:r.url.endsWith('.webp'),reviewedSourceAsset:{path:r.path,sha256:r.sha256}})).sort((a,b)=>Number(a.detailOnly)-Number(b.detailOnly));
+  const c={...sample(),sourceUrl:url,model:'DeepSeek V4.1 Flash 1214',format:'animation',evidence:[url,'https://linux.do/t/topic/3395581/1',...media.map(m=>m.url)],codeGenerationEvidence:[url],media};
+  validateCandidate(c);
+  assert.throws(()=>validateCandidate({...c,media:[media[1]]}));
+  assert.throws(()=>validateCandidate({...c,evidence:c.evidence.filter(e=>!e.includes('linux.do'))}));
+});

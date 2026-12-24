@@ -333,5 +333,37 @@
       "Triggered TURBO and observed speed increase from 32 to 43"
     ],
     "safety": "Exact HTML member from the checksummed public ZIP. Only pinned jsDelivr Three.js r170 JavaScript, fully archived with 14 module hashes and MIT license. Verified outdoors render, weather, view and boost in isolated Chromium with the complete pinned dependency set and all other networking denied."
+  },
+  "github-lybddu-lybddu-ride-2026-12-21": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-lybddu-lybddu-ride-2026-12-21/",
+    "controls": {
+      "zh": "拖动画面绕骑手查看，按 R 恢复跟随视角。",
+      "en": "Drag to orbit the rider and press R to return to the tracking camera."
+    },
+    "reviewedAt": "2026-12-24",
+    "sourceUrl": "https://github.com/lybddu/tihu/blob/d3b7cda917580e0c0279a338716562c5aae85f14/README.md",
+    "sourceSha256": "fba1b4d0d8ed28fb57b1e697a2407a0ac675cf32c07d6d8e62bd960aca0804a5",
+    "license": "Original by lybddu. Embedded Three.js MIT and Nunito OFL license notices retained.",
+    "verifiedActions": [
+      "Paused pedalling",
+      "Dragged the scene to enter free camera mode",
+      "Reset the camera to tracking mode"
+    ],
+    "safety": "Pinned original served in a separate sandboxed origin, with all requests restricted to the audited files. No storage, navigation or external fetch observed. Optional audio remained off."
+  },
+  "github-jarvis-xy-jarvis-ride-2026-12-22": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-jarvis-xy-jarvis-ride-2026-12-22/",
+    "controls": {
+      "zh": "按住蹬车按钮加速，作者设定达到 47.6 km/h 时起飞。",
+      "en": "Hold the pedal button to accelerate. The author sets takeoff at 47.6 km/h."
+    },
+    "reviewedAt": "2026-12-24",
+    "sourceUrl": "https://github.com/jarvis-xy/pelican-bike/blob/08cba650ae33298770c518ff79a996f47aae69c3/README.md",
+    "sourceSha256": "962174c72ba93e85bf44ef57e31fb642bb55cd856f56da7564a030df4c79dfca",
+    "license": "Original by jarvis-xy (@jarvis11x). No separate open-source license stated.",
+    "verifiedActions": [
+      "Held pedal button and observed speed rise from 15 to 16 km/h"
+    ],
+    "safety": "Pinned original served in a separate sandboxed origin, with all requests restricted to the audited files. No storage, navigation or external fetch observed. Optional audio remained off."
   }
 }

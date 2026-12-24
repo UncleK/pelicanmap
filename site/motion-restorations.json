@@ -1556,5 +1556,82 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-19-1500-daily/svg/work0runtime.json",
     "safety": "Isolated Chrome, two distinct frames, no external requests or errors."
+  },
+  "linuxdo-hua0512-opus56-max-seaside-2026-12-21": {
+    "reviewed": true,
+    "sourceUrl": "https://linux.do/t/topic/3404249/1",
+    "sourceCodeUrl": "https://linux.do/t/topic/3404249",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/linuxdo-hua0512-opus56-max-seaside-2026-12-21/",
+    "sha256": "8b7eece0de8738bda7281131d69bd6f706e88f52838b30b6a5904de6c6ccfc62",
+    "sourceBytes": 27148,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-24-recovery/motion/hua0512runtime.json",
+    "safety": "Inline SVG and local DOM animation. No external dependencies, storage, navigation or dynamic code loading. Two distinct frames in sandboxed Chrome, zero blocked requests and zero errors."
+  },
+  "mrgips-bk84-pelican-1012-2026-12-19": {
+    "reviewed": true,
+    "sourceUrl": "https://mrgips.online/en/tests/1012-gemini-helium",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/1012-gemini-helium?view=source",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/mrgips-bk84-pelican-1012-2026-12-19/",
+    "sha256": "4f8fcba3f2a30363c7f3dd892643f09f1b456d5ca70d81a6080ef439595b06f3",
+    "sourceBytes": 72870,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-24-recovery/motion/warehouse/1012runtime.json",
+    "safety": "Local inline SVG. Isolated Chrome playback, no network or page errors."
+  },
+  "mrgips-bk84-pelican-1013-2026-12-20": {
+    "reviewed": true,
+    "sourceUrl": "https://mrgips.online/en/tests/1013-gemini-3-8-flash",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/1013-gemini-3-8-flash?view=source",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/mrgips-bk84-pelican-1013-2026-12-20/",
+    "sha256": "944cf6fd418834240267e30e55f14b3e5810bde78a3017463f3b180021153489",
+    "sourceBytes": 36817,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-24-recovery/motion/warehouse/1013runtime.json",
+    "safety": "Local inline SVG. Isolated Chrome playback, no network or page errors."
+  },
+  "mrgips-bk84-pelican-1014-2026-12-20": {
+    "reviewed": true,
+    "sourceUrl": "https://mrgips.online/en/tests/1014-gemini-3-5-flash-lite",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/1014-gemini-3-5-flash-lite?view=source",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/mrgips-bk84-pelican-1014-2026-12-20/",
+    "sha256": "5a333e0a247720354c3f932d334b786df0e3313e37d35973635c2801a616e53a",
+    "sourceBytes": 14153,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-24-recovery/motion/warehouse/1014runtime.json",
+    "safety": "Local inline SVG. Isolated Chrome playback, no network or page errors."
+  },
+  "mrgips-neuro-argument-pelican-1024-2026-12-20": {
+    "reviewed": true,
+    "sourceUrl": "https://mrgips.online/en/tests/1024-muse-glimmer-1-5-basalt",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/1024-muse-glimmer-1-5-basalt?view=source",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/mrgips-neuro-argument-pelican-1024-2026-12-20/",
+    "sha256": "97fe3c6fd64b317d56ab68a9dba95f9041ed13b5cfffc7ade16cbcb4783a2f8c",
+    "sourceBytes": 19641,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-24-recovery/motion/warehouse/1024runtime.json",
+    "safety": "Local inline SVG. Isolated Chrome playback, no network or page errors."
+  },
+  "github-lybddu-lybddu-ride-2026-12-21": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/lybddu/tihu/blob/d3b7cda917580e0c0279a338716562c5aae85f14/README.md",
+    "sourceCodeUrl": "https://github.com/lybddu/tihu/blob/d3b7cda917580e0c0279a338716562c5aae85f14/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-lybddu-lybddu-ride-2026-12-21/",
+    "sha256": "fba1b4d0d8ed28fb57b1e697a2407a0ac675cf32c07d6d8e62bd960aca0804a5",
+    "sourceBytes": 607390,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-24-recovery/play/lybddu-runtime.json",
+    "safety": "Pinned original served in a separate sandboxed origin, with all requests restricted to the audited files. No storage, navigation or external fetch observed. Optional audio remained off."
+  },
+  "github-jarvis-xy-jarvis-ride-2026-12-22": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/jarvis-xy/pelican-bike/blob/08cba650ae33298770c518ff79a996f47aae69c3/README.md",
+    "sourceCodeUrl": "https://github.com/jarvis-xy/pelican-bike/blob/08cba650ae33298770c518ff79a996f47aae69c3/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-jarvis-xy-jarvis-ride-2026-12-22/",
+    "sha256": "962174c72ba93e85bf44ef57e31fb642bb55cd856f56da7564a030df4c79dfca",
+    "sourceBytes": 14802,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-24-recovery/play/jarvis-runtime.json",
+    "safety": "Pinned original served in a separate sandboxed origin, with all requests restricted to the audited files. No storage, navigation or external fetch observed. Optional audio remained off."
   }
 }

@@ -13531,5 +13531,16 @@
     "fields": {
       "runSourceUrl": "https://github.com/yalex-kim/k-exaone-bench/blob/d065e8d33cc50176bd221e4d5111dc161d7a7718/README.md"
     }
+  },
+  "x-chetaslua-opus56-threejs-pelican-market-2026-11-24": {
+    "sourceUrl": "https://x.com/chetaslua/status/2125253343480275008",
+    "role": "context",
+    "evidence": [
+      "https://x.com/chetaslua/status/2125253343480275008",
+      "https://x.com/chetaslua/status/2125253348895158525",
+      "https://github.com/ChetasLua/the-tea-ride/tree/84912273179ebe54d8a4746a3e83845cfaf4e4d8",
+      "https://video.twimg.com/amplify_video/2125253014906916864/vid/avc1/1920x1080/O9-21lK_qOdtFtG7.mp4?tag=29"
+    ],
+    "reason": "The Tea Ride has a rider on a pelican, with no bicycle. Historical number 2207 retained as source context."
   }
 }
