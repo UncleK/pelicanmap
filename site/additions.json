@@ -455913,5 +455913,365 @@
       "sourceCodeAvailable": false
     },
     "sourcePublicationDate": "2026-12-23"
+  },
+  {
+    "id": "pb-classic-avc7gzklnhgov-upp2mupq-2026-12-24",
+    "originalId": "pb-classic-avc7gzklnhgov-upp2mupq-2026-12-24",
+    "kind": "timeline",
+    "title": "Claude Sonnet 5.6 · Medium 档鹈鹕骑车",
+    "model": "Claude Sonnet 5.6",
+    "author": "Anonymous",
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "notes": "匿名投稿者标注了 claude-sonnet-5-6，在 Claude Code 2.1.355 中使用 Medium 档单轮生成，直接提取回复中的 SVG。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/AvC7gZKLnhgoV_upP2muPQ",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Medium",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-24-1500-daily/pb-AvC7gZKLnhgoV_upP2muPQ.svg",
+        "source": "https://works.pelicanbenchmark.com/AvC7gZKLnhgoV_upP2muPQ.svg",
+        "sha256": "86a306dd57763289cc9eaa072134dbeb8ceb4f280e7f072dd1d14bdd8752723f",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-24-1500-daily/pb-AvC7gZKLnhgoV_upP2muPQ.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/AvC7gZKLnhgoV_upP2muPQ.svg",
+    "path": "/specimens/pb-classic-avc7gzklnhgov-upp2mupq-2026-12-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-classic-avc7gzklnhgov-upp2mupq-2026-12-24/",
+    "markdown": "/specimens/pb-classic-avc7gzklnhgov-upp2mupq-2026-12-24/index.md",
+    "updated": "2026-12-24",
+    "rights": "保留匿名投稿署名、原始 SVG 与出处，未见单独开源许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Sonnet 5.6 · Cycling pelican at medium effort",
+        "model": "Claude Sonnet 5.6",
+        "notes": "The anonymous contributor reports a single response from claude-sonnet-5-6 at medium effort in Claude Code 2.1.355. The SVG was extracted directly from that response.",
+        "rights": "Anonymous attribution, original SVG and source preserved. No separate open-source license stated.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/AvC7gZKLnhgoV_upP2muPQ",
+        "https://works.pelicanbenchmark.com/AvC7gZKLnhgoV_upP2muPQ.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Sonnet 5.6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/AvC7gZKLnhgoV_upP2muPQ",
+      "https://works.pelicanbenchmark.com/AvC7gZKLnhgoV_upP2muPQ.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Sonnet 5.6 (Medium)",
+      "sourceModelId": "claude-sonnet-5-6",
+      "sourceCodeAvailable": true,
+      "sourceResultId": "AvC7gZKLnhgoV_upP2muPQ",
+      "sourceThinkingLevel": "Medium",
+      "generationMode": "Single-turn",
+      "tool": "Claude Code 2.1.355",
+      "sourceReportedGenerationDate": "2026-12-24",
+      "contributorNotes": "Model ID: claude-sonnet-5-6. Claude Code 2.1.355, Medium effort. One response; only the source was extracted."
+    },
+    "sourcePublicationDate": "2026-12-24"
+  },
+  {
+    "id": "pb-classic-oambslzvci7b40-ay6cmvw-2026-12-24",
+    "originalId": "pb-classic-oambslzvci7b40-ay6cmvw-2026-12-24",
+    "kind": "timeline",
+    "title": "Claude Opus 5.6 · Medium 档鹈鹕骑车",
+    "model": "Claude Opus 5.6",
+    "author": "Anonymous",
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "notes": "匿名投稿者标注了 claude-opus-5-6，在 Claude Code 2.1.355 中使用 Medium 档单轮生成，直接提取回复中的 SVG。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/OAmBSLzvcI7B40_Ay6CMvw",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Medium",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-24-1500-daily/pb-OAmBSLzvcI7B40_Ay6CMvw.svg",
+        "source": "https://works.pelicanbenchmark.com/OAmBSLzvcI7B40_Ay6CMvw.svg",
+        "sha256": "d5949d2a66af10a4ea21f2ba50645de68a2cc8a83f026841352ca84d39ba41ed",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-24-1500-daily/pb-OAmBSLzvcI7B40_Ay6CMvw.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/OAmBSLzvcI7B40_Ay6CMvw.svg",
+    "path": "/specimens/pb-classic-oambslzvci7b40-ay6cmvw-2026-12-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-classic-oambslzvci7b40-ay6cmvw-2026-12-24/",
+    "markdown": "/specimens/pb-classic-oambslzvci7b40-ay6cmvw-2026-12-24/index.md",
+    "updated": "2026-12-24",
+    "rights": "保留匿名投稿署名、原始 SVG 与出处，未见单独开源许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.6 · Cycling pelican at medium effort",
+        "model": "Claude Opus 5.6",
+        "notes": "The anonymous contributor reports a single response from claude-opus-5-6 at medium effort in Claude Code 2.1.355. The SVG was extracted directly from that response.",
+        "rights": "Anonymous attribution, original SVG and source preserved. No separate open-source license stated.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/OAmBSLzvcI7B40_Ay6CMvw",
+        "https://works.pelicanbenchmark.com/OAmBSLzvcI7B40_Ay6CMvw.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/OAmBSLzvcI7B40_Ay6CMvw",
+      "https://works.pelicanbenchmark.com/OAmBSLzvcI7B40_Ay6CMvw.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.6 (Medium)",
+      "sourceModelId": "claude-opus-5-6",
+      "sourceCodeAvailable": true,
+      "sourceResultId": "OAmBSLzvcI7B40_Ay6CMvw",
+      "sourceThinkingLevel": "Medium",
+      "generationMode": "Single-turn",
+      "tool": "Claude Code 2.1.355",
+      "sourceReportedGenerationDate": "2026-12-24",
+      "contributorNotes": "Model ID: claude-opus-5-6. Claude Code 2.1.355, Medium effort. One response; only the source was extracted."
+    },
+    "sourcePublicationDate": "2026-12-24"
+  },
+  {
+    "id": "linuxdo-flail7127-hy41-flash-velocity-2026-12-22",
+    "originalId": "linuxdo-flail7127-hy41-flash-velocity-2026-12-22",
+    "kind": "timeline",
+    "title": "红围巾鹈鹕的速度挑战",
+    "model": "Hy4.1 Flash",
+    "author": "MineMine (Flail7127)",
+    "date": "2026-12-22",
+    "month": "2026-12",
+    "notes": "MineMine 在 WorkBuddyCN 中用 Hy4.1 Flash 生成内嵌 SVG 的 HTML。原帖展示了骑行画面和修改记录，提到继续调整翅膀细节。仅取得作者上传的静态预览，未取得 HTML。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://linux.do/t/topic/3410347/1",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "一只骑自行车的鹈鹕，做到它能做的极限，svg 实现的 html",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-24-1500-daily/linuxdo-flail7127-hy41-flash-velocity-2026-12-22.jpeg",
+        "source": "https://cdn3.ldstatic.com/original/4X/5/6/1/5612d5e27c771da698b5c602687bb3f2100eecda.jpeg",
+        "sha256": "70acb7b07d6bcef573cdb2d64d78cc9da23d3a9f9ee6de632bd6d4b7ad7284af",
+        "caption": "原帖静态预览",
+        "captionEn": "Original still preview",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-24-1500-daily/linuxdo-flail7127-hy41-flash-velocity-2026-12-22.jpeg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/linuxdo-flail7127-hy41-flash-velocity-2026-12-22/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/linuxdo-flail7127-hy41-flash-velocity-2026-12-22/",
+    "markdown": "/specimens/linuxdo-flail7127-hy41-flash-velocity-2026-12-22/index.md",
+    "updated": "2026-12-24",
+    "rights": "保留发布者署名和出处，未见单独许可。",
+    "i18n": {
+      "en": {
+        "title": "Pelican Velocity Limit",
+        "model": "Hy4.1 Flash",
+        "notes": "MineMine reports using Hy4.1 Flash in WorkBuddyCN to create HTML with inline SVG. The post shows a still and an edit history, including changes to the wings. Only the published still is preserved for display. The HTML was unavailable.",
+        "rights": "Creator credited with the original source. No separate license stated.",
+        "promptStatus": "一只骑自行车的鹈鹕，做到它能做的极限，svg 实现的 html",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://linux.do/t/topic/3410347/1",
+        "https://cdn3.ldstatic.com/original/4X/5/6/1/5612d5e27c771da698b5c602687bb3f2100eecda.jpeg",
+        "https://cdn3.ldstatic.com/original/4X/8/f/7/8f7c578bb86c0a441c4f2abf9df413e57ea54873.png"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Hy4.1 Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://linux.do/t/topic/3410347/1",
+      "https://cdn3.ldstatic.com/original/4X/8/f/7/8f7c578bb86c0a441c4f2abf9df413e57ea54873.png"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Hy4.1 Flash",
+      "agent": "WorkBuddyCN",
+      "previewOnly": true,
+      "sourceCodePublic": false,
+      "sourceFile": "pelican-velocity-limit.html"
+    },
+    "sourcePublicationDate": "2026-12-22"
+  },
+  {
+    "id": "github-olgaiv39-gpt6-mechanical-pelican-2026-12-23",
+    "originalId": "github-olgaiv39-gpt6-mechanical-pelican-2026-12-23",
+    "kind": "timeline",
+    "title": "OpenAI GPT-6 · 机械鹈鹕与自行车传动图解",
+    "model": "OpenAI GPT-6",
+    "author": "olgaiv39",
+    "date": "2026-12-23",
+    "month": "2026-12",
+    "notes": "作者使用 Codex 中的 GPT-6 以 SVG 和 TypeScript 绘制骑行图谱。原作默认暂停，点击 Ride 可观察踩踏和齿轮联动，还能查看分解图。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/olgaiv39/advent-of-slop-05-pelican-on-a-bike/blob/220ed56832dc5115eafe7808713d22a850757c89/README.md",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-24-1500-daily/github-olgaiv39-gpt6-mechanical-pelican-2026-12-23.png",
+        "source": "https://olgaiv39.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "sha256": "8d22d7072ae43ecc310f2bbe2e3a5e870a04812227cec2811f71e2d0d0b0de2f",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "7177ddf0dc22bcf7beb51f7d2a529668620c5d666d702bb9637b9367a60444cb",
+          "frameSha256": "8d22d7072ae43ecc310f2bbe2e3a5e870a04812227cec2811f71e2d0d0b0de2f",
+          "viewport": {
+            "width": 1050,
+            "height": 865
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原始骑行页面实测截帧",
+        "captionEn": "Frame from the original page",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-24-1500-daily/github-olgaiv39-gpt6-mechanical-pelican-2026-12-23.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/olgaiv39/advent-of-slop-05-pelican-on-a-bike/blob/220ed56832dc5115eafe7808713d22a850757c89/src/main.ts",
+    "path": "/specimens/github-olgaiv39-gpt6-mechanical-pelican-2026-12-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-olgaiv39-gpt6-mechanical-pelican-2026-12-23/",
+    "markdown": "/specimens/github-olgaiv39-gpt6-mechanical-pelican-2026-12-23/index.md",
+    "updated": "2026-12-24",
+    "rights": "保留 olgaiv39 署名及 GitHub 原件，仓库未见单独开源许可。",
+    "i18n": {
+      "en": {
+        "title": "OpenAI GPT-6 · The Mechanical Pelican",
+        "model": "OpenAI GPT-6",
+        "notes": "Built in Codex with GPT-6 using SVG and TypeScript. The plate starts paused. Click Ride to observe the pedals and drivetrain or inspect the exploded view.",
+        "rights": "Original work by olgaiv39. No separate open-source license found.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/olgaiv39/advent-of-slop-05-pelican-on-a-bike/blob/220ed56832dc5115eafe7808713d22a850757c89/README.md",
+        "https://github.com/olgaiv39/advent-of-slop-05-pelican-on-a-bike/blob/220ed56832dc5115eafe7808713d22a850757c89/src/main.ts",
+        "https://olgaiv39.github.io/advent-of-slop-05-pelican-on-a-bike/",
+        "https://github.com/olgaiv39/advent-of-slop-05-pelican-on-a-bike/blob/220ed56832dc5115eafe7808713d22a850757c89/src/art.ts",
+        "https://github.com/olgaiv39/advent-of-slop-05-pelican-on-a-bike/commit/d01e4813c6d94f044bc346220a172ea3b487dd54"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "OpenAI GPT-6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/olgaiv39/advent-of-slop-05-pelican-on-a-bike/blob/220ed56832dc5115eafe7808713d22a850757c89/README.md",
+      "https://github.com/olgaiv39/advent-of-slop-05-pelican-on-a-bike/blob/220ed56832dc5115eafe7808713d22a850757c89/src/main.ts"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "OpenAI GPT-6",
+      "tool": "Codex",
+      "commit": "220ed56832dc5115eafe7808713d22a850757c89",
+      "sourceCodeAvailable": true,
+      "dependencyHashes": {
+        "assets/index-DEDLAM1L.js": "1e46560d2daf572897f8b075d8d063c2cbfb4d6154f554dc5131f73a776a859c",
+        "assets/index-MNURxh4C.css": "9969dbdc7a857777855eebb4ca62def60d911bec40f5822d6ca1cb45a1aeacc3"
+      },
+      "startsPaused": true
+    },
+    "sourcePublicationDate": "2026-12-23",
+    "frameProvenance": {
+      "sourceHtml": "https://olgaiv39.github.io/advent-of-slop-05-pelican-on-a-bike/",
+      "sourceHtmlSha256": "7177ddf0dc22bcf7beb51f7d2a529668620c5d666d702bb9637b9367a60444cb",
+      "frameSha256": "8d22d7072ae43ecc310f2bbe2e3a5e870a04812227cec2811f71e2d0d0b0de2f",
+      "viewport": {
+        "width": 1050,
+        "height": 865
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
   }
 ]

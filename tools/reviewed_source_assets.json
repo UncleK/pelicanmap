@@ -46887,5 +46887,53 @@
         "model": "Claude Opus 5.6"
       }
     ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/AvC7gZKLnhgoV_upP2muPQ.svg",
+    "path": "pelican-archive/research/2026-12-24-1500-daily/svg/AvC7gZKLnhgoV_upP2muPQ.svg",
+    "sha256": "86a306dd57763289cc9eaa072134dbeb8ceb4f280e7f072dd1d14bdd8752723f",
+    "bytes": 4242,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/AvC7gZKLnhgoV_upP2muPQ",
+        "model": "Claude Sonnet 5.6"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/OAmBSLzvcI7B40_Ay6CMvw.svg",
+    "path": "pelican-archive/research/2026-12-24-1500-daily/svg/OAmBSLzvcI7B40_Ay6CMvw.svg",
+    "sha256": "d5949d2a66af10a4ea21f2ba50645de68a2cc8a83f026841352ca84d39ba41ed",
+    "bytes": 4433,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/OAmBSLzvcI7B40_Ay6CMvw",
+        "model": "Claude Opus 5.6"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-24-1500-daily/motion/5612d5e27c771da698b5c602687bb3f2100eecda.jpeg",
+    "sha256": "70acb7b07d6bcef573cdb2d64d78cc9da23d3a9f9ee6de632bd6d4b7ad7284af",
+    "url": "https://cdn3.ldstatic.com/original/4X/5/6/1/5612d5e27c771da698b5c602687bb3f2100eecda.jpeg",
+    "bytes": 246431,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3410347/1",
+        "model": "Hy4.1 Flash"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-24-1500-daily/interactive/olga-page.html",
+    "sha256": "7177ddf0dc22bcf7beb51f7d2a529668620c5d666d702bb9637b9367a60444cb",
+    "url": "https://olgaiv39.github.io/advent-of-slop-05-pelican-on-a-bike/",
+    "bytes": 6033,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/olgaiv39/advent-of-slop-05-pelican-on-a-bike/blob/220ed56832dc5115eafe7808713d22a850757c89/README.md",
+        "model": "OpenAI GPT-6"
+      }
+    ]
   }
 ]

@@ -1633,5 +1633,16 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-24-recovery/play/jarvis-runtime.json",
     "safety": "Pinned original served in a separate sandboxed origin, with all requests restricted to the audited files. No storage, navigation or external fetch observed. Optional audio remained off."
+  },
+  "github-olgaiv39-gpt6-mechanical-pelican-2026-12-23": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/olgaiv39/advent-of-slop-05-pelican-on-a-bike/blob/220ed56832dc5115eafe7808713d22a850757c89/README.md",
+    "sourceCodeUrl": "https://github.com/olgaiv39/advent-of-slop-05-pelican-on-a-bike/blob/220ed56832dc5115eafe7808713d22a850757c89/src/main.ts",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-olgaiv39-gpt6-mechanical-pelican-2026-12-23/",
+    "sha256": "7177ddf0dc22bcf7beb51f7d2a529668620c5d666d702bb9637b9367a60444cb",
+    "sourceBytes": 6033,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-24-1500-daily/interactive/runtime.json",
+    "safety": "Isolated cross-origin sandbox, 2 reviewed local assets, no unexpected requests or storage. User-triggered PNG download, outbound badge links, social share and clipboard-write controls preserved and not triggered."
   }
 }

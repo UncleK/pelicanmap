@@ -365,5 +365,23 @@
       "Held pedal button and observed speed rise from 15 to 16 km/h"
     ],
     "safety": "Pinned original served in a separate sandboxed origin, with all requests restricted to the audited files. No storage, navigation or external fetch observed. Optional audio remained off."
+  },
+  "github-olgaiv39-gpt6-mechanical-pelican-2026-12-23": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-olgaiv39-gpt6-mechanical-pelican-2026-12-23/",
+    "controls": {
+      "zh": "点击 Ride 开始骑行，切换 I、II、III 调整传动比。在 Engineering 视图中选择部件，点 Exploded view 查看分解图。",
+      "en": "Select Ride to start pedalling. Change gears, inspect parts in Engineering or choose Exploded view."
+    },
+    "reviewedAt": "2026-12-24",
+    "sourceUrl": "https://github.com/olgaiv39/advent-of-slop-05-pelican-on-a-bike/blob/220ed56832dc5115eafe7808713d22a850757c89/README.md",
+    "sourceSha256": "7177ddf0dc22bcf7beb51f7d2a529668620c5d666d702bb9637b9367a60444cb",
+    "license": "Original work by olgaiv39. No separate open-source license found.",
+    "verifiedActions": [
+      "After Ride two SVG poses differ",
+      "Changed gear II to III, speed 13.2 to 19.8 km/h",
+      "Selected Rider under Engineering",
+      "Separated assemblies under Exploded view"
+    ],
+    "safety": "Isolated cross-origin sandbox, 2 reviewed local assets, no unexpected requests or storage. User-triggered PNG download, outbound badge links, social share and clipboard-write controls preserved and not triggered."
   }
 }
