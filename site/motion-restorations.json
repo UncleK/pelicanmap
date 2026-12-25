@@ -1644,5 +1644,93 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-24-1500-daily/interactive/runtime.json",
     "safety": "Isolated cross-origin sandbox, 2 reviewed local assets, no unexpected requests or storage. User-triggered PNG download, outbound badge links, social share and clipboard-write controls preserved and not triggered."
+  },
+  "mrgips-alexminder-pelican-1155-2026-12-24": {
+    "reviewed": true,
+    "sourceUrl": "https://mrgips.online/en/tests/1155-hy4-1-flash",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/1155-hy4-1-flash?view=source",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/mrgips-alexminder-pelican-1155-2026-12-24/",
+    "sha256": "209f8eaa1183f8b92eea40e8b623933e041c3c477a6351c05db90c78077bdb1e",
+    "sourceBytes": 10199,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-25-1500-daily/motion/1155-runtime.json",
+    "safety": "Original isolated HTML, no unexpected requests, storage or errors. Visual frame change verified."
+  },
+  "github-lxiaonan-gemini-40-neon-extreme-2026-12-22": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/lxiaonan/pelican_bicycle/blob/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/README.md",
+    "sourceCodeUrl": "https://github.com/lxiaonan/pelican_bicycle/blob/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/models/gemini-4.0-neon/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-lxiaonan-gemini-40-neon-extreme-2026-12-22/",
+    "sha256": "33421a1c03cfcc50790ddf10ab3a734dc00884417345588cd3866d83232cb9fc",
+    "sourceBytes": 75412,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-25-1500-daily/motion/neon-runtime.json",
+    "safety": "Original isolated HTML, no unexpected requests, storage or errors. Visual frame change verified."
+  },
+  "github-slightdust-kimi-k3-2-flash-ride-2026-12-23": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/SlightDust/pelican-bicycle/commit/7e2f46728d47581236f54086370e4f7b32872b37",
+    "sourceCodeUrl": "https://github.com/SlightDust/pelican-bicycle/blob/7df6009c8ab8af185528710d964ff5499063322c/Kimi-K3.2-Flash/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-slightdust-kimi-k3-2-flash-ride-2026-12-23/",
+    "sha256": "38391432f6457f682d442e82afe2cb8bd85dc490f44439fa9affbcb4b0914b1a",
+    "sourceBytes": 51351,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-25-1500-daily/interactive/tests.json",
+    "safety": "Self-contained HTML, no third-party requests, storage or navigation. Sandbox runtime checked."
+  },
+  "github-sogeisetsu-hunyuan-4-1-flash-ride-2026-12-24": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/knowledge/eval-comparison/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6-%E6%B7%B7%E5%85%834.1Flash%E4%B8%8ESUBQ-SAVANT1.5%E5%AF%B9%E6%AF%94.md",
+    "sourceCodeUrl": "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/hunyuan-4.1-flash.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-sogeisetsu-hunyuan-4-1-flash-ride-2026-12-24/",
+    "sha256": "74318995f062b745ec890fbdd316127d288787a766b39e98118dc5e8eba9e476",
+    "sourceBytes": 9426,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-25-1500-daily/interactive/tests.json",
+    "safety": "Self-contained HTML, no third-party requests, storage or navigation. Sandbox runtime checked."
+  },
+  "github-sogeisetsu-subq-savant-1-5-ride-2026-12-24": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/knowledge/eval-comparison/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6-%E6%B7%B7%E5%85%834.1Flash%E4%B8%8ESUBQ-SAVANT1.5%E5%AF%B9%E6%AF%94.md",
+    "sourceCodeUrl": "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/subq-savant-1.5.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-sogeisetsu-subq-savant-1-5-ride-2026-12-24/",
+    "sha256": "332dd9b7e19ed2c771c877f2e6b7a58728e5868bf1ec15532869a080a588be70",
+    "sourceBytes": 24037,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-25-1500-daily/interactive/tests.json",
+    "safety": "Self-contained HTML, no third-party requests, storage or navigation. Sandbox runtime checked."
+  },
+  "github-zoneyottazenith-chatgpt-6-3-astra-ride-2026-12-24": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/ZoneYottaZenith/web-idea-html/commit/ebedc48fe1f847c7cdf1920afcb5bad6a4ef465d",
+    "sourceCodeUrl": "https://github.com/ZoneYottaZenith/web-idea-html/blob/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/ChatGPT%206.3%20Astra%E5%88%9B%E4%BD%9C%E4%BA%8E261225.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-zoneyottazenith-chatgpt-6-3-astra-ride-2026-12-24/",
+    "sha256": "72d3c4fbb12b7d936a2b9aa24b39a42e07b17ab4c5f552fd9c215f17c1792660",
+    "sourceBytes": 18713,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-25-1500-daily/interactive/tests.json",
+    "safety": "Self-contained HTML, no third-party requests, storage or navigation. Sandbox runtime checked."
+  },
+  "github-zoneyottazenith-deepseek-v4-1-flash-1214-ride-2026-12-24": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/ZoneYottaZenith/web-idea-html/commit/4fc1e13c63d7630f78188a78db9fe8cf9e00a25b",
+    "sourceCodeUrl": "https://github.com/ZoneYottaZenith/web-idea-html/blob/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/DeepSeek%20V4.1%20Flash-1214%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-zoneyottazenith-deepseek-v4-1-flash-1214-ride-2026-12-24/",
+    "sha256": "a33dd8f570af067cf255b73d9878263e39b18b9075c01b6b4390344967cfe37f",
+    "sourceBytes": 29101,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-25-1500-daily/interactive/tests.json",
+    "safety": "Self-contained HTML, no third-party requests, storage or navigation. Sandbox runtime checked."
+  },
+  "github-zoneyottazenith-hy4-1-flash-ride-2026-12-24": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/ZoneYottaZenith/web-idea-html/commit/fa6506d890b954ce55e6c3eb786319d0000151ed",
+    "sourceCodeUrl": "https://github.com/ZoneYottaZenith/web-idea-html/blob/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/Hy4.1%20Flash%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-zoneyottazenith-hy4-1-flash-ride-2026-12-24/",
+    "sha256": "25dff568f3f6a872c6f66d1d583de80a8042827f518c01db56d11a9b32fcaf75",
+    "sourceBytes": 17208,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-25-1500-daily/interactive/tests.json",
+    "safety": "Self-contained HTML, no third-party requests, storage or navigation. Sandbox runtime checked."
   }
 }

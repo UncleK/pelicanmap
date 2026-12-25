@@ -456273,5 +456273,1349 @@
       },
       "method": "isolated-Chromium-source-exact"
     }
+  },
+  {
+    "id": "pb-classic-03zdrntoe63bg3yyr8cs8w-2026-12-24",
+    "originalId": "pb-classic-03zdrntoe63bg3yyr8cs8w-2026-12-24",
+    "kind": "timeline",
+    "title": "Claude Opus 5.6 · High 档鹈鹕骑车",
+    "model": "Claude Opus 5.6",
+    "author": "Anonymous",
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "notes": "匿名投稿者标注的单轮 SVG，档位按原帖记录。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/03ZDrNToe63Bg3yyR8cs8w",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "High",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-25-1500-daily/pb-03ZDrNToe63Bg3yyR8cs8w.svg",
+        "source": "https://works.pelicanbenchmark.com/03ZDrNToe63Bg3yyR8cs8w.svg",
+        "sha256": "db3291c382090c20533cea80f6d4dfa3b16cc631e64706a9e7c5d09c36e720f0",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-25-1500-daily/pb-03ZDrNToe63Bg3yyR8cs8w.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/03ZDrNToe63Bg3yyR8cs8w.svg",
+    "path": "/specimens/pb-classic-03zdrntoe63bg3yyr8cs8w-2026-12-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-classic-03zdrntoe63bg3yyr8cs8w-2026-12-24/",
+    "markdown": "/specimens/pb-classic-03zdrntoe63bg3yyr8cs8w-2026-12-24/index.md",
+    "updated": "2026-12-25",
+    "rights": "保留匿名投稿署名、原始 SVG 与出处，未见单独开源许可。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.6 · Cycling pelican (High)",
+        "model": "Claude Opus 5.6",
+        "notes": "Anonymous single-turn SVG submission. The model and effort are contributor-reported.",
+        "rights": "Anonymous attribution, original SVG and source preserved. No separate open-source license stated.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/03ZDrNToe63Bg3yyR8cs8w",
+        "https://works.pelicanbenchmark.com/03ZDrNToe63Bg3yyR8cs8w.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/03ZDrNToe63Bg3yyR8cs8w",
+      "https://works.pelicanbenchmark.com/03ZDrNToe63Bg3yyR8cs8w.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.6 (High)",
+      "sourceCodeAvailable": true,
+      "sourceResultId": "03ZDrNToe63Bg3yyR8cs8w",
+      "sourceThinkingLevel": "High",
+      "generationMode": "Single-turn",
+      "sourceReportedGenerationDate": "2026-12-24",
+      "tool": "Claude Code"
+    },
+    "sourcePublicationDate": "2026-12-24"
+  },
+  {
+    "id": "pb-classic-ciyh5ttvsxgdn3y2dimlaa-2026-12-24",
+    "originalId": "pb-classic-ciyh5ttvsxgdn3y2dimlaa-2026-12-24",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · Max 档鹈鹕骑车",
+    "model": "GPT-6.3 Astra",
+    "author": "Anonymous",
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "notes": "匿名投稿标注为 GPT-6.3 Astra Max。与同日标作 GPT-6 Astra 的静态投稿共用大量图形路径，是否独立生成尚不确定，仅计动态版本。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/cIyh5TTvSxgdN3Y2DimlaA",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Max",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-25-1500-daily/pb-cIyh5TTvSxgdN3Y2DimlaA.svg",
+        "source": "https://works.pelicanbenchmark.com/cIyh5TTvSxgdN3Y2DimlaA.svg",
+        "sha256": "cf3eccba73a0186ab850798644dd65eac98f91a91fa10b749a9ce86e4f8a37ce",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-25-1500-daily/pb-cIyh5TTvSxgdN3Y2DimlaA.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/cIyh5TTvSxgdN3Y2DimlaA.svg",
+    "path": "/specimens/pb-classic-ciyh5ttvsxgdn3y2dimlaa-2026-12-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-classic-ciyh5ttvsxgdn3y2dimlaa-2026-12-24/",
+    "markdown": "/specimens/pb-classic-ciyh5ttvsxgdn3y2dimlaa-2026-12-24/index.md",
+    "updated": "2026-12-25",
+    "rights": "保留匿名投稿署名、原始 SVG 与出处，未见单独开源许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Cycling pelican (Max)",
+        "model": "GPT-6.3 Astra",
+        "notes": "The contributor reports GPT-6.3 Astra Max. A same-day static entry labeled GPT-6 Astra shares many identical paths. Independent generation is unconfirmed. Only the animated version is counted.",
+        "rights": "Anonymous attribution, original SVG and source preserved. No separate open-source license stated.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/cIyh5TTvSxgdN3Y2DimlaA",
+        "https://works.pelicanbenchmark.com/cIyh5TTvSxgdN3Y2DimlaA.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/cIyh5TTvSxgdN3Y2DimlaA",
+      "https://works.pelicanbenchmark.com/cIyh5TTvSxgdN3Y2DimlaA.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3 Astra (Max)",
+      "sourceCodeAvailable": true,
+      "sourceResultId": "cIyh5TTvSxgdN3Y2DimlaA",
+      "sourceThinkingLevel": "Max",
+      "generationMode": "Single-turn"
+    },
+    "sourcePublicationDate": "2026-12-24"
+  },
+  {
+    "id": "pb-classic-llud-wihmjxsahoy8lcsqq-2026-12-24",
+    "originalId": "pb-classic-llud-wihmjxsahoy8lcsqq-2026-12-24",
+    "kind": "timeline",
+    "title": "Muse Glimmer 1.5-30B-INT4 · XHigh 档鹈鹕骑车",
+    "model": "Muse Glimmer 1.5-30B-INT4",
+    "author": "Anonymous",
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "notes": "匿名投稿者标注的单轮 SVG，档位按原帖记录。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/Llud-wiHmjXsAHOY8LcSQQ",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "XHigh",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-25-1500-daily/pb-Llud-wiHmjXsAHOY8LcSQQ.svg",
+        "source": "https://works.pelicanbenchmark.com/Llud-wiHmjXsAHOY8LcSQQ.svg",
+        "sha256": "dc33e6e4d6a7a4d81234cbb4705de775fa01b096f328db80125af2129957fb58",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-25-1500-daily/pb-Llud-wiHmjXsAHOY8LcSQQ.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/Llud-wiHmjXsAHOY8LcSQQ.svg",
+    "path": "/specimens/pb-classic-llud-wihmjxsahoy8lcsqq-2026-12-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-classic-llud-wihmjxsahoy8lcsqq-2026-12-24/",
+    "markdown": "/specimens/pb-classic-llud-wihmjxsahoy8lcsqq-2026-12-24/index.md",
+    "updated": "2026-12-25",
+    "rights": "保留匿名投稿署名、原始 SVG 与出处，未见单独开源许可。",
+    "i18n": {
+      "en": {
+        "title": "Muse Glimmer 1.5-30B-INT4 · Cycling pelican (XHigh)",
+        "model": "Muse Glimmer 1.5-30B-INT4",
+        "notes": "Anonymous single-turn SVG submission. The model and effort are contributor-reported.",
+        "rights": "Anonymous attribution, original SVG and source preserved. No separate open-source license stated.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/Llud-wiHmjXsAHOY8LcSQQ",
+        "https://works.pelicanbenchmark.com/Llud-wiHmjXsAHOY8LcSQQ.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Muse Glimmer 1.5-30B-INT4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/Llud-wiHmjXsAHOY8LcSQQ",
+      "https://works.pelicanbenchmark.com/Llud-wiHmjXsAHOY8LcSQQ.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Muse Glimmer 1.5-30B-INT4 (XHigh)",
+      "sourceCodeAvailable": true,
+      "sourceResultId": "Llud-wiHmjXsAHOY8LcSQQ",
+      "sourceThinkingLevel": "XHigh",
+      "generationMode": "Single-turn"
+    },
+    "sourcePublicationDate": "2026-12-24"
+  },
+  {
+    "id": "pb-classic-mylqgkh5mfuilogiim2cuw-2026-12-24",
+    "originalId": "pb-classic-mylqgkh5mfuilogiim2cuw-2026-12-24",
+    "kind": "timeline",
+    "title": "Mistral-5-Nano-NemoChonk-95B · High 档鹈鹕骑车",
+    "model": "Mistral-5-Nano-NemoChonk-95B",
+    "author": "Anonymous",
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "notes": "投稿者在 Unsloth 中使用 MXFP4_MOE 版本，先请求 SVG，再要求动画和双腿踩踏。保留最终动态原件。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/MylQGkH5mfUILogiIM2CUw",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "High",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle. \r\nCan you make it animated?\r\nCan you make the legs pump?",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-25-1500-daily/pb-MylQGkH5mfUILogiIM2CUw.svg",
+        "source": "https://works.pelicanbenchmark.com/MylQGkH5mfUILogiIM2CUw.svg",
+        "sha256": "e560283b7475f5a290f3ee51d461b877c70394fe3b24b3d1a541ccfef868abc2",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-25-1500-daily/pb-MylQGkH5mfUILogiIM2CUw.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/MylQGkH5mfUILogiIM2CUw.svg",
+    "path": "/specimens/pb-classic-mylqgkh5mfuilogiim2cuw-2026-12-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-classic-mylqgkh5mfuilogiim2cuw-2026-12-24/",
+    "markdown": "/specimens/pb-classic-mylqgkh5mfuilogiim2cuw-2026-12-24/index.md",
+    "updated": "2026-12-25",
+    "rights": "保留匿名投稿署名、原始 SVG 与出处，未见单独开源许可。",
+    "i18n": {
+      "en": {
+        "title": "Mistral-5-Nano-NemoChonk-95B · Cycling pelican (High)",
+        "model": "Mistral-5-Nano-NemoChonk-95B",
+        "notes": "The contributor reports using MXFP4_MOE in Unsloth, asking for an SVG and then adding animation and pedalling in follow-up prompts.",
+        "rights": "Anonymous attribution, original SVG and source preserved. No separate open-source license stated.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle. \r\nCan you make it animated?\r\nCan you make the legs pump?",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/MylQGkH5mfUILogiIM2CUw",
+        "https://works.pelicanbenchmark.com/MylQGkH5mfUILogiIM2CUw.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Mistral-5-Nano-NemoChonk-95B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/MylQGkH5mfUILogiIM2CUw",
+      "https://works.pelicanbenchmark.com/MylQGkH5mfUILogiIM2CUw.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Mistral-5-Nano-NemoChonk-95B (High)",
+      "sourceCodeAvailable": true,
+      "sourceResultId": "MylQGkH5mfUILogiIM2CUw",
+      "sourceThinkingLevel": "High",
+      "generationMode": "Multi-turn",
+      "sourceReportedGenerationDate": "2026-12-24",
+      "tool": "Unsloth",
+      "contributorNotes": "foobarbif/Mistral-5-Nano-NemoChonk-95B-A7B-B70-GGUF:MXFP4_MOE"
+    },
+    "sourcePublicationDate": "2026-12-24"
+  },
+  {
+    "id": "mrgips-alexminder-pelican-1155-2026-12-24",
+    "originalId": "mrgips-alexminder-pelican-1155-2026-12-24",
+    "kind": "timeline",
+    "title": "Hy4.1-Flash · 阳光下的蓝色单车",
+    "model": "Hy4.1-Flash",
+    "author": "@alexminder",
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "notes": "作者用 OpenCode 调用云端模型，SVG 车轮、围巾和云层分别运动。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://mrgips.online/en/tests/1155-hy4-1-flash",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "high",
+    "promptCategory": "classic",
+    "promptStatus": "Create svg image of a pelican riding a bicycle\n\nReturn a single complete HTML file with the SVG embedded inline and any CSS or JavaScript included in the same file. The HTML must open directly in a browser.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-25-1500-daily/mrgips-alexminder-pelican-1155-2026-12-24-frame.png",
+        "source": "https://mrgips.online/tests/1155/download",
+        "sha256": "bda58ed5b2bd62800c8a47cb206aca7c096e06f6f508a6aa90e122aad6f78e2d",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "209f8eaa1183f8b92eea40e8b623933e041c3c477a6351c05db90c78077bdb1e",
+          "frameSha256": "bda58ed5b2bd62800c8a47cb206aca7c096e06f6f508a6aa90e122aad6f78e2d",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原始 HTML 浏览器画面",
+        "captionEn": "Browser rendering of the original HTML",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-25-1500-daily/mrgips-alexminder-pelican-1155-2026-12-24-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/1155-hy4-1-flash?view=source",
+    "path": "/specimens/mrgips-alexminder-pelican-1155-2026-12-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/mrgips-alexminder-pelican-1155-2026-12-24/",
+    "markdown": "/specimens/mrgips-alexminder-pelican-1155-2026-12-24/index.md",
+    "updated": "2026-12-25",
+    "rights": "保留作者署名和出处，未见单独许可。",
+    "i18n": {
+      "en": {
+        "title": "Hy4.1-Flash · Blue bicycle in the sunshine",
+        "model": "Hy4.1-Flash",
+        "notes": "The contributor used OpenCode with a cloud API. The wheels, scarf and clouds move independently.",
+        "rights": "Creator and source credited. No separate license stated.",
+        "promptStatus": "Create svg image of a pelican riding a bicycle\n\nReturn a single complete HTML file with the SVG embedded inline and any CSS or JavaScript included in the same file. The HTML must open directly in a browser.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://mrgips.online/en/tests/1155-hy4-1-flash",
+        "https://mrgips.online/en/tests/1155-hy4-1-flash?view=source",
+        "https://mrgips.online/tests/1155/download"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Hy4.1-Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://mrgips.online/en/tests/1155-hy4-1-flash",
+      "https://mrgips.online/en/tests/1155-hy4-1-flash?view=source",
+      "https://mrgips.online/tests/1155/download"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "agent": "OpenCode",
+      "sourceModelLabel": "Hy4.1-Flash",
+      "sourceCodePublic": true,
+      "sourceRunDetails": "Model Hy4.1-Flash 1 test models · under review Run cloud · API Agent OpenCode Reasoning high Generation time 1 min 4 s Speed ≈ 165 tok/s Uploaded December 24, 2026"
+    },
+    "sourcePublicationDate": "2026-12-24",
+    "frameProvenance": {
+      "sourceHtml": "https://mrgips.online/tests/1155/download",
+      "sourceHtmlSha256": "209f8eaa1183f8b92eea40e8b623933e041c3c477a6351c05db90c78077bdb1e",
+      "frameSha256": "bda58ed5b2bd62800c8a47cb206aca7c096e06f6f508a6aa90e122aad6f78e2d",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "mrgips-wors1xxx-pelican-1158-2026-12-24",
+    "originalId": "mrgips-wors1xxx-pelican-1158-2026-12-24",
+    "kind": "timeline",
+    "title": "unsloth/medgemma-2-26B-A4B · 鹈鹕通勤者",
+    "model": "unsloth/medgemma-2-26B-A4B",
+    "author": "@wors1xxx",
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "notes": "作者用 Unsloth Studio 在 GTX 1070 上本地运行 UD-IQ3_S 量化模型，保留静态 HTML 内嵌 SVG 的原始效果。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://mrgips.online/en/tests/1158-unsloth-medgemma-2-26b-a4b",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "UD-IQ3_S",
+    "promptCategory": "classic",
+    "promptStatus": "Create svg image of a pelican riding a bicycle\n\nReturn a single complete HTML file with the SVG embedded inline and any CSS or JavaScript included in the same file. The HTML must open directly in a browser.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-25-1500-daily/mrgips-wors1xxx-pelican-1158-2026-12-24-frame.png",
+        "source": "https://mrgips.online/tests/1158/download",
+        "sha256": "1eef63a9ce317d6ad7c6ebee3417e5b5d750d16a7630e5bd5a479a9b4464c232",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "cba6e20c762d5196510fd4fa7c8ed8b97a79d4fa2fdfad5144b15381a1b1bdab",
+          "frameSha256": "1eef63a9ce317d6ad7c6ebee3417e5b5d750d16a7630e5bd5a479a9b4464c232",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原始 HTML 浏览器画面",
+        "captionEn": "Browser rendering of the original HTML",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-25-1500-daily/mrgips-wors1xxx-pelican-1158-2026-12-24-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/1158-unsloth-medgemma-2-26b-a4b?view=source",
+    "path": "/specimens/mrgips-wors1xxx-pelican-1158-2026-12-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/mrgips-wors1xxx-pelican-1158-2026-12-24/",
+    "markdown": "/specimens/mrgips-wors1xxx-pelican-1158-2026-12-24/index.md",
+    "updated": "2026-12-25",
+    "rights": "保留作者署名和出处，未见单独许可。",
+    "i18n": {
+      "en": {
+        "title": "unsloth/medgemma-2-26B-A4B · Pelican Commuter",
+        "model": "unsloth/medgemma-2-26B-A4B",
+        "notes": "The contributor ran UD-IQ3_S locally in Unsloth Studio on a GTX 1070. The original HTML contains a static SVG.",
+        "rights": "Creator and source credited. No separate license stated.",
+        "promptStatus": "Create svg image of a pelican riding a bicycle\n\nReturn a single complete HTML file with the SVG embedded inline and any CSS or JavaScript included in the same file. The HTML must open directly in a browser.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://mrgips.online/en/tests/1158-unsloth-medgemma-2-26b-a4b",
+        "https://mrgips.online/en/tests/1158-unsloth-medgemma-2-26b-a4b?view=source",
+        "https://mrgips.online/tests/1158/download"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "unsloth/medgemma-2-26B-A4B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://mrgips.online/en/tests/1158-unsloth-medgemma-2-26b-a4b",
+      "https://mrgips.online/en/tests/1158-unsloth-medgemma-2-26b-a4b?view=source",
+      "https://mrgips.online/tests/1158/download"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "agent": "Unsloth Studio",
+      "sourceModelLabel": "unsloth/medgemma-2-26B-A4B",
+      "sourceCodePublic": true,
+      "sourceRunDetails": "Model unsloth/medgemma-2-26B-A4B 1 test models · under review Quant UD-IQ3_S Engine Unsloth Desktop Agent Unsloth Studio Reasoning not specified Hardware gtx 1070 8gb, Intel i5 11400f 16gb VRAM 8 GB Tokens output 3,553 · total 5,600 Generation time 5 min 54 s Speed ≈ 5.9 tok/s Uploaded December 24, 2026"
+    },
+    "sourcePublicationDate": "2026-12-24",
+    "frameProvenance": {
+      "sourceHtml": "https://mrgips.online/tests/1158/download",
+      "sourceHtmlSha256": "cba6e20c762d5196510fd4fa7c8ed8b97a79d4fa2fdfad5144b15381a1b1bdab",
+      "frameSha256": "1eef63a9ce317d6ad7c6ebee3417e5b5d750d16a7630e5bd5a479a9b4464c232",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "github-lxiaonan-gemini-40-neon-extreme-2026-12-22",
+    "originalId": "github-lxiaonan-gemini-40-neon-extreme-2026-12-22",
+    "kind": "timeline",
+    "title": "Gemini 4.0 Neon · 极限骑行鹈鹕",
+    "model": "Gemini 4.0 Neon",
+    "author": "lxiaonan",
+    "date": "2026-12-22",
+    "month": "2026-12",
+    "notes": "作者以 Canvas 和 Web Audio 实现海岸骑行。可切换翘头、破风和翼飞模式，抛鱼触发追逐。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/lxiaonan/pelican_bicycle/blob/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/README.md",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "一只骑自行车的鹈鹕，做到它能做的极限",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-25-1500-daily/github-lxiaonan-gemini-40-neon-extreme-2026-12-22-frame.png",
+        "source": "https://raw.githubusercontent.com/lxiaonan/pelican_bicycle/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/models/gemini-4.0-neon/index.html",
+        "sha256": "57bf24044e63f9f24337fe894f1e33d413f64b3059c334281eeb4bb0cc77dc69",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "33421a1c03cfcc50790ddf10ab3a734dc00884417345588cd3866d83232cb9fc",
+          "frameSha256": "57bf24044e63f9f24337fe894f1e33d413f64b3059c334281eeb4bb0cc77dc69",
+          "viewport": {
+            "width": 1000,
+            "height": 660
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原始 HTML 浏览器画面",
+        "captionEn": "Browser rendering of the original HTML",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-25-1500-daily/github-lxiaonan-gemini-40-neon-extreme-2026-12-22-frame.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/lxiaonan/pelican_bicycle/blob/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/models/gemini-4.0-neon/index.html",
+    "path": "/specimens/github-lxiaonan-gemini-40-neon-extreme-2026-12-22/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-lxiaonan-gemini-40-neon-extreme-2026-12-22/",
+    "markdown": "/specimens/github-lxiaonan-gemini-40-neon-extreme-2026-12-22/index.md",
+    "updated": "2026-12-25",
+    "rights": "保留作者署名和出处，未见单独许可。",
+    "i18n": {
+      "en": {
+        "title": "Gemini 4.0 Neon · Extreme Pelican Ride",
+        "model": "Gemini 4.0 Neon",
+        "notes": "A coastal Canvas ride with Web Audio. Switch between wheelies, sprints and wing-assisted flight, or toss fish ahead.",
+        "rights": "Creator and source credited. No separate license stated.",
+        "promptStatus": "一只骑自行车的鹈鹕，做到它能做的极限",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/lxiaonan/pelican_bicycle/blob/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/README.md",
+        "https://github.com/lxiaonan/pelican_bicycle/blob/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/models/gemini-4.0-neon/index.html",
+        "https://raw.githubusercontent.com/lxiaonan/pelican_bicycle/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/models/gemini-4.0-neon/index.html"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini 4.0 Neon"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/lxiaonan/pelican_bicycle/blob/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/README.md",
+      "https://github.com/lxiaonan/pelican_bicycle/blob/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/models/gemini-4.0-neon/index.html",
+      "https://raw.githubusercontent.com/lxiaonan/pelican_bicycle/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/models/gemini-4.0-neon/index.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "agent": "Not stated",
+      "sourceModelLabel": "Gemini 4.0 Neon",
+      "sourceCodePublic": true,
+      "sourceRunDetails": "Canvas, Web Audio"
+    },
+    "sourcePublicationDate": "2026-12-22",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/lxiaonan/pelican_bicycle/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/models/gemini-4.0-neon/index.html",
+      "sourceHtmlSha256": "33421a1c03cfcc50790ddf10ab3a734dc00884417345588cd3866d83232cb9fc",
+      "frameSha256": "57bf24044e63f9f24337fe894f1e33d413f64b3059c334281eeb4bb0cc77dc69",
+      "viewport": {
+        "width": 1000,
+        "height": 660
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "github-slightdust-kimi-k3-2-flash-ride-2026-12-23",
+    "originalId": "github-slightdust-kimi-k3-2-flash-ride-2026-12-23",
+    "kind": "timeline",
+    "title": "Kimi K3.2 Flash · 海岸骑行插画",
+    "model": "Kimi K3.2 Flash",
+    "author": "SlightDust",
+    "date": "2026-12-23",
+    "month": "2026-12",
+    "notes": "作者将模型写入提交信息和文件夹名。保留完整内嵌 SVG 及其 CSS 动画。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/SlightDust/pelican-bicycle/commit/7e2f46728d47581236f54086370e4f7b32872b37",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-25-1500-daily/github-slightdust-kimi-k3-2-flash-ride-2026-12-23.png",
+        "source": "https://raw.githubusercontent.com/SlightDust/pelican-bicycle/7df6009c8ab8af185528710d964ff5499063322c/Kimi-K3.2-Flash/index.html",
+        "sha256": "290662447b5ec929458ffbc64df7cb6429eeb6b8bc7bd204c16fd4b8f165f74f",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "38391432f6457f682d442e82afe2cb8bd85dc490f44439fa9affbcb4b0914b1a",
+          "frameSha256": "290662447b5ec929458ffbc64df7cb6429eeb6b8bc7bd204c16fd4b8f165f74f",
+          "viewport": {
+            "width": 1050,
+            "height": 865
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原网页画面",
+        "captionEn": "Original web page",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-25-1500-daily/github-slightdust-kimi-k3-2-flash-ride-2026-12-23.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/SlightDust/pelican-bicycle/blob/7df6009c8ab8af185528710d964ff5499063322c/Kimi-K3.2-Flash/index.html",
+    "path": "/specimens/github-slightdust-kimi-k3-2-flash-ride-2026-12-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-slightdust-kimi-k3-2-flash-ride-2026-12-23/",
+    "markdown": "/specimens/github-slightdust-kimi-k3-2-flash-ride-2026-12-23/index.md",
+    "updated": "2026-12-25",
+    "rights": "保留作者署名、出处及原始代码。",
+    "i18n": {
+      "en": {
+        "title": "Kimi K3.2 Flash · Coastal cruise",
+        "model": "Kimi K3.2 Flash",
+        "notes": "The commit and folder identify the model. Inline SVG and CSS motion retained.",
+        "rights": "Original code, source and credit retained.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/SlightDust/pelican-bicycle/commit/7e2f46728d47581236f54086370e4f7b32872b37",
+        "https://github.com/SlightDust/pelican-bicycle/blob/7df6009c8ab8af185528710d964ff5499063322c/Kimi-K3.2-Flash/index.html",
+        "https://raw.githubusercontent.com/SlightDust/pelican-bicycle/7df6009c8ab8af185528710d964ff5499063322c/Kimi-K3.2-Flash/index.html"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Kimi K3.2 Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/SlightDust/pelican-bicycle/commit/7e2f46728d47581236f54086370e4f7b32872b37",
+      "https://github.com/SlightDust/pelican-bicycle/blob/7df6009c8ab8af185528710d964ff5499063322c/Kimi-K3.2-Flash/index.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Kimi K3.2 Flash",
+      "sourceCodeAvailable": true,
+      "commit": "7e2f46728d47581236f54086370e4f7b32872b37",
+      "sourceFile": "Kimi-K3.2-Flash/index.html"
+    },
+    "sourcePublicationDate": "2026-12-23",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/SlightDust/pelican-bicycle/7df6009c8ab8af185528710d964ff5499063322c/Kimi-K3.2-Flash/index.html",
+      "sourceHtmlSha256": "38391432f6457f682d442e82afe2cb8bd85dc490f44439fa9affbcb4b0914b1a",
+      "frameSha256": "290662447b5ec929458ffbc64df7cb6429eeb6b8bc7bd204c16fd4b8f165f74f",
+      "viewport": {
+        "width": 1050,
+        "height": 865
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "github-slightdust-hy4-1-flash-ride-2026-12-24",
+    "originalId": "github-slightdust-hy4-1-flash-ride-2026-12-24",
+    "kind": "timeline",
+    "title": "Hy4.1 Flash · 背着自行车前行",
+    "model": "Hy4.1 Flash",
+    "author": "SlightDust",
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "notes": "原作中鹈鹕背着自行车行走。按作者提交标注型号，保留原始静态 HTML。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/SlightDust/pelican-bicycle/commit/7df6009c8ab8af185528710d964ff5499063322c",
+    "format": "image",
+    "formatLabel": "图像",
+    "originalForm": "image",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-25-1500-daily/github-slightdust-hy4-1-flash-ride-2026-12-24.png",
+        "source": "https://raw.githubusercontent.com/SlightDust/pelican-bicycle/7df6009c8ab8af185528710d964ff5499063322c/hy4.1-flash/index.html",
+        "sha256": "06b4f898e1bc737d3974d5fdf838b2d7426fd891f0ed1453d371027acde34dab",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "f489aed8c77c9b6c5f9680cea7133745b6f773ed2f7144e1b9efcfa2b42af7c5",
+          "frameSha256": "06b4f898e1bc737d3974d5fdf838b2d7426fd891f0ed1453d371027acde34dab",
+          "viewport": {
+            "width": 1050,
+            "height": 865
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原网页画面",
+        "captionEn": "Original web page",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-25-1500-daily/github-slightdust-hy4-1-flash-ride-2026-12-24.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/SlightDust/pelican-bicycle/blob/7df6009c8ab8af185528710d964ff5499063322c/hy4.1-flash/index.html",
+    "path": "/specimens/github-slightdust-hy4-1-flash-ride-2026-12-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-slightdust-hy4-1-flash-ride-2026-12-24/",
+    "markdown": "/specimens/github-slightdust-hy4-1-flash-ride-2026-12-24/index.md",
+    "updated": "2026-12-25",
+    "rights": "保留作者署名、出处及原始代码。",
+    "i18n": {
+      "en": {
+        "title": "Hy4.1 Flash · Carrying a bicycle",
+        "model": "Hy4.1 Flash",
+        "notes": "The pelican carries its bicycle. Static HTML preserved with the model from the commit.",
+        "rights": "Original code, source and credit retained.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/SlightDust/pelican-bicycle/commit/7df6009c8ab8af185528710d964ff5499063322c",
+        "https://github.com/SlightDust/pelican-bicycle/blob/7df6009c8ab8af185528710d964ff5499063322c/hy4.1-flash/index.html",
+        "https://raw.githubusercontent.com/SlightDust/pelican-bicycle/7df6009c8ab8af185528710d964ff5499063322c/hy4.1-flash/index.html"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Hy4.1 Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/SlightDust/pelican-bicycle/commit/7df6009c8ab8af185528710d964ff5499063322c",
+      "https://github.com/SlightDust/pelican-bicycle/blob/7df6009c8ab8af185528710d964ff5499063322c/hy4.1-flash/index.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Hy4.1 Flash",
+      "sourceCodeAvailable": true,
+      "commit": "7df6009c8ab8af185528710d964ff5499063322c",
+      "sourceFile": "hy4.1-flash/index.html"
+    },
+    "sourcePublicationDate": "2026-12-24",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/SlightDust/pelican-bicycle/7df6009c8ab8af185528710d964ff5499063322c/hy4.1-flash/index.html",
+      "sourceHtmlSha256": "f489aed8c77c9b6c5f9680cea7133745b6f773ed2f7144e1b9efcfa2b42af7c5",
+      "frameSha256": "06b4f898e1bc737d3974d5fdf838b2d7426fd891f0ed1453d371027acde34dab",
+      "viewport": {
+        "width": 1050,
+        "height": 865
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "github-sogeisetsu-hunyuan-4-1-flash-ride-2026-12-24",
+    "originalId": "github-sogeisetsu-hunyuan-4-1-flash-ride-2026-12-24",
+    "kind": "timeline",
+    "title": "Hunyuan 4.1 Flash · 云下骑行",
+    "model": "Hunyuan 4.1 Flash",
+    "author": "sogeisetsu",
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "notes": "作者公开题面与对比实测。用 CSS 与 SMIL 驱动车轮与踏板。日期取公开提交日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/knowledge/eval-comparison/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6-%E6%B7%B7%E5%85%834.1Flash%E4%B8%8ESUBQ-SAVANT1.5%E5%AF%B9%E6%AF%94.md",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "用 HTML 画一个“鹈鹕骑自行车”的动画。\n\n要求：\n- 输出一个完整的 HTML 文件，页面中用 SVG 绘制鹈鹕和自行车。\n- 动画要能体现出“骑行”这个动作，例如车轮转动、鹈鹕蹬踏等；可以使用 CSS 动画、SMIL 等与 SVG 相关的技术。\n- 代码保持简洁可读，关键部分加上简短注释，方便我直接打开文件查看效果。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-25-1500-daily/github-sogeisetsu-hunyuan-4-1-flash-ride-2026-12-24.png",
+        "source": "https://raw.githubusercontent.com/sogeisetsu/opencode-agent-sandbox/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/hunyuan-4.1-flash.html",
+        "sha256": "be5363a6fe1d09af9128c145df3ffe0a3dc76e83dcdf359a793b1584449b64a6",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "74318995f062b745ec890fbdd316127d288787a766b39e98118dc5e8eba9e476",
+          "frameSha256": "be5363a6fe1d09af9128c145df3ffe0a3dc76e83dcdf359a793b1584449b64a6",
+          "viewport": {
+            "width": 1050,
+            "height": 865
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原网页画面",
+        "captionEn": "Original web page",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-25-1500-daily/github-sogeisetsu-hunyuan-4-1-flash-ride-2026-12-24.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/hunyuan-4.1-flash.html",
+    "path": "/specimens/github-sogeisetsu-hunyuan-4-1-flash-ride-2026-12-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-sogeisetsu-hunyuan-4-1-flash-ride-2026-12-24/",
+    "markdown": "/specimens/github-sogeisetsu-hunyuan-4-1-flash-ride-2026-12-24/index.md",
+    "updated": "2026-12-25",
+    "rights": "保留作者署名、出处及原始代码。",
+    "i18n": {
+      "en": {
+        "title": "Hunyuan 4.1 Flash · Riding under clouds",
+        "model": "Hunyuan 4.1 Flash",
+        "notes": "The author published the test prompt and comparison. CSS and SMIL drive the wheels and pedals. Dated by public commit.",
+        "rights": "Original code, source and credit retained.",
+        "promptStatus": "用 HTML 画一个“鹈鹕骑自行车”的动画。\n\n要求：\n- 输出一个完整的 HTML 文件，页面中用 SVG 绘制鹈鹕和自行车。\n- 动画要能体现出“骑行”这个动作，例如车轮转动、鹈鹕蹬踏等；可以使用 CSS 动画、SMIL 等与 SVG 相关的技术。\n- 代码保持简洁可读，关键部分加上简短注释，方便我直接打开文件查看效果。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/knowledge/eval-comparison/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6-%E6%B7%B7%E5%85%834.1Flash%E4%B8%8ESUBQ-SAVANT1.5%E5%AF%B9%E6%AF%94.md",
+        "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/hunyuan-4.1-flash.html",
+        "https://raw.githubusercontent.com/sogeisetsu/opencode-agent-sandbox/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/hunyuan-4.1-flash.html",
+        "https://github.com/sogeisetsu/opencode-agent-sandbox/commit/0ce37b4745b197db374814c0a46c96d4c3f49dc1"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Hunyuan 4.1 Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/knowledge/eval-comparison/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6-%E6%B7%B7%E5%85%834.1Flash%E4%B8%8ESUBQ-SAVANT1.5%E5%AF%B9%E6%AF%94.md",
+      "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/hunyuan-4.1-flash.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Hunyuan 4.1 Flash",
+      "sourceCodeAvailable": true,
+      "commit": "0ce37b4745b197db374814c0a46c96d4c3f49dc1",
+      "sourceFile": "evals/pelican-bike-svg-animation/hunyuan-4.1-flash.html"
+    },
+    "sourcePublicationDate": "2026-12-24",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/sogeisetsu/opencode-agent-sandbox/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/hunyuan-4.1-flash.html",
+      "sourceHtmlSha256": "74318995f062b745ec890fbdd316127d288787a766b39e98118dc5e8eba9e476",
+      "frameSha256": "be5363a6fe1d09af9128c145df3ffe0a3dc76e83dcdf359a793b1584449b64a6",
+      "viewport": {
+        "width": 1050,
+        "height": 865
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "github-sogeisetsu-subq-savant-1-5-ride-2026-12-24",
+    "originalId": "github-sogeisetsu-subq-savant-1-5-ride-2026-12-24",
+    "kind": "timeline",
+    "title": "SUBQ SAVANT 1.5 · 海边的踏板联动",
+    "model": "SUBQ SAVANT 1.5",
+    "author": "sogeisetsu",
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "notes": "作者公开题面与对比实测。双腿采用逆运动学解算。日期取公开提交日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/knowledge/eval-comparison/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6-%E6%B7%B7%E5%85%834.1Flash%E4%B8%8ESUBQ-SAVANT1.5%E5%AF%B9%E6%AF%94.md",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "用 HTML 画一个“鹈鹕骑自行车”的动画。\n\n要求：\n- 输出一个完整的 HTML 文件，页面中用 SVG 绘制鹈鹕和自行车。\n- 动画要能体现出“骑行”这个动作，例如车轮转动、鹈鹕蹬踏等；可以使用 CSS 动画、SMIL 等与 SVG 相关的技术。\n- 代码保持简洁可读，关键部分加上简短注释，方便我直接打开文件查看效果。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-25-1500-daily/github-sogeisetsu-subq-savant-1-5-ride-2026-12-24.png",
+        "source": "https://raw.githubusercontent.com/sogeisetsu/opencode-agent-sandbox/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/subq-savant-1.5.html",
+        "sha256": "9e349e8b0ceb1dfbf9ecc8cbe33a813267bd8c04062b31a9cd2fbce9d6b07b2a",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "332dd9b7e19ed2c771c877f2e6b7a58728e5868bf1ec15532869a080a588be70",
+          "frameSha256": "9e349e8b0ceb1dfbf9ecc8cbe33a813267bd8c04062b31a9cd2fbce9d6b07b2a",
+          "viewport": {
+            "width": 1050,
+            "height": 865
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原网页画面",
+        "captionEn": "Original web page",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-25-1500-daily/github-sogeisetsu-subq-savant-1-5-ride-2026-12-24.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/subq-savant-1.5.html",
+    "path": "/specimens/github-sogeisetsu-subq-savant-1-5-ride-2026-12-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-sogeisetsu-subq-savant-1-5-ride-2026-12-24/",
+    "markdown": "/specimens/github-sogeisetsu-subq-savant-1-5-ride-2026-12-24/index.md",
+    "updated": "2026-12-25",
+    "rights": "保留作者署名、出处及原始代码。",
+    "i18n": {
+      "en": {
+        "title": "SUBQ SAVANT 1.5 · Pedalling by the sea",
+        "model": "SUBQ SAVANT 1.5",
+        "notes": "The author published the prompt and comparison. Inverse kinematics drives the legs. Dated by public commit.",
+        "rights": "Original code, source and credit retained.",
+        "promptStatus": "用 HTML 画一个“鹈鹕骑自行车”的动画。\n\n要求：\n- 输出一个完整的 HTML 文件，页面中用 SVG 绘制鹈鹕和自行车。\n- 动画要能体现出“骑行”这个动作，例如车轮转动、鹈鹕蹬踏等；可以使用 CSS 动画、SMIL 等与 SVG 相关的技术。\n- 代码保持简洁可读，关键部分加上简短注释，方便我直接打开文件查看效果。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/knowledge/eval-comparison/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6-%E6%B7%B7%E5%85%834.1Flash%E4%B8%8ESUBQ-SAVANT1.5%E5%AF%B9%E6%AF%94.md",
+        "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/subq-savant-1.5.html",
+        "https://raw.githubusercontent.com/sogeisetsu/opencode-agent-sandbox/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/subq-savant-1.5.html",
+        "https://github.com/sogeisetsu/opencode-agent-sandbox/commit/0ce37b4745b197db374814c0a46c96d4c3f49dc1"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "SUBQ SAVANT 1.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/knowledge/eval-comparison/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6-%E6%B7%B7%E5%85%834.1Flash%E4%B8%8ESUBQ-SAVANT1.5%E5%AF%B9%E6%AF%94.md",
+      "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/subq-savant-1.5.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "SUBQ SAVANT 1.5",
+      "sourceCodeAvailable": true,
+      "commit": "0ce37b4745b197db374814c0a46c96d4c3f49dc1",
+      "sourceFile": "evals/pelican-bike-svg-animation/subq-savant-1.5.html"
+    },
+    "sourcePublicationDate": "2026-12-24",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/sogeisetsu/opencode-agent-sandbox/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/subq-savant-1.5.html",
+      "sourceHtmlSha256": "332dd9b7e19ed2c771c877f2e6b7a58728e5868bf1ec15532869a080a588be70",
+      "frameSha256": "9e349e8b0ceb1dfbf9ecc8cbe33a813267bd8c04062b31a9cd2fbce9d6b07b2a",
+      "viewport": {
+        "width": 1050,
+        "height": 865
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "github-zoneyottazenith-chatgpt-6-3-astra-ride-2026-12-24",
+    "originalId": "github-zoneyottazenith-chatgpt-6-3-astra-ride-2026-12-24",
+    "kind": "timeline",
+    "title": "ChatGPT 6.3 Astra · 星夜骑行",
+    "model": "ChatGPT 6.3 Astra",
+    "author": "ZoneYottaZenith",
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "notes": "作者以文件名标注型号。星夜背景下的网页动画，日期取公开提交日（UTC）。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/ZoneYottaZenith/web-idea-html/commit/ebedc48fe1f847c7cdf1920afcb5bad6a4ef465d",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-25-1500-daily/github-zoneyottazenith-chatgpt-6-3-astra-ride-2026-12-24.png",
+        "source": "https://raw.githubusercontent.com/ZoneYottaZenith/web-idea-html/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/ChatGPT%206.3%20Astra%E5%88%9B%E4%BD%9C%E4%BA%8E261225.html",
+        "sha256": "cf3f0869c66e9763848e46af406ad4f01b5fa9ea2ba7a1c7b2f59b806254264c",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "72d3c4fbb12b7d936a2b9aa24b39a42e07b17ab4c5f552fd9c215f17c1792660",
+          "frameSha256": "cf3f0869c66e9763848e46af406ad4f01b5fa9ea2ba7a1c7b2f59b806254264c",
+          "viewport": {
+            "width": 1050,
+            "height": 865
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原网页画面",
+        "captionEn": "Original web page",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-25-1500-daily/github-zoneyottazenith-chatgpt-6-3-astra-ride-2026-12-24.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/ZoneYottaZenith/web-idea-html/blob/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/ChatGPT%206.3%20Astra%E5%88%9B%E4%BD%9C%E4%BA%8E261225.html",
+    "path": "/specimens/github-zoneyottazenith-chatgpt-6-3-astra-ride-2026-12-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-zoneyottazenith-chatgpt-6-3-astra-ride-2026-12-24/",
+    "markdown": "/specimens/github-zoneyottazenith-chatgpt-6-3-astra-ride-2026-12-24/index.md",
+    "updated": "2026-12-25",
+    "rights": "保留作者署名、出处及原始代码。",
+    "i18n": {
+      "en": {
+        "title": "ChatGPT 6.3 Astra · Starry night",
+        "model": "ChatGPT 6.3 Astra",
+        "notes": "Model as labeled in the author’s filename. Dated by the public commit (UTC).",
+        "rights": "Original code, source and credit retained.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/ZoneYottaZenith/web-idea-html/commit/ebedc48fe1f847c7cdf1920afcb5bad6a4ef465d",
+        "https://github.com/ZoneYottaZenith/web-idea-html/blob/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/ChatGPT%206.3%20Astra%E5%88%9B%E4%BD%9C%E4%BA%8E261225.html",
+        "https://raw.githubusercontent.com/ZoneYottaZenith/web-idea-html/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/ChatGPT%206.3%20Astra%E5%88%9B%E4%BD%9C%E4%BA%8E261225.html"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "ChatGPT 6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/ZoneYottaZenith/web-idea-html/commit/ebedc48fe1f847c7cdf1920afcb5bad6a4ef465d",
+      "https://github.com/ZoneYottaZenith/web-idea-html/blob/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/ChatGPT%206.3%20Astra%E5%88%9B%E4%BD%9C%E4%BA%8E261225.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "ChatGPT 6.3 Astra",
+      "sourceCodeAvailable": true,
+      "commit": "ebedc48fe1f847c7cdf1920afcb5bad6a4ef465d",
+      "sourceFile": "鹈鹕骑自行车/ChatGPT 6.3 Astra创作于261225.html"
+    },
+    "sourcePublicationDate": "2026-12-24",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/ZoneYottaZenith/web-idea-html/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/ChatGPT%206.3%20Astra%E5%88%9B%E4%BD%9C%E4%BA%8E261225.html",
+      "sourceHtmlSha256": "72d3c4fbb12b7d936a2b9aa24b39a42e07b17ab4c5f552fd9c215f17c1792660",
+      "frameSha256": "cf3f0869c66e9763848e46af406ad4f01b5fa9ea2ba7a1c7b2f59b806254264c",
+      "viewport": {
+        "width": 1050,
+        "height": 865
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "github-zoneyottazenith-deepseek-v4-1-flash-1214-ride-2026-12-24",
+    "originalId": "github-zoneyottazenith-deepseek-v4-1-flash-1214-ride-2026-12-24",
+    "kind": "timeline",
+    "title": "DeepSeek V4.1 Flash-1214 · 昼夜骑行",
+    "model": "DeepSeek V4.1 Flash-1214",
+    "author": "ZoneYottaZenith",
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "notes": "作者以文件名标注型号。网页支持日夜切换，日期取公开提交日（UTC）。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/ZoneYottaZenith/web-idea-html/commit/4fc1e13c63d7630f78188a78db9fe8cf9e00a25b",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-25-1500-daily/github-zoneyottazenith-deepseek-v4-1-flash-1214-ride-2026-12-24.png",
+        "source": "https://raw.githubusercontent.com/ZoneYottaZenith/web-idea-html/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/DeepSeek%20V4.1%20Flash-1214%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html",
+        "sha256": "bb3f9cc55bd30fe47764a72fed378bd23644ffe7ba76096a4044d60f019e4ed7",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "a33dd8f570af067cf255b73d9878263e39b18b9075c01b6b4390344967cfe37f",
+          "frameSha256": "bb3f9cc55bd30fe47764a72fed378bd23644ffe7ba76096a4044d60f019e4ed7",
+          "viewport": {
+            "width": 1050,
+            "height": 865
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原网页画面",
+        "captionEn": "Original web page",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-25-1500-daily/github-zoneyottazenith-deepseek-v4-1-flash-1214-ride-2026-12-24.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/ZoneYottaZenith/web-idea-html/blob/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/DeepSeek%20V4.1%20Flash-1214%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html",
+    "path": "/specimens/github-zoneyottazenith-deepseek-v4-1-flash-1214-ride-2026-12-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-zoneyottazenith-deepseek-v4-1-flash-1214-ride-2026-12-24/",
+    "markdown": "/specimens/github-zoneyottazenith-deepseek-v4-1-flash-1214-ride-2026-12-24/index.md",
+    "updated": "2026-12-25",
+    "rights": "保留作者署名、出处及原始代码。",
+    "i18n": {
+      "en": {
+        "title": "DeepSeek V4.1 Flash-1214 · Day and night",
+        "model": "DeepSeek V4.1 Flash-1214",
+        "notes": "Model as labeled in the author’s filename. Dated by the public commit (UTC).",
+        "rights": "Original code, source and credit retained.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/ZoneYottaZenith/web-idea-html/commit/4fc1e13c63d7630f78188a78db9fe8cf9e00a25b",
+        "https://github.com/ZoneYottaZenith/web-idea-html/blob/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/DeepSeek%20V4.1%20Flash-1214%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html",
+        "https://raw.githubusercontent.com/ZoneYottaZenith/web-idea-html/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/DeepSeek%20V4.1%20Flash-1214%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek V4.1 Flash-1214"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/ZoneYottaZenith/web-idea-html/commit/4fc1e13c63d7630f78188a78db9fe8cf9e00a25b",
+      "https://github.com/ZoneYottaZenith/web-idea-html/blob/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/DeepSeek%20V4.1%20Flash-1214%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek V4.1 Flash-1214",
+      "sourceCodeAvailable": true,
+      "commit": "4fc1e13c63d7630f78188a78db9fe8cf9e00a25b",
+      "sourceFile": "鹈鹕骑自行车/DeepSeek V4.1 Flash-1214创作于261224.html"
+    },
+    "sourcePublicationDate": "2026-12-24",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/ZoneYottaZenith/web-idea-html/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/DeepSeek%20V4.1%20Flash-1214%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html",
+      "sourceHtmlSha256": "a33dd8f570af067cf255b73d9878263e39b18b9075c01b6b4390344967cfe37f",
+      "frameSha256": "bb3f9cc55bd30fe47764a72fed378bd23644ffe7ba76096a4044d60f019e4ed7",
+      "viewport": {
+        "width": 1050,
+        "height": 865
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "github-zoneyottazenith-hy4-1-flash-ride-2026-12-24",
+    "originalId": "github-zoneyottazenith-hy4-1-flash-ride-2026-12-24",
+    "kind": "timeline",
+    "title": "Hy4.1 Flash · 气球下的骑行",
+    "model": "Hy4.1 Flash",
+    "author": "ZoneYottaZenith",
+    "date": "2026-12-24",
+    "month": "2026-12",
+    "notes": "作者以文件名标注型号，日期取公开提交日（UTC）。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/ZoneYottaZenith/web-idea-html/commit/fa6506d890b954ce55e6c3eb786319d0000151ed",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-25-1500-daily/github-zoneyottazenith-hy4-1-flash-ride-2026-12-24.png",
+        "source": "https://raw.githubusercontent.com/ZoneYottaZenith/web-idea-html/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/Hy4.1%20Flash%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html",
+        "sha256": "05099ee19eb67545baedeb556ff2be97ff18daef522cb700845ba78eba38e771",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "25dff568f3f6a872c6f66d1d583de80a8042827f518c01db56d11a9b32fcaf75",
+          "frameSha256": "05099ee19eb67545baedeb556ff2be97ff18daef522cb700845ba78eba38e771",
+          "viewport": {
+            "width": 1050,
+            "height": 865
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原网页画面",
+        "captionEn": "Original web page",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-25-1500-daily/github-zoneyottazenith-hy4-1-flash-ride-2026-12-24.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/ZoneYottaZenith/web-idea-html/blob/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/Hy4.1%20Flash%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html",
+    "path": "/specimens/github-zoneyottazenith-hy4-1-flash-ride-2026-12-24/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-zoneyottazenith-hy4-1-flash-ride-2026-12-24/",
+    "markdown": "/specimens/github-zoneyottazenith-hy4-1-flash-ride-2026-12-24/index.md",
+    "updated": "2026-12-25",
+    "rights": "保留作者署名、出处及原始代码。",
+    "i18n": {
+      "en": {
+        "title": "Hy4.1 Flash · Ride under a balloon",
+        "model": "Hy4.1 Flash",
+        "notes": "Model as labeled in the author’s filename. Dated by the public commit (UTC).",
+        "rights": "Original code, source and credit retained.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/ZoneYottaZenith/web-idea-html/commit/fa6506d890b954ce55e6c3eb786319d0000151ed",
+        "https://github.com/ZoneYottaZenith/web-idea-html/blob/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/Hy4.1%20Flash%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html",
+        "https://raw.githubusercontent.com/ZoneYottaZenith/web-idea-html/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/Hy4.1%20Flash%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Hy4.1 Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/ZoneYottaZenith/web-idea-html/commit/fa6506d890b954ce55e6c3eb786319d0000151ed",
+      "https://github.com/ZoneYottaZenith/web-idea-html/blob/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/Hy4.1%20Flash%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Hy4.1 Flash",
+      "sourceCodeAvailable": true,
+      "commit": "fa6506d890b954ce55e6c3eb786319d0000151ed",
+      "sourceFile": "鹈鹕骑自行车/Hy4.1 Flash创作于261224.html"
+    },
+    "sourcePublicationDate": "2026-12-24",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/ZoneYottaZenith/web-idea-html/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/Hy4.1%20Flash%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html",
+      "sourceHtmlSha256": "25dff568f3f6a872c6f66d1d583de80a8042827f518c01db56d11a9b32fcaf75",
+      "frameSha256": "05099ee19eb67545baedeb556ff2be97ff18daef522cb700845ba78eba38e771",
+      "viewport": {
+        "width": 1050,
+        "height": 865
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
   }
 ]

@@ -383,5 +383,21 @@
       "Separated assemblies under Exploded view"
     ],
     "safety": "Isolated cross-origin sandbox, 2 reviewed local assets, no unexpected requests or storage. User-triggered PNG download, outbound badge links, social share and clipboard-write controls preserved and not triggered."
+  },
+  "github-lxiaonan-gemini-40-neon-extreme-2026-12-22": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-lxiaonan-gemini-40-neon-extreme-2026-12-22/",
+    "controls": {
+      "zh": "选择翘头或极限翼飞切换动作，空格跳跃，点击前方抛鱼。",
+      "en": "Choose a wheelie or flight, press Space to jump, or click ahead to toss a fish."
+    },
+    "reviewedAt": "2026-12-25",
+    "sourceUrl": "https://github.com/lxiaonan/pelican_bicycle/blob/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/README.md",
+    "sourceSha256": "33421a1c03cfcc50790ddf10ab3a734dc00884417345588cd3866d83232cb9fc",
+    "license": "Original work by lxiaonan. No separate license found.",
+    "verifiedActions": [
+      "Wheelie mode changed displayed speed and posture",
+      "Flight mode displayed altitude and a new riding pose"
+    ],
+    "safety": "Isolated inline Canvas and Web Audio. No network requests. Return link not activated."
   }
 }

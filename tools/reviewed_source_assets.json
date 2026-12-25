@@ -46935,5 +46935,173 @@
         "model": "OpenAI GPT-6"
       }
     ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/03ZDrNToe63Bg3yyR8cs8w.svg",
+    "path": "pelican-archive/research/2026-12-25-1500-daily/svg/03ZDrNToe63Bg3yyR8cs8w.svg",
+    "sha256": "db3291c382090c20533cea80f6d4dfa3b16cc631e64706a9e7c5d09c36e720f0",
+    "bytes": 6816,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/03ZDrNToe63Bg3yyR8cs8w",
+        "model": "Claude Opus 5.6"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/cIyh5TTvSxgdN3Y2DimlaA.svg",
+    "path": "pelican-archive/research/2026-12-25-1500-daily/svg/cIyh5TTvSxgdN3Y2DimlaA.svg",
+    "sha256": "cf3eccba73a0186ab850798644dd65eac98f91a91fa10b749a9ce86e4f8a37ce",
+    "bytes": 90796,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/cIyh5TTvSxgdN3Y2DimlaA",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/Llud-wiHmjXsAHOY8LcSQQ.svg",
+    "path": "pelican-archive/research/2026-12-25-1500-daily/svg/Llud-wiHmjXsAHOY8LcSQQ.svg",
+    "sha256": "dc33e6e4d6a7a4d81234cbb4705de775fa01b096f328db80125af2129957fb58",
+    "bytes": 6241,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/Llud-wiHmjXsAHOY8LcSQQ",
+        "model": "Muse Glimmer 1.5-30B-INT4"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/MylQGkH5mfUILogiIM2CUw.svg",
+    "path": "pelican-archive/research/2026-12-25-1500-daily/svg/MylQGkH5mfUILogiIM2CUw.svg",
+    "sha256": "e560283b7475f5a290f3ee51d461b877c70394fe3b24b3d1a541ccfef868abc2",
+    "bytes": 9572,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/MylQGkH5mfUILogiIM2CUw",
+        "model": "Mistral-5-Nano-NemoChonk-95B"
+      }
+    ]
+  },
+  {
+    "url": "https://mrgips.online/tests/1155/download",
+    "path": "pelican-archive/research/2026-12-25-1500-daily/motion/1155.html",
+    "bytes": 10199,
+    "sha256": "209f8eaa1183f8b92eea40e8b623933e041c3c477a6351c05db90c78077bdb1e",
+    "bindings": [
+      {
+        "model": "Hy4.1-Flash",
+        "sourceUrl": "https://mrgips.online/en/tests/1155-hy4-1-flash"
+      }
+    ]
+  },
+  {
+    "url": "https://mrgips.online/tests/1158/download",
+    "path": "pelican-archive/research/2026-12-25-1500-daily/motion/1158.html",
+    "bytes": 4435,
+    "sha256": "cba6e20c762d5196510fd4fa7c8ed8b97a79d4fa2fdfad5144b15381a1b1bdab",
+    "bindings": [
+      {
+        "model": "unsloth/medgemma-2-26B-A4B",
+        "sourceUrl": "https://mrgips.online/en/tests/1158-unsloth-medgemma-2-26b-a4b"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/lxiaonan/pelican_bicycle/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/models/gemini-4.0-neon/index.html",
+    "path": "pelican-archive/research/2026-12-25-1500-daily/motion/neon.html",
+    "bytes": 75412,
+    "sha256": "33421a1c03cfcc50790ddf10ab3a734dc00884417345588cd3866d83232cb9fc",
+    "bindings": [
+      {
+        "model": "Gemini 4.0 Neon",
+        "sourceUrl": "https://github.com/lxiaonan/pelican_bicycle/blob/7ced025a7f45cad0bf5a755506e4e2672ba9ae7d/README.md"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-25-1500-daily/interactive/3/Kimi-K3.2-Flash/index.html",
+    "sha256": "38391432f6457f682d442e82afe2cb8bd85dc490f44439fa9affbcb4b0914b1a",
+    "url": "https://raw.githubusercontent.com/SlightDust/pelican-bicycle/7df6009c8ab8af185528710d964ff5499063322c/Kimi-K3.2-Flash/index.html",
+    "bytes": 51351,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/SlightDust/pelican-bicycle/commit/7e2f46728d47581236f54086370e4f7b32872b37",
+        "model": "Kimi K3.2 Flash"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-25-1500-daily/interactive/3/hy4.1-flash/index.html",
+    "sha256": "f489aed8c77c9b6c5f9680cea7133745b6f773ed2f7144e1b9efcfa2b42af7c5",
+    "url": "https://raw.githubusercontent.com/SlightDust/pelican-bicycle/7df6009c8ab8af185528710d964ff5499063322c/hy4.1-flash/index.html",
+    "bytes": 27775,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/SlightDust/pelican-bicycle/commit/7df6009c8ab8af185528710d964ff5499063322c",
+        "model": "Hy4.1 Flash"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-25-1500-daily/interactive/7/evals/pelican-bike-svg-animation/hunyuan-4.1-flash.html",
+    "sha256": "74318995f062b745ec890fbdd316127d288787a766b39e98118dc5e8eba9e476",
+    "url": "https://raw.githubusercontent.com/sogeisetsu/opencode-agent-sandbox/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/hunyuan-4.1-flash.html",
+    "bytes": 9426,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/knowledge/eval-comparison/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6-%E6%B7%B7%E5%85%834.1Flash%E4%B8%8ESUBQ-SAVANT1.5%E5%AF%B9%E6%AF%94.md",
+        "model": "Hunyuan 4.1 Flash"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-25-1500-daily/interactive/7/evals/pelican-bike-svg-animation/subq-savant-1.5.html",
+    "sha256": "332dd9b7e19ed2c771c877f2e6b7a58728e5868bf1ec15532869a080a588be70",
+    "url": "https://raw.githubusercontent.com/sogeisetsu/opencode-agent-sandbox/83361cbb57b3e35ba80599f807924876786bff5c/evals/pelican-bike-svg-animation/subq-savant-1.5.html",
+    "bytes": 24037,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/sogeisetsu/opencode-agent-sandbox/blob/83361cbb57b3e35ba80599f807924876786bff5c/knowledge/eval-comparison/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6-%E6%B7%B7%E5%85%834.1Flash%E4%B8%8ESUBQ-SAVANT1.5%E5%AF%B9%E6%AF%94.md",
+        "model": "SUBQ SAVANT 1.5"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-25-1500-daily/interactive/9/鹈鹕骑自行车/ChatGPT 6.3 Astra创作于261225.html",
+    "sha256": "72d3c4fbb12b7d936a2b9aa24b39a42e07b17ab4c5f552fd9c215f17c1792660",
+    "url": "https://raw.githubusercontent.com/ZoneYottaZenith/web-idea-html/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/ChatGPT%206.3%20Astra%E5%88%9B%E4%BD%9C%E4%BA%8E261225.html",
+    "bytes": 18713,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZoneYottaZenith/web-idea-html/commit/ebedc48fe1f847c7cdf1920afcb5bad6a4ef465d",
+        "model": "ChatGPT 6.3 Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-25-1500-daily/interactive/9/鹈鹕骑自行车/DeepSeek V4.1 Flash-1214创作于261224.html",
+    "sha256": "a33dd8f570af067cf255b73d9878263e39b18b9075c01b6b4390344967cfe37f",
+    "url": "https://raw.githubusercontent.com/ZoneYottaZenith/web-idea-html/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/DeepSeek%20V4.1%20Flash-1214%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html",
+    "bytes": 29101,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZoneYottaZenith/web-idea-html/commit/4fc1e13c63d7630f78188a78db9fe8cf9e00a25b",
+        "model": "DeepSeek V4.1 Flash-1214"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-25-1500-daily/interactive/9/鹈鹕骑自行车/Hy4.1 Flash创作于261224.html",
+    "sha256": "25dff568f3f6a872c6f66d1d583de80a8042827f518c01db56d11a9b32fcaf75",
+    "url": "https://raw.githubusercontent.com/ZoneYottaZenith/web-idea-html/5b2e74bd471e5f65746e1f34d39f3c880ab9c1e5/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/Hy4.1%20Flash%E5%88%9B%E4%BD%9C%E4%BA%8E261224.html",
+    "bytes": 17208,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZoneYottaZenith/web-idea-html/commit/fa6506d890b954ce55e6c3eb786319d0000151ed",
+        "model": "Hy4.1 Flash"
+      }
+    ]
   }
 ]
