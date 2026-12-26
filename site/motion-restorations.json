@@ -1732,5 +1732,49 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-25-1500-daily/interactive/tests.json",
     "safety": "Self-contained HTML, no third-party requests, storage or navigation. Sandbox runtime checked."
+  },
+  "mrgips-xekster-pelican-1169-2026-12-25": {
+    "reviewed": true,
+    "sourceUrl": "https://mrgips.online/en/tests/1169-neutrino-2",
+    "sourceCodeUrl": "https://mrgips.online/en/tests/1169-neutrino-2?view=source",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/mrgips-xekster-pelican-1169-2026-12-25/",
+    "sha256": "d1192ae6af97ea36de597e44fb54ef2d0bd35f27ded5aacd4d1b866bea913415",
+    "sourceBytes": 17852,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-26-1500-daily/motion/1169-runtime.json",
+    "safety": "Original isolated HTML, no unexpected requests, storage or errors. Visual frame change verified."
+  },
+  "github-zoneyottazenith-chatgpt-6-3-astra-ride-2026-12-25": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/ZoneYottaZenith/web-idea-html/commit/52ef40dffaf1ced88b60733836509819dab29fd5",
+    "sourceCodeUrl": "https://github.com/ZoneYottaZenith/web-idea-html/blob/da7612543044265fd26a71c7e7a867732f1911f4/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/ChatGPT%206.3%20Astra%E5%88%9B%E4%BD%9C%E4%BA%8E261226.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-zoneyottazenith-chatgpt-6-3-astra-ride-2026-12-25/",
+    "sha256": "209533843229991b0c95650978b2528ad2b0f303874dcae6e1ce50fbd51b8a88",
+    "sourceBytes": 19042,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-26-1500-daily/interactive/tests.json",
+    "safety": "Self-contained HTML, no third-party requests, storage or navigation. Sandbox runtime checked."
+  },
+  "github-qwaecd-chatgpt-6-3-astra-ride-2026-12-26": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/qwaecd/pelican-bicycle-llm/blob/b23d7f99bd1c60e5a4608f1643b89af9ba3097fb/README.md",
+    "sourceCodeUrl": "https://github.com/qwaecd/pelican-bicycle-llm/blob/b23d7f99bd1c60e5a4608f1643b89af9ba3097fb/data/pelican-bicycle.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-qwaecd-chatgpt-6-3-astra-ride-2026-12-26/",
+    "sha256": "b9850e27f8ef84099e9cbe1f2c45a7920e75ff2778f973b2160deefd793aad2a",
+    "sourceBytes": 48509,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-26-1500-daily/interactive/tests.json",
+    "safety": "Self-contained HTML, no third-party requests, storage or navigation. Sandbox runtime checked."
+  },
+  "github-clouds-na-gpt-6-3-astra-ride-2026-12-26": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/Clouds-Na/pelican/blob/f6209952d9e4e56bcabf56e27cb6a57d156f7f3c/README.md",
+    "sourceCodeUrl": "https://github.com/Clouds-Na/pelican/blob/f6209952d9e4e56bcabf56e27cb6a57d156f7f3c/gpt%206.3astra%20Medium/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-clouds-na-gpt-6-3-astra-ride-2026-12-26/",
+    "sha256": "dfeaa2118d7a586fa273547cadab01560e447b40fb56c16e16daffcfe447db36",
+    "sourceBytes": 8659,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-26-1500-daily/interactive/tests.json",
+    "safety": "Self-contained HTML, no third-party requests, storage or navigation. Sandbox runtime checked."
   }
 }

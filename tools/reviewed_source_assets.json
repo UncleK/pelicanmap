@@ -47103,5 +47103,257 @@
         "model": "Hy4.1 Flash"
       }
     ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2133340162478530560/vid/avc1/1920x1080/yPmqFWbBCf7qWpEO.mp4?tag=16",
+    "path": "pelican-archive/research/2026-12-26-1500-daily/21333402152218300130.mp4",
+    "sha256": "08173b5849500566ff3ceddfdce6e2621e7b0626f9ef3e0a26bc2a42f348e525",
+    "bytes": 12425017,
+    "bindings": [
+      {
+        "model": "Fable 5.2 (routed)",
+        "sourceUrl": "https://x.com/SnooptyX/status/2133340215221830013"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2136310841247170560/vid/avc1/1280x544/2qHXwLT4gDHr6LSQ.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-26-1500-daily/21363109502191698350.mp4",
+    "sha256": "2006495885e0926f9bb9fd9c898c53c81877aff85328b7dbaf2f63b7b3d008f3",
+    "bytes": 984113,
+    "bindings": [
+      {
+        "model": "HY 4.1 Flash",
+        "sourceUrl": "https://x.com/peiyuankp/status/2136310950219169835"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/svg/1-eIa2CxDZl42A2eo_bwKg.svg",
+    "sha256": "c79b7615df774892654746c15cf0e75735aedef10dae27e0f1b3e5560e52f954",
+    "bytes": 6362,
+    "url": "https://works.pelicanbenchmark.com/1-eIa2CxDZl42A2eo_bwKg.svg",
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/1-eIa2CxDZl42A2eo_bwKg",
+        "model": "Mistral 5 Nano - NemoChonk 95B (Preview)"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/svg/HYpKlJbIW5oKYqrV5F6bvQ.svg",
+    "sha256": "63ecfd5fa6755e3852c22d1c67a9c5c42ddf0ade1f2f42f364b3123dbcc057dc",
+    "bytes": 10727,
+    "url": "https://works.pelicanbenchmark.com/HYpKlJbIW5oKYqrV5F6bvQ.svg",
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/HYpKlJbIW5oKYqrV5F6bvQ",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/svg/VUjshMl_yhQyskZWj3NkLg.svg",
+    "sha256": "7343b49b4b53d3ec3d07e7c8bc1a7a9629cc4df27ef330a63250c37eaeef781c",
+    "bytes": 5634,
+    "url": "https://works.pelicanbenchmark.com/VUjshMl_yhQyskZWj3NkLg.svg",
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/VUjshMl_yhQyskZWj3NkLg",
+        "model": "Qwen3.8-Flash-Next"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/svg/VXHyDzKJitlOGt6MHy6E5g.svg",
+    "sha256": "885652c1c7e3a7d0c9d35b0436098d908f11c9d6d790471f6c133788e7888beb",
+    "bytes": 8344,
+    "url": "https://works.pelicanbenchmark.com/VXHyDzKJitlOGt6MHy6E5g.svg",
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/VXHyDzKJitlOGt6MHy6E5g",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/svg/ZDMHfiK8rYt1-lyIdMjCSg.svg",
+    "sha256": "9ed3ce387d14ee6ea27934d0d962b0a6ae67ff0b9d8bee8b3e3c5c8fe51d2f7f",
+    "bytes": 10956,
+    "url": "https://works.pelicanbenchmark.com/ZDMHfiK8rYt1-lyIdMjCSg.svg",
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/ZDMHfiK8rYt1-lyIdMjCSg",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://mrgips.online/tests/1169/download",
+    "path": "pelican-archive/research/2026-12-26-1500-daily/motion/1169.html",
+    "bytes": 17852,
+    "sha256": "d1192ae6af97ea36de597e44fb54ef2d0bd35f27ded5aacd4d1b866bea913415",
+    "bindings": [
+      {
+        "model": "Neutrino-2",
+        "sourceUrl": "https://mrgips.online/en/tests/1169-neutrino-2"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/interactive/9/鹈鹕骑自行车/ChatGPT 6.3 Astra创作于261226.html",
+    "sha256": "209533843229991b0c95650978b2528ad2b0f303874dcae6e1ce50fbd51b8a88",
+    "url": "https://raw.githubusercontent.com/ZoneYottaZenith/web-idea-html/da7612543044265fd26a71c7e7a867732f1911f4/%E9%B9%88%E9%B9%95%E9%AA%91%E8%87%AA%E8%A1%8C%E8%BD%A6/ChatGPT%206.3%20Astra%E5%88%9B%E4%BD%9C%E4%BA%8E261226.html",
+    "bytes": 19042,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZoneYottaZenith/web-idea-html/commit/52ef40dffaf1ced88b60733836509819dab29fd5",
+        "model": "ChatGPT 6.3 Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/interactive/12/data/pelican-bicycle.html",
+    "sha256": "b9850e27f8ef84099e9cbe1f2c45a7920e75ff2778f973b2160deefd793aad2a",
+    "url": "https://raw.githubusercontent.com/qwaecd/pelican-bicycle-llm/b23d7f99bd1c60e5a4608f1643b89af9ba3097fb/data/pelican-bicycle.html",
+    "bytes": 48509,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/qwaecd/pelican-bicycle-llm/blob/b23d7f99bd1c60e5a4608f1643b89af9ba3097fb/README.md",
+        "model": "ChatGPT 6.3 Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/interactive/13/outputs/01.svg",
+    "sha256": "04f9f055492b750cc588ac6c52181e5a1e6f0ccd55e4c84433683c9498548e5f",
+    "url": "https://raw.githubusercontent.com/Sion612/pelican-svg-benchmark/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/outputs/01.svg",
+    "bytes": 27371,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Sion612/pelican-svg-benchmark/blob/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/README.md",
+        "model": "Neon"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/interactive/13/outputs/02.svg",
+    "sha256": "16ea12d91eb7382a741de6d08613b22d065750484ffc58e804b2f4537b3c386d",
+    "url": "https://raw.githubusercontent.com/Sion612/pelican-svg-benchmark/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/outputs/02.svg",
+    "bytes": 24276,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Sion612/pelican-svg-benchmark/blob/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/README.md",
+        "model": "Neon"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/interactive/13/outputs/03.svg",
+    "sha256": "34db4400a5880d39a184c93c06e21fd7e49fa11df9c0cdd5609dfe1a04f73bf0",
+    "url": "https://raw.githubusercontent.com/Sion612/pelican-svg-benchmark/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/outputs/03.svg",
+    "bytes": 26892,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Sion612/pelican-svg-benchmark/blob/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/README.md",
+        "model": "Carbon"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/interactive/13/outputs/04.svg",
+    "sha256": "6b66f5bc401341a6464f4b8cf1dd6425087daf5c36ff5377bab6c8f8b12c4fb5",
+    "url": "https://raw.githubusercontent.com/Sion612/pelican-svg-benchmark/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/outputs/04.svg",
+    "bytes": 8279,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Sion612/pelican-svg-benchmark/blob/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/README.md",
+        "model": "Opus"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/interactive/13/outputs/05.svg",
+    "sha256": "80257c6bb456ea709e0c7e95ec3de06b84911948d7806ba2c2077a00a117728a",
+    "url": "https://raw.githubusercontent.com/Sion612/pelican-svg-benchmark/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/outputs/05.svg",
+    "bytes": 11209,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Sion612/pelican-svg-benchmark/blob/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/README.md",
+        "model": "OpenAI 6.2 Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/interactive/13/outputs/06.svg",
+    "sha256": "c45596cabf72d57145ca5bae2a894baaf15766d721fcef25785fc0987b345bfd",
+    "url": "https://raw.githubusercontent.com/Sion612/pelican-svg-benchmark/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/outputs/06.svg",
+    "bytes": 10235,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Sion612/pelican-svg-benchmark/blob/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/README.md",
+        "model": "OpenAI 6.2 Sol"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/interactive/13/outputs/07.svg",
+    "sha256": "40702f5c8103a0c9d7b2c2cbeccc70a466599aeaa7c5b3f3253c6b835f050522",
+    "url": "https://raw.githubusercontent.com/Sion612/pelican-svg-benchmark/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/outputs/07.svg",
+    "bytes": 10529,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Sion612/pelican-svg-benchmark/blob/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/README.md",
+        "model": "OpenAI 6.1 Sol"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/interactive/13/outputs/08.svg",
+    "sha256": "1eb95452b5dfb3b1cfec0d27d8b62e84b9aaac1528f1c813a13963cd4070ceb4",
+    "url": "https://raw.githubusercontent.com/Sion612/pelican-svg-benchmark/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/outputs/08.svg",
+    "bytes": 12670,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Sion612/pelican-svg-benchmark/blob/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/README.md",
+        "model": "OpenAI 6 Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/interactive/13/outputs/09.svg",
+    "sha256": "f3609d6df6c54b153e806e2d7a0901e1fd4a89a804ecc9e2becc4e906cbc76e2",
+    "url": "https://raw.githubusercontent.com/Sion612/pelican-svg-benchmark/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/outputs/09.svg",
+    "bytes": 9682,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Sion612/pelican-svg-benchmark/blob/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/README.md",
+        "model": "GPT-6.2 Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/interactive/13/outputs/10.svg",
+    "sha256": "5644e902da2e0ddf309ad826212f22cfd4771841adf993371b6ece78443fb160",
+    "url": "https://raw.githubusercontent.com/Sion612/pelican-svg-benchmark/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/outputs/10.svg",
+    "bytes": 18240,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Sion612/pelican-svg-benchmark/blob/ee15abbdb47f7a9efe0dfe6cb53a8dca746e2e73/README.md",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-26-1500-daily/interactive/14/gpt 6.3astra Medium/index.html",
+    "sha256": "dfeaa2118d7a586fa273547cadab01560e447b40fb56c16e16daffcfe447db36",
+    "url": "https://raw.githubusercontent.com/Clouds-Na/pelican/f6209952d9e4e56bcabf56e27cb6a57d156f7f3c/gpt%206.3astra%20Medium/index.html",
+    "bytes": 8659,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/Clouds-Na/pelican/blob/f6209952d9e4e56bcabf56e27cb6a57d156f7f3c/README.md",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
   }
 ]
