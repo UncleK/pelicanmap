@@ -1776,5 +1776,137 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-26-1500-daily/interactive/tests.json",
     "safety": "Self-contained HTML, no third-party requests, storage or navigation. Sandbox runtime checked."
+  },
+  "github-niaonao-deepseek-v4-1-flash-1214-2026-12-14": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+    "sourceCodeUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/html/DeepSeek-V4.1-Flash-1214-Max-Codex.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-deepseek-v4-1-flash-1214-2026-12-14/",
+    "sha256": "d451476c5f482407486269785c440bb1d96ad46405019f002a1742ad1bce24b3",
+    "sourceBytes": 782544,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-27-1500-daily/interactive/verified-runtime.json",
+    "safety": "Self-contained Three.js HTML. Isolated Chromium tests with all external requests denied, no blocked requests or page errors."
+  },
+  "github-niaonao-gpt-6-1-sol-2026-10-15": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+    "sourceCodeUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/html/GPT-6.1-Sol-Codex.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-gpt-6-1-sol-2026-10-15/",
+    "sha256": "7379db3a98b69c36a139bc594e20fe5dc6740bf392e8f31b8928fc927ec226f6",
+    "sourceBytes": 745586,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-27-1500-daily/interactive/verified-runtime.json",
+    "safety": "Self-contained Three.js HTML. Isolated Chromium tests with all external requests denied, no blocked requests or page errors."
+  },
+  "github-niaonao-gpt-6-2-astra-ultra-codex-2026-11-18": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+    "sourceCodeUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/html/GPT-6.2-Astra-Ultra-Codex.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-gpt-6-2-astra-ultra-codex-2026-11-18/",
+    "sha256": "fa74a67026e7fcd536b6dabedafb5f3f08f5767c6758ef962c68ef30ba3a9abc",
+    "sourceBytes": 847479,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-27-1500-daily/interactive/verified-runtime.json",
+    "safety": "Self-contained Three.js HTML. Isolated Chromium tests with all external requests denied, no blocked requests or page errors."
+  },
+  "github-niaonao-gpt-6-2-sol-ultra-codex-2026-11-18": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+    "sourceCodeUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/html/GPT-6.2-Sol-Ultra-Codex.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-gpt-6-2-sol-ultra-codex-2026-11-18/",
+    "sha256": "20dac713e150d29881ee71d24128def17a16b58fe2fd305d08e35b8d51fcc6ea",
+    "sourceBytes": 877053,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-27-1500-daily/interactive/verified-runtime.json",
+    "safety": "Self-contained Three.js HTML. Isolated Chromium tests with all external requests denied, no blocked requests or page errors."
+  },
+  "github-niaonao-gpt-6-3-astra-max-2026-12-12": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+    "sourceCodeUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/html/GPT-6.3-Astra-Max-Codex.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-gpt-6-3-astra-max-2026-12-12/",
+    "sha256": "d1112a612b5503c144826d280e0b8bff3647dff8b40c158ae1a099aa6de7ab9f",
+    "sourceBytes": 735273,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-27-1500-daily/interactive/verified-runtime.json",
+    "safety": "Self-contained Three.js HTML. Isolated Chromium tests with all external requests denied, no blocked requests or page errors."
+  },
+  "github-niaonao-community-discussion-14-2026-12-24": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+    "sourceCodeUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/html/GPT-6.3-Astra-Ultra-Codex-Community.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-community-discussion-14-2026-12-24/",
+    "sha256": "99283a7137c37dadae84497651a4e96c50166edb37d1d14ae2bb9f9c25d3cef8",
+    "sourceBytes": 748116,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-27-1500-daily/interactive/verified-runtime.json",
+    "safety": "Self-contained Three.js HTML. Isolated Chromium tests with all external requests denied, no blocked requests or page errors."
+  },
+  "github-niaonao-gpt-6-3-astra-ultra-codex-2026-12-12": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+    "sourceCodeUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/html/GPT-6.3-Astra-Ultra-Codex.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-gpt-6-3-astra-ultra-codex-2026-12-12/",
+    "sha256": "39cbad1af85a32b9fb59baa0395afa762b78de8b7407d946e943fb5d43a29218",
+    "sourceBytes": 719535,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-27-1500-daily/interactive/verified-runtime.json",
+    "safety": "Self-contained Three.js HTML. Isolated Chromium tests with all external requests denied, no blocked requests or page errors."
+  },
+  "github-niaonao-minimax-m4-max-codex-2026-12-07": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+    "sourceCodeUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/html/MiniMax-M4-Max-Codex.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-minimax-m4-max-codex-2026-12-07/",
+    "sha256": "8a815f385fd4bf21f6b8a84188cf0ba75c6c67705171624497d5fed2d6a91c8a",
+    "sourceBytes": 883039,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-27-1500-daily/interactive/verified-runtime.json",
+    "safety": "Self-contained Three.js HTML. Isolated Chromium tests with all external requests denied, no blocked requests or page errors."
+  },
+  "github-niaonao-minimax-m4-qoder-2026-12-10": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+    "sourceCodeUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/html/MiniMax-M4-Qoder.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-minimax-m4-qoder-2026-12-10/",
+    "sha256": "2a23f6ba31d442914620e09035ed89d902626ee0f93c7e87ab074779e34959be",
+    "sourceBytes": 769239,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-27-1500-daily/interactive/verified-runtime.json",
+    "safety": "Self-contained Three.js HTML. Isolated Chromium tests with all external requests denied, no blocked requests or page errors."
+  },
+  "github-niaonao-qwen4-35b-a3b-gsq-rco-iq3-s-2026-12-10": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+    "sourceCodeUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/html/Qwen4-35B-A3B-GSQ-RCO-IQ3-S.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-qwen4-35b-a3b-gsq-rco-iq3-s-2026-12-10/",
+    "sha256": "c7acf1a47db9b47ae8d51d112df1fabfbad35eee1a9797c7e315918b4ecf520c",
+    "sourceBytes": 1336244,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-27-1500-daily/interactive/verified-runtime.json",
+    "safety": "Self-contained Three.js HTML. Isolated Chromium tests with all external requests denied, no blocked requests or page errors."
+  },
+  "github-niaonao-pelican-postman-gpt-6-3-astra-ultra-codex-2026-12-15": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+    "sourceCodeUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/world/pelican-postman/html/GPT-6.3-Astra-Ultra-Codex.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-pelican-postman-gpt-6-3-astra-ultra-codex-2026-12-15/",
+    "sha256": "0a695fd87998b3bd06bb3a00422e65ceab6a215ce7cfe9cc849bf97d2f6f649c",
+    "sourceBytes": 689363,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-27-1500-daily/interactive/verified-runtime.json",
+    "safety": "Self-contained Three.js HTML. Isolated Chromium tests with all external requests denied, no blocked requests or page errors."
+  },
+  "github-niaonao-community-discussion-16-2026-12-24": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+    "sourceCodeUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/world/pelican-postman/html/Gemini-4-Neon-Extra-High-Antigravity.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-community-discussion-16-2026-12-24/",
+    "sha256": "38deaccb6badfe9e5d60277d8fd113958565a8b6bbae02f2a9b41bab67ba51a8",
+    "sourceBytes": 689168,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-27-1500-daily/interactive/verified-runtime.json",
+    "safety": "Self-contained Three.js HTML. Isolated Chromium tests with all external requests denied, no blocked requests or page errors."
   }
 }

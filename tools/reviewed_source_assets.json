@@ -47125,6 +47125,10 @@
       {
         "model": "HY 4.1 Flash",
         "sourceUrl": "https://x.com/peiyuankp/status/2136310950219169835"
+      },
+      {
+        "model": "Kimi K3.2 Flash",
+        "sourceUrl": "https://x.com/peiyuankp/status/2136310950219169835"
       }
     ]
   },
@@ -47353,6 +47357,378 @@
       {
         "sourceUrl": "https://github.com/Clouds-Na/pelican/blob/f6209952d9e4e56bcabf56e27cb6a57d156f7f3c/README.md",
         "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2137069777810276353/vid/avc1/1400x800/-p0abJwdi1gWts5E.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/21370699954946093030.mp4",
+    "sha256": "08484ac9c7a2becd04ee55ed9fb134cbe5e8f921615cf497625b72218a55407c",
+    "bytes": 2641165,
+    "bindings": [
+      {
+        "model": "Gemini 4 Neon2 (source label)",
+        "sourceUrl": "https://x.com/VeknQAQ/status/2137069995494609303"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2137070838335614976/vid/avc1/1920x1080/5tTQ_tneINAz-aSo.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/21370722344935834740.mp4",
+    "sha256": "e74f7acd25edf380e2de1ea928393e75a2de714dfcdc002c91e9b740723113b9",
+    "bytes": 22878170,
+    "bindings": [
+      {
+        "model": "Gemini Neon 2 (source label)",
+        "sourceUrl": "https://x.com/mylesBaiM/status/2137072234493583474"
+      }
+    ]
+  },
+  {
+    "url": "https://pbs.twimg.com/media/Hahehm2a4AARjNS.jpg?name=orig",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/21370632595975702280.jpg",
+    "sha256": "49cb604ab8fa62d054b78fc310d0eb1ee8bb8dd6c44015c39dfd591234acddc9",
+    "bytes": 158761,
+    "bindings": [
+      {
+        "model": "Gemini 4 Neon",
+        "sourceUrl": "https://x.com/nowXono/status/2137063259597570228"
+      }
+    ]
+  },
+  {
+    "url": "https://pbs.twimg.com/media/HaheboxaMAEaA-n.jpg?name=orig",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/21370632595975702281.jpg",
+    "sha256": "bafc30b7efc7c0dc6ec1a808d59fd7862452fd12c2facdec8c45d25aadf9f21f",
+    "bytes": 167139,
+    "bindings": [
+      {
+        "model": "Gemini 4 Neon",
+        "sourceUrl": "https://x.com/nowXono/status/2137063259597570228"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2137080371095404544/vid/avc1/1440x810/tx1KOgTaogEJ3J7K.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/21370821765965868370.mp4",
+    "sha256": "6d1471b0edda9dd338beac9bd853f0821112500e98c402619ff47e1dab5702dd",
+    "bytes": 10475894,
+    "bindings": [
+      {
+        "model": "Gemini Neon",
+        "sourceUrl": "https://x.com/leon_made_this/status/2137082176596586837"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-27-1500-daily/svg/vTkQi-CokYHV6Q6BCGuPmg.svg",
+    "sha256": "6dfe332e91cf15d8da71ff6a7ab5f5a6bf8c4a8abd417db617720f30eaae2c7a",
+    "bytes": 23313,
+    "url": "https://works.pelicanbenchmark.com/vTkQi-CokYHV6Q6BCGuPmg.svg",
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/vTkQi-CokYHV6Q6BCGuPmg",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-27-1500-daily/svg/ys-meD5JSVQx_s9e1H3F1w.svg",
+    "sha256": "c398f2849f66bb3132826e8219922ee94f963773f022bd22e193fc86f6dfee7e",
+    "bytes": 14303,
+    "url": "https://works.pelicanbenchmark.com/ys-meD5JSVQx_s9e1H3F1w.svg",
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/ys-meD5JSVQx_s9e1H3F1w",
+        "model": "Claude Opus 5.6"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/4/7/3/4734459c02b4b7f995bde5540678202e7fec918c.jpeg",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/motion/4734459c02b4b7f995bde5540678202e7fec918c.jpeg",
+    "sha256": "241b1a0763952bfdd2b468a265200bdae191a5b99791f079e924bbc083ae0f0d",
+    "bytes": 307734,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3436178/1",
+        "model": "ChatGPT 6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/4/4/1/441dfb81c4d963f3a87e94ec3186cb2f5187d9dc.jpeg",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/motion/441dfb81c4d963f3a87e94ec3186cb2f5187d9dc.jpeg",
+    "sha256": "3308a8464885877917e982bcab41de57fc6a51f5a108e1eb8d1badb99384d05c",
+    "bytes": 143143,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3436178/1",
+        "model": "Claude Opus 5.5"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/a/5/c/a5c438bbe3210cdb0f2e82b3556f38987f3cc941.jpeg",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/motion/a5c438bbe3210cdb0f2e82b3556f38987f3cc941.jpeg",
+    "sha256": "f3a9e4daa6a23ec4c06e8a90c6cd8eafdc0ddc7732de3ad574c5397156a3f2d5",
+    "bytes": 136528,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3436178/1",
+        "model": "Grok 4.7"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/d/f/5/df5b96a31638c4828cdc56df7445e5d73e9f8d58.jpeg",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/motion/df5b96a31638c4828cdc56df7445e5d73e9f8d58.jpeg",
+    "sha256": "0af52ca8caf0e1dfe1c3a40576c020a922c0779a657bfffe7e4fa8b0ac77a701",
+    "bytes": 71689,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3436178/1",
+        "model": "Muse Spark 1.3"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/d/c/8/dc8eee9956bf8f13e58e64b24308115cc742e1d0.jpeg",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/motion/dc8eee9956bf8f13e58e64b24308115cc742e1d0.jpeg",
+    "sha256": "a568b2ab11e6dc9f155fc30bd09011a680bc9fdded6ed9e9d36a215c79c3f797",
+    "bytes": 198509,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3436178/1",
+        "model": "Deepseek v4.1 flash 1214"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/8/9/4/8940ea4a1be49ba17396debb1e1eb16bd21dddd1.jpeg",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/motion/8940ea4a1be49ba17396debb1e1eb16bd21dddd1.jpeg",
+    "sha256": "726a00d2eb3a84567bba2781b85d86535436edb8dadbdc73b103b8b94f57184b",
+    "bytes": 103399,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3436178/1",
+        "model": "GLM 5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/6/8/4/684942f1e1160d0bd2a3d404d957f65f89679636.jpeg",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/motion/684942f1e1160d0bd2a3d404d957f65f89679636.jpeg",
+    "sha256": "f5aa30826ca7284d36870cc7e910cf81bf6c5125a1e2b4c54d446dd2ea78b553",
+    "bytes": 80587,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3436178/1",
+        "model": "Kimi K3.1 Pro"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/a/b/7/ab76acccb04096e9454977101ccd3c58e15e5656.jpeg",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/motion/ab76acccb04096e9454977101ccd3c58e15e5656.jpeg",
+    "sha256": "798e548f4003a2640cad2be5eaeb29cadc92b447f0c9997b00706d5de4b3e06a",
+    "bytes": 67774,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3436178/1",
+        "model": "Step5"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/c/c/e/ccef6d4ab0cefd2b2ec44d97e9280ea82f759f06.jpeg",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/motion/ccef6d4ab0cefd2b2ec44d97e9280ea82f759f06.jpeg",
+    "sha256": "384f1933c73657ab1d3db2f5eabd515959ea995c90df6dd2c6e5bb53a6a80bb8",
+    "bytes": 78296,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3436178/1",
+        "model": "Qwen4 Max"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/9/4/6/946c5f38183bfa4759567169fdf6f78515c77696.jpeg",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/motion/946c5f38183bfa4759567169fdf6f78515c77696.jpeg",
+    "sha256": "2706ba6df34b9b0b3a5a857c57a0b706632f0c7730aa5bb342fc9966c1ceab79",
+    "bytes": 63893,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3436178/1",
+        "model": "MiniMax M4"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/c/a/8/ca8c0c238ffe5be79b421a8539521b703270b570.jpeg",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/motion/ca8c0c238ffe5be79b421a8539521b703270b570.jpeg",
+    "sha256": "79d73a12250325664398c33f1911ace93e035e127b4301decff9e64eeb905135",
+    "bytes": 58139,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3436178/1",
+        "model": "Xiaomi MiMo V2.6 Pro"
+      }
+    ]
+  },
+  {
+    "url": "https://cdn3.ldstatic.com/original/4X/2/f/d/2fde5955f01b67282280fd3c9d5d2d5af50d7d56.jpeg",
+    "path": "pelican-archive/research/2026-12-27-1500-daily/motion/2fde5955f01b67282280fd3c9d5d2d5af50d7d56.jpeg",
+    "sha256": "f0a49dcf8d2cc2e74923f2ae12a8c880805fd2d34302d30402fd76540c035ac3",
+    "bytes": 54343,
+    "bindings": [
+      {
+        "sourceUrl": "https://linux.do/t/topic/3436178/1",
+        "model": "Hy4"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-27-1500-daily/interactive/17/html/DeepSeek-V4.1-Flash-1214-Max-Codex.html",
+    "sha256": "d451476c5f482407486269785c440bb1d96ad46405019f002a1742ad1bce24b3",
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/2ee84ab80872e762c810fe77032a1d5f89397aee/html/DeepSeek-V4.1-Flash-1214-Max-Codex.html",
+    "bytes": 782544,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+        "model": "DeepSeek V4.1 Flash 1214"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-27-1500-daily/interactive/17/html/GPT-6.1-Sol-Codex.html",
+    "sha256": "7379db3a98b69c36a139bc594e20fe5dc6740bf392e8f31b8928fc927ec226f6",
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/2ee84ab80872e762c810fe77032a1d5f89397aee/html/GPT-6.1-Sol-Codex.html",
+    "bytes": 745586,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+        "model": "GPT-6.1 Sol"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-27-1500-daily/interactive/17/html/GPT-6.2-Astra-Ultra-Codex.html",
+    "sha256": "fa74a67026e7fcd536b6dabedafb5f3f08f5767c6758ef962c68ef30ba3a9abc",
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/2ee84ab80872e762c810fe77032a1d5f89397aee/html/GPT-6.2-Astra-Ultra-Codex.html",
+    "bytes": 847479,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+        "model": "GPT-6.2-Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-27-1500-daily/interactive/17/html/GPT-6.2-Sol-Ultra-Codex.html",
+    "sha256": "20dac713e150d29881ee71d24128def17a16b58fe2fd305d08e35b8d51fcc6ea",
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/2ee84ab80872e762c810fe77032a1d5f89397aee/html/GPT-6.2-Sol-Ultra-Codex.html",
+    "bytes": 877053,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+        "model": "GPT-6.2-Sol"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-27-1500-daily/interactive/17/html/GPT-6.3-Astra-Max-Codex.html",
+    "sha256": "d1112a612b5503c144826d280e0b8bff3647dff8b40c158ae1a099aa6de7ab9f",
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/2ee84ab80872e762c810fe77032a1d5f89397aee/html/GPT-6.3-Astra-Max-Codex.html",
+    "bytes": 735273,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+        "model": "GPT-6.3-Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-27-1500-daily/interactive/17/html/GPT-6.3-Astra-Ultra-Codex-Community.html",
+    "sha256": "99283a7137c37dadae84497651a4e96c50166edb37d1d14ae2bb9f9c25d3cef8",
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/2ee84ab80872e762c810fe77032a1d5f89397aee/html/GPT-6.3-Astra-Ultra-Codex-Community.html",
+    "bytes": 748116,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+        "model": "GPT-6.3-Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-27-1500-daily/interactive/17/html/GPT-6.3-Astra-Ultra-Codex.html",
+    "sha256": "39cbad1af85a32b9fb59baa0395afa762b78de8b7407d946e943fb5d43a29218",
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/2ee84ab80872e762c810fe77032a1d5f89397aee/html/GPT-6.3-Astra-Ultra-Codex.html",
+    "bytes": 719535,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+        "model": "GPT-6.3-Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-27-1500-daily/interactive/17/html/MiniMax-M4-Max-Codex.html",
+    "sha256": "8a815f385fd4bf21f6b8a84188cf0ba75c6c67705171624497d5fed2d6a91c8a",
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/2ee84ab80872e762c810fe77032a1d5f89397aee/html/MiniMax-M4-Max-Codex.html",
+    "bytes": 883039,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+        "model": "MiniMax M4"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-27-1500-daily/interactive/17/html/MiniMax-M4-Qoder.html",
+    "sha256": "2a23f6ba31d442914620e09035ed89d902626ee0f93c7e87ab074779e34959be",
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/2ee84ab80872e762c810fe77032a1d5f89397aee/html/MiniMax-M4-Qoder.html",
+    "bytes": 769239,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+        "model": "MiniMax M4"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-27-1500-daily/interactive/17/html/Qwen4-35B-A3B-GSQ-RCO-IQ3-S.html",
+    "sha256": "c7acf1a47db9b47ae8d51d112df1fabfbad35eee1a9797c7e315918b4ecf520c",
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/2ee84ab80872e762c810fe77032a1d5f89397aee/html/Qwen4-35B-A3B-GSQ-RCO-IQ3-S.html",
+    "bytes": 1336244,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+        "model": "Qwen4-35B-A3B · GSQ-RCO-IQ3_S"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-27-1500-daily/interactive/17/world/pelican-postman/html/GPT-6.3-Astra-Ultra-Codex.html",
+    "sha256": "0a695fd87998b3bd06bb3a00422e65ceab6a215ce7cfe9cc849bf97d2f6f649c",
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/2ee84ab80872e762c810fe77032a1d5f89397aee/world/pelican-postman/html/GPT-6.3-Astra-Ultra-Codex.html",
+    "bytes": 689363,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-27-1500-daily/interactive/17/world/pelican-postman/html/Gemini-4-Neon-Extra-High-Antigravity.html",
+    "sha256": "38deaccb6badfe9e5d60277d8fd113958565a8b6bbae02f2a9b41bab67ba51a8",
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/2ee84ab80872e762c810fe77032a1d5f89397aee/world/pelican-postman/html/Gemini-4-Neon-Extra-High-Antigravity.html",
+    "bytes": 689168,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/2ee84ab80872e762c810fe77032a1d5f89397aee/works.json",
+        "model": "Gemini 4 Neon"
       }
     ]
   }
