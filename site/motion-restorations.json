@@ -1908,5 +1908,27 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-27-1500-daily/interactive/verified-runtime.json",
     "safety": "Self-contained Three.js HTML. Isolated Chromium tests with all external requests denied, no blocked requests or page errors."
+  },
+  "github-clouds-na-glm54-max-coast-2026-12-26": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/README.md",
+    "sourceCodeUrl": "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/GLM5.4_MAX/pelican-rider/dist/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-clouds-na-glm54-max-coast-2026-12-26/",
+    "sha256": "abfd0e0130df3921974af5959964f40f0c51d01a91b7660a067282085d998ccd",
+    "sourceBytes": 615,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-28-1500-daily/interactive/gpuglm.json",
+    "safety": "Chromium isolated iframe. No unexpected requests or errors. MIT. Local JS and CSS included."
+  },
+  "github-clouds-na-astra63-extra-high-reverse-2026-12-23": {
+    "reviewed": true,
+    "sourceUrl": "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/README.md",
+    "sourceCodeUrl": "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-clouds-na-astra63-extra-high-reverse-2026-12-23/",
+    "sha256": "21d1184a0eca8bbcf2d1ed93ff60a277ef2ae65e2f335ca7a2e0b1988161e42f",
+    "sourceBytes": 38280,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-28-1500-daily/interactive/inversetest.json",
+    "safety": "Chromium isolated iframe. No unexpected requests or errors. MIT. Original standalone HTML and SVG."
   }
 }

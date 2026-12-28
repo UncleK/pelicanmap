@@ -399,5 +399,20 @@
       "Flight mode displayed altitude and a new riding pose"
     ],
     "safety": "Isolated inline Canvas and Web Audio. No network requests. Return link not activated."
+  },
+  "github-clouds-na-astra63-extra-high-reverse-2026-12-23": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-clouds-na-astra63-extra-high-reverse-2026-12-23/",
+    "controls": {
+      "zh": "点击飞鸟或按方向键 ↑ 跃升。空格暂停或继续，可调整播放速度。",
+      "en": "Click the bird or press Up to leap. Space pauses or resumes the animation. Select a speed below."
+    },
+    "reviewedAt": "2026-12-28",
+    "sourceUrl": "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/README.md",
+    "sourceSha256": "21d1184a0eca8bbcf2d1ed93ff60a277ef2ae65e2f335ca7a2e0b1988161e42f",
+    "license": "MIT © 2026 Clouds-Na",
+    "verifiedActions": [
+      "Pressed pause, then ArrowUp. Bird resumed flight and rose more than 50 units."
+    ],
+    "safety": "Chromium isolated iframe. No unexpected requests or errors. MIT. Original standalone HTML and SVG."
   }
 }

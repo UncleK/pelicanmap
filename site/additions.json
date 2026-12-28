@@ -462799,5 +462799,1131 @@
       },
       "method": "isolated-Chromium-source-exact"
     }
+  },
+  {
+    "id": "x-zhubingge-astra63-ultra-standard-2026-12-27",
+    "originalId": "x-zhubingge-astra63-ultra-standard-2026-12-27",
+    "kind": "timeline",
+    "title": "海岸骑行 · 标准模式",
+    "model": "GPT-6.3 Astra",
+    "author": "煮饼哥 (@zhubingge)",
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "notes": "煮饼哥用 Codex 测试 GPT-6.3 Astra Ultra 的骑行循环。作者报告标准模式用时 230 秒，输出为 100 帧、4 秒。两次提示词有差异，不能直接比较速度。保留原录像。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/zhubingge/status/2137336450425483665",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Ultra · Standard",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-28-1500-daily/x-zhubingge-astra63-ultra-standard-2026-12-27.mp4",
+        "source": "https://video.twimg.com/amplify_video/2137336428652896256/vid/avc1/1000x1000/V_iVmr_PrXTvcA3n.mp4?tag=29",
+        "sha256": "23783713bb44b2a99f6f619ffaf5f3914950452a1729c0b7a853a73e1a43faf5",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2137336428652896256/vid/avc1/1000x1000/V_iVmr_PrXTvcA3n.mp4?tag=29",
+          "sourceSha256": "23783713bb44b2a99f6f619ffaf5f3914950452a1729c0b7a853a73e1a43faf5",
+          "frameTime": 1,
+          "sha256": "b62731f7b2314e0dca7f38e4b4fffeb9b7de2b39cd48190f44412ad706e41fba"
+        },
+        "caption": "完整原片",
+        "captionEn": "Complete public recording",
+        "poster": "/media/collected/2026-12-28-1500-daily/x-zhubingge-astra63-ultra-standard-2026-12-27-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-28-1500-daily/x-zhubingge-astra63-ultra-standard-2026-12-27-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-zhubingge-astra63-ultra-standard-2026-12-27/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-zhubingge-astra63-ultra-standard-2026-12-27/",
+    "markdown": "/specimens/x-zhubingge-astra63-ultra-standard-2026-12-27/index.md",
+    "updated": "2026-12-28",
+    "rights": "保留作者署名、原帖与原片，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Coastal ride · standard mode",
+        "model": "GPT-6.3 Astra",
+        "notes": "The author tested a cycling loop in Codex and reported 230 seconds in standard mode for a four-second, 100-frame output. The prompts differed, so the timings are not directly comparable. Original recording retained.",
+        "rights": "Original credit, post and recording retained. Rights remain with the creator.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/zhubingge/status/2137336450425483665",
+        "https://x.com/zhubingge/status/2137393202042900651",
+        "https://video.twimg.com/amplify_video/2137336428652896256/vid/avc1/1000x1000/V_iVmr_PrXTvcA3n.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/zhubingge/status/2137336450425483665",
+      "https://x.com/zhubingge/status/2137393202042900651"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "agent": "Codex",
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3 Astra Ultra",
+      "mode": "standard",
+      "reportedSeconds": 230,
+      "reportedFrames": 100,
+      "matchingPrompts": false,
+      "fullPromptKnown": false
+    },
+    "sourcePublicationDate": "2026-12-27"
+  },
+  {
+    "id": "x-zhubingge-astra63-ultra-fast-2026-12-28",
+    "originalId": "x-zhubingge-astra63-ultra-fast-2026-12-28",
+    "kind": "timeline",
+    "title": "海岸骑行 · 极速模式",
+    "model": "GPT-6.3 Astra",
+    "author": "煮饼哥 (@zhubingge)",
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "notes": "煮饼哥用 Codex 测试 GPT-6.3 Astra Ultra 的骑行循环。作者报告极速模式用时 322 秒，输出为 100 帧、4 秒。两次提示词有差异，不能直接比较速度。保留原录像。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/zhubingge/status/2137393202042900651",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Ultra · Fast",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-28-1500-daily/x-zhubingge-astra63-ultra-fast-2026-12-28.mp4",
+        "source": "https://video.twimg.com/amplify_video/2137393173710467072/vid/avc1/1000x1000/z5pEQZsXmb9wHqqd.mp4?tag=29",
+        "sha256": "4120d4b416d25dee7a2afa4809c21c975319ff2320831e634bfa8e4a7d2afc9a",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2137393173710467072/vid/avc1/1000x1000/z5pEQZsXmb9wHqqd.mp4?tag=29",
+          "sourceSha256": "4120d4b416d25dee7a2afa4809c21c975319ff2320831e634bfa8e4a7d2afc9a",
+          "frameTime": 1,
+          "sha256": "3ff02bea38087d7b9cfc7a169eedb8f267f06e8d1c43610b5c4c83f2b86e6d94"
+        },
+        "caption": "完整原片",
+        "captionEn": "Complete public recording",
+        "poster": "/media/collected/2026-12-28-1500-daily/x-zhubingge-astra63-ultra-fast-2026-12-28-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-28-1500-daily/x-zhubingge-astra63-ultra-fast-2026-12-28-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-zhubingge-astra63-ultra-fast-2026-12-28/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-zhubingge-astra63-ultra-fast-2026-12-28/",
+    "markdown": "/specimens/x-zhubingge-astra63-ultra-fast-2026-12-28/index.md",
+    "updated": "2026-12-28",
+    "rights": "保留作者署名、原帖与原片，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Coastal ride · fast mode",
+        "model": "GPT-6.3 Astra",
+        "notes": "The author tested a cycling loop in Codex and reported 322 seconds in fast mode for a four-second, 100-frame output. The prompts differed, so the timings are not directly comparable. Original recording retained.",
+        "rights": "Original credit, post and recording retained. Rights remain with the creator.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/zhubingge/status/2137336450425483665",
+        "https://x.com/zhubingge/status/2137393202042900651",
+        "https://video.twimg.com/amplify_video/2137393173710467072/vid/avc1/1000x1000/z5pEQZsXmb9wHqqd.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/zhubingge/status/2137336450425483665",
+      "https://x.com/zhubingge/status/2137393202042900651"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "agent": "Codex",
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3 Astra Ultra",
+      "mode": "fast",
+      "reportedSeconds": 322,
+      "reportedFrames": 100,
+      "matchingPrompts": false,
+      "fullPromptKnown": false
+    },
+    "sourcePublicationDate": "2026-12-28"
+  },
+  {
+    "id": "pb-classic-bsst6xuln242dozpd8jibq-2026-12-27",
+    "originalId": "pb-classic-bsst6xuln242dozpd8jibq-2026-12-27",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · Default 鹈鹕骑车",
+    "model": "GPT-6.3 Astra",
+    "author": "Anonymous",
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "notes": "投稿者标注的单轮 SVG，日期取公开投稿日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/bsst6XULN242dOZPD8JIBQ",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Default",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-28-1500-daily/pb-bsst6XULN242dOZPD8JIBQ.svg",
+        "source": "https://works.pelicanbenchmark.com/bsst6XULN242dOZPD8JIBQ.svg",
+        "sha256": "a586bf9748ecfd17a637c9e42d9e6ee2966d7bd8a1ff893d11f2b0ffbe5506f7",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-28-1500-daily/pb-bsst6XULN242dOZPD8JIBQ.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/bsst6XULN242dOZPD8JIBQ.svg",
+    "path": "/specimens/pb-classic-bsst6xuln242dozpd8jibq-2026-12-27/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-classic-bsst6xuln242dozpd8jibq-2026-12-27/",
+    "markdown": "/specimens/pb-classic-bsst6xuln242dozpd8jibq-2026-12-27/index.md",
+    "updated": "2026-12-28",
+    "rights": "保留投稿署名、原始 SVG 与出处，未见单独开源许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Cycling pelican (Default)",
+        "model": "GPT-6.3 Astra",
+        "notes": "Single-turn SVG with contributor-reported settings. Dated by public submission.",
+        "rights": "Attribution, original SVG and source preserved. No separate open-source license stated.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/bsst6XULN242dOZPD8JIBQ",
+        "https://works.pelicanbenchmark.com/bsst6XULN242dOZPD8JIBQ.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/bsst6XULN242dOZPD8JIBQ",
+      "https://works.pelicanbenchmark.com/bsst6XULN242dOZPD8JIBQ.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3 Astra",
+      "sourceCodeAvailable": true,
+      "sourceResultId": "bsst6XULN242dOZPD8JIBQ",
+      "sourceThinkingLevel": "Default",
+      "generationMode": "Single-turn"
+    },
+    "sourcePublicationDate": "2026-12-27"
+  },
+  {
+    "id": "pb-classic-iqvne1ldrh5zfqi4y5l5mg-2026-12-27",
+    "originalId": "pb-classic-iqvne1ldrh5zfqi4y5l5mg-2026-12-27",
+    "kind": "timeline",
+    "title": "Qwen3.8-Flash-Next · Default 鹈鹕骑车",
+    "model": "Qwen3.8-Flash-Next",
+    "author": "Anonymous",
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "notes": "投稿者标注的单轮 SVG，日期取公开投稿日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/IQVNE1LdrH5ZFQi4Y5L5mg",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Default",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-28-1500-daily/pb-IQVNE1LdrH5ZFQi4Y5L5mg.svg",
+        "source": "https://works.pelicanbenchmark.com/IQVNE1LdrH5ZFQi4Y5L5mg.svg",
+        "sha256": "6c072febe3871512acaf56dfba08fd107eb3cab2fa731f194b0d4b12cf094da2",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-28-1500-daily/pb-IQVNE1LdrH5ZFQi4Y5L5mg.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/IQVNE1LdrH5ZFQi4Y5L5mg.svg",
+    "path": "/specimens/pb-classic-iqvne1ldrh5zfqi4y5l5mg-2026-12-27/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-classic-iqvne1ldrh5zfqi4y5l5mg-2026-12-27/",
+    "markdown": "/specimens/pb-classic-iqvne1ldrh5zfqi4y5l5mg-2026-12-27/index.md",
+    "updated": "2026-12-28",
+    "rights": "保留投稿署名、原始 SVG 与出处，未见单独开源许可。",
+    "i18n": {
+      "en": {
+        "title": "Qwen3.8-Flash-Next · Cycling pelican (Default)",
+        "model": "Qwen3.8-Flash-Next",
+        "notes": "Single-turn SVG with contributor-reported settings. Dated by public submission.",
+        "rights": "Attribution, original SVG and source preserved. No separate open-source license stated.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/IQVNE1LdrH5ZFQi4Y5L5mg",
+        "https://works.pelicanbenchmark.com/IQVNE1LdrH5ZFQi4Y5L5mg.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen3.8-Flash-Next"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/IQVNE1LdrH5ZFQi4Y5L5mg",
+      "https://works.pelicanbenchmark.com/IQVNE1LdrH5ZFQi4Y5L5mg.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen3.8-Flash-Next",
+      "sourceCodeAvailable": true,
+      "sourceResultId": "IQVNE1LdrH5ZFQi4Y5L5mg",
+      "sourceThinkingLevel": "Default",
+      "generationMode": "Single-turn"
+    },
+    "sourcePublicationDate": "2026-12-27"
+  },
+  {
+    "id": "pb-classic-jg2ecybfxdoucp10bkvizw-2026-12-28",
+    "originalId": "pb-classic-jg2ecybfxdoucp10bkvizw-2026-12-28",
+    "kind": "timeline",
+    "title": "GPT-6.2 Sol · Minimal 鹈鹕骑车",
+    "model": "GPT-6.2 Sol",
+    "author": "Anonymous",
+    "date": "2026-12-28",
+    "month": "2026-12",
+    "notes": "投稿者标注使用官方聊天界面和 Minimal 档，未披露具体轮数。12 月 27 日生成，日期取公开投稿日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/JG2ecybfxdOUcp10BkvIzw",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Minimal",
+    "promptCategory": "classic",
+    "promptStatus": "Generate a single valid SVG of a pelican riding a bicycle. The pelican should face the direction of travel, sit on the saddle, with its feet on the pedals and wings near the handlebars. Ensure the bicycle has two properly aligned wheels, a frame, handlebars, and pedals. Output only the SVG code.",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-28-1500-daily/pb-JG2ecybfxdOUcp10BkvIzw.svg",
+        "source": "https://works.pelicanbenchmark.com/JG2ecybfxdOUcp10BkvIzw.svg",
+        "sha256": "ce7eb07906445d96b446e37901d0da0bba52f4bdfb7851e6766191dc7fd16b76",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-28-1500-daily/pb-JG2ecybfxdOUcp10BkvIzw.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/JG2ecybfxdOUcp10BkvIzw.svg",
+    "path": "/specimens/pb-classic-jg2ecybfxdoucp10bkvizw-2026-12-28/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-classic-jg2ecybfxdoucp10bkvizw-2026-12-28/",
+    "markdown": "/specimens/pb-classic-jg2ecybfxdoucp10bkvizw-2026-12-28/index.md",
+    "updated": "2026-12-28",
+    "rights": "保留投稿署名、原始 SVG 与出处，未见单独开源许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.2 Sol · Cycling pelican (Minimal)",
+        "model": "GPT-6.2 Sol",
+        "notes": "The contributor reports the official chat interface and Minimal effort. Turn count unknown. Generated on December 27 and dated by public submission.",
+        "rights": "Attribution, original SVG and source preserved. No separate open-source license stated.",
+        "promptStatus": "Generate a single valid SVG of a pelican riding a bicycle. The pelican should face the direction of travel, sit on the saddle, with its feet on the pedals and wings near the handlebars. Ensure the bicycle has two properly aligned wheels, a frame, handlebars, and pedals. Output only the SVG code.",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/JG2ecybfxdOUcp10BkvIzw",
+        "https://works.pelicanbenchmark.com/JG2ecybfxdOUcp10BkvIzw.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.2 Sol"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/JG2ecybfxdOUcp10BkvIzw",
+      "https://works.pelicanbenchmark.com/JG2ecybfxdOUcp10BkvIzw.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.2 Sol (Minimal)",
+      "sourceCodeAvailable": true,
+      "sourceResultId": "JG2ecybfxdOUcp10BkvIzw",
+      "sourceThinkingLevel": "Minimal",
+      "generationMode": "Unknown",
+      "sourceReportedGenerationDate": "2026-12-27",
+      "tool": "Official web / app chat"
+    },
+    "sourcePublicationDate": "2026-12-28"
+  },
+  {
+    "id": "pb-classic-jsmgz3odfpfkpokn4k0qma-2026-12-27",
+    "originalId": "pb-classic-jsmgz3odfpfkpokn4k0qma-2026-12-27",
+    "kind": "timeline",
+    "title": "GPT-6.3 Astra · XHigh 鹈鹕骑车",
+    "model": "GPT-6.3 Astra",
+    "author": "Anonymous",
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "notes": "投稿者标注的单轮 SVG，日期取公开投稿日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/JSmGZ3ODfPFKpokN4K0QmA",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "XHigh",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-28-1500-daily/pb-JSmGZ3ODfPFKpokN4K0QmA.svg",
+        "source": "https://works.pelicanbenchmark.com/JSmGZ3ODfPFKpokN4K0QmA.svg",
+        "sha256": "b8a8450b1a16def44ae11d791fb4a95bb99757afac64a92d71abf5482945f739",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-28-1500-daily/pb-JSmGZ3ODfPFKpokN4K0QmA.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/JSmGZ3ODfPFKpokN4K0QmA.svg",
+    "path": "/specimens/pb-classic-jsmgz3odfpfkpokn4k0qma-2026-12-27/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-classic-jsmgz3odfpfkpokn4k0qma-2026-12-27/",
+    "markdown": "/specimens/pb-classic-jsmgz3odfpfkpokn4k0qma-2026-12-27/index.md",
+    "updated": "2026-12-28",
+    "rights": "保留投稿署名、原始 SVG 与出处，未见单独开源许可。",
+    "i18n": {
+      "en": {
+        "title": "GPT-6.3 Astra · Cycling pelican (XHigh)",
+        "model": "GPT-6.3 Astra",
+        "notes": "Single-turn SVG with contributor-reported settings. Dated by public submission.",
+        "rights": "Attribution, original SVG and source preserved. No separate open-source license stated.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/JSmGZ3ODfPFKpokN4K0QmA",
+        "https://works.pelicanbenchmark.com/JSmGZ3ODfPFKpokN4K0QmA.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/JSmGZ3ODfPFKpokN4K0QmA",
+      "https://works.pelicanbenchmark.com/JSmGZ3ODfPFKpokN4K0QmA.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3 Astra (XHigh)",
+      "sourceCodeAvailable": true,
+      "sourceResultId": "JSmGZ3ODfPFKpokN4K0QmA",
+      "sourceThinkingLevel": "XHigh",
+      "generationMode": "Single-turn",
+      "tool": "OpenCode"
+    },
+    "sourcePublicationDate": "2026-12-27"
+  },
+  {
+    "id": "pb-classic-kever3n-zsahj3hrftwjta-2026-12-27",
+    "originalId": "pb-classic-kever3n-zsahj3hrftwjta-2026-12-27",
+    "kind": "timeline",
+    "title": "Hy4.1-flash · Default 鹈鹕骑车",
+    "model": "Hy4.1-flash",
+    "author": "Anonymous",
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "notes": "投稿者标注的单轮 SVG，日期取公开投稿日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/KeVEr3n-zSahJ3hrFtWjtA",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Default",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-28-1500-daily/pb-KeVEr3n-zSahJ3hrFtWjtA.svg",
+        "source": "https://works.pelicanbenchmark.com/KeVEr3n-zSahJ3hrFtWjtA.svg",
+        "sha256": "7c745b69cd33910192f36237b5bfe437d2df29ccd4a9ed6620ef0164eb53c9d9",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-28-1500-daily/pb-KeVEr3n-zSahJ3hrFtWjtA.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/KeVEr3n-zSahJ3hrFtWjtA.svg",
+    "path": "/specimens/pb-classic-kever3n-zsahj3hrftwjta-2026-12-27/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-classic-kever3n-zsahj3hrftwjta-2026-12-27/",
+    "markdown": "/specimens/pb-classic-kever3n-zsahj3hrftwjta-2026-12-27/index.md",
+    "updated": "2026-12-28",
+    "rights": "保留投稿署名、原始 SVG 与出处，未见单独开源许可。",
+    "i18n": {
+      "en": {
+        "title": "Hy4.1-flash · Cycling pelican (Default)",
+        "model": "Hy4.1-flash",
+        "notes": "Single-turn SVG with contributor-reported settings. Dated by public submission.",
+        "rights": "Attribution, original SVG and source preserved. No separate open-source license stated.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/KeVEr3n-zSahJ3hrFtWjtA",
+        "https://works.pelicanbenchmark.com/KeVEr3n-zSahJ3hrFtWjtA.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Hy4.1-flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/KeVEr3n-zSahJ3hrFtWjtA",
+      "https://works.pelicanbenchmark.com/KeVEr3n-zSahJ3hrFtWjtA.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Hy4.1-flash",
+      "sourceCodeAvailable": true,
+      "sourceResultId": "KeVEr3n-zSahJ3hrFtWjtA",
+      "sourceThinkingLevel": "Default",
+      "generationMode": "Single-turn"
+    },
+    "sourcePublicationDate": "2026-12-27"
+  },
+  {
+    "id": "x-mylesbaim-neon2-pier-2026-12-27",
+    "originalId": "x-mylesbaim-neon2-pier-2026-12-27",
+    "kind": "timeline",
+    "title": "落日栈桥上的鹈鹕",
+    "model": "Gemini Neon 2 (source label)",
+    "author": "myles bsi (@mylesBaiM)",
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "notes": "作者在原帖给出要求用代码生成鹈鹕骑车的提示词和八秒录像，认为效果普通，可能与提示词较短有关。型号为作者灰测标注，未核实实际路由。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/mylesBaiM/status/2137050937504244054",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "我现在让你使用代码能力完成鹈鹕骑自行车，使用你最大能力，做到极限，越真实越好 ！",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-28-1500-daily/x-mylesbaim-neon2-pier-2026-12-27.mp4",
+        "source": "https://video.twimg.com/amplify_video/2137050571496411136/vid/avc1/1920x1080/gX2ywuRSv94uNsAF.mp4?tag=29",
+        "sha256": "06a5b47a3363fe7df3c4185d16071936ee77a303ea3098980f6472c2d5f0bfc9",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2137050571496411136/vid/avc1/1920x1080/gX2ywuRSv94uNsAF.mp4?tag=29",
+          "sourceSha256": "06a5b47a3363fe7df3c4185d16071936ee77a303ea3098980f6472c2d5f0bfc9",
+          "frameTime": 3,
+          "sha256": "0eaaadc42551a6ba34b40cf75a720fc2d53e2b885cf1f335079b9f1be8e40b14"
+        },
+        "caption": "原始完整录像",
+        "captionEn": "Complete original recording",
+        "poster": "/media/collected/2026-12-28-1500-daily/x-mylesbaim-neon2-pier-2026-12-27-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-28-1500-daily/x-mylesbaim-neon2-pier-2026-12-27-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-mylesbaim-neon2-pier-2026-12-27/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-mylesbaim-neon2-pier-2026-12-27/",
+    "markdown": "/specimens/x-mylesbaim-neon2-pier-2026-12-27/index.md",
+    "updated": "2026-12-28",
+    "rights": "保留原始署名、出处和完整录像，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Pelican on a sunset pier",
+        "model": "Gemini Neon 2 (source label)",
+        "notes": "The author posted the coding prompt and eight-second recording, and wondered whether the short prompt accounted for a modest result. The model is a reported preview label, not an independently verified route.",
+        "rights": "Credit, source and original video retained. Rights remain with the rights holder.",
+        "promptStatus": "我现在让你使用代码能力完成鹈鹕骑自行车，使用你最大能力，做到极限，越真实越好 ！",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/mylesBaiM/status/2137050937504244054",
+        "https://video.twimg.com/amplify_video/2137050571496411136/vid/avc1/1920x1080/gX2ywuRSv94uNsAF.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini Neon 2 (source label)"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/mylesBaiM/status/2137050937504244054",
+      "https://video.twimg.com/amplify_video/2137050571496411136/vid/avc1/1920x1080/gX2ywuRSv94uNsAF.mp4?tag=29"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini Neon 2",
+      "routeVerified": false,
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-27"
+  },
+  {
+    "id": "x-xkaka1456-astra63-mechanical-2026-12-27",
+    "originalId": "x-xkaka1456-astra63-mechanical-2026-12-27",
+    "kind": "timeline",
+    "title": "黄铜机械鹈鹕",
+    "model": "GPT-6.3 Astra",
+    "author": "卡卡 (@xKaka1456)",
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "notes": "卡卡发布的机械鹈鹕与仿生螳螂纯代码三维对照。按画面标签分离左侧骑行画面，从第 5 秒起保留该栏全部 1,361 帧，并附完整四格原片。型号由发布者标注，未核实底层路由。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/xKaka1456/status/2137185450339213406",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-28-1500-daily/x-xkaka1456-astra63-mechanical-2026-12-27.mp4",
+        "source": "https://video.twimg.com/amplify_video/2137184541727203328/vid/avc1/3840x2160/EpsbAxuGExubqzPT.mp4?tag=29",
+        "sha256": "51c78c9f1067e4ff8a6bcb76dd7c032561a88c67f008f016b37ed637d4d80eb3",
+        "extraction": {
+          "kind": "reviewed-video-panel",
+          "source": "https://video.twimg.com/amplify_video/2137184541727203328/vid/avc1/3840x2160/EpsbAxuGExubqzPT.mp4?tag=29",
+          "sourceSha256": "67322f201cc1a1d332f4238ae95eeb6a5281819eb9809cab5258870065845403",
+          "box": {
+            "left": 0,
+            "top": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "startFrame": 300,
+          "endFrame": 1661,
+          "sourceFrames": 1661,
+          "sourceFps": 60,
+          "method": "ffmpeg:lossless-panel-preserve-color-and-timing",
+          "decodedFrames": 1361,
+          "decodedFrameHashesSha256": "0b1bfe53a6a2cd55559cba9b1b1a91b2b469831b57a8e7c96c5e1677ca74d647"
+        },
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2137184541727203328/vid/avc1/3840x2160/EpsbAxuGExubqzPT.mp4?tag=29",
+          "sourceSha256": "51c78c9f1067e4ff8a6bcb76dd7c032561a88c67f008f016b37ed637d4d80eb3",
+          "frameTime": 14,
+          "sha256": "5881d9f805a61dcdb58f37fd59a35bfb343cb579f0d3cf739388f1ff40dcddce"
+        },
+        "caption": "原片左上栏",
+        "captionEn": "Top left panel",
+        "poster": "/media/collected/2026-12-28-1500-daily/x-xkaka1456-astra63-mechanical-2026-12-27-poster.jpg"
+      },
+      {
+        "src": "/media/collected/2026-12-28-1500-daily/x-xkaka1456-2137185450339213406-original.mp4",
+        "source": "https://video.twimg.com/amplify_video/2137184541727203328/vid/avc1/3840x2160/EpsbAxuGExubqzPT.mp4?tag=29",
+        "sha256": "67322f201cc1a1d332f4238ae95eeb6a5281819eb9809cab5258870065845403",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2137184541727203328/vid/avc1/3840x2160/EpsbAxuGExubqzPT.mp4?tag=29",
+          "sourceSha256": "67322f201cc1a1d332f4238ae95eeb6a5281819eb9809cab5258870065845403",
+          "frameTime": 6,
+          "sha256": "8900ea057a6156615fb59cd79ba0c5b16237c6c437ece0559dd263a97c9950cc"
+        },
+        "detailOnly": true,
+        "caption": "原始完整录像",
+        "captionEn": "Complete original recording",
+        "poster": "/media/collected/2026-12-28-1500-daily/x-xkaka1456-2137185450339213406-original-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-28-1500-daily/x-xkaka1456-astra63-mechanical-2026-12-27-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-xkaka1456-astra63-mechanical-2026-12-27/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-xkaka1456-astra63-mechanical-2026-12-27/",
+    "markdown": "/specimens/x-xkaka1456-astra63-mechanical-2026-12-27/index.md",
+    "updated": "2026-12-28",
+    "rights": "保留原始署名、出处和完整录像，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Mechanical pelican in brass",
+        "model": "GPT-6.3 Astra",
+        "notes": "A code-generated 3D comparison of mechanical pelicans and robotic mantises. The labeled cycling panel retains all 1,361 frames from the five-second mark. The full four-panel video is attached. Model as labeled by the author, routing unverified.",
+        "rights": "Credit, source and original video retained. Rights remain with the rights holder.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/xKaka1456/status/2137185450339213406",
+        "https://video.twimg.com/amplify_video/2137184541727203328/vid/avc1/3840x2160/EpsbAxuGExubqzPT.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/xKaka1456/status/2137185450339213406",
+      "https://video.twimg.com/amplify_video/2137184541727203328/vid/avc1/3840x2160/EpsbAxuGExubqzPT.mp4?tag=29"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3 Astra",
+      "routeVerified": false,
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-27"
+  },
+  {
+    "id": "x-xkaka1456-neon2-mechanical-2026-12-27",
+    "originalId": "x-xkaka1456-neon2-mechanical-2026-12-27",
+    "kind": "timeline",
+    "title": "金色机械鹈鹕",
+    "model": "Gemini Neon 2 (source label)",
+    "author": "卡卡 (@xKaka1456)",
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "notes": "卡卡发布的机械鹈鹕与仿生螳螂纯代码三维对照。按画面标签分离左侧骑行画面，从第 5 秒起保留该栏全部 1,361 帧，并附完整四格原片。型号由发布者标注，未核实底层路由。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/xKaka1456/status/2137185450339213406",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-28-1500-daily/x-xkaka1456-neon2-mechanical-2026-12-27.mp4",
+        "source": "https://video.twimg.com/amplify_video/2137184541727203328/vid/avc1/3840x2160/EpsbAxuGExubqzPT.mp4?tag=29",
+        "sha256": "15ae4abba8851c1fc42933bd5dba9a068d5a95060f94d9fa6a455abea0c777d1",
+        "extraction": {
+          "kind": "reviewed-video-panel",
+          "source": "https://video.twimg.com/amplify_video/2137184541727203328/vid/avc1/3840x2160/EpsbAxuGExubqzPT.mp4?tag=29",
+          "sourceSha256": "67322f201cc1a1d332f4238ae95eeb6a5281819eb9809cab5258870065845403",
+          "box": {
+            "left": 0,
+            "top": 1080,
+            "width": 1920,
+            "height": 1080
+          },
+          "startFrame": 300,
+          "endFrame": 1661,
+          "sourceFrames": 1661,
+          "sourceFps": 60,
+          "method": "ffmpeg:lossless-panel-preserve-color-and-timing",
+          "decodedFrames": 1361,
+          "decodedFrameHashesSha256": "74060a801e27f469ef3db4ecdd59914807c04f9cc6e6bc8ad7d3ef7a39e8035d"
+        },
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2137184541727203328/vid/avc1/3840x2160/EpsbAxuGExubqzPT.mp4?tag=29",
+          "sourceSha256": "15ae4abba8851c1fc42933bd5dba9a068d5a95060f94d9fa6a455abea0c777d1",
+          "frameTime": 14,
+          "sha256": "4c81ff797b7e0ab29fcc765ada12e68272dc22f16173fd61741a6d3c17e1466f"
+        },
+        "caption": "原片左下栏",
+        "captionEn": "Bottom left panel",
+        "poster": "/media/collected/2026-12-28-1500-daily/x-xkaka1456-neon2-mechanical-2026-12-27-poster.jpg"
+      },
+      {
+        "src": "/media/collected/2026-12-28-1500-daily/x-xkaka1456-2137185450339213406-original.mp4",
+        "source": "https://video.twimg.com/amplify_video/2137184541727203328/vid/avc1/3840x2160/EpsbAxuGExubqzPT.mp4?tag=29",
+        "sha256": "67322f201cc1a1d332f4238ae95eeb6a5281819eb9809cab5258870065845403",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2137184541727203328/vid/avc1/3840x2160/EpsbAxuGExubqzPT.mp4?tag=29",
+          "sourceSha256": "67322f201cc1a1d332f4238ae95eeb6a5281819eb9809cab5258870065845403",
+          "frameTime": 6,
+          "sha256": "8900ea057a6156615fb59cd79ba0c5b16237c6c437ece0559dd263a97c9950cc"
+        },
+        "detailOnly": true,
+        "caption": "原始完整录像",
+        "captionEn": "Complete original recording",
+        "poster": "/media/collected/2026-12-28-1500-daily/x-xkaka1456-2137185450339213406-original-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-28-1500-daily/x-xkaka1456-neon2-mechanical-2026-12-27-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-xkaka1456-neon2-mechanical-2026-12-27/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-xkaka1456-neon2-mechanical-2026-12-27/",
+    "markdown": "/specimens/x-xkaka1456-neon2-mechanical-2026-12-27/index.md",
+    "updated": "2026-12-28",
+    "rights": "保留原始署名、出处和完整录像，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Mechanical pelican in gold",
+        "model": "Gemini Neon 2 (source label)",
+        "notes": "A code-generated 3D comparison of mechanical pelicans and robotic mantises. The labeled cycling panel retains all 1,361 frames from the five-second mark. The full four-panel video is attached. Model as labeled by the author, routing unverified.",
+        "rights": "Credit, source and original video retained. Rights remain with the rights holder.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/xKaka1456/status/2137185450339213406",
+        "https://video.twimg.com/amplify_video/2137184541727203328/vid/avc1/3840x2160/EpsbAxuGExubqzPT.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Gemini Neon 2 (source label)"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/xKaka1456/status/2137185450339213406",
+      "https://video.twimg.com/amplify_video/2137184541727203328/vid/avc1/3840x2160/EpsbAxuGExubqzPT.mp4?tag=29"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Gemini Neon 2",
+      "routeVerified": false,
+      "sourceCodeAvailable": false
+    },
+    "sourcePublicationDate": "2026-12-27"
+  },
+  {
+    "id": "github-clouds-na-glm54-max-coast-2026-12-26",
+    "originalId": "github-clouds-na-glm54-max-coast-2026-12-26",
+    "kind": "timeline",
+    "title": "GLM 5.4 · 海岸公路",
+    "model": "GLM 5.4",
+    "author": "Clouds-Na",
+    "date": "2026-12-26",
+    "month": "2026-12",
+    "notes": "作者使用 Vue 与 Canvas 2D 绘制海滨公路与骑行的鹈鹕。保留完整构建页面及脚本和样式。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/README.md",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "MAX",
+    "promptCategory": "classic",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-28-1500-daily/github-clouds-na-glm54-max-coast-2026-12-26.png",
+        "source": "https://raw.githubusercontent.com/Clouds-Na/pelican/8ab377a20a2466c9f95b7b00b2814a5057b1feca/GLM5.4_MAX/pelican-rider/dist/index.html",
+        "sha256": "399c6e99bcb10d7c86e2c9865d654b5cb551328e2b83f9c4280acd3bbb3d2abf",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "abfd0e0130df3921974af5959964f40f0c51d01a91b7660a067282085d998ccd",
+          "frameSha256": "399c6e99bcb10d7c86e2c9865d654b5cb551328e2b83f9c4280acd3bbb3d2abf",
+          "viewport": {
+            "width": 480,
+            "height": 330
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原网页画面",
+        "captionEn": "Original web page",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-28-1500-daily/github-clouds-na-glm54-max-coast-2026-12-26.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/GLM5.4_MAX/pelican-rider/dist/index.html",
+    "path": "/specimens/github-clouds-na-glm54-max-coast-2026-12-26/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-clouds-na-glm54-max-coast-2026-12-26/",
+    "markdown": "/specimens/github-clouds-na-glm54-max-coast-2026-12-26/index.md",
+    "updated": "2026-12-28",
+    "rights": "原作采用 MIT 许可，保留 Clouds-Na 署名及许可文件。",
+    "i18n": {
+      "en": {
+        "title": "GLM 5.4 · Coastal ride",
+        "model": "GLM 5.4",
+        "notes": "A Vue and Canvas 2D coastal ride. The original build includes its script and stylesheet.",
+        "rights": "MIT license. Copyright Clouds-Na. License included.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/README.md",
+        "https://raw.githubusercontent.com/Clouds-Na/pelican/8ab377a20a2466c9f95b7b00b2814a5057b1feca/GLM5.4_MAX/pelican-rider/dist/index.html",
+        "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/GLM5.4_MAX/pelican-rider/dist/index.html",
+        "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/LICENSE",
+        "https://github.com/Clouds-Na/pelican/commit/07379054470c967a8070e16ffdfe09ad6e8b5420"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GLM 5.4"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/README.md",
+      "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/GLM5.4_MAX/pelican-rider/dist/index.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GLM5.4 MAX",
+      "sourceCodeAvailable": true,
+      "commit": "8ab377a20a2466c9f95b7b00b2814a5057b1feca",
+      "sourceFile": "GLM5.4_MAX/pelican-rider/dist/index.html",
+      "dependencyHashes": {
+        "assets/index-DiIYQ3e5.css": "8fe602cdd2d1abd40ee19399ee6bec093f4bcae3d2f07acbf72313e5b6751ca8",
+        "assets/index-Z1AVsDf4.js": "11a8da4737a8f204b0e2bb90f9694252fb1312b292d8df9b9b0299661e14882a"
+      }
+    },
+    "sourcePublicationDate": "2026-12-26",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/Clouds-Na/pelican/8ab377a20a2466c9f95b7b00b2814a5057b1feca/GLM5.4_MAX/pelican-rider/dist/index.html",
+      "sourceHtmlSha256": "abfd0e0130df3921974af5959964f40f0c51d01a91b7660a067282085d998ccd",
+      "frameSha256": "399c6e99bcb10d7c86e2c9865d654b5cb551328e2b83f9c4280acd3bbb3d2abf",
+      "viewport": {
+        "width": 480,
+        "height": 330
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "github-clouds-na-astra63-extra-high-reverse-2026-12-23",
+    "originalId": "github-clouds-na-astra63-extra-high-reverse-2026-12-23",
+    "kind": "timeline",
+    "title": "自行车骑鹈鹕 · 鹈鹕快线",
+    "model": "GPT-6.3 Astra",
+    "author": "Clouds-Na",
+    "date": "2026-12-23",
+    "month": "2026-12",
+    "notes": "自行车立在飞行的鹈鹕背上。作者将 SVG 与动画脚本封装在同一个 HTML 文件中。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/README.md",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Extra High",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2026-12-28-1500-daily/github-clouds-na-astra63-extra-high-reverse-2026-12-23.png",
+        "source": "https://raw.githubusercontent.com/Clouds-Na/pelican/8ab377a20a2466c9f95b7b00b2814a5057b1feca/index.html",
+        "sha256": "56ccc12c06e447159d870af8c397d12232eb614e9ab0e9daa27fc2fd6d98d0a3",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "21d1184a0eca8bbcf2d1ed93ff60a277ef2ae65e2f335ca7a2e0b1988161e42f",
+          "frameSha256": "56ccc12c06e447159d870af8c397d12232eb614e9ab0e9daa27fc2fd6d98d0a3",
+          "viewport": {
+            "width": 780,
+            "height": 540
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原网页画面",
+        "captionEn": "Original web page",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2026-12-28-1500-daily/github-clouds-na-astra63-extra-high-reverse-2026-12-23.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/index.html",
+    "path": "/specimens/github-clouds-na-astra63-extra-high-reverse-2026-12-23/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/github-clouds-na-astra63-extra-high-reverse-2026-12-23/",
+    "markdown": "/specimens/github-clouds-na-astra63-extra-high-reverse-2026-12-23/index.md",
+    "updated": "2026-12-28",
+    "rights": "原作采用 MIT 许可，保留 Clouds-Na 署名及许可文件。",
+    "i18n": {
+      "en": {
+        "title": "Pelican Express · A bicycle rides a pelican",
+        "model": "GPT-6.3 Astra",
+        "notes": "A bicycle stands on a flying pelican. The SVG and animation script are embedded in the original HTML.",
+        "rights": "MIT license. Copyright Clouds-Na. License included.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/README.md",
+        "https://raw.githubusercontent.com/Clouds-Na/pelican/8ab377a20a2466c9f95b7b00b2814a5057b1feca/index.html",
+        "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/index.html",
+        "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/LICENSE",
+        "https://github.com/Clouds-Na/pelican/commit/619a3339f9dc251fc30a84f16490081bb15c6835"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/README.md",
+      "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/index.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "6.3 Astra Extra High",
+      "sourceCodeAvailable": true,
+      "commit": "8ab377a20a2466c9f95b7b00b2814a5057b1feca",
+      "sourceFile": "index.html"
+    },
+    "sourcePublicationDate": "2026-12-23",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/Clouds-Na/pelican/8ab377a20a2466c9f95b7b00b2814a5057b1feca/index.html",
+      "sourceHtmlSha256": "21d1184a0eca8bbcf2d1ed93ff60a277ef2ae65e2f335ca7a2e0b1988161e42f",
+      "frameSha256": "56ccc12c06e447159d870af8c397d12232eb614e9ab0e9daa27fc2fd6d98d0a3",
+      "viewport": {
+        "width": 780,
+        "height": 540
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
   }
 ]
