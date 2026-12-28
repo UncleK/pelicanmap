@@ -12,6 +12,7 @@ import tarfile
 import urllib.request
 import uuid
 
+import media_transport
 from catalog_policy import merge_additions
 from package_publisher import ROOT, publisher_files
 from release_delta import metadata, package
@@ -57,6 +58,9 @@ class Connection:
         return json.loads(self.command('python3 -B -', data=script, timeout=timeout))
 
     def upload(self, source, destination):
+        if (Path(source).stat().st_size > 6 * 1024**2 and
+                re.fullmatch(r'/tmp/pelicanmap-incremental-[0-9a-f]{32}/[a-z0-9.-]+', destination)):
+            return media_transport.upload_parts(self, Path(source), destination)
         source = str(Path(source).resolve())
         args = ([sys.executable, str(ORACLE_TRANSPORT), 'upload', source, destination]
                 if self.oracle else ['scp', '-q', *self.options, source, self.target + ':' + destination])
@@ -210,6 +214,12 @@ def build(batch, include_runtime=False, *, shared_code=False, built_tree=None):
         subprocess.run(['node', str(ROOT/'tools/bundle_server.mjs')], cwd=ROOT, check=True)
     archive = batch/'pelicanmap-update.tar.gz'
     packaged = package(site_tree, baseline, archive, include_runtime=include_runtime)
+    try:
+        media_transport.prepare(batch)
+    except Exception as exc:
+        (batch/'media-transport.json').unlink(missing_ok=True)
+        write_json(batch/'media-transfer-report.json', {'status': 'standard-build', 'reason': type(exc).__name__})
+    packaged['archiveBytes'] = archive.stat().st_size
     checked = check(archive, root=site_tree)
     if shared_code and checked['affectedRecords']:
         raise ValueError('Tested website build changes reviewed artwork records')
@@ -304,6 +314,8 @@ def publish(batch, connection):
     server_tests = connection.command('python3 -B '+shlex.quote(stage+'/verify_release_helpers.py')+' --stage '+shlex.quote(stage))
     write_json(batch/'server-release-tests.json',json.loads(server_tests))
     for name in [*payloads, 'deployment.json']:
+        if name == media_transport.ARCHIVE and media_transport.transfer(connection, batch, stage, payloads[name]):
+            continue
         connection.upload(batch/name, stage+'/'+name)
     activation = json.loads(connection.command('python3 -B '+shlex.quote(stage+'/activate_incremental.py')+
                                                ' --stage '+shlex.quote(stage), timeout=180))
