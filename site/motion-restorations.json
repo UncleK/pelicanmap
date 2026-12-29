@@ -1930,5 +1930,27 @@
     "fullDocument": true,
     "reviewEvidence": "2026-12-28-1500-daily/interactive/inversetest.json",
     "safety": "Chromium isolated iframe. No unexpected requests or errors. MIT. Original standalone HTML and SVG."
+  },
+  "jazii-kimi-k32-flash-passeggiata-2026-12-22": {
+    "reviewed": true,
+    "sourceUrl": "https://tests.jazii.dev/tests/kimi-k3-2-flash-pelican/",
+    "sourceCodeUrl": "https://tests.jazii.dev/tests/kimi-k3-2-flash-pelican/",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/jazii-kimi-k32-flash-passeggiata-2026-12-22/",
+    "sha256": "52f2ed0e6186f1284e99bd3adffe2b824cedc02a741e642b928f70d6c80fe36a",
+    "sourceBytes": 5693,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-29-1500-daily/motion/kimi-k3-2-flash-pelican-check.json",
+    "safety": "Offline Chromium with only archived resources. 179 successful requests, no unexpected requests or uncaught page errors. Relative assets retained. Four unused source manifest entries returned 404."
+  },
+  "jazii-schxma-sonnet56-pelicanford-2026-12-03": {
+    "reviewed": true,
+    "sourceUrl": "https://tests.jazii.dev/tests/sonnet-next-pelicanford/",
+    "sourceCodeUrl": "https://tests.jazii.dev/tests/sonnet-next-pelicanford/",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/jazii-schxma-sonnet56-pelicanford-2026-12-03/",
+    "sha256": "62bff4bf6d07d88e667321bc20d6e6da3e89f5beaa236966105e77f51d978593",
+    "sourceBytes": 449201,
+    "fullDocument": true,
+    "reviewEvidence": "2026-12-29-1500-daily/motion/sonnet-next-pelicanford-check.json",
+    "safety": "Offline Chromium with only archived resources. 10 successful requests, no unexpected requests or uncaught page errors. Original absolute references to jsDelivr Three.js and Google Fonts retained. Local evidence includes dependency copies."
   }
 }

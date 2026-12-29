@@ -47867,5 +47867,245 @@
         "sourceUrl": "https://github.com/Clouds-Na/pelican/blob/8ab377a20a2466c9f95b7b00b2814a5057b1feca/README.md"
       }
     ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/static/Jw5c51ibknwDyl60-VyiLA.svg",
+    "sha256": "17f4c5fd749063451bfe60e8003c9041d71395f243ee482f909db44fb5da62ca",
+    "bytes": 13118,
+    "url": "https://works.pelicanbenchmark.com/Jw5c51ibknwDyl60-VyiLA.svg",
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/Jw5c51ibknwDyl60-VyiLA",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/static/Q4h_ZH43xHUS9vmF00jbnQ.svg",
+    "sha256": "8af2a058dc045c10a4de7d240ce122cb938f58e13b4ad9107fe6b222f7ff61fb",
+    "bytes": 7904,
+    "url": "https://works.pelicanbenchmark.com/Q4h_ZH43xHUS9vmF00jbnQ.svg",
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/Q4h_ZH43xHUS9vmF00jbnQ",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/play/0/pelican-bicycle.mp4",
+    "url": "https://raw.githubusercontent.com/MattCruikshank/pelican-bicycle/beac2d8aab4cad307a94cabdd4be681bf4d31633/pelican-bicycle.mp4",
+    "bytes": 4258933,
+    "sha256": "d56f5fc03e4ba137c14f3fce116a3ceb713380bd9f5f8609d2f046e71b4fcf82",
+    "bindings": [
+      {
+        "model": "Claude Opus 5.6",
+        "sourceUrl": "https://github.com/MattCruikshank/pelican-bicycle/commit/beac2d8aab4cad307a94cabdd4be681bf4d31633"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/play/1/pelican.mp4",
+    "url": "https://raw.githubusercontent.com/otabekdevelops/Pelican-riding-a-bicycle-/f860e5d60feb1f4c620413d063923d209bbdd142/pelican.mp4",
+    "bytes": 15193704,
+    "sha256": "634ff417859ccdf97f0da25fb6e25aea21485e1be15eaf150c853252ce38afba",
+    "bindings": [
+      {
+        "model": "Claude Opus 5.6",
+        "sourceUrl": "https://github.com/otabekdevelops/Pelican-riding-a-bicycle-/commit/f860e5d60feb1f4c620413d063923d209bbdd142"
+      }
+    ]
+  },
+  {
+    "url": "https://pbs.twimg.com/media/HapAWACbgAA3VcY.png?name=orig",
+    "path": "pelican-archive/research/2026-12-29-1500-daily/2137591947263164816-0.png",
+    "bytes": 688831,
+    "sha256": "dcc930b891c88a63131da34bc7322477b1a46f2247b8e8ce47a694b6f88b805f",
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/unlikefraction/status/2137591947263164816",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2137799237547298816/vid/avc1/2270x1420/7L8sz4ZNh45XocaD.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-29-1500-daily/2137800206850957719-0.mp4",
+    "bytes": 17949409,
+    "sha256": "fbddcb44b7526591adf11e28cd5715f19f4772843090fcc369da459861aaabe7",
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/TheTokenVoyager/status/2137800206850957719",
+        "model": "Qwen4"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/reverse/origin/artworks/62sol.svg",
+    "sha256": "a2f19ccec368790cb2bac035d5aab246c9d550c2753d9884ef4bf2568239aee0",
+    "url": "https://raw.githubusercontent.com/ZisIsNotZis/bikeOnPelican/26d35cf17353a0e409db14be276401966e91908b/artworks/62sol.svg",
+    "bytes": 195823,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZisIsNotZis/bikeOnPelican/blob/26d35cf17353a0e409db14be276401966e91908b/artworks/62sol.svg",
+        "model": "62sol"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/reverse/origin/docs/artworks/deepseek.svg",
+    "sha256": "0bb704e2fd7a555fcbc46d8cc9217e60232fe5f0354e372a4080ace070b2ffd7",
+    "url": "https://raw.githubusercontent.com/ZisIsNotZis/bikeOnPelican/26d35cf17353a0e409db14be276401966e91908b/docs/artworks/deepseek.svg",
+    "bytes": 31029,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZisIsNotZis/bikeOnPelican/blob/26d35cf17353a0e409db14be276401966e91908b/artworks/deepseek.svg",
+        "model": "DeepSeek"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/reverse/origin/artworks/deepseek.think.svg",
+    "sha256": "8d186549440da124e9f1921c7f7f0b67fe36438a9c55b297d90af67f45878c60",
+    "url": "https://raw.githubusercontent.com/ZisIsNotZis/bikeOnPelican/26d35cf17353a0e409db14be276401966e91908b/artworks/deepseek.think.svg",
+    "bytes": 28615,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZisIsNotZis/bikeOnPelican/blob/26d35cf17353a0e409db14be276401966e91908b/artworks/deepseek.think.svg",
+        "model": "DeepSeek"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/reverse/origin/artworks/doubao.work.svg",
+    "sha256": "d92ae4415c36fb3a823340ddbc1c4e8521cc4f34e3c02978dd18e9c4050de725",
+    "url": "https://raw.githubusercontent.com/ZisIsNotZis/bikeOnPelican/26d35cf17353a0e409db14be276401966e91908b/artworks/doubao.work.svg",
+    "bytes": 55595,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZisIsNotZis/bikeOnPelican/blob/26d35cf17353a0e409db14be276401966e91908b/artworks/doubao.work.svg",
+        "model": "Doubao"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/reverse/origin/artworks/glimmer.stq300.svg",
+    "sha256": "eb714b8cdb8f32b77b94ebbd2d98cfa5d0898ec7141225ac4003d143c5b5fe10",
+    "url": "https://raw.githubusercontent.com/ZisIsNotZis/bikeOnPelican/26d35cf17353a0e409db14be276401966e91908b/artworks/glimmer.stq300.svg",
+    "bytes": 22322,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZisIsNotZis/bikeOnPelican/blob/26d35cf17353a0e409db14be276401966e91908b/artworks/glimmer.stq300.svg",
+        "model": "glimmer.stq300"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/reverse/origin/artworks/hy4.svg",
+    "sha256": "adc5506883dbbccc9fa2b54c72c3e5d2d488be1c0acd1a0aaab9e2cf3b10820e",
+    "url": "https://raw.githubusercontent.com/ZisIsNotZis/bikeOnPelican/26d35cf17353a0e409db14be276401966e91908b/artworks/hy4.svg",
+    "bytes": 35202,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZisIsNotZis/bikeOnPelican/blob/26d35cf17353a0e409db14be276401966e91908b/artworks/hy4.svg",
+        "model": "hy4"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/reverse/origin/artworks/hy4.think.svg",
+    "sha256": "7405a5437b2eb536605754ee202de0133b13952b33ea6bc22c2bd33fb064302f",
+    "url": "https://raw.githubusercontent.com/ZisIsNotZis/bikeOnPelican/26d35cf17353a0e409db14be276401966e91908b/artworks/hy4.think.svg",
+    "bytes": 26318,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZisIsNotZis/bikeOnPelican/blob/26d35cf17353a0e409db14be276401966e91908b/artworks/hy4.think.svg",
+        "model": "hy4"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/reverse/origin/artworks/sonnet55medium.svg",
+    "sha256": "174d3b8e4b5726ee95a2a4b8701c2f351bbf5589b85b852772e74a2dce31f638",
+    "url": "https://raw.githubusercontent.com/ZisIsNotZis/bikeOnPelican/26d35cf17353a0e409db14be276401966e91908b/artworks/sonnet55medium.svg",
+    "bytes": 40055,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZisIsNotZis/bikeOnPelican/blob/26d35cf17353a0e409db14be276401966e91908b/artworks/sonnet55medium.svg",
+        "model": "Sonnet 5.5"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/reverse/origin/artworks/sonnet56medium.svg",
+    "sha256": "e744abb322bc5ac60b784dbae12a07a5dd755855ce0f4a8930e3b976c566a7fe",
+    "url": "https://raw.githubusercontent.com/ZisIsNotZis/bikeOnPelican/26d35cf17353a0e409db14be276401966e91908b/artworks/sonnet56medium.svg",
+    "bytes": 15146,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZisIsNotZis/bikeOnPelican/blob/26d35cf17353a0e409db14be276401966e91908b/artworks/sonnet56medium.svg",
+        "model": "Sonnet 5.6"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/reverse/origin/artworks/swiftqwen4local.svg",
+    "sha256": "d5ec60c953cb5dcacf9c478489ee34db9d410d9ae6ba83c4f3f6594f0346b2c0",
+    "url": "https://raw.githubusercontent.com/ZisIsNotZis/bikeOnPelican/26d35cf17353a0e409db14be276401966e91908b/artworks/swiftqwen4local.svg",
+    "bytes": 39626,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZisIsNotZis/bikeOnPelican/blob/26d35cf17353a0e409db14be276401966e91908b/artworks/swiftqwen4local.svg",
+        "model": "swiftqwen4local"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/reverse/origin/artworks/swiftqwen4local.humanhelp.svg",
+    "sha256": "274b8ce1531da734415b211cc42db78e156f950dc1fcebb409fcda3ce820a661",
+    "url": "https://raw.githubusercontent.com/ZisIsNotZis/bikeOnPelican/26d35cf17353a0e409db14be276401966e91908b/artworks/swiftqwen4local.humanhelp.svg",
+    "bytes": 28681,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZisIsNotZis/bikeOnPelican/blob/26d35cf17353a0e409db14be276401966e91908b/artworks/swiftqwen4local.humanhelp.svg",
+        "model": "swiftqwen4local"
+      }
+    ]
+  },
+  {
+    "path": "pelican-archive/research/2026-12-29-1500-daily/reverse/origin/artworks/swiftqwen4local.gpthelp.svg",
+    "sha256": "59b4af00adf9fe1a369e6e8566b3e298c66143bf0b0a19a2d9e64302efeba352",
+    "url": "https://raw.githubusercontent.com/ZisIsNotZis/bikeOnPelican/26d35cf17353a0e409db14be276401966e91908b/artworks/swiftqwen4local.gpthelp.svg",
+    "bytes": 42004,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/ZisIsNotZis/bikeOnPelican/blob/26d35cf17353a0e409db14be276401966e91908b/artworks/swiftqwen4local.gpthelp.svg",
+        "model": "swiftqwen4local"
+      }
+    ]
+  },
+  {
+    "url": "https://tests.jazii.dev/tests/kimi-k3-2-flash-pelican/",
+    "path": "pelican-archive/research/2026-12-29-1500-daily/motion/kimi-k3-2-flash-pelican/index.html",
+    "sha256": "52f2ed0e6186f1284e99bd3adffe2b824cedc02a741e642b928f70d6c80fe36a",
+    "bytes": 5693,
+    "bindings": [
+      {
+        "sourceUrl": "https://tests.jazii.dev/tests/kimi-k3-2-flash-pelican/",
+        "model": "Kimi K3.2 Flash"
+      }
+    ]
+  },
+  {
+    "url": "https://tests.jazii.dev/tests/sonnet-next-pelicanford/",
+    "path": "pelican-archive/research/2026-12-29-1500-daily/motion/sonnet-next-pelicanford/index.html",
+    "sha256": "62bff4bf6d07d88e667321bc20d6e6da3e89f5beaa236966105e77f51d978593",
+    "bytes": 449201,
+    "bindings": [
+      {
+        "sourceUrl": "https://tests.jazii.dev/tests/sonnet-next-pelicanford/",
+        "model": "Sonnet 5.6"
+      }
+    ]
   }
 ]

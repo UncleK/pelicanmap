@@ -414,5 +414,35 @@
       "Pressed pause, then ArrowUp. Bird resumed flight and rose more than 50 units."
     ],
     "safety": "Chromium isolated iframe. No unexpected requests or errors. MIT. Original standalone HTML and SVG."
+  },
+  "jazii-kimi-k32-flash-passeggiata-2026-12-22": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/jazii-kimi-k32-flash-passeggiata-2026-12-22/",
+    "controls": {
+      "zh": "点击 Tracking 切换跟拍视角，Director 返回自动镜头。",
+      "en": "Choose Tracking to follow the rider or Director for automatic shots."
+    },
+    "reviewedAt": "2026-12-29",
+    "sourceUrl": "https://tests.jazii.dev/tests/kimi-k3-2-flash-pelican/",
+    "sourceSha256": "52f2ed0e6186f1284e99bd3adffe2b824cedc02a741e642b928f70d6c80fe36a",
+    "license": "Please give credit if you use these tests. — @notjazii. No explicit open-source license.",
+    "verifiedActions": [
+      "Selected Tracking from Director and observed the camera follow the cycling pelican."
+    ],
+    "safety": "Offline Chromium with only archived resources. 179 successful requests, no unexpected requests or uncaught page errors. Relative assets retained. Four unused source manifest entries returned 404."
+  },
+  "jazii-schxma-sonnet56-pelicanford-2026-12-03": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/jazii-schxma-sonnet56-pelicanford-2026-12-03/",
+    "controls": {
+      "zh": "按空格跳过片头，回车进入，按 P 跟随鹈鹕骑行。",
+      "en": "Press Space to skip the introduction, Enter to explore, then P to ride with Barnaby."
+    },
+    "reviewedAt": "2026-12-29",
+    "sourceUrl": "https://tests.jazii.dev/tests/sonnet-next-pelicanford/",
+    "sourceSha256": "62bff4bf6d07d88e667321bc20d6e6da3e89f5beaa236966105e77f51d978593",
+    "license": "Please give credit if you use these tests. — @notjazii. No explicit open-source license.",
+    "verifiedActions": [
+      "Pressed Space, Enter and P. Camera moved behind Barnaby and the ride-along indicator appeared."
+    ],
+    "safety": "Offline Chromium with only archived resources. 10 successful requests, no unexpected requests or uncaught page errors. Original absolute references to jsDelivr Three.js and Google Fonts retained. Local evidence includes dependency copies."
   }
 }
