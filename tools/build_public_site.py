@@ -18,7 +18,7 @@ from asset_versions import asset_version
 from urllib.parse import quote
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 from catalog_policy import apply_demo_policy, playable_records
-from collection_views import listing, legacy_page_count, legacy_years
+from collection_views import listing, legacy_page_count, legacy_years, play_pages
 from detail_presentation import record_content, apply_motion_previews, cover_media
 from experiment_batches import apply_batches, group_records, case_counts, batch_pages
 from card_metadata import apply_card_metadata, card_footer
@@ -27,13 +27,13 @@ from detail_frames import apply_detail_frames
 from benchmark_reference import pages as benchmark_pages, record_details as benchmark_record_details, load as load_benchmark
 from thumbnail_overrides import apply_thumbnail_overrides
 from record_overrides import apply_record_overrides
-from case_policy import apply_case_policy, is_case, in_timeline, relationship_html, is_derivative, derivative_label
+from case_policy import apply_case_policy, is_case, in_timeline, relationship_html, is_derivative, derivative_label, related_works
 from localization import artwork_year_range
 from editorial_content import INTRO as INTROS, CATALOG_VERSION, csv_text, scope_sections, sections_html, agent_sections, agent_guide, home_schema, record_schema, openapi
 from editorial_content import listing_notes, HOME_COPY, home_social, website_schema
 from historical_context import HISTORY_ID, historical_hero, historical_markdown, historical_display
 from seo_geo import (
-    BRAND_ZH, clean_meta_description, zh_specimen_description, render_rss_feed,
+    BRAND_ZH, clean_meta_description, specimen_title, zh_specimen_description, render_rss_feed,
     agent_card, dataset_schema, breadcrumb_schema, item_list_schema,
     direct_answer_text, about_geo_tables, timeline_geo_tables,
     benchmark_coverage_table, footer_ecosystem_html, home_geo_section,
@@ -204,7 +204,7 @@ def page(path, title, description, body, nav='', schema=None, markdown=None, noi
     robots = 'noindex,follow' if noindex else 'index,follow,max-image-preview:large'
     result = f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)} · {BRAND_ZH}</title><meta name="description" content="{e(meta_desc)}"><meta name="robots" content="{robots}">
+<title>{e(title)} · {"PelicanMap" if social_type=="article" and not noindex else BRAND_ZH}</title><meta name="description" content="{e(meta_desc)}"><meta name="robots" content="{robots}">
 <link rel="canonical" href="{canonical}"><link rel="icon" href="/assets/logo-a.png" type="image/png"><link rel="apple-touch-icon" href="/assets/logo-a.png">
 <meta property="og:type" content="{social_type}"><meta property="og:locale" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:site_name" content="{BRAND_ZH}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(meta_desc)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{e(social_image)}"><meta property="og:image:alt" content="{e(title)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(meta_desc)}"><meta name="twitter:image" content="{e(social_image)}"><meta name="twitter:image:alt" content="{e(title)}">
@@ -311,7 +311,7 @@ def prepare_assets():
     if BUILD_CACHE:
         for path in logo_outputs:BUILD_CACHE.remember(path)
 
-def detail(item, items):
+def detail(item, items, related):
     modified = UPDATED
     is_noindex = not is_case(item)
     if BUILD_CACHE:
@@ -333,10 +333,9 @@ def detail(item, items):
     buttons+=link(item.get('licenseUrl'),'署名与许可说明 ↗','button secondary')+''.join(link(url,'许可全文 ↗','button secondary') for url in item.get('licenseFiles',[]))
     body += record_content(item,items,OUT,facts,buttons)
     body+=f'<div class="share-row"><button type="button" data-copy>复制标本链接</button>{link(item["markdown"],"Markdown 资料","button secondary")}</div>'
-    related=[x for x in items if (bool(x.get('referenceOnly')) if item.get('referenceOnly') else is_case(x)) and x['id']!=item['id'] and x['source']==item['source'] and x['format']==item['format']][:3]
     body+='<section class="section"><div class="section-head"><h2>继续观察</h2><a href="/specimens/" class="text-link">查看全部馆藏 ↗</a></div><div class="grid">'+cards(related)+'</div></section>'
     schema=record_schema(item)
-    page(item['path'],item['title'],zh_specimen_description(item),body,nav='/tags/benchmark/' if item.get('referenceOnly') else '/specimens/',schema=schema,markdown=item['markdown'],noindex=is_noindex)
+    page(item['path'],specimen_title(item,'zh'),zh_specimen_description(item),body,nav='/tags/benchmark/' if item.get('referenceOnly') else '/specimens/',schema=schema,markdown=item['markdown'],noindex=is_noindex)
     md=f'# {item["title"]}\n\n{item["notes"]}\n\n'
     md+='\n'.join('- '+key+': '+str(item[key]) for key in ['caseRole','caseNumber','timelineVisible','datePrecision','dateBasis','parentId','representativeOf','canonicalId','comparisonIds','cropProvenance'] if key in item)+'\n\n'
     md+='\n'.join(f'- {k}: {v}' for k,v in facts)
@@ -438,9 +437,10 @@ def build(items=None,prepare=True,prior_catalog=None):
     for batch, batch_body in batch_pages(items):
         page(batch['path'],batch['title'],batch['description'],batch_body,nav='/specimens/',markdown=batch['path']+'index.md')
         dump(OUT/(batch['path']+'index.md').lstrip('/'), '# '+batch['title']+'\n\n'+batch['description']+'\n\n原始数据集：'+batch['sourceUrl']+'\n\n'+'\n'.join('- ['+x['title']+']('+BASE+x['path']+')' for x in items if x.get('batch',{}).get('id')==batch['id'])+'\n')
-    if BUILD_CACHE:BUILD_CACHE.prepare_details(items,'zh')
+    recommendations = related_works(items)
+    if BUILD_CACHE:BUILD_CACHE.prepare_details(items,'zh',recommendations)
     for item in items:
-        detail(item,items)
+        detail(item,items,recommendations[item['id']])
     from bs4 import BeautifulSoup
     bench_defs=json.loads((ROOT/'site/benchmarks/index.json').read_text(encoding='utf8'))
     for path, title, description, benchmark_body in benchmark_pages(items):
@@ -484,9 +484,8 @@ def build(items=None,prepare=True,prior_catalog=None):
 
 def build_editorial(items, by_id):
     origin=by_id['github-simonw-pelican-bicycle']
-    playable=playable_records(items)
-    ordered_play=group_records(ordered_artworks(playable),include_references=True)
-    page('/play/','可玩演示','经操作、许可与安全审核的本站交互作品；自动动画或播放控制不算可玩。',top('可玩演示','','INTERACTIVE CABINET')+listing(playable,'/play/','play',card),nav='/play/',extra_schemas=[item_list_schema('可玩演示',BASE+'/play/',[(x['title'],x['url']) for x in ordered_play[:24]],total_count=len(ordered_play),language='zh')])
+    for path, title, description, body, extras in play_pages(items, card, top, 'zh'):
+        page(path,title,description,body,nav='/play/',noindex=path!='/play/',extra_schemas=extras)
     origin_items=[x for x in items if x['source']=='origin']
     origin_text=f'''<h2>从一个具体的小题目开始</h2><p>2024 年 10 月 25 日，Simon Willison 发表了关于鹈鹕骑自行车的 SVG 实验，并分享相关模型输出。用代码画一只鸟和一辆车，让不同模型的理解以可见的形式呈现出来。</p><p>经典提示是 <code>Generate an SVG of a pelican riding a bicycle</code>。当前收录与时间线不限时间段和媒体类型，也包含明确的题面变体；保留动画、视频、三维和交互的实际生成条件，不能假定所有记录条件相同。</p><p>你可以先看车轮、车架与身体如何连接，再看喙、喉囊、脚和踏板。不同作品的差异，往往出现在这些具体关系里。</p><p>{link("https://simonwillison.net/2024/Oct/25/pelicans-on-a-bicycle/","阅读原点文章 ↗")} · {link(origin["path"],"查看原点仓库记录")}</p><h2>22 份原点 SVG</h2><p>下列内容来自本地归档的原点仓库。它们是历史样本，模型标注按来源保留、未独立认证，不代表对应模型今天的最新表现。</p>'''
     page('/collections/origins/','为什么是鹈鹕骑车？', '从 Simon Willison 的原点文章与 22 份 SVG 开始，认识鹈鹕骑车这个 AI 小题目。',top('为什么是鹈鹕骑车？','FIELD NOTE 01 · 从一个具体问题出发')+'<article class="prose">'+origin_text+'</article><div class="grid">'+cards(origin_items)+'</div>',markdown='/collections/origins/index.md',extra_schemas=[item_list_schema('22 份原点 SVG',BASE+'/collections/origins/',[(x['title'],x['url']) for x in origin_items],total_count=len(origin_items),language='zh')])

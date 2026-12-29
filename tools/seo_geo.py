@@ -128,7 +128,36 @@ def clean_meta_description(text, limit=160, language='zh'):
     return cut.rstrip(' ,;:-–—') + '…'
 
 
+def specimen_title(item, language):
+    """Distinguish outputs without renaming the archived work or its schema."""
+    title = item['title'].strip()
+    if not is_case(item) or not item.get('caseNumber'):
+        return title
+    model = (item.get('model') or '').strip()
+    if model and model.casefold() not in title.casefold():
+        title = f'{model} · {title}'
+    if title == model:
+        topic = '骑车鹈鹕' if language == 'zh' else 'Cycling pelican'
+        title = f'{model} · {topic}'
+    return f'{title} #{item["caseNumber"]}'
+
+
+def specimen_summary(item, language):
+    """Lead with source facts even when many records share one archival note."""
+    subject = item.get('model') or item['title']
+    credit = item.get('author') or item.get('sourceLabel')
+    parts = [subject, item.get('formatLabel'), credit, item.get('date')]
+    facts = ' · '.join(str(value).strip() for value in parts if value)
+    note = (item.get('notes') or '').strip()
+    number = item['caseNumber']
+    if language == 'zh':
+        return clean_meta_description(f'鹈鹕骑车作品 #{number} · {facts}。{note}', 160, 'zh')
+    return clean_meta_description(f'Pelican bicycle archive #{number} · {facts}. {note}', 160, 'en')
+
+
 def zh_specimen_description(item):
+    if is_case(item) and item.get('caseNumber'):
+        return specimen_summary(item, 'zh')
     title = (item.get('title') or '').strip()
     date = (item.get('date') or '').strip()
     note = (item.get('notes') or item.get('formatLabel') or '').strip()
@@ -139,6 +168,8 @@ def zh_specimen_description(item):
 
 
 def en_specimen_description(item):
+    if is_case(item) and item.get('caseNumber'):
+        return specimen_summary(item, 'en')
     raw = (item.get('notes') or f'{item["title"]}: archived {item["formatLabel"].lower()} with sources and context.').strip()
     return clean_meta_description(raw, 170, 'en')
 

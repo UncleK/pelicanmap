@@ -20,6 +20,38 @@ def is_case(item):
     return not item.get('referenceOnly') and item.get('caseVisible', True)
 
 
+def related_works(items):
+    """Connect consecutive works by recorded date, with a model comparison first."""
+    from collections import defaultdict
+    works = sorted((x for x in items if is_case(x)), key=lambda x: (x.get('date') or '', x['id']))
+    groups, models = defaultdict(list), defaultdict(list)
+    for x in items:
+        if is_case(x) or x.get('referenceOnly'):
+            groups[bool(x.get('referenceOnly')), x['source'], x['format']].append(x)
+    neighbors = {}
+    for i, x in enumerate(works):
+        neighbors[x['id']] = works[max(0, i-1):i] + works[i+1:i+2]
+        if x.get('model'):
+            models[x['model']].append(x)
+    comparisons = {}
+    for group in models.values():
+        for i, x in enumerate(group):
+            comparisons[x['id']] = group[max(0, i-2):i][::-1] + group[i+1:i+3]
+    result = {}
+    for x in items:
+        key = x['id']
+        nearby = neighbors.get(key, [])
+        nearby_ids = {r['id'] for r in nearby}
+        comparisons_for_work = [r for r in comparisons.get(key, []) if r['id'] not in nearby_ids]
+        fallback = groups[bool(x.get('referenceOnly')), x['source'], x['format']]
+        chosen = {}
+        for r in comparisons_for_work[:1] + nearby + comparisons_for_work[1:] + fallback[:4]:
+            if r['id'] != key:
+                chosen[r['id']] = r
+        result[key] = list(chosen.values())[:3]
+    return result
+
+
 def is_derivative(item):
     """Use reviewed prompt categories, never infer the topic from image style."""
     return (item.get('task') in {'derived', 'opossum_escooter'}

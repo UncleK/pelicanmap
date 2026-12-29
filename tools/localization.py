@@ -77,6 +77,16 @@ def translate(text,lang):
         if core.startswith((label+' #',label+': ')):return text.replace(label,value,1)
     if core in strings:return text.replace(core,strings[core])
     ru=lang=='ru'
+    if core.startswith('Tihu · Pelican SVG benchmark · '):
+        return text.replace('Tihu · Pelican SVG benchmark', translate('Tihu · Pelican SVG benchmark', lang), 1)
+    match = re.fullmatch(r'Explore (\d+) Tihu pelican SVG samples from ([\d-]+(?: / [\d-]+)*) by model and effort, excluded from the main collection and timeline\.', core)
+    if match:
+        return text.replace(core, (f'Образцы Tihu за {match[2]} ({match[1]}) по моделям и настройкам. Не входят в основную коллекцию и хронологию.' if ru else
+            f'Explore {match[1]} amostras SVG de pelicanos do Tihu de {match[2]} por modelo e esforço, fora da coleção principal e da linha do tempo.'))
+    match = re.fullmatch(r'OpenEnv pelican results for (.+) with (\d+) records and (\d+) viewable images\. Scores come from the upstream judge\.', core)
+    if match:
+        return text.replace(core, (f'Оценка рисунков пеликана в OpenEnv для {match[1]}. Записей {match[2]}, доступных изображений {match[3]}. Оценки взяты из источника.' if ru else
+            f'Resultados de pelicanos do OpenEnv para {match[1]} com {match[2]} registros e {match[3]} imagens disponíveis. As notas vêm da fonte original.'))
     if core.startswith('LAST UPDATED / '):return text.replace('LAST UPDATED / ','ОБНОВЛЕНО / ' if ru else 'ATUALIZADO EM / ')
     patterns=[(r'^(\d+) cases · Page (\d+) / (\d+)$',lambda m:f'{m[1]} работ · Страница {m[2]} / {m[3]}' if ru else f'{m[1]} obras · Página {m[2]} / {m[3]}'),
       (r'^(\d+) model labels · (\d+) effort groups · (\d+) samples$',lambda m:f'Моделей: {m[1]} · Групп настроек: {m[2]} · Образцов: {m[3]}' if ru else f'Modelos: {m[1]} · Grupos de esforço: {m[2]} · Amostras: {m[3]}'),
@@ -213,7 +223,8 @@ def localized_html(text,path,lang,version,counts=None):
         if node.find_parent(attrs={'data-preserve-source':True}):continue
         value=translate(str(node),lang)
         if value!=str(node):node.replace_with(value)
-    soup.title.string=translate(soup.title.get_text().split(' · Pelican Bicycle Archive')[0],lang)+' · '+LOCALES[lang]['strings']['Pelican Bicycle Archive']+' (PelicanMap)'
+    title = soup.title.get_text().removesuffix(' · PelicanMap').split(' · Pelican Bicycle Archive')[0]
+    soup.title.string=translate(title,lang)+' · '+LOCALES[lang]['strings']['Pelican Bicycle Archive']+' (PelicanMap)'
     notice=soup.new_tag('p',attrs={'class':'locale-notice','data-translation-scope':'interface'})
     notice.string=LOCALES[lang]['notice']
     soup.select_one('main').insert(0,notice)

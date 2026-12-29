@@ -41,8 +41,11 @@ class IncrementalSiteTests(unittest.TestCase):
             changed=deepcopy(items);changed[0]['title']='related work changed'
             cache.prepare_details(changed,'zh');self.assertFalse(cache.detail(changed[4],'zh')[0])
             cache.prepare_details(items,'zh');cache.detail(items[4],'zh')
-            # A work beyond the first three recommendations has no dependency here.
-            changed=deepcopy(items);changed[3]['title']='unrelated work changed'
+            changed=deepcopy(items);changed[3]['title']='adjacent work changed'
+            cache.prepare_details(changed,'zh');self.assertFalse(cache.detail(changed[4],'zh')[0])
+            cache.prepare_details(items,'zh');cache.detail(items[4],'zh')
+            # e links to its neighbor d and same-source fallbacks a and b.
+            changed=deepcopy(items);changed[2]['title']='unrelated work changed'
             cache.prepare_details(changed,'zh');self.assertTrue(cache.detail(changed[4],'zh')[0])
             changed=deepcopy(items);changed[4]['caseNumber']=9
             cache.prepare_details(changed,'zh');self.assertFalse(cache.detail(changed[4],'zh')[0])

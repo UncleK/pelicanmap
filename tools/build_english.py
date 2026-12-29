@@ -16,19 +16,19 @@ from incremental_site import write_text
 from asset_versions import asset_version
 from bs4 import BeautifulSoup
 from catalog_policy import playable_records
-from collection_views import listing, legacy_page_count, legacy_years
+from collection_views import listing, legacy_page_count, legacy_years, play_pages
 from detail_presentation import record_content, cover_media
 from experiment_batches import apply_batches, group_records, batch_pages
 from card_metadata import card_footer
 from model_chronology import timeline_year, ordered_artworks, ordered_timeline
-from case_policy import is_case, in_timeline, relationship_html
+from case_policy import is_case, in_timeline, relationship_html, related_works
 from localization import artwork_year_range
 from benchmark_reference import pages as benchmark_pages, record_details as benchmark_record_details
 from editorial_content import INTRO as INTROS, CATALOG_VERSION, csv_text, scope_sections, sections_html, agent_sections, agent_guide, home_schema, record_schema
 from editorial_content import listing_notes, HOME_COPY, home_social, website_schema
 from historical_context import HISTORY_ID, historical_hero, historical_markdown, historical_display
 from seo_geo import (
-    BRAND_EN, clean_meta_description, en_specimen_description, render_rss_feed,
+    BRAND_EN, clean_meta_description, specimen_title, en_specimen_description, render_rss_feed,
     dataset_schema, breadcrumb_schema, item_list_schema, direct_answer_text,
     about_geo_tables, timeline_geo_tables, benchmark_coverage_table,
     footer_ecosystem_html, home_geo_section,
@@ -107,7 +107,7 @@ def page(path,title,desc,body,nav='',schema=None,noindex=False,extra_schemas=Non
     extra_scripts=''.join(f'<script type="application/ld+json">{json.dumps(s,ensure_ascii=False).replace("<","\\u003c")}</script>' for s in all_extra)
     md=en+'index.md' if path.endswith('/') else ''
     result=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(title)} · {BRAND_EN}</title><meta name="description" content="{E(meta_desc)}"><meta name="robots" content="{'noindex,follow' if noindex else 'index,follow,max-image-preview:large'}">
+<title>{E(title)} · {"PelicanMap" if social_type=="article" and not noindex else BRAND_EN}</title><meta name="description" content="{E(meta_desc)}"><meta name="robots" content="{'noindex,follow' if noindex else 'index,follow,max-image-preview:large'}">
 <link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="zh-CN" href="{BASE+path}"><link rel="alternate" hreflang="en" href="{canonical}"><link rel="alternate" hreflang="x-default" href="{canonical}">
 <link rel="icon" href="/assets/logo-a.png" type="image/png"><link rel="apple-touch-icon" href="/assets/logo-a.png"><link rel="stylesheet" href="/assets/site.css?v={ASSET_VERSION}">{social_style}
 <meta property="og:type" content="{social_type}"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:site_name" content="{BRAND_EN}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(meta_desc)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{E(social_image)}"><meta property="og:image:alt" content="{E(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(meta_desc)}"><meta name="twitter:image" content="{E(social_image)}"><meta name="twitter:image:alt" content="{E(title)}">
@@ -129,7 +129,7 @@ def search_form():
     forms=''.join(f'<option value="{k}">{v}</option>' for k,v in FORMATS.items())
     return f'<form class="filters" id="search" data-search role="search"><label>Search the archive<input type="search" name="q" placeholder="Model, creator, notes…" maxlength="200"></label><label>Source<select name="source"><option value="">All sources</option>{opts}</select></label><label>Format<select name="format"><option value="">All formats</option>{forms}</select></label><label>Sort<select name="sort"><option value="">Default order</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></label><button class="button" type="submit">Search</button><button class="button secondary" type="reset">Reset</button></form>'
 
-def detail(x,items):
+def detail(x,items,related):
     modified=UPDATED
     is_noindex=not is_case(x)
     if BUILD_CACHE:
@@ -151,10 +151,9 @@ def detail(x,items):
     buttons+=link(x.get('licenseUrl'),'Attribution ↗','button secondary')+''.join(link(url,'License ↗','button secondary') for url in x.get('licenseFiles',[]))
     body += record_content(x,items,OUT,facts,buttons,'en')
     body+=f'<div class="share-row"><button type="button" data-copy>Copy record link</button>{link(x["markdown"],"Markdown record","button secondary")}</div>'
-    related=[r for r in items if (bool(r.get('referenceOnly')) if x.get('referenceOnly') else is_case(r)) and r['id']!=x['id'] and r['source']==x['source'] and r['format']==x['format']][:3]
     body+='<section class="section"><div class="section-head"><h2>Keep exploring</h2><a class="text-link" href="/en/specimens/">Explore the collection ↗</a></div><div class="grid">'+cards(related)+'</div></section>'
     schema=record_schema(x,'en')
-    page(x['path'][3:],x['title'],en_specimen_description(x),body,nav='/tags/benchmark/' if x.get('referenceOnly') else '/specimens/',schema=schema,noindex=is_noindex)
+    page(x['path'][3:],specimen_title(x,'en'),en_specimen_description(x),body,nav='/tags/benchmark/' if x.get('referenceOnly') else '/specimens/',schema=schema,noindex=is_noindex)
     md=f'# {x["title"]}\n\n{x["notes"]}\n\n'+'\n'.join(f'- {k}: {v}' for k,v in facts)
     md+='\n'+'\n'.join('- '+key+': '+str(x[key]) for key in ['caseRole','caseNumber','timelineVisible','datePrecision','dateBasis','parentId','representativeOf','canonicalId','comparisonIds','cropProvenance'] if key in x)
     md+=f'\n- Original source: {x["sourceUrl"]}\n- Archive record: {x["url"]}\n- Rights: {x["rights"]}\n'
@@ -317,8 +316,9 @@ def build():
             page(base+(f'page/{n+1}/' if n else ''),tl_title,'All counted classic works and settings on a shared version axis; derivatives are listed separately. Missing release evidence uses the earliest source-work month as a provisional position; cards keep original artwork dates.',body,nav='/timeline/',noindex=is_noindex,extra_schemas=extras)
     for batch, batch_body in batch_pages(items,'en'):
         page(batch['path'][3:],batch['title'],batch['description'],batch_body,nav='/specimens/')
-    if BUILD_CACHE:BUILD_CACHE.prepare_details(items,'en')
-    for x in items:detail(x,items)
+    recommendations = related_works(items)
+    if BUILD_CACHE:BUILD_CACHE.prepare_details(items,'en',recommendations)
+    for x in items:detail(x,items,recommendations[x['id']])
     bench_defs=json.loads((ROOT/'site/benchmarks/index.json').read_text(encoding='utf8'))
     for path, title, description, benchmark_body in benchmark_pages(items,'en'):
         extras=None
@@ -326,9 +326,8 @@ def build():
             benchmark_body+=benchmark_coverage_table(ROOT,'en')
             extras=[item_list_schema(title,BASE+local(path),[(d['title']['en'],BASE+local(d['path'])) for d in bench_defs],total_count=len(bench_defs),language='en')]
         page(path,title,description,benchmark_body,nav='/tags/benchmark/',extra_schemas=extras)
-    playable=playable_records(items)
-    ordered_play=group_records(ordered_artworks(playable),include_references=True)
-    page('/play/','Interactive demos','On-site interactions reviewed for operation, permission and safety; playback alone is not Play.',top('Interactive demos','','INTERACTIVE CABINET')+listing(playable,'/en/play/','play',card,'en'),nav='/play/',extra_schemas=[item_list_schema('Interactive demos',BASE+'/en/play/',[(x['title'],x['url']) for x in ordered_play[:24]],total_count=len(ordered_play),language='en')])
+    for path, title, description, body, extras in play_pages(items, card, top, 'en'):
+        page(path,title,description,body,nav='/play/',noindex=path!='/play/',extra_schemas=extras)
     data=json.loads((ROOT/'pelican-web/data.js').read_text(encoding='utf-8').split('=',1)[1].strip().rstrip(';'))
     build_editorial(items,byid,data)
     archives=[x for x in items if not is_case(x) and not x.get('referenceOnly')]

@@ -140,10 +140,20 @@ class CaseUnitTests(unittest.TestCase):
             'simon-claude-sonnet-5-5-free-webgl-2026-09-28',
         } <= {item['id'] for item in playable})
         self.assertTrue(BY['variora-gemini-3-8-flash-2026-09-20']['interactive'])
-        for lang in ['', 'en/']:
-            page=BeautifulSoup((OUT/lang/'play/index.html').read_text(encoding='utf8'),'html.parser')
-            self.assertEqual(len(page.select('[data-results] .card')),len(playable))
-            self.assertNotIn('#None',str(page))
+        for lang in ['', 'en/', 'ru/', 'pt-BR/']:
+            seen=[]
+            for offset in range(0,len(playable),24):
+                n=offset//24+1
+                path=OUT/lang/'play'/('' if n==1 else f'page/{n}')
+                page=BeautifulSoup((path/'index.html').read_text(encoding='utf8'),'html.parser')
+                cards=page.select('[data-results] .card .card-cover')
+                self.assertEqual(len(cards),min(24,len(playable)-offset))
+                seen.extend(a['href'] for a in cards)
+                if n>1:self.assertIn('noindex',page.select_one('meta[name=robots]')['content'])
+                if offset+24<len(playable):
+                    self.assertEqual(page.select_one('a[rel=next]')['href'],f'/{lang}play/page/{n+1}/')
+                self.assertNotIn('#None',str(page))
+            self.assertCountEqual(seen,['/'+lang+x['path'].lstrip('/') for x in playable])
         runs=[x for x in ITEMS if x.get('modelRunGroup')=='simon-gemini3-classic-2025-11-18']
         self.assertEqual(len(runs),3)
         self.assertTrue(all(in_timeline(x) for x in runs))

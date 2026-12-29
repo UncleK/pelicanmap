@@ -67,6 +67,27 @@ def listing(items, base, scope, card, language='zh', number=1, year='', years=No
     return controls+f'<div data-results>{results}</div><div class="browse-footer">'+pagination+archive+'</div></div>'
 
 
+def play_pages(items, card, top, language):
+    """Render static next/previous destinations as well as the hydrated Play grid."""
+    from catalog_policy import playable_records
+    from editorial_content import BASE
+    from seo_geo import item_list_schema
+    playable = playable_records(items)
+    ordered = group_records(ordered_artworks(playable), include_references=True)
+    en = language == 'en'
+    base = '/en/play/' if en else '/play/'
+    title = 'Interactive demos' if en else '可玩演示'
+    description = ('On-site interactions reviewed for operation, permission and safety; playback alone is not Play.'
+                   if en else '经操作、许可与安全审核的本站交互作品；自动动画或播放控制不算可玩。')
+    for n in range(1, max(1, math.ceil(len(ordered) / 24)) + 1):
+        path = '/play/' if n == 1 else f'/play/page/{n}/'
+        heading = title if n == 1 else title + (f' · Page {n}' if en else f' · 第 {n} 页')
+        body = top(heading, '', 'INTERACTIVE CABINET') + listing(playable, base, 'play', card, language, number=n)
+        extras = [item_list_schema(title, BASE + base, [(x['title'], x['url']) for x in ordered[:24]],
+                                   total_count=len(ordered), language=language)] if n == 1 else None
+        yield path, heading, description, body, extras
+
+
 def render_results(items, card, scope, language='zh'):
     if scope != 'timeline':
         return '<div class="grid">'+''.join(card(x) for x in items)+'</div>'

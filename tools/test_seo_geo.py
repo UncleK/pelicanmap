@@ -6,9 +6,9 @@ import unittest
 import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 
-from case_policy import is_case
+from case_policy import is_case, related_works
 from seo_geo import (
-    clean_meta_description, zh_specimen_description, en_specimen_description,
+    clean_meta_description, zh_specimen_description, en_specimen_description, specimen_title,
     GLAMA_MCP_URL, MCP_REGISTRY_NAME,
 )
 
@@ -19,6 +19,32 @@ NS = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9', 'x': 'http://www.w3.or
 
 
 class SeoGeoUnitTests(unittest.TestCase):
+    def test_metadata_for_shared_notes_and_multiple_runs(self):
+        record = dict(title='Single SVG test', model='Particle-1', date='2026-10',
+                      notes='Shared source note.', formatLabel='SVG', author='Source A')
+        runs = [dict(record, caseNumber=i) for i in [1, 2]]
+        for language, describe in [('zh', zh_specimen_description), ('en', en_specimen_description)]:
+            self.assertNotEqual(specimen_title(runs[0], language), specimen_title(runs[1], language))
+            self.assertNotEqual(describe(runs[0]), describe(runs[1]))
+            for value in [specimen_title(runs[0], language), describe(runs[0])]:
+                self.assertIn('Particle-1', value)
+                self.assertIn('#1', value)
+            self.assertIn('2026-10', describe(runs[0]))
+            self.assertNotIn('2026-10-01', describe(runs[0]))
+            self.assertEqual(specimen_title(dict(runs[0], referenceOnly=True), language), record['title'])
+
+    def test_related_works_link_both_neighbors_and_keep_references_separate(self):
+        rows = [dict(id=str(i), date='2026-10', source='community', format='svg',
+                     model='A' if i in (1, 5) else 'B') for i in range(7)]
+        rows.extend([dict(rows[0], id='4a', referenceOnly=True), dict(rows[0], id='4b', caseVisible=False)])
+        related = related_works(rows[::-1])
+        self.assertEqual([r['id'] for r in related['5']], ['1', '4', '6'])
+        self.assertEqual(related['4a'], [])
+        for i in range(7):
+            keys = {r['id'] for r in related[str(i)]}
+            self.assertFalse(keys & {str(i), '4a', '4b'})
+            self.assertTrue({str(j) for j in (i-1, i+1) if 0 <= j < 7} <= keys)
+
     def test_clean_meta_description_removes_double_periods_and_truncates_cleanly(self):
         item = {'title': 'Claude 3.5', 'date': '2024-10-25', 'notes': '原帖发布的静态 SVG 作品。', 'formatLabel': '静态 SVG'}
         zh = zh_specimen_description(item)
@@ -81,7 +107,12 @@ class SeoGeoRenderedTests(unittest.TestCase):
         self.assertEqual(counts['sitemaps/en-specimens.xml'], cases_count)
         self.assertEqual(counts['sitemaps/zh-specimens.xml'], cases_count)
         self.assertGreater(counts['sitemaps/core.xml'], 100)
-        self.assertLess(len(all_locs), 5000)
+        self.assertEqual(len(all_locs), len(set(all_locs)))
+        expected = {BASE + prefix + x['path'] for prefix in ('', '/en')
+                    for x in self.zh_catalog['items'] if is_case(x)}
+        self.assertEqual({loc for loc in all_locs if '/specimens/' in loc and not loc.endswith('/specimens/')}, expected)
+        for size in counts.values():
+            self.assertLessEqual(size, 50000)
 
         non_case_ids = {x['id'] for x in self.zh_catalog['items'] if not is_case(x)}
         for loc in all_locs:

@@ -51,16 +51,35 @@ class ModelChronologyTests(unittest.TestCase):
             if not reviewed_swe_addition_restoration(self,previous,current_additions[key]):self.assertEqual(current_additions[key],previous,key)
         newly_reviewed=set(current_additions)-set(previous_additions)
         self.assertEqual({x['id'] for x in CAT['items']},set(old)|newly_reviewed)
+        reviews=json.loads((ROOT/'site/case-reviews.json').read_text(encoding='utf8'))
+        from tihu_benchmark import load as tihu
+        from case_policy import is_derivative
+        migrated={row['id'] for row in tihu()['rows']}
+        self.assertEqual(len(migrated),90)
+        self.assertLessEqual(migrated,newly_reviewed)
+        duplicates={'zoo-gemini-exp-1206-animated-aa44b6ec','zoo-gemini-exp-1206-2c4a9bff',
+                    'zoo-gemini-2-5-flash-preview-05-20-animated-fe56ccbe','x-simon-gemini-exp1206-2024-12-06-d6d74cb1'}
+        corrections=duplicates | {'origin-gemini-exp-1206-svg-9bee0291','history-5b61866c-0-0',
+            'x-1865186263713849592-3be5f912','claude-opus-playable-coast-f678d85a',
+            'reddit-blaind0-pelicans-day-opus55-2026-09-24'}
+        self.assertLessEqual(corrections,old.keys())
+        repairs=json.loads((ROOT/'site/record-overrides.json').read_text(encoding='utf8'))
         for item in CAT['items']:
             if item['id'] in newly_reviewed:
                 raw=current_additions[item['id']]
+                reference=bool(raw.get('referenceOnly') or item['id'] in migrated)
+                self.assertEqual(bool(item.get('referenceOnly')),reference,item['id'])
+                if reference:
+                    self.assertFalse(item['caseVisible'] or item['timelineVisible'])
+                    self.assertIsNone(item['caseNumber'])
+                    self.assertEqual(item['caseRole'],'reference')
                 self.assertEqual(raw['unitType'],'single-model-output')
                 self.assertTrue(raw['ingestion']['sourceChecked'])
                 self.assertTrue(raw['ingestion']['imagesChecked'])
                 self.assertTrue(raw['ingestion']['evidence'])
                 self.assertEqual(len(raw['reviewedModelNames']),1)
                 for key in ['id','model','author','date','sourceUrl','media','rights']:
-                    repair=json.loads((ROOT/'site/record-overrides.json').read_text(encoding='utf8')).get(item['id'])
+                    repair=repairs.get(item['id'])
                     if repair and key in repair['fields']:
                         self.assertEqual(repair['sourceUrl'],raw['sourceUrl'])
                         self.assertEqual(item[key],repair['fields'][key])
@@ -72,6 +91,36 @@ class ModelChronologyTests(unittest.TestCase):
                     self.assertEqual(item[key],raw[key],(item['id'],key))
                 continue
             previous=old[item['id']]
+            if item['id'] in corrections:
+                # Reconcile the exact later source reviews against the historical
+                # snapshot. Every other archived field and attachment must survive.
+                ident=item['id']
+                review=reviews[ident]
+                self.assertEqual(review['sourceUrl'],previous['sourceUrl'])
+                self.assertTrue(review['evidence'])
+                expected=strip(previous)
+                expected.setdefault('originalMetadata',{k:previous.get(k) for k in
+                    ('title','model','author','date','sourceUrl','kind','format','thumbnail')})
+                expected.update(review['fields'])
+                expected['caseReview']={'policyVersion':review.get('policyVersion','2026-10-01-all-media-v2'),
+                                        'reason':review['reason'],'evidence':review['evidence']}
+                expected['caseRole']=review['role']
+                expected['caseVisible']=review['role']=='case'
+                expected['timelineVisible']=expected['caseVisible'] and not is_derivative(expected)
+                expected['duplicateIds']=[x['id'] for x in CAT['items'] if x.get('canonicalId')==ident]
+                self.assertTrue(all(m in expected['media'] for m in previous['media']))
+                if 'media' in review['fields']:
+                    animated=expected['media'][-1]
+                    original=ROOT/'public-site'/animated['src'].lstrip('/')
+                    self.assertEqual(hashlib.sha256(original.read_bytes()).hexdigest(),animated['sha256'])
+                    expected['motionPreview']={'type':'image','src':animated['src']}
+                if ident in duplicates:
+                    self.assertTrue(previous['caseVisible'])
+                    self.assertEqual(review['role'],'duplicate')
+                    self.assertIn(expected['canonicalId'],old)
+                    self.assertIsNone(item['caseNumber'])
+                self.assertEqual(strip(item),expected,ident)
+                continue
             if item['id'] in DIRECT_VIDEO_IDS:
                 for key,value in previous.items():
                     if key in {'modelTimeline','detailFrames','caseNumber'}:continue
@@ -111,12 +160,12 @@ class ModelChronologyTests(unittest.TestCase):
         for ident in DIRECT_VIDEO_IDS:
             self.assertTrue(old[ident]['caseVisible'] and old[ident]['timelineVisible'])
             self.assertFalse(current[ident]['caseVisible'] or current[ident]['timelineVisible'])
-        self.assertEqual(CAT['counts']['cases'],before['counts']['cases']-4+sum(bool(current[key].get('caseVisible')) for key in newly_reviewed))
-        from case_policy import is_derivative
+        self.assertEqual(CAT['counts']['cases'],before['counts']['cases']-len(DIRECT_VIDEO_IDS)-len(duplicates)+sum(bool(current[key].get('caseVisible')) for key in newly_reviewed))
         self.assertEqual(CAT['counts']['timeline'],sum(bool(x.get('caseVisible')) and not x.get('referenceOnly') and not is_derivative(x) for x in current.values()))
-        self.assertEqual(CAT['counts']['referenceRecords'],before['counts']['referenceRecords'])
+        self.assertEqual(CAT['counts']['referenceRecords'],before['counts']['referenceRecords']+
+            sum(bool(current_additions[key].get('referenceOnly') or key in migrated) for key in newly_reviewed))
         for key,previous in old.items():
-            if key in DIRECT_VIDEO_IDS:
+            if key in DIRECT_VIDEO_IDS or key in corrections:
                 continue  # Original facts and exact user-requested role checked above.
             self.assertEqual(current[key].get('caseVisible'),previous.get('caseVisible'),key)
             if not reviewed_derivative_classification_change(self,previous,current[key],'timelineVisible') and not reviewed_all_classic_timeline_change(self,previous,current[key],'timelineVisible'):

@@ -135,7 +135,9 @@ def pages(items, language='zh'):
         mistaken = next((x for x in rows if species(x) not in {'pelican', 'not identified'} and x.get('localPng')), None)
         reps = ((sample(perfect, t('满分样本（上游 reward = 1）', 'Perfect upstream reward = 1')) if perfect else '<p>'+t('无满分样本', 'No perfect-reward sample')+'</p>')+(sample(mistaken, t('盲评未称为鹈鹕的样本', 'Sample not called a pelican by the blind caption')) if mistaken else '<p>'+t('无可显示误认代表图', 'No viewable misidentified representative')+'</p>'))
         detail = header(model, disclaimer)+f'<p>{t("样本量", "Rows")}: {len(rows)} · {t("可显示图像", "Viewable images")}: {values["rendered"]} · {t("上游平均 reward", "Upstream mean reward")}: {values["reward"]:.6f}</p><h2>'+t('上游盲评物种词分布', 'Species words in upstream blind captions')+'</h2><p>'+E(distribution)+'</p><p class="small">'+t('按原始 caption 中物种词匹配；不是本站重新判图。多物种词单列，缺失或未识别仍计分母。原始描述见样本字段。', 'Matches species words in original captions; no new image judging. Multiple labels and missing/unidentified captions remain in the denominator. Original captions are retained below.')+'</p><div class="benchmark-representatives">'+reps+'</div><details class="batch-model"><summary>'+t('展开全部样本', 'Expand all samples')+f' ({len(rows)})</summary><div class="benchmark-samples">'+''.join(sample(x) for x in rows)+'</div></details><p><a href="'+local('/tags/benchmark/')+'">← '+t('返回评分对照', 'Back to scoring reference')+'</a></p>'
-        yield model_path(model), model, description, detail
+        summary = t(f'OpenEnv 鹈鹕评测中 {model} 的 {len(rows)} 条记录，含 {values["rendered"]} 张可显示图像。评分来自上游评判模型。',
+                    f'OpenEnv pelican results for {model} with {len(rows)} records and {values["rendered"]} viewable images. Scores come from the upstream judge.')
+        yield model_path(model), model, summary, detail
 
     coverage = [x for x in data['rows'] if x['config'] == 'coverage']
     desc = t('题面覆盖样本单列，不进入七模型主对照；来源未给出的模型、提供商和运行编号保持为空。', 'Prompt-coverage samples stay outside the seven-model comparison. Model, provider and run fields absent from the source remain null.')

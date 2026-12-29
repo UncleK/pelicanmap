@@ -89,14 +89,10 @@ class SiteCache:
                 return found.group(1)
         return self.date
 
-    def prepare_details(self, items, language):
-        by_id = {x['id']: x for x in items}
-        hashes = {key: fingerprint(value) for key, value in by_id.items()}
-        groups = {}
-        for item in items:
-            if item.get('referenceOnly') or item.get('caseVisible') is not False:
-                groups.setdefault((bool(item.get('referenceOnly')), item['source'], item['format']), []).append(item['id'])
-        self.contexts[language] = (by_id, hashes, groups)
+    def prepare_details(self, items, language, recommendations=None):
+        from case_policy import related_works
+        hashes = {item['id']: fingerprint(item) for item in items}
+        self.contexts[language] = (hashes, recommendations if recommendations is not None else related_works(items))
 
     def collection_version(self, items):
         key=tuple(id(x) for x in items)
@@ -113,15 +109,14 @@ class SiteCache:
         return self.rows.get('page:'+path,{}).get('date',self.date)
 
     def detail(self, item, language):
-        by_id, hashes, groups = self.contexts[language]
+        hashes, recommendations = self.contexts[language]
         referenced = set()
         for key in RELATIONS:
             referenced.update(item.get(key, []))
         for key in ('canonicalId', 'parentId', 'representativeOf'):
             if item.get(key):
                 referenced.add(item[key])
-        related = groups.get((bool(item.get('referenceOnly')), item['source'], item['format']), [])
-        related = [key for key in related[:4] if key != item['id']][:3]
+        related = [x['id'] for x in recommendations[item['id']]]
         referenced.update(related)
         media = []
         for value in [item.get('thumbnail'), *[m['src'] for m in item['media']]]:
@@ -131,7 +126,7 @@ class SiteCache:
                     raise ValueError('Unsafe local presentation media path')
                 if path.is_file():
                     media.append([value, sha256_file(path)])
-        digest = fingerprint([self.code, hashes[item['id']],
+        digest = fingerprint([self.code, hashes[item['id']], related,
             sorted((key, hashes.get(key)) for key in referenced), media])
         key = 'detail:'+language+':'+item['id']
         outputs = [self.output/item['path'].lstrip('/')/'index.html', self.output/item['markdown'].lstrip('/')]

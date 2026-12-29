@@ -8,6 +8,15 @@ ROOT = Path(__file__).resolve().parents[1]
 USER_REMOVED = 'x-keth-space-bunny-alpha-animation-2026-09-30'
 
 @lru_cache(maxsize=1)
+def _published_numbers():
+    """The October curation predates stable numbering. Pin the subsequent release."""
+    source=ROOT/'pelican-archive/research/2026-12-28-1500-daily/catalog-before.json'
+    content=source.read_bytes()
+    if hashlib.sha256(content).hexdigest()!='0c382fdc440b425dcdc2585b4c5fb5d27d7dd2caeee1782fd58a54e2c0d5fb40':
+        raise AssertionError('Published numbering baseline changed')
+    return {x['id']:x['caseNumber'] for x in json.loads(content)['items']}
+
+@lru_cache(maxsize=1)
 def _all_classic_timeline_review():
     batch=ROOT/'pelican-archive/research/2026-10-26-all-classic-timeline'
     review=json.loads((batch/'review.json').read_text(encoding='utf8'))
@@ -26,7 +35,8 @@ def reviewed_all_classic_timeline_change(test, previous, current, key):
     test.assertFalse(is_derivative(current))
     test.assertTrue(current['timelineVisible'])
     baseline=by_id[current['id']]
-    for field in ['id','title','model','date','author','sourceUrl','media','thumbnail','rights','caseNumber','representativeOf','modelRunGroup']:
+    test.assertEqual(current['caseNumber'],_published_numbers()[current['id']])
+    for field in ['id','title','model','date','author','sourceUrl','media','thumbnail','rights','representativeOf','modelRunGroup']:
         test.assertEqual(current.get(field),baseline.get(field),(current['id'],field))
     return True
 
@@ -45,7 +55,8 @@ def reviewed_derivative_classification_change(test, previous, current, key):
     if key not in allowed:
         return False
     baseline=next(x for x in json.loads((batch/'catalog-before.json').read_text(encoding='utf8'))['items'] if x['id']==ident)
-    for field in ['id','title','model','date','author','sourceUrl','media','thumbnail','rights','caseNumber']:
+    test.assertEqual(current['caseNumber'],_published_numbers()[ident])
+    for field in ['id','title','model','date','author','sourceUrl','media','thumbnail','rights']:
         test.assertEqual(current.get(field),baseline.get(field),(ident,field))
     test.assertTrue(current['caseVisible'])
     test.assertFalse(current['timelineVisible'])

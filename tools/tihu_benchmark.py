@@ -51,9 +51,10 @@ def page(by_id, language, data, runs):
     collection = data['id']
     rows = data['rows']
     assert all(by_id[row['id']].get('referenceOnly') for row in rows if row.get('localPreview'))
-    title = t('Tihu · 鹈鹕 SVG 专项评测', 'Tihu · Pelican SVG benchmark')
-    description = t('按模型与档位集中查看 Tihu 公开测试样本；不计入常规馆藏或时间线。',
-                    'Browse Tihu source samples by model and effort; excluded from the main collection and timeline.')
+    date = data['runDate']
+    title = t('Tihu · 鹈鹕 SVG 专项评测', 'Tihu · Pelican SVG benchmark') + ' · ' + date
+    description = t(f'查看 Tihu 于 {date} 测试的 {len(rows)} 个鹈鹕 SVG 样本，按模型和档位分组，不计入常规馆藏或时间线。',
+                    f'Explore {len(rows)} Tihu pelican SVG samples from {date} by model and effort, excluded from the main collection and timeline.')
     groups = {}
     for row in rows:
         groups.setdefault(row['model'], []).append(row)

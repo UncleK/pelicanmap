@@ -8,6 +8,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 from case_policy import apply_case_policy, is_case, in_timeline
 from card_metadata import apply_card_metadata
+from experiment_batches import case_counts
 from tihu_benchmark import load, pages, record_details, PATH
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -43,6 +44,9 @@ class TihuCoreTests(unittest.TestCase):
                                    reviews={key: value for key, value in reviews.items() if key not in ids})
         old={x['id']:x for x in controls}
         result=apply_case_policy(BEFORE['items'],ROOT/'pelican-web',reviews=reviews)
+        baseline, migrated = case_counts(controls), case_counts(result)
+        for key, delta in [('cases', -90), ('timeline', -90), ('records', 0), ('referenceRecords', 90)]:
+            self.assertEqual(migrated[key], baseline[key] + delta, key)
         apply_card_metadata(result,BEFORE)
         self.assertEqual(len(result),len(old))
         for item in result:
@@ -59,12 +63,15 @@ class TihuCoreTests(unittest.TestCase):
             self.assertIn('Open Tihu Benchmark',record_details(item,'en'))
 
     def test_grouped_source_cards_keep_effort_run_score_and_old_links(self):
-        items=apply_case_policy(BEFORE['items'],ROOT/'pelican-web')
+        items=json.loads((ROOT/'public-site/data/catalog.json').read_text(encoding='utf8'))['items']
         for lang in ['zh','en']:
             local=[dict(item,path=('/en'+item['path']) if lang=='en' else item['path']) for item in items]
             with patch('tihu_benchmark.collections',return_value=['tihu-2026-11-01']):
                 path,title,description,body=next(pages(local,lang))
             self.assertEqual(path,PATH)
+            self.assertIn(load()['runDate'],title)
+            self.assertIn(load()['runDate'],description)
+            self.assertIn('90',description)
             soup=BeautifulSoup(body,'html.parser')
             self.assertEqual(len(soup.select('.batch-model')),10)
             self.assertEqual(len(soup.select('[data-batch-sample]')),90)
@@ -91,9 +98,11 @@ class TihuCoreTests(unittest.TestCase):
 
     def test_benchmark_generator_includes_new_and_existing_collections(self):
         from benchmark_reference import pages as benchmark_pages
-        items=apply_case_policy(BEFORE['items'],ROOT/'pelican-web')
-        with patch('tihu_benchmark.collections',return_value=['tihu-2026-11-01']):
-            rendered=list(benchmark_pages(items,'en'))
+        items=json.loads((ROOT/'public-site/en/data/catalog.json').read_text(encoding='utf8'))['items']
+        rendered=list(benchmark_pages(items,'en'))
+        runs=[row for row in rendered if row[0].startswith('/collections/tihu-')]
+        for column in (1,2):
+            self.assertEqual(len({row[column] for row in runs}),len(runs))
         paths=[row[0] for row in rendered]
         for path in [PATH,'/collections/openenv-2026-07-29/','/collections/pelicanbenchmark-2026-09-28/']:
             self.assertEqual(paths.count(path),1)
@@ -103,11 +112,9 @@ class TihuRenderedTests(unittest.TestCase):
     def test_real_four_language_pages_and_current_stats(self):
         root=ROOT/'public-site'
         data=json.loads((root/'data/catalog.json').read_text(encoding='utf8'))
-        self.assertEqual(data['counts']['cases'],BEFORE['counts']['cases']-90)
-        self.assertEqual(data['counts']['timeline'],BEFORE['counts']['timeline']-90)
-        self.assertEqual(data['counts']['records'],BEFORE['counts']['records'])
+        for key,value in case_counts(data['items']).items():
+            self.assertEqual(data['counts'][key],value,key)
         self.assertEqual(data['counts']['benchmarkCollections'],3)
-        self.assertEqual(data['counts']['referenceRecords'],BEFORE['counts']['referenceRecords']+90)
         for prefix in ['', 'en/', 'ru/', 'pt-BR/']:
             index=BeautifulSoup((root/prefix/'tags/benchmark/index.html').read_text(encoding='utf8'),'html.parser')
             self.assertEqual(len(index.select('[data-benchmark-collection]')),3)
