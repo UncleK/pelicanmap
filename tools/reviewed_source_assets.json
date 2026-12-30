@@ -48107,5 +48107,341 @@
         "model": "Sonnet 5.6"
       }
     ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/longyun001/pelican-ride-benchmark/169086b5c66814665d17ba2382e2b844956298b5/rides/moon/index.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/static/rides-origin/rides/moon/index.html",
+    "sha256": "87252f871ecd9b32556b0c1d9668b3716f084037135fb5442581aefa0915e20c",
+    "bytes": 770259,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/longyun001/pelican-ride-benchmark/blob/169086b5c66814665d17ba2382e2b844956298b5/rides/moon/index.html",
+        "model": "gpt-6.3astra"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/longyun001/pelican-ride-benchmark/169086b5c66814665d17ba2382e2b844956298b5/rides/gpt/index.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/static/rides-origin/rides/gpt/index.html",
+    "sha256": "c4de3a46df3d2ca1a4227b52e1d90f6a1aa7947b572f623de9c1bd520f20f819",
+    "bytes": 4766,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/longyun001/pelican-ride-benchmark/blob/169086b5c66814665d17ba2382e2b844956298b5/rides/gpt/index.html",
+        "model": "gpt6.2a"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/longyun001/pelican-ride-benchmark/169086b5c66814665d17ba2382e2b844956298b5/rides/kimi/index.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/static/rides-origin/rides/kimi/index.html",
+    "sha256": "5afa59c96abf3bd2e870f106559887a6fd851ea6a319e9fd3b9355e6c70a1d6c",
+    "bytes": 48840,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/longyun001/pelican-ride-benchmark/blob/169086b5c66814665d17ba2382e2b844956298b5/rides/kimi/index.html",
+        "model": "kim3.1p"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/longyun001/pelican-ride-benchmark/169086b5c66814665d17ba2382e2b844956298b5/rides/glm/index.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/static/rides-origin/rides/glm/index.html",
+    "sha256": "90ad7e6e1ac93f6aa0608854430c3d726f4db26817db9114927858017b885cb8",
+    "bytes": 38862,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/longyun001/pelican-ride-benchmark/blob/169086b5c66814665d17ba2382e2b844956298b5/rides/glm/index.html",
+        "model": "glm5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/longyun001/pelican-ride-benchmark/169086b5c66814665d17ba2382e2b844956298b5/rides/ds/index.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/static/rides-origin/rides/ds/index.html",
+    "sha256": "58bd4a79035de05089c65290ab67dbaab9a105f9deba4b8a855288a1eea6deb0",
+    "bytes": 51973,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/longyun001/pelican-ride-benchmark/blob/169086b5c66814665d17ba2382e2b844956298b5/rides/ds/index.html",
+        "model": "ds4.1f"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/longyun001/pelican-ride-benchmark/169086b5c66814665d17ba2382e2b844956298b5/rides/g4h/index.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/static/rides-origin/rides/g4h/index.html",
+    "sha256": "c235b2b218b8030ef4f23911fb7abb9b619d4ac8e2de5f0634825dbcab7c3039",
+    "bytes": 87599,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/longyun001/pelican-ride-benchmark/blob/169086b5c66814665d17ba2382e2b844956298b5/rides/g4h/index.html",
+        "model": "g4h"
+      }
+    ]
+  },
+  {
+    "url": "https://gist.githubusercontent.com/ChrisLou-bioinfo/249bd13dd605174c771403b2b1387649/raw/1d88c8516c73bd42d195790cd00100b0abd7b3a1/pelican-TensorFold-987a.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/play/pelican-TensorFold-987a.html",
+    "sha256": "567f54c689e059397b39ca1032e199bd4dbaf1c559c4dfb46dfec59b2efdd571",
+    "bytes": 23689,
+    "bindings": [
+      {
+        "sourceUrl": "https://gist.github.com/ChrisLou-bioinfo/249bd13dd605174c771403b2b1387649#file-pelican-tensorfold-987a-html",
+        "model": "GLM-5.3-Flash"
+      }
+    ]
+  },
+  {
+    "url": "https://gist.githubusercontent.com/ChrisLou-bioinfo/249bd13dd605174c771403b2b1387649/raw/4192420da902ef85422413143df60938f9e36c90/pelican-kindlingai-12fc.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/play/pelican-kindlingai-12fc.html",
+    "sha256": "5cbb6ceeaad3ff0c138c001e216d2947af1026f1f5436cbdb0051916e399ec6c",
+    "bytes": 24320,
+    "bindings": [
+      {
+        "sourceUrl": "https://gist.github.com/ChrisLou-bioinfo/249bd13dd605174c771403b2b1387649#file-pelican-kindlingai-12fc-html",
+        "model": "GLM-5.3-Flash"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/f76f97227f6b19266b5e9ce82a9856f43931ceff/world/pelican-postman/html/Gemini-4-Carbon-High-Antigravity.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/play/Gemini-4-Carbon-High-Antigravity.html",
+    "bytes": 317822,
+    "sha256": "ad2d21284ca4ec7a2e1f487ece3c52c48a055657bf3d94a44f5e156466c0b5c7",
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/f76f97227f6b19266b5e9ce82a9856f43931ceff/world/pelican-postman/html/Gemini-4-Carbon-High-Antigravity.html",
+        "model": "Gemini 4 Carbon"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/f76f97227f6b19266b5e9ce82a9856f43931ceff/world/pelican-postman/html/Claude-Sonnet-5.6-Max-ClaudeCode.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/play/Claude-Sonnet-5.6-Max-ClaudeCode.html",
+    "bytes": 26033,
+    "sha256": "eeb7965388f4ab32bce0daeee0513a996e3b8d098849354e7c1967dbfc4e4edc",
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/f76f97227f6b19266b5e9ce82a9856f43931ceff/world/pelican-postman/html/Claude-Sonnet-5.6-Max-ClaudeCode.html",
+        "model": "Claude Sonnet 5.6"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/f76f97227f6b19266b5e9ce82a9856f43931ceff/world/pelican-postman/html/GPT-6.3-Community-22.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/play/GPT-6.3-Community-22.html",
+    "bytes": 1129463,
+    "sha256": "8ef2010c9832d54a436f21b9da0aa93e879973077c0ebe18a46ddaea6d6952b6",
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/f76f97227f6b19266b5e9ce82a9856f43931ceff/world/pelican-postman/html/GPT-6.3-Community-22.html",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/niaonao/pelecanus/f76f97227f6b19266b5e9ce82a9856f43931ceff/world/pelican-postman/html/DeepSeek-V4.1-Flash-1214-High-Workbuddy.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/play/DeepSeek-V4.1-Flash-1214-High-Workbuddy.html",
+    "bytes": 277978,
+    "sha256": "0cd4700d5665a243a7b2893064b7ca7d6c63573134f78bebb988a61524c89d4f",
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/niaonao/pelecanus/blob/f76f97227f6b19266b5e9ce82a9856f43931ceff/world/pelican-postman/html/DeepSeek-V4.1-Flash-1214-High-Workbuddy.html",
+        "model": "DeepSeek V4.1 Flash 1214"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/QoYbtgr07IHLjyf1mxB7SQ.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/motion/QoYbtgr07IHLjyf1mxB7SQ.html",
+    "sha256": "233e9fe2a5d60d3e4149c1400a975f6c05c3240325d3efde88e54c630d0dbc06",
+    "bytes": 16404,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/QoYbtgr07IHLjyf1mxB7SQ",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/3pAFEK5nEoVQ9P1fQtGlUA.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/motion/3pAFEK5nEoVQ9P1fQtGlUA.html",
+    "sha256": "55da3cbfeca51b48d8345652c0b78265b4e503ba73107aa8a5fa233a92d1a236",
+    "bytes": 8754,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/3pAFEK5nEoVQ9P1fQtGlUA",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/pWpdybAmWUHbPOdMMr5rtw.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/motion/pWpdybAmWUHbPOdMMr5rtw.html",
+    "sha256": "52c51389494c9de7585761698ed99bb481c15eb1e3ffa2ef9f0c80d52c23e125",
+    "bytes": 24353,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/pWpdybAmWUHbPOdMMr5rtw",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/-hXAJifhodXCrA1RXJ0z9g.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/motion/-hXAJifhodXCrA1RXJ0z9g.html",
+    "sha256": "a55ec9a9b613369e4a9b1dcd66fe31e13156e9199d1e3d4ae35f195878c9a55a",
+    "bytes": 16068,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/-hXAJifhodXCrA1RXJ0z9g",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/j1NY26dNjU74SzwJgpZmtA.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/motion/j1NY26dNjU74SzwJgpZmtA.html",
+    "sha256": "87c2065d663ab4fd4809fdecfa928d0f8e73a6c4348e2186cd1476cfd3272802",
+    "bytes": 32969,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/j1NY26dNjU74SzwJgpZmtA",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/OB6kkYUUu_1KDl5-OtNdVg.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/motion/OB6kkYUUu_1KDl5-OtNdVg.html",
+    "sha256": "85b7f19c279c3bade41104702e84be47111c334ed051d653c49500d56fa65fa5",
+    "bytes": 30842,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/OB6kkYUUu_1KDl5-OtNdVg",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/Ug1B-KSzLK9Boj00WxKpgg.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/motion/Ug1B-KSzLK9Boj00WxKpgg.html",
+    "sha256": "96dd9e8b28979ec6825669e12ff3bb33fdfbb9ecd70b2d848e05c0c3512a5494",
+    "bytes": 92020,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/Ug1B-KSzLK9Boj00WxKpgg",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/sLWtisO59OZGJy35ctd19w.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/motion/sLWtisO59OZGJy35ctd19w.html",
+    "sha256": "3036079739d776a3e8f0754340050e2771c40c7e05141ec42133dc726871bd3e",
+    "bytes": 20073,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/sLWtisO59OZGJy35ctd19w",
+        "model": "Claude Opus 5.6"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/CxliPleMsJzMQRdCVL_S7w.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/motion/CxliPleMsJzMQRdCVL_S7w.html",
+    "sha256": "314d86bd362ee65bc8156ec6c224168489523d3b4eb0fa708ccc4f898b244d99",
+    "bytes": 9768,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/CxliPleMsJzMQRdCVL_S7w",
+        "model": "Claude Sonnet 5.6"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/AaSADk1LsHlbI13CuqnqdQ.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/motion/AaSADk1LsHlbI13CuqnqdQ.html",
+    "sha256": "ae67e8ba1ac72ac3d5dfe412214ac1cbff21fe1110ec568a351e230e684de8cb",
+    "bytes": 10573,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/AaSADk1LsHlbI13CuqnqdQ",
+        "model": "Claude Opus 5.6"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/hB5yo80EowbnGduSxA7ppA.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/motion/hB5yo80EowbnGduSxA7ppA.html",
+    "sha256": "a5e8e832dc3ab450579273a9d6ec8d9afdd6f18ddd1d4aad62e276367b502897",
+    "bytes": 103873,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/hB5yo80EowbnGduSxA7ppA",
+        "model": "DeepSeek-V4.1-Flash"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/GavmMRSoA5T6W--LvFq1ow.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/motion/GavmMRSoA5T6W--LvFq1ow.html",
+    "sha256": "b815bc9b020095a3072922ba740d038f52bd34576a83d77913b8df590f4c15ba",
+    "bytes": 11440,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/GavmMRSoA5T6W--LvFq1ow",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/BkP5wB8DHjW6VC4Rc1QoCg.html",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/motion/BkP5wB8DHjW6VC4Rc1QoCg.html",
+    "sha256": "8712133ce30ce31262e2bb6f8ff655de64db75320031f55739a5579cf0f6f7ce",
+    "bytes": 21515,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/BkP5wB8DHjW6VC4Rc1QoCg",
+        "model": "Muse Glimmer 1.5 30B"
+      }
+    ]
+  },
+  {
+    "url": "https://app.09v3xjvs.dollardeploy.app/",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/verda/index.html",
+    "bytes": 7024,
+    "sha256": "0371c026ef8711b0d8da2ea2844fbab3747edc33eb2a2604d2210d98082f7a7a",
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/huksley_/status/2137926451718390224",
+        "model": "GLM 5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2137961002969006080/vid/avc1/1920x1080/telnR8qdxezyfU_9.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/2137961040621265231-0.mp4",
+    "bytes": 3097420,
+    "sha256": "af1c33f756abec6cb21312670a567806e2105cce00c95ba6aa78b644ca8332b8",
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/shynecoll/status/2137961040621265231",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2137820121020448768/vid/avc1/1920x1080/tEPQuuq-C_ncNzpY.mp4?tag=29",
+    "path": "pelican-archive/research/2026-12-30-1500-daily/2137820381608349951-0.mp4",
+    "bytes": 33169101,
+    "sha256": "cd5d316077c3b085d3cffbb0138828420bf3ab656997ff29611ff73077dc88ca",
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/ipxnase/status/2137820381608349951",
+        "model": "Claude"
+      }
+    ]
   }
 ]

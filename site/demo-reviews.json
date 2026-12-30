@@ -444,5 +444,170 @@
       "Pressed Space, Enter and P. Camera moved behind Barnaby and the ride-along indicator appeared."
     ],
     "safety": "Offline Chromium with only archived resources. 10 successful requests, no unexpected requests or uncaught page errors. Original absolute references to jsDelivr Three.js and Google Fonts retained. Local evidence includes dependency copies."
+  },
+  "github-longyun001-coast-moon-2026-12-30": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-longyun001-coast-moon-2026-12-30/rides/moon/",
+    "controls": {
+      "zh": "选择第二个运镜按钮切换镜头，再选第一个返回。",
+      "en": "Select the second camera button to change the view, then the first to return."
+    },
+    "reviewedAt": "2026-12-30",
+    "sourceUrl": "https://github.com/longyun001/pelican-ride-benchmark/blob/169086b5c66814665d17ba2382e2b844956298b5/rides/moon/index.html",
+    "sourceSha256": "87252f871ecd9b32556b0c1d9668b3716f084037135fb5442581aefa0915e20c",
+    "license": "Three.js MIT. No separate license stated for the work.",
+    "verifiedActions": [
+      "Switched to 环绕 and verified the camera selection."
+    ],
+    "safety": "Source pinned by Git blob, offline Chromium, archived local scripts only, no unexpected requests or page errors. Camera switch tested."
+  },
+  "github-longyun001-coast-gpt-2026-12-21": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-longyun001-coast-gpt-2026-12-21/rides/gpt/",
+    "controls": {
+      "zh": "选择第二个运镜按钮切换镜头，再选第一个返回。",
+      "en": "Select the second camera button to change the view, then the first to return."
+    },
+    "reviewedAt": "2026-12-30",
+    "sourceUrl": "https://github.com/longyun001/pelican-ride-benchmark/blob/169086b5c66814665d17ba2382e2b844956298b5/rides/gpt/index.html",
+    "sourceSha256": "c4de3a46df3d2ca1a4227b52e1d90f6a1aa7947b572f623de9c1bd520f20f819",
+    "license": "Three.js MIT. No separate license stated for the work.",
+    "verifiedActions": [
+      "Switched to 环绕运镜 and verified the camera selection."
+    ],
+    "safety": "Source pinned by Git blob, offline Chromium, archived local scripts only, no unexpected requests or page errors. Camera switch tested."
+  },
+  "github-longyun001-coast-kimi-2026-12-21": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-longyun001-coast-kimi-2026-12-21/rides/kimi/",
+    "controls": {
+      "zh": "选择第二个运镜按钮切换镜头，再选第一个返回。",
+      "en": "Select the second camera button to change the view, then the first to return."
+    },
+    "reviewedAt": "2026-12-30",
+    "sourceUrl": "https://github.com/longyun001/pelican-ride-benchmark/blob/169086b5c66814665d17ba2382e2b844956298b5/rides/kimi/index.html",
+    "sourceSha256": "5afa59c96abf3bd2e870f106559887a6fd851ea6a319e9fd3b9355e6c70a1d6c",
+    "license": "Three.js MIT. No separate license stated for the work.",
+    "verifiedActions": [
+      "Switched to 02\n侧面巡航 and verified the camera selection."
+    ],
+    "safety": "Source pinned by Git blob, offline Chromium, archived local scripts only, no unexpected requests or page errors. Camera switch tested."
+  },
+  "github-longyun001-coast-glm-2026-12-21": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-longyun001-coast-glm-2026-12-21/rides/glm/",
+    "controls": {
+      "zh": "选择第二个运镜按钮切换镜头，再选第一个返回。",
+      "en": "Select the second camera button to change the view, then the first to return."
+    },
+    "reviewedAt": "2026-12-30",
+    "sourceUrl": "https://github.com/longyun001/pelican-ride-benchmark/blob/169086b5c66814665d17ba2382e2b844956298b5/rides/glm/index.html",
+    "sourceSha256": "90ad7e6e1ac93f6aa0608854430c3d726f4db26817db9114927858017b885cb8",
+    "license": "Three.js MIT. No separate license stated for the work.",
+    "verifiedActions": [
+      "Switched to 2侧面平移 and verified the camera selection."
+    ],
+    "safety": "Source pinned by Git blob, offline Chromium, archived local scripts only, no unexpected requests or page errors. Camera switch tested."
+  },
+  "github-longyun001-coast-ds-2026-12-21": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-longyun001-coast-ds-2026-12-21/rides/ds/",
+    "controls": {
+      "zh": "选择第二个运镜按钮切换镜头，再选第一个返回。",
+      "en": "Select the second camera button to change the view, then the first to return."
+    },
+    "reviewedAt": "2026-12-30",
+    "sourceUrl": "https://github.com/longyun001/pelican-ride-benchmark/blob/169086b5c66814665d17ba2382e2b844956298b5/rides/ds/index.html",
+    "sourceSha256": "58bd4a79035de05089c65290ab67dbaab9a105f9deba4b8a855288a1eea6deb0",
+    "license": "Three.js MIT. No separate license stated for the work.",
+    "verifiedActions": [
+      "Switched to 侧面滑轨 and verified the camera selection."
+    ],
+    "safety": "Source pinned by Git blob, offline Chromium, archived local scripts only, no unexpected requests or page errors. Camera switch tested."
+  },
+  "github-longyun001-coast-g4h-2026-12-21": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-longyun001-coast-g4h-2026-12-21/rides/g4h/",
+    "controls": {
+      "zh": "选择第二个运镜按钮切换镜头，再选第一个返回。",
+      "en": "Select the second camera button to change the view, then the first to return."
+    },
+    "reviewedAt": "2026-12-30",
+    "sourceUrl": "https://github.com/longyun001/pelican-ride-benchmark/blob/169086b5c66814665d17ba2382e2b844956298b5/rides/g4h/index.html",
+    "sourceSha256": "c235b2b218b8030ef4f23911fb7abb9b619d4ac8e2de5f0634825dbcab7c3039",
+    "license": "Three.js MIT. No separate license stated for the work.",
+    "verifiedActions": [
+      "Switched to 低角度仰拍\n2 and verified the camera selection."
+    ],
+    "safety": "Source pinned by Git blob, offline Chromium, archived local scripts only, no unexpected requests or page errors. Camera switch tested."
+  },
+  "github-niaonao-community-discussion-15-2026-12-24": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-community-discussion-15-2026-12-24/",
+    "controls": {
+      "zh": "点击接管按钮，用 WASD 骑行。",
+      "en": "Use the ride control to take over and steer with WASD."
+    },
+    "reviewedAt": "2026-12-30",
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/f76f97227f6b19266b5e9ce82a9856f43931ceff/world/pelican-postman/html/Gemini-4-Carbon-High-Antigravity.html",
+    "sourceSha256": "ad2d21284ca4ec7a2e1f487ece3c52c48a055657bf3d94a44f5e156466c0b5c7",
+    "license": "Apache 2.0 repository. Three.js MIT.",
+    "verifiedActions": [
+      "Use the ride control to take over and steer with WASD."
+    ],
+    "safety": "Offline Chrome, only archived requests allowed. No runtime errors. Distinct frames and controls tested. Three.js pinned CDN retained where applicable."
+  },
+  "github-niaonao-pelican-postman-claude-sonnet-5-6-max-claudecode-2026-12-26": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-pelican-postman-claude-sonnet-5-6-max-claudecode-2026-12-26/",
+    "controls": {
+      "zh": "按 1 切换机位，WASD 接管骑行。",
+      "en": "Press 1 for a hero shot or WASD to ride."
+    },
+    "reviewedAt": "2026-12-30",
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/f76f97227f6b19266b5e9ce82a9856f43931ceff/world/pelican-postman/html/Claude-Sonnet-5.6-Max-ClaudeCode.html",
+    "sourceSha256": "eeb7965388f4ab32bce0daeee0513a996e3b8d098849354e7c1967dbfc4e4edc",
+    "license": "Apache 2.0 repository. Three.js MIT.",
+    "verifiedActions": [
+      "Press 1 for a hero shot or WASD to ride."
+    ],
+    "safety": "Offline Chrome, only archived requests allowed. No runtime errors. Distinct frames and controls tested. Three.js pinned CDN retained where applicable."
+  },
+  "github-niaonao-community-discussion-22-2026-12-28": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-community-discussion-22-2026-12-28/",
+    "controls": {
+      "zh": "按 E 接管或交还巡航，WASD 控制方向。",
+      "en": "Press E to switch to manual riding and steer with WASD."
+    },
+    "reviewedAt": "2026-12-30",
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/f76f97227f6b19266b5e9ce82a9856f43931ceff/world/pelican-postman/html/GPT-6.3-Community-22.html",
+    "sourceSha256": "8ef2010c9832d54a436f21b9da0aa93e879973077c0ebe18a46ddaea6d6952b6",
+    "license": "Apache 2.0 repository. Three.js MIT.",
+    "verifiedActions": [
+      "Press E to switch to manual riding and steer with WASD."
+    ],
+    "safety": "Offline Chrome, only archived requests allowed. No runtime errors. Distinct frames and controls tested. Three.js pinned CDN retained where applicable."
+  },
+  "github-niaonao-community-discussion-17-2026-12-24": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/github-niaonao-community-discussion-17-2026-12-24/",
+    "controls": {
+      "zh": "按 F 接管，使用 WASD 或方向键骑行。",
+      "en": "Press F to switch from Auto Ride to Manual Ride, then use WASD or arrows."
+    },
+    "reviewedAt": "2026-12-30",
+    "sourceUrl": "https://github.com/niaonao/pelecanus/blob/f76f97227f6b19266b5e9ce82a9856f43931ceff/world/pelican-postman/html/DeepSeek-V4.1-Flash-1214-High-Workbuddy.html",
+    "sourceSha256": "0cd4700d5665a243a7b2893064b7ca7d6c63573134f78bebb988a61524c89d4f",
+    "license": "Apache 2.0 repository. Three.js MIT.",
+    "verifiedActions": [
+      "Press F to switch from Auto Ride to Manual Ride, then use WASD or arrows."
+    ],
+    "safety": "Offline Chrome, only archived requests allowed. No runtime errors. Distinct frames and controls tested. Three.js pinned CDN retained where applicable."
+  },
+  "x-huksley-glm54-peli-salt-road-2026-12-29": {
+    "demoUrl": "https://pelicanmap-demos.aveniqa.com/demos/x-huksley-glm54-peli-salt-road-2026-12-29/",
+    "controls": {
+      "zh": "点击 Set off 开始，按住 ↑ 蹬车，X 跳跃，空格键按铃。",
+      "en": "Choose Set off, hold ↑ to pedal, X to hop and Space to ring the bell."
+    },
+    "reviewedAt": "2026-12-30",
+    "sourceUrl": "https://x.com/huksley_/status/2137926451718390224",
+    "sourceSha256": "0371c026ef8711b0d8da2ea2844fbab3747edc33eb2a2604d2210d98082f7a7a",
+    "license": "Credit to Ruslan (@huksley_). No explicit open-source license.",
+    "verifiedActions": [
+      "Set off, held ArrowUp until speed reached 27 km/h, pressed X."
+    ],
+    "safety": "Isolated Edge full playback only seven archived requests, no errors. ES modules, scoped local progress storage, synthesized effects, optional local postcard download on user action. No remote API or third-party dependencies."
   }
 }
