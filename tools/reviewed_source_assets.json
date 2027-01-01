@@ -48911,5 +48911,737 @@
         "model": "Grok 4.7"
       }
     ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/GeqLFPnGMrmozjhFDhfH5Q.svg",
+    "bytes": 38506,
+    "sha256": "4abac6875ab34c92c76a8cfc4a7dd025b992c79c39f785b0c4f044698a11cd04",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/static/GeqLFPnGMrmozjhFDhfH5Q.svg",
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/GeqLFPnGMrmozjhFDhfH5Q",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/9pA9HHwgPyNM1TxmWxQ0Lg.svg",
+    "bytes": 5612,
+    "sha256": "9cf13eff6c499500eac0d40f3f56afb4a3cdec7e648b325ecaaefa55d7508d8f",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/static/9pA9HHwgPyNM1TxmWxQ0Lg.svg",
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/9pA9HHwgPyNM1TxmWxQ0Lg",
+        "model": "DeepSeek V4 Pro"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/709M0HOJ6eMGs-NPnw5pYQ.svg",
+    "bytes": 7315,
+    "sha256": "ea1ca9127f102821cd122051e6d76fbe01e3e959a926128ed26e65fc2a1c3ce2",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/static/709M0HOJ6eMGs-NPnw5pYQ.svg",
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/709M0HOJ6eMGs-NPnw5pYQ",
+        "model": "Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-APEX"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/wqeChQscccwlumgGKp0a3Q.svg",
+    "bytes": 10134,
+    "sha256": "6601e518397c540524e3bfa9c7ffd950676a828decabc303834f3d798d9dbc4f",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/static/wqeChQscccwlumgGKp0a3Q.svg",
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/wqeChQscccwlumgGKp0a3Q",
+        "model": "Ornith-1.5"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mb-bird/pelican/f953abd7b0d86950a37aedbedd2b134ed8934c8b/public/svgs/gemini-carbon-medium.svg",
+    "bytes": 37997,
+    "sha256": "614c78e67284ed75da8976a322a64b193615bb9551a7786516d35793d81a8820",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/static/gemini-carbon-medium.svg",
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/mb-bird/pelican/blob/f953abd7b0d86950a37aedbedd2b134ed8934c8b/public/svgs/gemini-carbon-medium.svg",
+        "model": "Gemini Carbon"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/julianbarthel6246-ux/dsh-gih-plugins/d11234518364a94c84bf424b457a7b908734a482/examples/showcase/pelican-bicycle/baseline.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/play/11/examples/showcase/pelican-bicycle/baseline.html",
+    "sha256": "e8e6413ab9eb11d2d3f5faf67095be11c36606dfc7df62adc2c9218d8826d28e",
+    "bytes": 45728,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/julianbarthel6246-ux/dsh-gih-plugins/blob/d11234518364a94c84bf424b457a7b908734a482/examples/showcase/pelican-bicycle/baseline.html",
+        "model": "DeepSeek V4.1 Flash"
+      }
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/julianbarthel6246-ux/dsh-gih-plugins/d11234518364a94c84bf424b457a7b908734a482/examples/showcase/pelican-bicycle/with-gih.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/play/11/examples/showcase/pelican-bicycle/with-gih.html",
+    "sha256": "2fbdf01150fd4985af9d98865f279ccd19a46792ae182cae6e13d932d43cb06d",
+    "bytes": 68084,
+    "bindings": [
+      {
+        "sourceUrl": "https://github.com/julianbarthel6246-ux/dsh-gih-plugins/blob/d11234518364a94c84bf424b457a7b908734a482/examples/showcase/pelican-bicycle/with-gih.html",
+        "model": "DeepSeek V4.1 Flash"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/G9UsKmSEu0duPHleF4-5zw.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/G9UsKmSEu0duPHleF4-5zw.html",
+    "sha256": "7d2df68715579e19e8225afae076fd079d7fcdad1d18bad0085a63c5c2f30fe8",
+    "bytes": 24915,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/G9UsKmSEu0duPHleF4-5zw",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/5Zw3YTWoqPujS0HqbenB2A.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/5Zw3YTWoqPujS0HqbenB2A.html",
+    "sha256": "4e033031734e517e0aed325ae67f4dd2615a6ccfefde226f680f73094ca98ec2",
+    "bytes": 41262,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/5Zw3YTWoqPujS0HqbenB2A",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/T7Nx03-kXDNFUbBc6-79mA.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/T7Nx03-kXDNFUbBc6-79mA.html",
+    "sha256": "67a9aea2550c70825fc86d47f02947e187b235fae8923c864adaab378b29545c",
+    "bytes": 83638,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/T7Nx03-kXDNFUbBc6-79mA",
+        "model": "Gemini Helium"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/bCoUHl7SNqCyr7mYCgIxyg.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/bCoUHl7SNqCyr7mYCgIxyg.html",
+    "sha256": "970151d1be2366d5ab19dd1a61f546206d223a331372d0334c75b60ed11be9f5",
+    "bytes": 54250,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/bCoUHl7SNqCyr7mYCgIxyg",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/cspdHkRhjovp1HBUHWAk1w.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/cspdHkRhjovp1HBUHWAk1w.html",
+    "sha256": "ecf6d2038f14e2f40a8066676312e2f3d4087bad2ebf87305d0cf781c7f5a0f8",
+    "bytes": 53054,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/cspdHkRhjovp1HBUHWAk1w",
+        "model": "ClawsGO Titanium 1.5"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/Ex97qdI1OQYIy6bJRrPvfw.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/Ex97qdI1OQYIy6bJRrPvfw.html",
+    "sha256": "bb9d6925c0861a2972744a3ef8d6f08e6547bdd118af8ec56a98127430b5a5c9",
+    "bytes": 6390,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/Ex97qdI1OQYIy6bJRrPvfw",
+        "model": "GPT-6 Astra Pro"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/OBdurt0Rz02WiHP0Da6_Jw.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/OBdurt0Rz02WiHP0Da6_Jw.html",
+    "sha256": "a19cc85feb2f905fb385556b5191482f9dcac023b8a9f8ad579184883df44763",
+    "bytes": 65271,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/OBdurt0Rz02WiHP0Da6_Jw",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/C-3Xb3UoUVhJHxT-FD8L-A.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/C-3Xb3UoUVhJHxT-FD8L-A.html",
+    "sha256": "6498a31e2ef0c1b869b26d496373cc90b278df93143e5a902f47e7e8a76e6da1",
+    "bytes": 15251,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/C-3Xb3UoUVhJHxT-FD8L-A",
+        "model": "Claude Opus 5.5"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/6ilJWhf044hlxX1QwgFT-A.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/6ilJWhf044hlxX1QwgFT-A.html",
+    "sha256": "87e5c5bac345242a3e12bde4942d79ad2373c96ac781ec87c1e8cb5651f2d81f",
+    "bytes": 33516,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/6ilJWhf044hlxX1QwgFT-A",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/aAaISwZg6tyrW5v7kAj1_A.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/aAaISwZg6tyrW5v7kAj1_A.html",
+    "sha256": "53b506510f88ae6ec57d95e2fa54cc61b9167bee19cd976ffe09d6703c9aad5b",
+    "bytes": 22484,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/aAaISwZg6tyrW5v7kAj1_A",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/QTdUjztu-kyASJCOL4KQ3Q.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/QTdUjztu-kyASJCOL4KQ3Q.html",
+    "sha256": "c2cf98441df2741ab4748f890d5d28d17419d1567ba8c941bba6b8bfd26e6059",
+    "bytes": 9288,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/QTdUjztu-kyASJCOL4KQ3Q",
+        "model": "GPT-6.3 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/Pc3mItLA99kKGinV5yKb9A.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/Pc3mItLA99kKGinV5yKb9A.html",
+    "sha256": "d2becc0e60885dccf53151e07e7f66023030d4591eb6171ebe902192f5a4ced1",
+    "bytes": 12776,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/Pc3mItLA99kKGinV5yKb9A",
+        "model": "DeepSeek-V4.1-Flash"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/TjJgUD3KAjpMMM8azsVSxA.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/TjJgUD3KAjpMMM8azsVSxA.html",
+    "sha256": "47275c929ce032904bc1468bb73f7fbecb0043c1f1a7c3a90e747ad8b6fb47ff",
+    "bytes": 14967,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/TjJgUD3KAjpMMM8azsVSxA",
+        "model": "GPT-6 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/lxh3OMZ8pFccH6_t3-9xxA.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/lxh3OMZ8pFccH6_t3-9xxA.html",
+    "sha256": "bca376dd0693bd74935333b199c73a2e2499e42b5f9847cbe210efdd2a4d427e",
+    "bytes": 15961,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/lxh3OMZ8pFccH6_t3-9xxA",
+        "model": "Qwen4-35B-A3B (Thinking on)"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/w0AVl8ePSshLgB0oFnfE5w.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/w0AVl8ePSshLgB0oFnfE5w.html",
+    "sha256": "9c4327900184e983e597ab1fe74becb765325de9e1f0cb56f75a2e554305bcf4",
+    "bytes": 8013,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/w0AVl8ePSshLgB0oFnfE5w",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/9nIqN2ktS380z304525QTA.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/9nIqN2ktS380z304525QTA.html",
+    "sha256": "4d30c778c9b7451d55862585a6640f8513ad53affcc9338ca32917ec80ae2f0b",
+    "bytes": 16509,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/9nIqN2ktS380z304525QTA",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/TzAuhmYFtthmKgOrxXlxeA.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/TzAuhmYFtthmKgOrxXlxeA.html",
+    "sha256": "3f6ce8c37327ce67d197bcb86ea16def05b64c218c750577a89f145a162ad828",
+    "bytes": 15554,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/TzAuhmYFtthmKgOrxXlxeA",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/M-FOjBTcJp5k1av1xeolxw.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/M-FOjBTcJp5k1av1xeolxw.html",
+    "sha256": "5187ca8c58cc9ea3b3b7b7c7ec1e13236bbc07bfa63fb41d11840784ffc746f2",
+    "bytes": 11473,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/M-FOjBTcJp5k1av1xeolxw",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/H8JodIlYQ3FgX2f8SUiJMA.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/H8JodIlYQ3FgX2f8SUiJMA.html",
+    "sha256": "a898b9e184271cdb5893a1938328e79cb6cc1f47ad42bb8feb654ccbcd279825",
+    "bytes": 9278,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/H8JodIlYQ3FgX2f8SUiJMA",
+        "model": "Qwen4-35B-A3B"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/QU_qPpF18_znqtP-l9pNQw.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/QU_qPpF18_znqtP-l9pNQw.html",
+    "sha256": "73e8b2afe5212c93cf17873b1d07384b5697655bed85e8f934caba180bdd47c3",
+    "bytes": 57170,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/QU_qPpF18_znqtP-l9pNQw",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/WqX_VypP9pOC3iYMbFOf9g.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/WqX_VypP9pOC3iYMbFOf9g.html",
+    "sha256": "b1e6ad4e6daca9707cae7066ef6854e8e862a5716ca9ddf9adc753d1634b3d9d",
+    "bytes": 6549,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/WqX_VypP9pOC3iYMbFOf9g",
+        "model": "GPT-6.2 Sol"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/FZpDpXJwUAem5WHJyGaRiA.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/FZpDpXJwUAem5WHJyGaRiA.html",
+    "sha256": "843952383fe5928b08851818c0c2d86a440db55296630724a947b203e208b728",
+    "bytes": 6896,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/FZpDpXJwUAem5WHJyGaRiA",
+        "model": "Gemma (Thinking on)"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/h_ipJxYWwod3CfHCTaErFg.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/h_ipJxYWwod3CfHCTaErFg.html",
+    "sha256": "bc0a99eacbde36d1259472593228f9edbb7a51806a5aafd1823bdda4ba3fd49f",
+    "bytes": 8548,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/h_ipJxYWwod3CfHCTaErFg",
+        "model": "Inkling 2 Mini"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/O5pjiTYH7HHLcFmdSUrHPQ.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/O5pjiTYH7HHLcFmdSUrHPQ.html",
+    "sha256": "cd10f7f862654f13f7f586d576bf6547dca592468b7103a8fb1addaba2ec657f",
+    "bytes": 19360,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/O5pjiTYH7HHLcFmdSUrHPQ",
+        "model": "Inkling 2 Mini"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/FqLRTRpFXW77jjBbhdfsxw.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/FqLRTRpFXW77jjBbhdfsxw.html",
+    "sha256": "b74c1b0e2c1a76d81f793798217d6fd66c3d854cafb8eecf70d271392435354a",
+    "bytes": 29563,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/FqLRTRpFXW77jjBbhdfsxw",
+        "model": "Claude Sonnet 5.6"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/--BiQAh7bedpljT1uz_24A.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/--BiQAh7bedpljT1uz_24A.html",
+    "sha256": "e81cb46e1ab82008ac50b902a83ebf418c1419d27be31da11fca1de108759c01",
+    "bytes": 37685,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/--BiQAh7bedpljT1uz_24A",
+        "model": "Inkling 2 Mini"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/Xd-qrvJyoCbAJLrwnpjLgw.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/Xd-qrvJyoCbAJLrwnpjLgw.html",
+    "sha256": "385912cf103c66a555558f89c061a61069eebf264e9603081f310e9c0796eb48",
+    "bytes": 18382,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/Xd-qrvJyoCbAJLrwnpjLgw",
+        "model": "Inkling 2 Mini"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/-fDf2Z9ZqGYx6pOu2djyZg.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/-fDf2Z9ZqGYx6pOu2djyZg.html",
+    "sha256": "376690fe9e17c09ab1368aaa2dc5fbcbe72f785db29fb13b571099f3dedbc51c",
+    "bytes": 14723,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/-fDf2Z9ZqGYx6pOu2djyZg",
+        "model": "Inkling 2 Mini"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/CFnHzeT7RwWrJD2WDa6G-A.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/CFnHzeT7RwWrJD2WDa6G-A.html",
+    "sha256": "cd374009c0c4f78072d78d396a11c2bac799c3d58daaebdf77b251850521a353",
+    "bytes": 9527,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/CFnHzeT7RwWrJD2WDa6G-A",
+        "model": "Inkling 2 Mini"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/X83CdvV8rUAAaIjq8l_8hA.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/X83CdvV8rUAAaIjq8l_8hA.html",
+    "sha256": "6531c306841023a05184fef18fb34851523ad724fab3fdb4c8c6f6c409e7b1a0",
+    "bytes": 7404,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/X83CdvV8rUAAaIjq8l_8hA",
+        "model": "Inkling 2 Mini"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/XGzVcWZkgXWnRecSRCNpYQ.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/XGzVcWZkgXWnRecSRCNpYQ.html",
+    "sha256": "e8de6694c239598db35c1c0365bea66ef302ee9ec5c9893009423d87a7d35339",
+    "bytes": 7443,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/XGzVcWZkgXWnRecSRCNpYQ",
+        "model": "Qwen3.8-27B (Thinking off)"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/mYeV3WTibX4niEyboJTYyg.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/mYeV3WTibX4niEyboJTYyg.html",
+    "sha256": "54f29f3265ec7881b5711cb35240fb864ab1f272348a1672c72f5f730ceeaceb",
+    "bytes": 8814,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/mYeV3WTibX4niEyboJTYyg",
+        "model": "Qwen3.8-27B"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/PQtzK-ss_wh-Z3iusU39dw.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/PQtzK-ss_wh-Z3iusU39dw.html",
+    "sha256": "9d9e9f8ce1c34d228e9593bd110c5ed618ef36a30be035201a8c1e745d19c589",
+    "bytes": 15833,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/PQtzK-ss_wh-Z3iusU39dw",
+        "model": "Qwen3.8-27B"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/vQY1vq056heXFARAOfn3TA.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/vQY1vq056heXFARAOfn3TA.html",
+    "sha256": "7ad598bb949a842ec6d4f9461e0bbe8409ea754cba4a58ea263485c6b02d845a",
+    "bytes": 15903,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/vQY1vq056heXFARAOfn3TA",
+        "model": "Qwen3.8-27B"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/m-QOGQ9UzPQ6bB3NNyWqjg.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/m-QOGQ9UzPQ6bB3NNyWqjg.html",
+    "sha256": "a6319ac57457376a37bc306681474ed89a1f124801d5d060a7e0200988769f19",
+    "bytes": 16652,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/m-QOGQ9UzPQ6bB3NNyWqjg",
+        "model": "Inkling 2 Mini"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/qdA7rOdZ_5HMks6f375-jQ.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/qdA7rOdZ_5HMks6f375-jQ.html",
+    "sha256": "aac264a39d4c669d0d5cc98db4482d826369ad58271fc2f03d18d9160177e2ab",
+    "bytes": 18812,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/qdA7rOdZ_5HMks6f375-jQ",
+        "model": "GLM-5.4"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/xPXEnFRxi5F_QNYx_Ul9aA.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/xPXEnFRxi5F_QNYx_Ul9aA.html",
+    "sha256": "791c90235ce50fb414e88f1f295733067a9e4b9e2db8feb5e9432f8ad1d84c45",
+    "bytes": 25666,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/xPXEnFRxi5F_QNYx_Ul9aA",
+        "model": "Kimi K3.1 Pro"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/VmFAqdUvuSZlqynpRkLB6w.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/VmFAqdUvuSZlqynpRkLB6w.html",
+    "sha256": "106a1a7547c03b7ce538e7f457024996da42dbb80a4194fa4ad44d48e575b85b",
+    "bytes": 60031,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/VmFAqdUvuSZlqynpRkLB6w",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/xPuhkjWlcV8AFXuSbDIEgA.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/xPuhkjWlcV8AFXuSbDIEgA.html",
+    "sha256": "4424402c65200c347f8a80ecf1f1285c7aa1370cf442e90ff466c59f98111b25",
+    "bytes": 47961,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/xPuhkjWlcV8AFXuSbDIEgA",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/eME9bk-b3kus5WIt_5QQxA.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/eME9bk-b3kus5WIt_5QQxA.html",
+    "sha256": "6aa59cf34276c895205fced10d33873be0a1826196449d700b52f4d88ec12831",
+    "bytes": 13127,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/eME9bk-b3kus5WIt_5QQxA",
+        "model": "Qwen3.8-Flash-Next"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/YUWnVEBJQar5mLvQ7c7cbQ.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/YUWnVEBJQar5mLvQ7c7cbQ.html",
+    "sha256": "fd511ed92414f1c4d2b8d456a69e2c6fa9d5bc60851e495093b406d644612ba4",
+    "bytes": 25668,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/YUWnVEBJQar5mLvQ7c7cbQ",
+        "model": "Inkling 2 Mini"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/R9nZnM0Ii3J-IuOKy1oluw.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/R9nZnM0Ii3J-IuOKy1oluw.html",
+    "sha256": "e7c84a27b4b8a5c1f70dfeba874fb78d0fb04670b1a960004ef5a4bd052e6d61",
+    "bytes": 23566,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/R9nZnM0Ii3J-IuOKy1oluw",
+        "model": "Claude Fable 5.2"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/i12UdOYzH4qOH-eLZdOf6g.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/i12UdOYzH4qOH-eLZdOf6g.html",
+    "sha256": "eb1b5ec7bbd67882ef67ca78a284d60ab17198f996e9eaebdbb011e96292b152",
+    "bytes": 44800,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/i12UdOYzH4qOH-eLZdOf6g",
+        "model": "GPT-6.2 Astra"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/6yaiH6mhUjrHHCNRyupO_Q.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/6yaiH6mhUjrHHCNRyupO_Q.html",
+    "sha256": "733b041471ee7f1ae2a675fc515e264b17ba128c10159d4e21cc2dede2cda3b9",
+    "bytes": 91057,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/6yaiH6mhUjrHHCNRyupO_Q",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/vzh0AjmmCMzR-9A44Qv6ug.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/vzh0AjmmCMzR-9A44Qv6ug.html",
+    "sha256": "915983dc8efd183e6f65351e635287990aa3b52959b4f23008fec386bf3ea23f",
+    "bytes": 15763,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/vzh0AjmmCMzR-9A44Qv6ug",
+        "model": "Hy4"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/GWgZW0LJEk9PuJkKMfT7gw.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/GWgZW0LJEk9PuJkKMfT7gw.html",
+    "sha256": "3935ff21cd93afdb4201d7f0fc361e1bb978c2544ec86959cbea3b97ad843e04",
+    "bytes": 46738,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/GWgZW0LJEk9PuJkKMfT7gw",
+        "model": "Gemini 4 Neon"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/Ew7G14RKyrnwPatd7ueOPQ.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/Ew7G14RKyrnwPatd7ueOPQ.html",
+    "sha256": "78e4d8f27b8c901f93a944983d00f97f01410fdb351ae36e0a26d3a483a09def",
+    "bytes": 13154,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/Ew7G14RKyrnwPatd7ueOPQ",
+        "model": "GPT-6.2 Sol"
+      }
+    ]
+  },
+  {
+    "url": "https://works.pelicanbenchmark.com/sFk7dTRlZODxBltrB0qCVQ.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/motion/sFk7dTRlZODxBltrB0qCVQ.html",
+    "sha256": "52e5e210bf6dd3e78b85217a73d15027b0a2259e982586702fdc3e9a4f12c171",
+    "bytes": 37145,
+    "bindings": [
+      {
+        "sourceUrl": "https://pelicanbenchmark.com/results/sFk7dTRlZODxBltrB0qCVQ",
+        "model": "GPT-6 Sol"
+      }
+    ]
+  },
+  {
+    "url": "https://gist.githubusercontent.com/ltboy/51af9fbe6a15ccb65063f0f6fd6a273d/raw/dc064664ca790017b22ffb2b9766ea16d75c8d57/pelican_claude.html",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/play/ltboy/pelican_claude.html",
+    "sha256": "9cc2dbad14a604b4de1cd683cfe7864a49c19f0dd6511b0f8a0d15e7cb3a9a90",
+    "bytes": 19137,
+    "bindings": [
+      {
+        "sourceUrl": "https://gist.github.com/ltboy/51af9fbe6a15ccb65063f0f6fd6a273d",
+        "model": "Claude"
+      }
+    ]
+  },
+  {
+    "url": "https://pbs.twimg.com/media/Ha5ZmZbbcAAFNSJ.jpg?name=orig",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/2138745913069961399-0.jpg",
+    "bytes": 174588,
+    "sha256": "24063f3a51717689eb7f518a706b0caa98f301b09c016f79c1c363767bb007e3",
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/artillain/status/2138745913069961399",
+        "model": "DeepSeek V4.1"
+      }
+    ]
+  },
+  {
+    "url": "https://pbs.twimg.com/media/Ha21y6Ia8AAto1Q.jpg?name=orig",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/2138565294876688444-0.jpg",
+    "bytes": 68602,
+    "sha256": "a02fb4837bdae15d5e1d73327cd49c33f93cd87b5f575cca25da33dd30e57a3f",
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/fanfan1643/status/2138565294876688444",
+        "model": "Grok Bot"
+      }
+    ]
+  },
+  {
+    "url": "https://pbs.twimg.com/media/Ha5Z-RmbgAACbSC.png?name=orig",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/2138745913069961399-1.png",
+    "bytes": 72137,
+    "sha256": "8c5800ace95a687625faea2ede2b022c8c002a28b9f6a5a8fed57f88ba2eb748",
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/artillain/status/2138745913069961399",
+        "model": "DeepSeek V4 Flash"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2138849782416465920/vid/avc1/3840x2160/kBoG8pm-nOo5TwDj.mp4?tag=29",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/2138861486630130004-0.mp4",
+    "bytes": 66308417,
+    "sha256": "359822d1367698a687fdc0a1ebb4cc3219ed4b0884b7956c9403b5515dde9b3a",
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/chetaslua/status/2138861486630130004",
+        "model": "Grok 5"
+      }
+    ]
+  },
+  {
+    "url": "https://video.twimg.com/amplify_video/2138594263680143361/vid/avc1/1920x1080/kCFJYVC76dzxkExy.mp4?tag=29",
+    "path": "pelican-archive/research/2027-01-01-1500-daily/2138594443141816496-0.mp4",
+    "bytes": 146378261,
+    "sha256": "74f43a7b5b4b880b993465f185cc90cc85677736cb41a56a2d54720abcb9c2a8",
+    "bindings": [
+      {
+        "sourceUrl": "https://x.com/Skeromerbro/status/2138594443141816496",
+        "model": "Claude Opus"
+      }
+    ]
   }
 ]
