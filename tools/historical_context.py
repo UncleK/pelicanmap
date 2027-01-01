@@ -56,6 +56,7 @@ def historical_summary(language='zh'):
 
 
 def historical_hero(items, language='zh'):
+    from editorial_content import home_film
     item=next(x for x in items if x['id']==HISTORY_ID)
     assert not item['caseVisible'] and not item['timelineVisible'] and item['caseNumber'] is None
     e=lambda s:html.escape(str(s),quote=True)
@@ -64,4 +65,4 @@ def historical_hero(items, language='zh'):
     caption='A hand-drawn pelican. A real bicycle.' if en else '手绘鹈鹕，真实自行车。'
     title='Before AI, a pelican was already riding a bicycle' if en else 'AI 之前，鹈鹕已经骑上了车'
     media=item['media'][0]
-    return '<figure class="hero-figure" data-historical-hero><span class="plate-no">'+label+'</span><a class="hero-media" href="'+e(item['path'])+'" aria-label="'+e(title)+'"><img class="cover" src="'+e(item['thumbnail'])+'" alt="'+e(title)+'" width="960" height="720" fetchpriority="high"><video class="motion-layer" data-motion-kind="video" data-motion-src="'+e(media['src'])+'" poster="'+e(media['poster'])+'" autoplay muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></a><figcaption><span>1988 · '+caption+'</span><a href="'+e(item['path'])+'">'+('Discover the story ↗' if en else '看看这段故事 ↗')+'</a></figcaption></figure>'
+    return '<figure class="hero-figure" data-historical-hero><span class="plate-no">'+label+'</span><a class="hero-media" href="'+e(item['path'])+'" aria-label="'+e(title)+'"><img class="cover" src="'+e(item['thumbnail'])+'" alt="'+e(title)+'" width="960" height="720" fetchpriority="high"><video class="motion-layer" data-motion-kind="video" data-motion-src="'+e(media['src'])+'" poster="'+e(media['poster'])+'" autoplay muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></a><figcaption><span>1988 · '+caption+'</span><a href="'+e(item['path'])+'">'+('Discover the story ↗' if en else '看看这段故事 ↗')+'</a></figcaption>'+home_film(language)+'</figure>'

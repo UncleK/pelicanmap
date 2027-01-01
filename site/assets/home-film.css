@@ -1,12 +1,20 @@
-.home-film { margin: 20px 0 12px; }
-.film-link { display: inline-flex; align-items: center; gap: 14px; position: relative; text-decoration: none; color: inherit; }
-.film-link img { width: 96px; height: 54px; border-radius: 6px; }
-.film-link::before { content: "▶"; position: absolute; left: 8px; top: 50%; transform: translateY(-50%); background: #fff; color: #151515; font-size: 11px; border-radius: 50%; width: 26px; line-height: 26px; text-align: center; }
-.film-link b { font-size: 15px; }
-.film-link small { display: block; font: 11px monospace; margin-top: 5px; }
-.film-link:hover b { text-decoration: underline; text-underline-offset: 4px; }
-.home-film dialog { margin: auto; padding: 0; border: none; overflow: visible; background: #000; width: min(94vw, 145vh, 1440px); }
-.home-film dialog::backdrop { background: rgba(5,8,12,.91); }
-.home-film video { display: block; width: 100%; aspect-ratio: 16/9; }
-.home-film button { position: absolute; right: 0; bottom: 100%; background: transparent; color: white; font: 32px/44px sans-serif; border: none; width: 44px; cursor: pointer; }
-body:has(.home-film dialog[open]) { overflow: hidden; }
+.film-stage > video.motion-layer { opacity: 1; pointer-events: auto; }
+.film-stage > button {
+  position: absolute; z-index: 2; top: 50%; transform: translateY(-50%);
+  width: 40px; height: 40px; padding: 0; border-radius: 50%;
+  border: 1px solid #ffffff70; background: #101d19a6; color: white;
+  font: 32px/34px Arial, sans-serif; cursor: pointer;
+}
+.film-stage > button:first-of-type { left: 10px; }
+.film-stage > button:last-of-type { right: 10px; }
+.film-stage > button:hover, .film-stage > button:focus-visible { background: #15493a; }
+.film-stage > button:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+.hero-figure:has(.film-stage) figcaption a { flex-shrink: 0; }
+@media (max-width: 720px) {
+  .hero-figure .film-stage .cover { height: auto; aspect-ratio: 16 / 11; }
+  .hero-figure:has(.film-stage) .plate-no { top: 17px; left: 20px; font-size: 9px; padding: 0 5px; }
+  .hero-figure:has(.film-stage) figcaption { flex-wrap: wrap; gap: 4px 8px; }
+}
+@media (max-width: 720px) {
+  .hero-figure .floating-motion { position: static; margin: 12px 0 0; transform: none; box-shadow: none; }
+}

@@ -40,21 +40,22 @@ CSV_FIELDS = ['id','kind','title','model','author','date','datePrecision','dateB
 
 
 def home_film(lang):
-    watch, close = {
-        'zh': ('观看短片', '关闭播放器'),
-        'en': ('Watch the film', 'Close player'),
-        'ru': ('Смотреть фильм', 'Закрыть плеер'),
-        'pt-BR': ('Assistir ao curta', 'Fechar player'),
+    prev, next_label, open_label = {
+        'zh': ('上一部短片', '下一部短片', '打开原片'),
+        'en': ('Previous film', 'Next film', 'Open film'),
+        'ru': ('Предыдущий фильм', 'Следующий фильм', 'Открыть фильм'),
+        'pt-BR': ('Filme anterior', 'Próximo filme', 'Abrir filme'),
     }[lang]
     return f"""<div class="home-film">
-<a href="/assets/one-wheel-en-2027.mp4" class="film-link"><img src="/assets/one-wheel-en-2027.webp" width="96" height="54" alt=""><span><b>{watch} · One Wheel</b><small>PELICANMAP 2027　/　EN　/　0:34</small></span></a>
-<dialog aria-label="One Wheel"><button type="button" aria-label="{close}">×</button><video controls playsinline preload="none" aria-label="One Wheel · EN"></video></dialog>
+<button type="button" aria-label="{prev}" hidden>‹</button>
+<button type="button" aria-label="{next_label}" hidden>›</button>
+<a href="/assets/one-wheel-en-2027.mp4" aria-label="{open_label}">One Wheel · 2027 ↗</a>
 </div>"""
 
 
 def home_social(language='zh'):
     label = '在 X 关注 @Kedashu' if language == 'zh' else 'Follow @Kedashu on X'
-    style = '<link rel="stylesheet" href="/assets/home-social.css?v=20261015-1"><link rel="stylesheet" href="/assets/home-film.css?v=1"><script defer src="/assets/home-film.js?v=1"></script>'
+    style = '<link rel="stylesheet" href="/assets/home-social.css?v=20261015-1"><link rel="stylesheet" href="/assets/home-film.css?v=2"><script defer src="/assets/home-film.js?v=2"></script>'
     link = f'''<a class="home-x-link" href="https://x.com/Kedashu" target="_blank" rel="me noopener noreferrer" aria-label="{label}" title="X · @Kedashu"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26L22.827 21.75H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231L18.244 2.25Zm-1.161 17.52h1.833L7.084 4.126H5.117Z"/></svg></a>'''
     return style, link
 
