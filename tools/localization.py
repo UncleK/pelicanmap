@@ -176,6 +176,9 @@ def shared_head(text,path,lang,version):
 def localized_html(text,path,lang,version,counts=None):
     from seo_geo import clean_meta_description
     soup=BeautifulSoup(text,'html.parser')
+    if path == '/' and (film := soup.select_one('.home-film')):
+        from editorial_content import home_film
+        film.replace_with(BeautifulSoup(home_film(lang), 'html.parser'))
     soup.html['lang']=LOCALES[lang]['tag']
     editorial=LOCALES[lang].get('editorial',{}).get(path.strip('/'))
     if editorial:
