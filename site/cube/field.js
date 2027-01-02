@@ -6,35 +6,44 @@ import {gpu} from './gpu.js';
 
 const sheets=[];
 export async function openSheet(specs,refresh){
-  const sheet=async (filename,scale)=>{
+  const stage=document.getElementById('stage');
+  const original=specs.rows.map(r=>r.rect.slice());
+  let level=0;
+  const sheet=async (filename,tier)=>{
     const image=new Image();
+    image.fetchPriority=level?'low':'high';
     image.src='/data/atlas/'+filename;
     await image.decode();
     if(!image.naturalWidth)throw Error('Unable to decode the atlas');
-    const prior=sheets[0];
+    if(tier<=level)return;
+    const [width,height]=specs.sheetSize||[image.naturalWidth*(tier===2?2:1),image.naturalHeight*(tier===2?2:1)];
+    const scale=[image.naturalWidth/width,image.naturalHeight/height];
+    specs.rows.forEach((row,i)=>{
+      for(let j=0;j<4;j++)row.rect[j]=original[i][j]*scale[j%2];
+    });
     sheets[0]=image;
-    for(const row of specs.rows){
-      if(!prior)row.rect=row.rect.map(n=>n*scale);
-      else for(let j=0;j<4;j++)row.rect[j]*=image.naturalWidth/prior.naturalWidth;
-    }
     useSheet(image);
-    if(prior)refresh();
+    if(level)refresh();
+    level=tier;
+    stage.dataset.sheet=String(level);
   };
-  try{await sheet(specs.images.preview,.5)}
-  catch{await sheet(specs.images.sheet,1);return}
-  // The first camera pose needs only the small sheet. Defer the larger one,
-  // especially on metered connections. On demand, a failure leaves all IDs usable.
-  let requested=false;
-  const refine=()=>{
-    if(requested)return;
-    requested=true;
-    sheet(specs.images.sheet,1).catch(()=>{requested=false});
-  };
-  const stage=document.getElementById('stage');
-  stage.addEventListener('pointerdown',refine,{passive:true});
-  stage.addEventListener('wheel',refine,{passive:true});
-  if(!navigator.connection?.saveData&&!/2g/.test(navigator.connection?.effectiveType||''))
-    setTimeout(()=>{if(!stage.classList.contains('plane')||stage.dataset.mode!=='points')refine()},1700);
+  if(specs.first)await sheet(specs.first,1).catch(()=>{});
+  if(!level)await sheet(specs.images.preview,2).catch(()=>sheet(specs.images.sheet,3));
+  let busy=false;
+  // A short visit to a projection should not start a competing 3 MB download.
+  function refine(explicit=false){
+    if(level===3||busy||stage.dataset.mode==='points'||document.hidden)return;
+    if(!explicit&&(navigator.connection?.saveData||/2g/.test(navigator.connection?.effectiveType||'')))return;
+    busy=true;
+    const next=level===1?2:3;
+    sheet(next===2?specs.images.preview:specs.images.sheet,next).then(()=>{
+      if(next===2)setTimeout(()=>refine(explicit),1300);
+    }).catch(()=>{}).finally(()=>{busy=false});
+  }
+  stage.addEventListener('pointerdown',()=>refine(true),{passive:true});
+  stage.addEventListener('wheel',()=>refine(true),{passive:true});
+  document.addEventListener('visibilitychange',()=>refine());
+  return ()=>refine();
 }
 function random(i){
   i=Math.imul(i^(i>>>16),0x7feb352d);

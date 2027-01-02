@@ -5,6 +5,7 @@ files=['tools/ingestion.py','tools/build_public_site.py','tools/build_english.py
 files += ['tools/ingestion_docs.py','tools/site_identity.py','tools/public_atlas.py','tools/atlas_frames.mjs',
           'site/cube/template.html','site/atlas.json','tools/taxonomy_release.py','tools/collection_taxonomy.py']
 files += ['tools/release_retention.py']
+files += ['tools/atlas_previews.mjs','site/cube/model.js','site/cube/particles.js','site/cube/labels.js']
 files += ['tools/release_delta.py']
 files += ['tools/activate_incremental.py']
 files += ['tools/check_delta_release.py','tools/check_incremental_cache.py','tools/purge_incremental_cache.py']

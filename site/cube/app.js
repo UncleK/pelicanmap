@@ -1,7 +1,8 @@
 import {t,num,amount,changeLanguage,language} from './labels.js';
 import {restoreState,serialize,buildCube,setSlice,clearSlices,setYear,selectPool,letters,views,name,periodLabels,band,inPool} from './model.js';
 import {newCamera,angle,targets,nearest,homeView,halfPi,clamp,wireContext,projectScene,flatScene} from './scene.js';
-import {loadPoints,drawParticles,ready} from './particles.js';
+import {loadPoints,drawParticles,ready,projectionPreview,previewMatches} from './particles.js';
+import {entryData} from './entry.js';
 import {openSheet,fieldScene,mosaicScene,renderAtlas,pick,sharpen} from './field.js';
 import {$,el,control,tool,action,group,icon,offline,reduced,poster,startLive,stopLive} from './widgets.js';
 import {allowAutoplay,transport,startProjection} from './motion.js';
@@ -261,7 +262,20 @@ function createCell(cell){
   };
   return entry;
 }
-function openCell(entry,item){
+let requestId=0;
+async function openCell(entry,item){
+    if(seed.hydrate&&!seed.hydrated){
+      const ticket=++requestId;
+      pauseFlight();
+      notice.replaceChildren(el('span','loader'),document.createTextNode(t('loading')));
+      notice.hidden=false;
+      try{await seed.hydrate()}catch(err){
+        if(ticket===requestId)error(err,()=>openCell(entry,item));
+        return;
+      }
+      if(ticket!==requestId||!entry.el.isConnected)return;
+      notice.hidden=true;
+    }
     unhover();closeMenu();openGallery(entry.cell,state,specs,entry.el,(chosen,key)=>{
       state.chosen=chosen;
       render();
@@ -270,6 +284,8 @@ function openCell(entry,item){
 }
 function render(){
   if(!seed)return;
+  requestId++;
+  delete stage.dataset.quality;
   stopClocks();
   if(transition)cancelMotion();
   unhover();
@@ -307,6 +323,7 @@ function render(){
     notice.replaceChildren(el('span','',t('empty')+'  '),cube.scope.length?action('clear','reset',restart):action('collection','reset',full));
   }
   generation++;dirty=true;layout();
+  if(!particles)resumeImages();
 }
 function drawLabels(data,flat){
   const frag=document.createDocumentFragment();
@@ -467,26 +484,52 @@ function schedulePoints(delay=0){
   clearTimeout(pendingTimer);
   if(!isParticles())return;
   const id=++generation;
+  const entries=buttons,view=cube,activeSpecs=specs;
   stage.dataset.ready='loading';
   pendingTimer=setTimeout(async()=>{
-    if(!ready(!!specs.extra)&&cube.visible.length){
-      notice.replaceChildren(el('span','loader'),document.createTextNode(t('loading')));
-      notice.hidden=false;
-    }
-    try{
-      if(cube.visible.length)await loadPoints(specs);
-      if(id!==generation)return;
-      if(cube.visible.length)notice.hidden=true;
+    const paint=async preview=>{
       let start=performance.now();
-      for(const entry of buttons){
+      for(const entry of entries){
         if(id!==generation)return;
-        if(entry.canvas)drawParticles(entry.canvas,entry.cell,state,entry.pixelSize);
+        if(entry.canvas)drawParticles(entry.canvas,entry.cell,state,entry.pixelSize,preview?.get(entry.cell.key));
         if(performance.now()-start>14){
           await new Promise(resolve=>requestAnimationFrame(resolve));start=performance.now();
         }
       }
-      if(id===generation)stage.dataset.ready='true';
-    }catch(err){if(id===generation)error(err,schedulePoints.bind(null,0))}
+      if(id===generation){
+        stage.dataset.quality=preview?'preview':'full';
+        stage.dataset.ready='true';
+        if(view.visible.length)notice.hidden=true;
+      }
+    };
+    if(!view.visible.length){await paint();return}
+    let shown=false;
+    try{
+      if(!ready()){
+        const request=projectionPreview(activeSpecs,state);
+        if(!entries.some(e=>e.canvas?.dataset.render)){
+          notice.replaceChildren(el('span','loader'),document.createTextNode(t('loading')));
+          notice.hidden=false;
+        }
+        const preview=await request;
+        if(id!==generation)return;
+        if(!ready()&&preview&&entries.every(e=>!e.canvas||previewMatches(preview,e.cell))){
+          await paint(preview);
+          shown=true;
+          // Preserve the preview if a slow transfer fails. Superseded views
+          // never repaint the new canvas or start a redundant detail request.
+          await new Promise(resolve=>setTimeout(resolve,1250));
+          if(id!==generation)return;
+        }
+      }
+      const priority=shown?'low':'auto';
+      await Promise.all([seed.hydrate?.(priority),loadPoints(activeSpecs,priority)]);
+      if(id===generation)await paint();
+    }catch(err){
+      if(id!==generation)return;
+      if(!shown)error(err,schedulePoints.bind(null,0));
+      else stage.dataset.quality='preview';
+    }
   },delay);
 }
 function queueLayout(){if(!frame)frame=requestAnimationFrame(layout)}
@@ -505,7 +548,7 @@ function changeView(key,instant=false){
   unhover();closeMenu();cancelMotion();
   const old=state.view;
   const leaving={...camera};
-  if(key!=='free'&&state.points&&!ready(!!specs.extra))loadPoints(specs).catch(()=>{});
+  if(key!=='free'&&state.points&&!ready())projectionPreview(specs,{...state,view:key});
   if(key===old&&isFlat()){fit();return}
   const start=isFlat()?{...newCamera(),yaw:targets[old][0],pitch:targets[old][1]}:{...camera};
   const finish=()=>{
@@ -706,28 +749,25 @@ function familiesOf(rows){
   for(const row of rows)frequencies.set(row.family,(frequencies.get(row.family)||0)+1);
   return [...frequencies].sort(([a,x],[b,y])=>a==='Other'?1:b==='Other'?-1:y-x||a.localeCompare(b,'en'));
 }
+let imageTimer;
+function resumeImages(){
+  clearTimeout(imageTimer);
+  imageTimer=setTimeout(()=>{
+    if(!seed||isParticles())return;
+    seed.refine();
+    seed.hydrate?.('low').catch(()=>{});
+  },350);
+}
 async function boot(){
   try{
     const launch=$('exhibit');
-    const url=launch.dataset.index;
-    async function read(packed){
-      const options={credentials:'omit'};
-      if(AbortSignal.timeout)options.signal=AbortSignal.timeout(35000);
-      const res=await fetch(packed?url:url.replace('index.bin','index.json'),options);
-      if(!res.ok)throw Error('Missing atlas');
-      const bytes=await (packed?new Response(res.body.pipeThrough(new DecompressionStream('gzip'))):res).arrayBuffer();
-      if(globalThis.crypto?.subtle){
-        const hash=await crypto.subtle.digest('SHA-256',bytes);
-        const actual=Array.from(new Uint8Array(hash),x=>x.toString(16).padStart(2,'0')).join('').slice(0,12);
-        if(new URL(url,location.href).searchParams.get('v')!==actual)throw Error('Mismatched atlas index');
-      }
-      return JSON.parse(new TextDecoder().decode(bytes));
-    }
-    const data=typeof DecompressionStream==='function'?await read(true).catch(()=>read(false)):await read(false);
+    const data=await entryData(launch,()=>specs?.rows,()=>{
+      if(!isParticles()&&!isField()&&!isWall()&&!popOpen()&&!animating)render();
+      else queueLayout();
+    });
     if(data.schema!==1||!data.rows?.length||data.total!==data.rows.length||Number(launch.dataset.total)!==data.total)
       throw Error('The atlas does not match the published snapshot');
-    data.rows=data.rows.map(values=>{
-      const r=Object.fromEntries(data.fields.map((key,i)=>[key,values[i]]));
+    data.rows=data.rows.map(r=>{
       r.bank=0;r.year=r.date.slice(0,4);r.q=Math.ceil(Number(r.date.slice(5,7))/3);
       return r;
     });
@@ -738,7 +778,7 @@ async function boot(){
       const byYear=Object.fromEntries(data.years.map(y=>[y,familiesOf(list.filter(r=>r.year===y))]));
       data.sets[key]={families:familiesOf(list),byYear,total:list.length};
     }
-    await openSheet(data,queueLayout);
+    data.refine=await openSheet(data,queueLayout);
     seed=data;fit(false);render();
     document.documentElement.classList.add('atlas-ready');
     launch.setAttribute('aria-busy','false');

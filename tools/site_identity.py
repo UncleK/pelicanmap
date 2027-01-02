@@ -68,7 +68,8 @@ def assets(path,version):
     # The homepage UI, contact sheet and data index have independent cache keys.
     version=atlas_version(ROOT/'site/assets')
     info=json.loads((ROOT/'deploy-build/atlas-build.json').read_bytes())
-    return (pre+f'<link rel="preload" as="image" href="/data/atlas/{info["preview"]}">'
+    return (pre+f'<link rel="preload" as="fetch" crossorigin="anonymous" fetchpriority="high" href="/data/atlas/{info["quick"]}">'
+            f'<link rel="preload" as="image" fetchpriority="high" href="/data/atlas/{info["first"]}">'
             f'<link rel="stylesheet" href="/assets/atlas.css?v={version}">'
             f'<script defer src="/assets/atlas.js?v={version}"></script>')
 
@@ -79,6 +80,7 @@ def home(counts,items,lang,geo):
     if info['works']!=counts['cases']:raise ValueError('Stale atlas')
     # Include the UI digest in the cached page dependency as well as the head.
     view=atlas_html().replace('@@UI@@',atlas_version(ROOT/'site/assets')).replace('@@INDEX@@',info['version']).replace('@@WORKS@@',str(counts['cases'])).replace('@@NOSCRIPT@@',NOSCRIPT[i])
+    view=view.replace('@@QUICK@@',info['quick'])
     href=link('/',lang)
     totals=['件馆藏','works','работ','obras']
     title=HEADINGS[i]

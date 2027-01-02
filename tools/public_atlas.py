@@ -222,6 +222,32 @@ def settings(labels):
     return {key for members in groups.values() if len({level for level,_ in members})>1 for _,key in members}
 
 
+def progressive_files(folder, result, rows, sheet, version):
+    """Build small, edition-bound entry data alongside the lossless source bank."""
+    # Reuse the browser's grouping, alignment and color selection logic.
+    generator=Path(__file__).with_name('atlas_previews.mjs')
+    hashes=json.loads(subprocess.check_output(['node',str(generator),str(folder)],timeout=180))
+    if set(hashes)!={'front','side','top'}:
+        raise ValueError('Incomplete projection previews')
+    small=sheet.resize((sheet.width//4,sheet.height//4),Image.Resampling.LANCZOS)
+    buf=io.BytesIO()
+    small.save(buf,format='WEBP',quality=54,method=5)
+    payload=buf.getvalue()
+    write(folder/'first.webp',payload)
+    first='first.webp?v='+digest(payload)[:12]
+    # Keep all grouping keys and IDs. Resolve media and point offsets lazily.
+    deferred={'author','source','image','link','lite','grid','align','flip','byteStart'}
+    fields=[k for k in result['fields'] if k not in deferred]
+    quick={k:v for k,v in result.items() if k not in ('rows','fields')}
+    quick.update(version=version,projections=hashes,first=first,sheetSize=list(sheet.size),
+                 columns={key:[r[key] for r in rows] for key in fields})
+    data=encode(quick)
+    packed=gzip.compress(data,compresslevel=9,mtime=0)
+    write(folder/'quick.bin',packed)
+    return dict(quick='quick.bin?v='+digest(data)[:12],first=first,quickBytes=len(packed),
+                firstBytes=len(payload),projectionBytes={k:(folder/(k+'.bin')).stat().st_size for k in hashes})
+
+
 def overview(output,catalog=None):
     output=Path(output)
     if catalog is None:catalog=read(output/'data/catalog.json')
@@ -315,6 +341,7 @@ def overview(output,catalog=None):
         sourceFamilies=len({r['family'] for r in rows}-{'Other'}),byYear=Counter(w['date'][:4] for w in cases),
         byScope=Counter(r['scope'] for r in rows),byMethod=Counter(r['method'] for r in rows),
         samples=result['samples'],indexBytes=len(text),compressedIndex=len(compressed))
+    info.update(progressive_files(folder,result,rows,sheet,info['version']))
     write(ROOT/'deploy-build/atlas-build.json',info)
     return info
 

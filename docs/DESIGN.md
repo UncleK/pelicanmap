@@ -48,6 +48,8 @@ Sources pairs a scrollable repository directory with searchable articles. Stack 
 
 ## Maintenance
 
+The first 3D frame uses a small texture and a columnar navigation index. The viewer upgrades the same texture coordinates in place, preserving the camera and selections. The daily build generates one density preview per default projection using the same grouping and sampling functions as the browser. Each nonempty contour tile carries its work-number list and original reference edges. Never substitute a tile for a different slice or registration. The full point bank takes over when available. Failure of a higher tier must leave the last usable preview visible.
+
 Viewer source is in [site/cube](../site/cube). Run `npm run build:atlas` followed by `npm run check:atlas` after a source change. The site generator produces the public index and preview sheets from the same release as the catalog. Only a projection that needs contours fetches the contour bank. All six browse tables use a common edition identifier. The full catalog remains available under the public export URLs.
 
 For every UI change verify a mouse, keyboard and narrow touch layout in Chinese, English, Russian and Brazilian Portuguese. Check the About films, stable links, palette persistence, pause and resume, failed-media fallbacks, a long model label and a populated comparison cell. The public record text and original prompts keep their source language or existing archival translation.
