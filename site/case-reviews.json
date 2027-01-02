@@ -13542,5 +13542,200 @@
       "https://video.twimg.com/amplify_video/2125253014906916864/vid/avc1/1920x1080/O9-21lK_qOdtFtG7.mp4?tag=29"
     ],
     "reason": "The Tea Ride has a rider on a pelican, with no bicycle. Historical number 2207 retained as source context."
+  },
+  "nathanfennel-claude-opus-5-5-claude-app-low-2026-11-30": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-opus-5-5--claude-app--low.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-opus-5-5-2026-11-30"
+    }
+  },
+  "nathanfennel-claude-opus-5-5-claude-app-medium-2026-12-01": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-opus-5-5--claude-app--medium.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-opus-5-5-2026-12-01"
+    }
+  },
+  "nathanfennel-claude-opus-5-5-claude-app-high-2026-12-01": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-opus-5-5--claude-app--high.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-opus-5-5-2026-12-01"
+    }
+  },
+  "nathanfennel-claude-opus-5-5-claude-app-xhigh-2026-12-01": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-opus-5-5--claude-app--xhigh.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-opus-5-5-2026-12-01"
+    }
+  },
+  "nathanfennel-claude-opus-5-5-claude-app-max-2026-11-30": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-opus-5-5--claude-app--max.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-opus-5-5-2026-11-30"
+    }
+  },
+  "nathanfennel-claude-sonnet-5-5-claude-app-low-2026-11-30": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-sonnet-5-5--claude-app--low.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-sonnet-5-5-2026-11-30"
+    }
+  },
+  "nathanfennel-claude-sonnet-5-5-claude-app-medium-2026-12-01": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-sonnet-5-5--claude-app--medium.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-sonnet-5-5-2026-12-01"
+    }
+  },
+  "nathanfennel-claude-sonnet-5-5-claude-app-high-2026-12-01": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-sonnet-5-5--claude-app--high.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-sonnet-5-5-2026-12-01"
+    }
+  },
+  "nathanfennel-claude-sonnet-5-5-claude-app-xhigh-2026-12-01": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-sonnet-5-5--claude-app--xhigh.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-sonnet-5-5-2026-12-01"
+    }
+  },
+  "nathanfennel-claude-sonnet-5-5-claude-app-max-2026-11-30": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-sonnet-5-5--claude-app--max.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-sonnet-5-5-2026-11-30"
+    }
+  },
+  "nathanfennel-claude-haiku-5-5-claude-app-low-2026-11-30": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-haiku-5-5--claude-app--low.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-haiku-5-5-2026-11-30"
+    }
+  },
+  "nathanfennel-claude-haiku-5-5-claude-app-medium-2026-12-01": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-haiku-5-5--claude-app--medium.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-haiku-5-5-2026-12-01"
+    }
+  },
+  "nathanfennel-claude-haiku-5-5-claude-app-high-2026-12-01": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-haiku-5-5--claude-app--high.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-haiku-5-5-2026-12-01"
+    }
+  },
+  "nathanfennel-claude-haiku-5-5-claude-app-xhigh-2026-12-01": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-haiku-5-5--claude-app--xhigh.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-haiku-5-5-2026-12-01"
+    }
+  },
+  "nathanfennel-claude-haiku-5-5-claude-app-max-2026-11-30": {
+    "sourceUrl": "https://nathanfennel.com/pelican",
+    "role": "case",
+    "reason": "Separate the two run dates recorded by the author. Only group effort levels tested on the same date.",
+    "evidence": [
+      "https://nathanfennel.com/pelican",
+      "https://nathanfennel.com/blog/pelicans-on-bicycles",
+      "https://nathanfennel.com/pelican/anthropic/claude-haiku-5-5--claude-app--max.svg"
+    ],
+    "fields": {
+      "modelRunGroup": "nathanfennel-claude-haiku-5-5-2026-11-30"
+    }
   }
 }
