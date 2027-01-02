@@ -3019,5 +3019,38 @@
     "fullDocument": true,
     "reviewEvidence": "2027-01-01-1500-daily/play/ltboy/checks.json",
     "safety": "Self-contained HTML, inline SVG and local controls. Isolated Chromium with network blocked, no external requests or page errors, two distinct animation frames."
+  },
+  "pb-animated-vphcx3b3gaxwqahwwfnrng-2027-01-02": {
+    "reviewed": true,
+    "sourceUrl": "https://pelicanbenchmark.com/results/VpHcX3b3gaxwqaHwWFnRng",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/VpHcX3b3gaxwqaHwWFnRng.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/pb-animated-vphcx3b3gaxwqahwwfnrng-2027-01-02/",
+    "sha256": "43c14aecfa508b3e63302b1ed83ff2ce10b4cd13b19237f996cac209791e415e",
+    "sourceBytes": 14257,
+    "fullDocument": true,
+    "reviewEvidence": "2027-01-02-grok5/motion/VpHcX3b3gaxwqaHwWFnRng-check.json",
+    "safety": "Self-contained SVG animation in HTML. Reviewed source and isolated Edge playback, no network dependency or page errors, two distinct frames."
+  },
+  "pb-animated-axkgqn-qm2l0f-os9i-zw-2027-01-01": {
+    "reviewed": true,
+    "sourceUrl": "https://pelicanbenchmark.com/results/AXkGQn_QM2l0F__OS9i_Zw",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/AXkGQn_QM2l0F__OS9i_Zw.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/pb-animated-axkgqn-qm2l0f-os9i-zw-2027-01-01/",
+    "sha256": "612d7b567bad02873d0fbd173e9114557eff3793d73cabe75aaabbca1bf7a444",
+    "sourceBytes": 9358,
+    "fullDocument": true,
+    "reviewEvidence": "2027-01-02-grok5/motion/AXkGQn_QM2l0F__OS9i_Zw-check.json",
+    "safety": "Self-contained SVG animation in HTML. Reviewed source and isolated Edge playback, no network dependency or page errors, two distinct frames."
+  },
+  "x-abhinavflac-infinite-pelican-2027-01-01": {
+    "reviewed": true,
+    "sourceUrl": "https://x.com/abhinavflac/status/2138896667256762606",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/abhinavflac/single-html/9393574e2a6161aa20b9cada9e5ee831e04cda43/entries/infinite-pelican/index.html",
+    "previewUrl": "https://pelicanmap-demos.aveniqa.com/demos/x-abhinavflac-infinite-pelican-2027-01-01/",
+    "sha256": "29bf8cbe6f5147a2e0441aadf97f7f3638680c162f57112f9d9068f57be5b3ab",
+    "sourceBytes": 2643163,
+    "fullDocument": true,
+    "reviewEvidence": "2027-01-02-grok5/play/checks.json",
+    "safety": "Isolated browser test of the complete single-file film. Inline fonts, WebP sprites, shaders and procedural sound. No external requests or runtime errors. Two distinct frames."
   }
 }

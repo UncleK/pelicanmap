@@ -130,6 +130,15 @@ export function extractTranscriptSvg(bytes,selection={}) {
     const tail=text.slice(start),next=tail.search(/^#{1,3}\s+[^\n]+$/m);
     response=next<0?tail:tail.slice(0,next);
   } else if(selection.responseIndex!==undefined)throw Error('Selected response heading is missing');
+  else if(/^## User[ \t]*\r?$/m.test(text)){
+    // Grok Build transcripts include partial SVG strings in preceding tool logs.
+    const replies=[...text.matchAll(/^## Assistant[ \t]*\r?$/gm)];
+    if(replies.length>1)throw Error('Ambiguous assistant transcript');
+    if(replies.length){
+      const tail=text.slice(replies[0].index+replies[0][0].length);
+      response=tail.split(/^#{1,2}[ \t]+[^\n]+$/m,1)[0];
+    }
+  }
   const blocks=[...response.matchAll(/<svg\b[\s\S]*?<\/svg\s*>/gi)];
   const svgIndex=selection.svgIndex ?? 0;
   if((selection.svgIndex===undefined && blocks.length!==1) || !Number.isInteger(svgIndex) || svgIndex<0 || svgIndex>=blocks.length)throw Error('Transcript must contain one complete reviewed response SVG');

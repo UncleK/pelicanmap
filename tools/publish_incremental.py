@@ -13,6 +13,7 @@ import urllib.request
 import uuid
 
 import media_transport
+import release_bundle
 from catalog_policy import merge_additions
 from package_publisher import ROOT, publisher_files
 from release_delta import metadata, package
@@ -75,8 +76,7 @@ def prepare(batch, connection):
     batch.mkdir(parents=True, exist_ok=True)
     stage = '/tmp/pelicanmap-incremental-' + uuid.uuid4().hex
     connection.command('mkdir -m 700 ' + shlex.quote(stage))
-    for name in ['release_delta.py', 'activate_incremental.py', 'content_cache.py', 'verify_release_helpers.py', 'test_release_delta.py', 'test_incremental_activation.py', 'asset_versions.py']:
-        connection.upload(ROOT/'tools'/name, stage+'/'+name)
+    write_json(batch/'prepare-transfer.json', release_bundle.send(connection, stage, ROOT/'tools'))
     names = publisher_files()
     script = '''import fcntl,json,sys,re,hashlib
 from pathlib import Path
@@ -204,9 +204,12 @@ def build(batch, include_runtime=False, *, shared_code=False, built_tree=None):
             if (ROOT/'site/assets'/name).read_bytes().replace(b'\r\n', b'\n') != published.read_bytes().replace(b'\r\n', b'\n'):
                 raise ValueError('Tested site build is stale for '+name)
     else:
+        import os
+        env = os.environ.copy()
+        env.setdefault('PELICAN_LOCALE_WORKERS', str(min(6, max(1, (os.cpu_count() or 2)//2))))
         result = subprocess.run([sys.executable, '-B', '-c', entry, prepared['assetVersion'], str(ROOT/'tools'), compiled,
                                  str(batch/'catalog-before.json')],
-                                cwd=ROOT, capture_output=True, text=True, timeout=600)
+                                cwd=ROOT, env=env, capture_output=True, text=True, timeout=4800)
         (batch/'build.log').write_text(result.stdout+'\n'+result.stderr, encoding='utf8')
         if result.returncode:
             raise RuntimeError('Build failed; see the batch build.log')
@@ -308,17 +311,17 @@ def publish(batch, connection):
             metadata(batch/'gates.json')['sha256'] != request['gatesSha256']):
         raise ValueError('Review or gate evidence changed after building')
     stage = prepared['stage']
-    # Source files may have changed after prepare; stage the tested current code.
-    for name in ['release_delta.py', 'activate_incremental.py', 'content_cache.py', 'verify_release_helpers.py', 'test_release_delta.py', 'test_incremental_activation.py']:
-        connection.upload(ROOT/'tools'/name, stage+'/'+name)
+    controls = {n: row for n, row in payloads.items() if n != media_transport.ARCHIVE}
+    controls['deployment.json'] = metadata(batch/'deployment.json')
+    write_json(batch/'control-transfer.json',
+               release_bundle.send(connection, stage, ROOT/'tools', batch, controls))
     server_tests = connection.command('python3 -B '+shlex.quote(stage+'/verify_release_helpers.py')+' --stage '+shlex.quote(stage))
     write_json(batch/'server-release-tests.json',json.loads(server_tests))
-    for name in [*payloads, 'deployment.json']:
-        if name == media_transport.ARCHIVE and media_transport.transfer(connection, batch, stage, payloads[name]):
-            continue
+    name = media_transport.ARCHIVE
+    if not media_transport.transfer(connection, batch, stage, payloads[name]):
         connection.upload(batch/name, stage+'/'+name)
     activation = json.loads(connection.command('python3 -B '+shlex.quote(stage+'/activate_incremental.py')+
-                                               ' --stage '+shlex.quote(stage), timeout=180))
+                                               ' --stage '+shlex.quote(stage), timeout=900))
     write_json(batch/'activation-report.json', activation)
     return verify(batch)
 

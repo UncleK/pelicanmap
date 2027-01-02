@@ -236,6 +236,60 @@ def localized_html(text,path,lang,version,counts=None):
         tag['lang']='en'
     return shared_head(str(soup),path,lang,version)
 
+
+def _render_edition(job):
+    """Workers compute text only. Cache updates and file writes stay in the parent."""
+    dest, text, path, lang, version, counts = job
+    result = localized_html(text, path, lang, version, counts)
+    body = BeautifulSoup(result, 'html.parser').select_one('main')
+    markdown = ('# ' + LOCALES[lang]['strings']['Pelican Bicycle Archive'] + '\n\n'
+                + body.get_text('\n', strip=True) + '\n\n' + BASE + locale_path(path, lang) + '\n')
+    return dest, result, markdown
+
+
+def _render_editions(jobs, workers):
+    from collections import deque
+    from concurrent.futures import ProcessPoolExecutor
+    from itertools import islice
+    jobs = iter(jobs)
+    first = list(islice(jobs, 16))
+    if workers <= 1 or len(first) < 16:
+        yield from map(_render_edition, first)
+        yield from map(_render_edition, jobs)
+        return
+    with ProcessPoolExecutor(max_workers=workers) as pool:
+        queue = deque(pool.submit(_render_edition, job) for job in first)
+        for job in jobs:
+            yield queue.popleft().result()
+            queue.append(pool.submit(_render_edition, job))
+        for future in queue:
+            yield future.result()
+
+
+def _edition_jobs(output, cache, code, version, counts, sources):
+    from incremental_site import write_text
+    for source in sources:
+        relative = source.relative_to(output/'en').as_posix()
+        path = '/' + relative.removesuffix('index.html')
+        text = source.read_text(encoding='utf8')
+        # The next incremental build reads the English page with its language
+        # menu already installed. Key both runs on those final source bytes.
+        final_english = shared_head(text, path, 'en', version)
+        for lang in ('zh', 'en'):
+            target = output/(LOCALES[lang]['prefix'].strip('/')+'/'+relative).lstrip('/')
+            if target.is_file():
+                write_text(target, final_english if target == source else
+                           shared_head(target.read_text(encoding='utf8'), path, lang, version))
+        dependency = [code, version, hashlib.sha256(final_english.encode()).hexdigest()]
+        if path == '/about/':
+            dependency.append(counts)
+        for lang in ('ru', 'pt-BR'):
+            dest = output/lang/relative
+            if cache and cache.page(locale_path(path, lang), dependency, [dest, dest.with_suffix('.md')])[0]:
+                continue
+            yield dest, text, path, lang, version, counts
+
+
 def build(output,cache=None):
     from editorial_content import csv_text
     from incremental_site import write_text
@@ -249,22 +303,14 @@ def build(output,cache=None):
     stats=statistics(english)
     write('data/stats.json',json.dumps(stats,ensure_ascii=False,separators=(',',':')))
     code=hashlib.sha256(Path(__file__).read_bytes()+(ROOT/'tools/seo_geo.py').read_bytes()+(ROOT/'site/i18n/locales.json').read_bytes()).hexdigest()
-    sources=sorted((output/'en').rglob('*.html'))
-    for source in sources:
-        relative=source.relative_to(output/'en').as_posix()
-        path='/'+relative.removesuffix('index.html')
-        text=source.read_text(encoding='utf8')
-        for lang in ('zh','en'):
-            target=output/(LOCALES[lang]['prefix'].strip('/')+'/'+relative).lstrip('/')
-            if target.is_file():write_text(target,shared_head(target.read_text(encoding='utf8'),path,lang,version))
-        for lang in ('ru','pt-BR'):
-            dest=output/lang/relative;md=dest.with_suffix('.md')
-            dependency=[code,hashlib.sha256(text.encode()).hexdigest()]
-            if cache and cache.page(locale_path(path,lang),dependency,[dest,md])[0]:continue
-            result=localized_html(text,path,lang,version,{**english['counts'],'derivatives':stats['derivatives']})
-            write_text(dest,result)
-            body=BeautifulSoup(result,'html.parser').select_one('main')
-            write_text(md, '# '+LOCALES[lang]['strings']['Pelican Bicycle Archive']+'\n\n'+body.get_text('\n',strip=True)+'\n\n'+BASE+locale_path(path,lang)+'\n')
+    import os
+    counts = {**english['counts'], 'derivatives': stats['derivatives']}
+    workers = min(8, max(1, int(os.environ.get('PELICAN_LOCALE_WORKERS', '1'))))
+    sources = sorted((output/'en').rglob('*.html'))
+    jobs = _edition_jobs(output, cache, code, version, counts, sources)
+    for dest, result, markdown in _render_editions(jobs, workers):
+        write_text(dest, result)
+        write_text(dest.with_suffix('.md'), markdown)
     for lang in ('ru','pt-BR'):
         value=localized_catalog(english,lang)
         write(f'{lang}/data/catalog.json',json.dumps(value,ensure_ascii=False,separators=(',',':')))

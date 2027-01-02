@@ -575,3 +575,12 @@ test('a cross-posted WebP is only an attachment to the exact reviewed X video',(
   assert.throws(()=>validateCandidate({...c,media:[media[1]]}));
   assert.throws(()=>validateCandidate({...c,evidence:c.evidence.filter(e=>!e.includes('linux.do'))}));
 });
+
+test('Grok Build uses only the final Assistant section, excluding tool fragments',()=>{
+  const svg='<svg xmlns="http://www.w3.org/2000/svg"><circle r="4"/></svg>';
+  const pre='## User\r\nDraw a bird\r\n### Tool\r\n<svg incomplete\r\n## Assistant\r\n';
+  assert.equal(extractTranscriptSvg(Buffer.from(pre+svg)).toString(),svg);
+  assert.throws(()=>extractTranscriptSvg(Buffer.from(pre+'No SVG\n## User\n'+svg)));
+  assert.throws(()=>extractTranscriptSvg(Buffer.from(pre+svg+'\n## Assistant\n'+svg)),/Ambiguous/);
+  assert.throws(()=>extractTranscriptSvg(Buffer.from(pre+svg),{responseIndex:0}),/missing/);
+});

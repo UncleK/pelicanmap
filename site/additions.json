@@ -478337,5 +478337,1694 @@
       "routeVerified": false
     },
     "sourcePublicationDate": "2026-12-31"
+  },
+  {
+    "id": "simonw-grok-5-beta-2026-12-31",
+    "originalId": "simonw-grok-5-beta-2026-12-31",
+    "kind": "timeline",
+    "title": "海岸公路上的红色自行车",
+    "model": "Grok 5",
+    "author": "Simon Willison",
+    "date": "2026-12-31",
+    "month": "2026-12",
+    "notes": "Simon Willison 在 Grok Build 中测试 Grok-5 beta。保留工具调用与最终 SVG，日期按作者博客。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "beta",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/simonw-grok-5-beta-2026-12-31.svg",
+        "source": "https://gist.githubusercontent.com/simonw/7ced94037555476a3e8cdf778839dced/raw/bbbd7b9fce1c08e749d2994da6bcd536bd12761e/grok-5.md",
+        "sha256": "e680ea9be21cddbe388e28c5ea81bc1197ad019c7fe7c735d7be7d10d7916714",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "3d6909edf1f4dd6f53afed251dc530eea227ea0d92601697ead0f91a991b0ef5",
+          "responseIndex": "last",
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/simonw-grok-5-beta-2026-12-31.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/7ced94037555476a3e8cdf778839dced/raw/bbbd7b9fce1c08e749d2994da6bcd536bd12761e/grok-5.md",
+    "path": "/specimens/simonw-grok-5-beta-2026-12-31/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simonw-grok-5-beta-2026-12-31/",
+    "markdown": "/specimens/simonw-grok-5-beta-2026-12-31/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原署名及出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "A red bicycle on the coast",
+        "model": "Grok 5",
+        "notes": "Simon Willison tested Grok-5 beta in Grok Build. The full tool transcript and final SVG are preserved. Dated by the author’s blog.",
+        "rights": "Credit and source retained. Rights remain with the creator.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+        "https://gist.githubusercontent.com/simonw/7ced94037555476a3e8cdf778839dced/raw/bbbd7b9fce1c08e749d2994da6bcd536bd12761e/grok-5.md",
+        "https://gist.github.com/simonw/7ced94037555476a3e8cdf778839dced",
+        "https://static.simonwillison.net/static/2026/grok-5-pelican.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Grok 5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "https://gist.githubusercontent.com/simonw/7ced94037555476a3e8cdf778839dced/raw/bbbd7b9fce1c08e749d2994da6bcd536bd12761e/grok-5.md",
+      "https://gist.github.com/simonw/7ced94037555476a3e8cdf778839dced",
+      "https://static.simonwillison.net/static/2026/grok-5-pelican.webp"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Grok-5 beta",
+      "sourceRuntime": "Grok Build",
+      "sourceCommit": "b33fb2bef7bb9dde61eaf4d19db911fc87a64d09"
+    },
+    "sourcePublicationDate": "2026-12-31"
+  },
+  {
+    "id": "pb-classic-qmopquypoj0crtq4uihvsw-2027-01-01",
+    "originalId": "pb-classic-qmopquypoj0crtq4uihvsw-2027-01-01",
+    "kind": "timeline",
+    "title": "蓝天下的红色车架",
+    "model": "DeepSeek-V4.1-Flash",
+    "author": "Anonymous",
+    "date": "2027-01-01",
+    "month": "2027-01",
+    "notes": "来自 Pelican Benchmark 的匿名单轮投稿，型号和档位由投稿者标注，日期取公开投稿日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/QMoPQUYPOj0CRTq4UiHVSw",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Max",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/pb-classic-qmopquypoj0crtq4uihvsw-2027-01-01.svg",
+        "source": "https://works.pelicanbenchmark.com/QMoPQUYPOj0CRTq4UiHVSw.svg",
+        "sha256": "dacf6923b4d952b9043b09d8a8e2dff780a504b01185cc8d88153fa858c17690",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/pb-classic-qmopquypoj0crtq4uihvsw-2027-01-01.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/QMoPQUYPOj0CRTq4UiHVSw.svg",
+    "path": "/specimens/pb-classic-qmopquypoj0crtq4uihvsw-2027-01-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-classic-qmopquypoj0crtq4uihvsw-2027-01-01/",
+    "markdown": "/specimens/pb-classic-qmopquypoj0crtq4uihvsw-2027-01-01/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原署名及出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Red frame under a blue sky",
+        "model": "DeepSeek-V4.1-Flash",
+        "notes": "An anonymous single-turn submission to Pelican Benchmark. Model and effort as reported by the contributor. Dated by submission.",
+        "rights": "Credit and source retained. Rights remain with the creator.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/QMoPQUYPOj0CRTq4UiHVSw",
+        "https://works.pelicanbenchmark.com/QMoPQUYPOj0CRTq4UiHVSw.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "DeepSeek-V4.1-Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/QMoPQUYPOj0CRTq4UiHVSw",
+      "https://works.pelicanbenchmark.com/QMoPQUYPOj0CRTq4UiHVSw.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "DeepSeek-V4.1-Flash",
+      "sourceThinkingLevel": "Max"
+    },
+    "sourcePublicationDate": "2027-01-01"
+  },
+  {
+    "id": "pb-classic-twedbthklc3hxhunnixhtg-2027-01-01",
+    "originalId": "pb-classic-twedbthklc3hxhunnixhtg-2027-01-01",
+    "kind": "timeline",
+    "title": "海风与红围巾",
+    "model": "GPT-6.3 Astra",
+    "author": "Anonymous",
+    "date": "2027-01-01",
+    "month": "2027-01",
+    "notes": "来自 Pelican Benchmark 的匿名单轮投稿，型号和档位由投稿者标注，日期取公开投稿日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/TWEDBTHKLc3HxHuNnIxHtg",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "Max",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/pb-classic-twedbthklc3hxhunnixhtg-2027-01-01.svg",
+        "source": "https://works.pelicanbenchmark.com/TWEDBTHKLc3HxHuNnIxHtg.svg",
+        "sha256": "ef2c53b2849f4929dd2aee4bf99b7f964ee1395e48d01951ed94a364de2107f3",
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/pb-classic-twedbthklc3hxhunnixhtg-2027-01-01.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/TWEDBTHKLc3HxHuNnIxHtg.svg",
+    "path": "/specimens/pb-classic-twedbthklc3hxhunnixhtg-2027-01-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-classic-twedbthklc3hxhunnixhtg-2027-01-01/",
+    "markdown": "/specimens/pb-classic-twedbthklc3hxhunnixhtg-2027-01-01/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原署名及出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Sea breeze and a red scarf",
+        "model": "GPT-6.3 Astra",
+        "notes": "An anonymous single-turn submission to Pelican Benchmark. Model and effort as reported by the contributor. Dated by submission.",
+        "rights": "Credit and source retained. Rights remain with the creator.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/TWEDBTHKLc3HxHuNnIxHtg",
+        "https://works.pelicanbenchmark.com/TWEDBTHKLc3HxHuNnIxHtg.svg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3 Astra"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/TWEDBTHKLc3HxHuNnIxHtg",
+      "https://works.pelicanbenchmark.com/TWEDBTHKLc3HxHuNnIxHtg.svg"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3 Astra",
+      "sourceThinkingLevel": "Max"
+    },
+    "sourcePublicationDate": "2027-01-01"
+  },
+  {
+    "id": "vilkeliskis-muse-glimmer-1-5-low-2026-12-31",
+    "originalId": "vilkeliskis-muse-glimmer-1-5-low-2026-12-31",
+    "kind": "timeline",
+    "title": "车篮里的小鱼",
+    "model": "Muse Glimmer 1.5",
+    "author": "Tadas Vilkeliskis",
+    "date": "2026-12-31",
+    "month": "2026-12",
+    "notes": "作者以 Pi agent 在自有 RTX 4090 服务器上通过 llama.cpp 运行，采用 30B INT4 Q4_K，思考档位为 low。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://vilkeliskis.com/2026/12/31/muse-glimmer-1-5-pelican/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "low",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/vilkeliskis-muse-glimmer-1-5-low-2026-12-31.svg",
+        "source": "https://vilkeliskis.com/2026/12/31/muse-glimmer-1-5-pelican/",
+        "sha256": "8ad6174fc0c6222e82a6e4efcf9569193ab4271ea44cb04b1a7abda8aec59758",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "d4f35e1a261268585100858994b996ee9ff19185b96cef4931773eb7dceb1aa5",
+          "responseIndex": "last",
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/vilkeliskis-muse-glimmer-1-5-low-2026-12-31.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://vilkeliskis.com/2026/12/31/muse-glimmer-1-5-pelican/",
+    "path": "/specimens/vilkeliskis-muse-glimmer-1-5-low-2026-12-31/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/vilkeliskis-muse-glimmer-1-5-low-2026-12-31/",
+    "markdown": "/specimens/vilkeliskis-muse-glimmer-1-5-low-2026-12-31/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原署名及出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "A fish in the basket",
+        "model": "Muse Glimmer 1.5",
+        "notes": "The author ran Pi agent with llama.cpp on an RTX 4090 server using 30B INT4 Q4_K and the low thinking setting.",
+        "rights": "Credit and source retained. Rights remain with the creator.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://vilkeliskis.com/2026/12/31/muse-glimmer-1-5-pelican/"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Muse Glimmer 1.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://vilkeliskis.com/2026/12/31/muse-glimmer-1-5-pelican/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Muse Glimmer 1.5",
+      "sourceRuntime": "Pi agent, llama.cpp, RTX 4090",
+      "sourceThinkingLevel": "low",
+      "sourceQuantization": "30B INT4 Q4_K"
+    },
+    "sourcePublicationDate": "2026-12-31"
+  },
+  {
+    "id": "vilkeliskis-muse-glimmer-1-5-xhigh-2026-12-31",
+    "originalId": "vilkeliskis-muse-glimmer-1-5-xhigh-2026-12-31",
+    "kind": "timeline",
+    "title": "花间红车",
+    "model": "Muse Glimmer 1.5",
+    "author": "Tadas Vilkeliskis",
+    "date": "2026-12-31",
+    "month": "2026-12",
+    "notes": "作者以 Pi agent 在自有 RTX 4090 服务器上通过 llama.cpp 运行，采用 30B INT4 Q4_K，思考档位为 xhigh。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://vilkeliskis.com/2026/12/31/muse-glimmer-1-5-pelican/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "xhigh",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/vilkeliskis-muse-glimmer-1-5-xhigh-2026-12-31.svg",
+        "source": "https://vilkeliskis.com/2026/12/31/muse-glimmer-1-5-pelican/",
+        "sha256": "a17bcb88970cc9f8ba82df1f2cf527914c318ca5ca00e186115bab87f7b78ba0",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "d4f35e1a261268585100858994b996ee9ff19185b96cef4931773eb7dceb1aa5",
+          "responseIndex": "last",
+          "svgIndex": 1
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/vilkeliskis-muse-glimmer-1-5-xhigh-2026-12-31.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://vilkeliskis.com/2026/12/31/muse-glimmer-1-5-pelican/",
+    "path": "/specimens/vilkeliskis-muse-glimmer-1-5-xhigh-2026-12-31/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/vilkeliskis-muse-glimmer-1-5-xhigh-2026-12-31/",
+    "markdown": "/specimens/vilkeliskis-muse-glimmer-1-5-xhigh-2026-12-31/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原署名及出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Red bicycle between flowers",
+        "model": "Muse Glimmer 1.5",
+        "notes": "The author ran Pi agent with llama.cpp on an RTX 4090 server using 30B INT4 Q4_K and the xhigh thinking setting.",
+        "rights": "Credit and source retained. Rights remain with the creator.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://vilkeliskis.com/2026/12/31/muse-glimmer-1-5-pelican/"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Muse Glimmer 1.5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://vilkeliskis.com/2026/12/31/muse-glimmer-1-5-pelican/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Muse Glimmer 1.5",
+      "sourceRuntime": "Pi agent, llama.cpp, RTX 4090",
+      "sourceThinkingLevel": "xhigh",
+      "sourceQuantization": "30B INT4 Q4_K"
+    },
+    "sourcePublicationDate": "2026-12-31"
+  },
+  {
+    "id": "vilkeliskis-qwen-4-35b-a3b-low-2026-12-31",
+    "originalId": "vilkeliskis-qwen-4-35b-a3b-low-2026-12-31",
+    "kind": "timeline",
+    "title": "晴日蓝帽",
+    "model": "Qwen 4 35B A3B",
+    "author": "Tadas Vilkeliskis",
+    "date": "2026-12-31",
+    "month": "2026-12",
+    "notes": "作者以 Pi agent 在自有 RTX 4090 服务器上通过 llama.cpp 运行，采用 UD-Q4_K_XL，思考档位为 low。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://vilkeliskis.com/2026/12/31/qwen-4-35b-a3b-pelican/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "low",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/vilkeliskis-qwen-4-35b-a3b-low-2026-12-31.svg",
+        "source": "https://vilkeliskis.com/2026/12/31/qwen-4-35b-a3b-pelican/",
+        "sha256": "f78fe8750934afbaf99a11acec6704c7bab2a1ba9a5e4e5116cd76d2e1af04ce",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "45da184f7d504eb42619cad796d79408e2610aaea37e7ea7a00eb6e33ba9c095",
+          "responseIndex": "last",
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/vilkeliskis-qwen-4-35b-a3b-low-2026-12-31.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://vilkeliskis.com/2026/12/31/qwen-4-35b-a3b-pelican/",
+    "path": "/specimens/vilkeliskis-qwen-4-35b-a3b-low-2026-12-31/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/vilkeliskis-qwen-4-35b-a3b-low-2026-12-31/",
+    "markdown": "/specimens/vilkeliskis-qwen-4-35b-a3b-low-2026-12-31/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原署名及出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Blue cap in the sun",
+        "model": "Qwen 4 35B A3B",
+        "notes": "The author ran Pi agent with llama.cpp on an RTX 4090 server using UD-Q4_K_XL and the low thinking setting.",
+        "rights": "Credit and source retained. Rights remain with the creator.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://vilkeliskis.com/2026/12/31/qwen-4-35b-a3b-pelican/"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen 4 35B A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://vilkeliskis.com/2026/12/31/qwen-4-35b-a3b-pelican/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen 4 35B A3B",
+      "sourceRuntime": "Pi agent, llama.cpp, RTX 4090",
+      "sourceThinkingLevel": "low",
+      "sourceQuantization": "UD-Q4_K_XL"
+    },
+    "sourcePublicationDate": "2026-12-31"
+  },
+  {
+    "id": "vilkeliskis-qwen-4-35b-a3b-xhigh-2026-12-31",
+    "originalId": "vilkeliskis-qwen-4-35b-a3b-xhigh-2026-12-31",
+    "kind": "timeline",
+    "title": "灰白晨光",
+    "model": "Qwen 4 35B A3B",
+    "author": "Tadas Vilkeliskis",
+    "date": "2026-12-31",
+    "month": "2026-12",
+    "notes": "作者以 Pi agent 在自有 RTX 4090 服务器上通过 llama.cpp 运行，采用 UD-Q4_K_XL，思考档位为 xhigh。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://vilkeliskis.com/2026/12/31/qwen-4-35b-a3b-pelican/",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "xhigh",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/vilkeliskis-qwen-4-35b-a3b-xhigh-2026-12-31.svg",
+        "source": "https://vilkeliskis.com/2026/12/31/qwen-4-35b-a3b-pelican/",
+        "sha256": "e1271f314652f44c04d8e8cb3dd7f7e0dcb3d45909758b24569e4dd41ec92bae",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "45da184f7d504eb42619cad796d79408e2610aaea37e7ea7a00eb6e33ba9c095",
+          "responseIndex": "last",
+          "svgIndex": 1
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/vilkeliskis-qwen-4-35b-a3b-xhigh-2026-12-31.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://vilkeliskis.com/2026/12/31/qwen-4-35b-a3b-pelican/",
+    "path": "/specimens/vilkeliskis-qwen-4-35b-a3b-xhigh-2026-12-31/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/vilkeliskis-qwen-4-35b-a3b-xhigh-2026-12-31/",
+    "markdown": "/specimens/vilkeliskis-qwen-4-35b-a3b-xhigh-2026-12-31/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原署名及出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Pale morning light",
+        "model": "Qwen 4 35B A3B",
+        "notes": "The author ran Pi agent with llama.cpp on an RTX 4090 server using UD-Q4_K_XL and the xhigh thinking setting.",
+        "rights": "Credit and source retained. Rights remain with the creator.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://vilkeliskis.com/2026/12/31/qwen-4-35b-a3b-pelican/"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Qwen 4 35B A3B"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://vilkeliskis.com/2026/12/31/qwen-4-35b-a3b-pelican/"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Qwen 4 35B A3B",
+      "sourceRuntime": "Pi agent, llama.cpp, RTX 4090",
+      "sourceThinkingLevel": "xhigh",
+      "sourceQuantization": "UD-Q4_K_XL"
+    },
+    "sourcePublicationDate": "2026-12-31"
+  },
+  {
+    "id": "simonw-kimi-k3-2-flash-low-2026-12-31",
+    "originalId": "simonw-kimi-k3-2-flash-low-2026-12-31",
+    "kind": "timeline",
+    "title": "阳光下的橙红车架",
+    "model": "Kimi K3.2 Flash",
+    "author": "Simon Willison",
+    "date": "2026-12-31",
+    "month": "2026-12",
+    "notes": "Simon Willison 通过 OpenRouter 用同一提示词测试五个推理档位。这是 low 档的完整 SVG。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "low",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/simonw-kimi-k3-2-flash-low-2026-12-31.svg",
+        "source": "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+        "sha256": "d7d4584ec86563a75bde10e03d97ce49d6fe254462542c52b84e41f397d04f19",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "058053f512a1672c0b34b33d996f4873ef71ff17045fbafaf95607841eb4aca7",
+          "responseIndex": 0,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/simonw-kimi-k3-2-flash-low-2026-12-31.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+    "path": "/specimens/simonw-kimi-k3-2-flash-low-2026-12-31/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simonw-kimi-k3-2-flash-low-2026-12-31/",
+    "markdown": "/specimens/simonw-kimi-k3-2-flash-low-2026-12-31/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原署名及出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Orange-red frame in the sun",
+        "model": "Kimi K3.2 Flash",
+        "notes": "Simon Willison used the same prompt at five reasoning levels via OpenRouter. This is the complete low SVG.",
+        "rights": "Credit and source retained. Rights remain with the creator.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+        "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+        "https://news.ycombinator.com/item?id=51139181"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Kimi K3.2 Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+      "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+      "https://news.ycombinator.com/item?id=51139181"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "openrouter/moonshotai/kimi-k3.2-flash",
+      "sourceRuntime": "OpenRouter",
+      "sourceThinkingLevel": "low",
+      "sourceResponseId": "01mb6w8xmpz531n80nhdh7hkbg"
+    },
+    "sourcePublicationDate": "2026-12-31"
+  },
+  {
+    "id": "simonw-kimi-k3-2-flash-medium-2026-12-31",
+    "originalId": "simonw-kimi-k3-2-flash-medium-2026-12-31",
+    "kind": "timeline",
+    "title": "红巾迎风",
+    "model": "Kimi K3.2 Flash",
+    "author": "Simon Willison",
+    "date": "2026-12-31",
+    "month": "2026-12",
+    "notes": "Simon Willison 通过 OpenRouter 用同一提示词测试五个推理档位。这是 medium 档的完整 SVG。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "medium",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/simonw-kimi-k3-2-flash-medium-2026-12-31.svg",
+        "source": "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+        "sha256": "2f1c3d1dfa5d7331f543c35e6ae1c18292deab29b1653f26547bcd138d8dc817",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "058053f512a1672c0b34b33d996f4873ef71ff17045fbafaf95607841eb4aca7",
+          "responseIndex": 1,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/simonw-kimi-k3-2-flash-medium-2026-12-31.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+    "path": "/specimens/simonw-kimi-k3-2-flash-medium-2026-12-31/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simonw-kimi-k3-2-flash-medium-2026-12-31/",
+    "markdown": "/specimens/simonw-kimi-k3-2-flash-medium-2026-12-31/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原署名及出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "A scarf in the wind",
+        "model": "Kimi K3.2 Flash",
+        "notes": "Simon Willison used the same prompt at five reasoning levels via OpenRouter. This is the complete medium SVG.",
+        "rights": "Credit and source retained. Rights remain with the creator.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+        "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+        "https://news.ycombinator.com/item?id=51139181"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Kimi K3.2 Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+      "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+      "https://news.ycombinator.com/item?id=51139181"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "openrouter/moonshotai/kimi-k3.2-flash",
+      "sourceRuntime": "OpenRouter",
+      "sourceThinkingLevel": "medium",
+      "sourceResponseId": "01mb6w8550agfx6rdkpe1swy53"
+    },
+    "sourcePublicationDate": "2026-12-31"
+  },
+  {
+    "id": "simonw-kimi-k3-2-flash-high-2026-12-31",
+    "originalId": "simonw-kimi-k3-2-flash-high-2026-12-31",
+    "kind": "timeline",
+    "title": "绿坡上的弯把车",
+    "model": "Kimi K3.2 Flash",
+    "author": "Simon Willison",
+    "date": "2026-12-31",
+    "month": "2026-12",
+    "notes": "Simon Willison 通过 OpenRouter 用同一提示词测试五个推理档位。这是 high 档的完整 SVG。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "high",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/simonw-kimi-k3-2-flash-high-2026-12-31.svg",
+        "source": "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+        "sha256": "9c88eb27a7bb32c664f70b8863f153f89586b5f6ce48cd2e54763b6e1303a271",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "058053f512a1672c0b34b33d996f4873ef71ff17045fbafaf95607841eb4aca7",
+          "responseIndex": 2,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/simonw-kimi-k3-2-flash-high-2026-12-31.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+    "path": "/specimens/simonw-kimi-k3-2-flash-high-2026-12-31/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simonw-kimi-k3-2-flash-high-2026-12-31/",
+    "markdown": "/specimens/simonw-kimi-k3-2-flash-high-2026-12-31/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原署名及出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Curved handlebars on green slopes",
+        "model": "Kimi K3.2 Flash",
+        "notes": "Simon Willison used the same prompt at five reasoning levels via OpenRouter. This is the complete high SVG.",
+        "rights": "Credit and source retained. Rights remain with the creator.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+        "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+        "https://news.ycombinator.com/item?id=51139181"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Kimi K3.2 Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+      "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+      "https://news.ycombinator.com/item?id=51139181"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "openrouter/moonshotai/kimi-k3.2-flash",
+      "sourceRuntime": "OpenRouter",
+      "sourceThinkingLevel": "high",
+      "sourceResponseId": "01mb6w8550sqarmrcjzbt67532"
+    },
+    "sourcePublicationDate": "2026-12-31"
+  },
+  {
+    "id": "simonw-kimi-k3-2-flash-xhigh-2026-12-31",
+    "originalId": "simonw-kimi-k3-2-flash-xhigh-2026-12-31",
+    "kind": "timeline",
+    "title": "海岸公路骑行",
+    "model": "Kimi K3.2 Flash",
+    "author": "Simon Willison",
+    "date": "2026-12-31",
+    "month": "2026-12",
+    "notes": "Simon Willison 通过 OpenRouter 用同一提示词测试五个推理档位。这是 xhigh 档的完整 SVG。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "xhigh",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/simonw-kimi-k3-2-flash-xhigh-2026-12-31.svg",
+        "source": "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+        "sha256": "9931997630f838c67dbf7d715bb6ca1e83f514b37e16450e0463176dc72efecc",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "058053f512a1672c0b34b33d996f4873ef71ff17045fbafaf95607841eb4aca7",
+          "responseIndex": 3,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/simonw-kimi-k3-2-flash-xhigh-2026-12-31.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+    "path": "/specimens/simonw-kimi-k3-2-flash-xhigh-2026-12-31/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simonw-kimi-k3-2-flash-xhigh-2026-12-31/",
+    "markdown": "/specimens/simonw-kimi-k3-2-flash-xhigh-2026-12-31/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原署名及出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Coastal road ride",
+        "model": "Kimi K3.2 Flash",
+        "notes": "Simon Willison used the same prompt at five reasoning levels via OpenRouter. This is the complete xhigh SVG.",
+        "rights": "Credit and source retained. Rights remain with the creator.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+        "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+        "https://news.ycombinator.com/item?id=51139181"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Kimi K3.2 Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+      "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+      "https://news.ycombinator.com/item?id=51139181"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "openrouter/moonshotai/kimi-k3.2-flash",
+      "sourceRuntime": "OpenRouter",
+      "sourceThinkingLevel": "xhigh",
+      "sourceResponseId": "01mb6w8551ym8sqs4pk4f9vzhj"
+    },
+    "sourcePublicationDate": "2026-12-31"
+  },
+  {
+    "id": "simonw-kimi-k3-2-flash-max-2026-12-31",
+    "originalId": "simonw-kimi-k3-2-flash-max-2026-12-31",
+    "kind": "timeline",
+    "title": "山间绿车",
+    "model": "Kimi K3.2 Flash",
+    "author": "Simon Willison",
+    "date": "2026-12-31",
+    "month": "2026-12",
+    "notes": "Simon Willison 通过 OpenRouter 用同一提示词测试五个推理档位。这是 max 档的完整 SVG。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+    "format": "svg",
+    "formatLabel": "静态 SVG",
+    "originalForm": "svg",
+    "originalLevel": "max",
+    "promptCategory": "classic",
+    "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/simonw-kimi-k3-2-flash-max-2026-12-31.svg",
+        "source": "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+        "sha256": "b25fce8455dec2e50dc268005037ea976a64219259e0571b37515dbb659bfcf9",
+        "extraction": {
+          "kind": "transcript-response",
+          "sourceSha256": "058053f512a1672c0b34b33d996f4873ef71ff17045fbafaf95607841eb4aca7",
+          "responseIndex": 4,
+          "svgIndex": 0
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/simonw-kimi-k3-2-flash-max-2026-12-31.svg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+    "path": "/specimens/simonw-kimi-k3-2-flash-max-2026-12-31/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/simonw-kimi-k3-2-flash-max-2026-12-31/",
+    "markdown": "/specimens/simonw-kimi-k3-2-flash-max-2026-12-31/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原署名及出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Green bicycle in the hills",
+        "model": "Kimi K3.2 Flash",
+        "notes": "Simon Willison used the same prompt at five reasoning levels via OpenRouter. This is the complete max SVG.",
+        "rights": "Credit and source retained. Rights remain with the creator.",
+        "promptStatus": "Generate an SVG of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+        "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+        "https://news.ycombinator.com/item?id=51139181"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Kimi K3.2 Flash"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://gist.github.com/simonw/1d710c8307953d1e081f145c1e3cf9ca",
+      "https://gist.githubusercontent.com/simonw/1d710c8307953d1e081f145c1e3cf9ca/raw/20dfb0b01ef3342b5cf7c89b0886c98ba470db54/pelicans.md",
+      "https://news.ycombinator.com/item?id=51139181"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "openrouter/moonshotai/kimi-k3.2-flash",
+      "sourceRuntime": "OpenRouter",
+      "sourceThinkingLevel": "max",
+      "sourceResponseId": "01mb6w8555fk081jjff3r8ybsf"
+    },
+    "sourcePublicationDate": "2026-12-31"
+  },
+  {
+    "id": "pb-animated-vphcx3b3gaxwqahwwfnrng-2027-01-02",
+    "originalId": "pb-animated-vphcx3b3gaxwqahwwfnrng-2027-01-02",
+    "kind": "timeline",
+    "title": "Claude Opus 5.6 (Medium) · 鹈鹕骑行动画",
+    "model": "Claude Opus 5.6",
+    "author": "Anonymous",
+    "date": "2027-01-02",
+    "month": "2027-01",
+    "notes": "Pelican Benchmark 的单次 HTML 投稿。型号与生成条件由投稿者提供，日期为公开投稿日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/VpHcX3b3gaxwqaHwWFnRng",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Medium",
+    "promptCategory": "classic",
+    "promptStatus": "Create a self-contained HTML file with a 2D SVG animation of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/pb-animated-vphcx3b3gaxwqahwwfnrng-2027-01-02.png",
+        "source": "https://works.pelicanbenchmark.com/VpHcX3b3gaxwqaHwWFnRng.html",
+        "sha256": "7ea99f6b6699a4305561ad1a6fd1d363c0f702217f4ba86f8a974098c536b204",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "43c14aecfa508b3e63302b1ed83ff2ce10b4cd13b19237f996cac209791e415e",
+          "frameSha256": "7ea99f6b6699a4305561ad1a6fd1d363c0f702217f4ba86f8a974098c536b204",
+          "viewport": {
+            "width": 960,
+            "height": 600
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原网页动画画面",
+        "captionEn": "Frame of the original HTML animation",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/pb-animated-vphcx3b3gaxwqahwwfnrng-2027-01-02.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/VpHcX3b3gaxwqaHwWFnRng.html",
+    "path": "/specimens/pb-animated-vphcx3b3gaxwqahwwfnrng-2027-01-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-animated-vphcx3b3gaxwqahwwfnrng-2027-01-02/",
+    "markdown": "/specimens/pb-animated-vphcx3b3gaxwqahwwfnrng-2027-01-02/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留投稿署名与原始出处，权利归原作者。",
+    "i18n": {
+      "en": {
+        "title": "Claude Opus 5.6 (Medium) · Animated pelican ride",
+        "model": "Claude Opus 5.6",
+        "notes": "A single-turn HTML submission to Pelican Benchmark. The contributor supplied the model and settings. Dated by submission.",
+        "rights": "Original submission credit and source retained. Rights remain with the creator.",
+        "promptStatus": "Create a self-contained HTML file with a 2D SVG animation of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/VpHcX3b3gaxwqaHwWFnRng",
+        "https://works.pelicanbenchmark.com/VpHcX3b3gaxwqaHwWFnRng.html"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Claude Opus 5.6"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/VpHcX3b3gaxwqaHwWFnRng",
+      "https://works.pelicanbenchmark.com/VpHcX3b3gaxwqaHwWFnRng.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Claude Opus 5.6 (Medium)",
+      "sourceCodeAvailable": true,
+      "sourceConditions": "Thinking: Medium Mode: Single-turn"
+    },
+    "sourcePublicationDate": "2027-01-02",
+    "frameProvenance": {
+      "sourceHtml": "https://works.pelicanbenchmark.com/VpHcX3b3gaxwqaHwWFnRng.html",
+      "sourceHtmlSha256": "43c14aecfa508b3e63302b1ed83ff2ce10b4cd13b19237f996cac209791e415e",
+      "frameSha256": "7ea99f6b6699a4305561ad1a6fd1d363c0f702217f4ba86f8a974098c536b204",
+      "viewport": {
+        "width": 960,
+        "height": 600
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "pb-animated-axkgqn-qm2l0f-os9i-zw-2027-01-01",
+    "originalId": "pb-animated-axkgqn-qm2l0f-os9i-zw-2027-01-01",
+    "kind": "timeline",
+    "title": "Kimi K3.1 Pro (High) · 鹈鹕骑行动画",
+    "model": "Kimi K3.1 Pro",
+    "author": "Anonymous",
+    "date": "2027-01-01",
+    "month": "2027-01",
+    "notes": "Pelican Benchmark 的单次 HTML 投稿。型号与生成条件由投稿者提供，日期为公开投稿日。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://pelicanbenchmark.com/results/AXkGQn_QM2l0F__OS9i_Zw",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "High",
+    "promptCategory": "classic",
+    "promptStatus": "Create a self-contained HTML file with a 2D SVG animation of a pelican riding a bicycle",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/pb-animated-axkgqn-qm2l0f-os9i-zw-2027-01-01.png",
+        "source": "https://works.pelicanbenchmark.com/AXkGQn_QM2l0F__OS9i_Zw.html",
+        "sha256": "5a35561b04ffd20d39aa9813c47b0f4cbbbe558a84ace4e901b317c0a4e4437b",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "612d7b567bad02873d0fbd173e9114557eff3793d73cabe75aaabbca1bf7a444",
+          "frameSha256": "5a35561b04ffd20d39aa9813c47b0f4cbbbe558a84ace4e901b317c0a4e4437b",
+          "viewport": {
+            "width": 960,
+            "height": 600
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原网页动画画面",
+        "captionEn": "Frame of the original HTML animation",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/pb-animated-axkgqn-qm2l0f-os9i-zw-2027-01-01.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://works.pelicanbenchmark.com/AXkGQn_QM2l0F__OS9i_Zw.html",
+    "path": "/specimens/pb-animated-axkgqn-qm2l0f-os9i-zw-2027-01-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/pb-animated-axkgqn-qm2l0f-os9i-zw-2027-01-01/",
+    "markdown": "/specimens/pb-animated-axkgqn-qm2l0f-os9i-zw-2027-01-01/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留投稿署名与原始出处，权利归原作者。",
+    "i18n": {
+      "en": {
+        "title": "Kimi K3.1 Pro (High) · Animated pelican ride",
+        "model": "Kimi K3.1 Pro",
+        "notes": "A single-turn HTML submission to Pelican Benchmark. The contributor supplied the model and settings. Dated by submission.",
+        "rights": "Original submission credit and source retained. Rights remain with the creator.",
+        "promptStatus": "Create a self-contained HTML file with a 2D SVG animation of a pelican riding a bicycle",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://pelicanbenchmark.com/results/AXkGQn_QM2l0F__OS9i_Zw",
+        "https://works.pelicanbenchmark.com/AXkGQn_QM2l0F__OS9i_Zw.html"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Kimi K3.1 Pro"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://pelicanbenchmark.com/results/AXkGQn_QM2l0F__OS9i_Zw",
+      "https://works.pelicanbenchmark.com/AXkGQn_QM2l0F__OS9i_Zw.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Kimi K3.1 Pro (High)",
+      "sourceCodeAvailable": true,
+      "sourceConditions": "Thinking: High Mode: Single-turn"
+    },
+    "sourcePublicationDate": "2027-01-01",
+    "frameProvenance": {
+      "sourceHtml": "https://works.pelicanbenchmark.com/AXkGQn_QM2l0F__OS9i_Zw.html",
+      "sourceHtmlSha256": "612d7b567bad02873d0fbd173e9114557eff3793d73cabe75aaabbca1bf7a444",
+      "frameSha256": "5a35561b04ffd20d39aa9813c47b0f4cbbbe558a84ace4e901b317c0a4e4437b",
+      "viewport": {
+        "width": 960,
+        "height": 600
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "nodeseek-pineappleall-grok-5-beta-1174427-2027-01-02",
+    "originalId": "nodeseek-pineappleall-grok-5-beta-1174427-2027-01-02",
+    "kind": "timeline",
+    "title": "Grok 5 · 鹈鹕骑车动画",
+    "model": "Grok 5",
+    "author": "pineappleall",
+    "date": "2027-01-02",
+    "month": "2027-01",
+    "notes": "pineappleall 在 Grok Build 中以最高推理档生成 HTML 内的 SVG 动画，自述耗时 18 分钟。作者在第 7 楼说明模型标为 beta。保留帖子中的原始 WebP，画面内按钮为录制内容，未见 HTML 源码。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://www.nodeseek.com/post-1174427-1",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Beta · Max effort",
+    "promptCategory": "classic",
+    "promptStatus": "创建一个HTML，内容是SVG绘制一个鹈鹕骑自行车的2D动画。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/nodeseek-pineappleall-grok-5-beta-1174427-2027-01-02.webp",
+        "source": "https://cdn.nodeimage.com/i/oHV0aebU15AOQ6jsPr1kT6ejBomX19JL.webp",
+        "sha256": "f53256caf0407829c41c506654651329069e573cdc6e6732cb11ed80e54ed388",
+        "caption": "作者发布的原始 WebP 动画",
+        "captionEn": "Original animated WebP posted by the author",
+        "poster": ""
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/nodeseek-pineappleall-grok-5-beta-1174427-2027-01-02.webp",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/nodeseek-pineappleall-grok-5-beta-1174427-2027-01-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/nodeseek-pineappleall-grok-5-beta-1174427-2027-01-02/",
+    "markdown": "/specimens/nodeseek-pineappleall-grok-5-beta-1174427-2027-01-02/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留作者署名和原始出处，权利归原作者。",
+    "i18n": {
+      "en": {
+        "title": "Grok 5 · Animated pelican ride",
+        "model": "Grok 5",
+        "notes": "pineappleall reports an 18-minute run in Grok Build at max effort for an SVG animation in HTML. In reply #7 the author identified the model as beta. The original animated WebP is preserved. The controls are part of the recording. No HTML source was provided.",
+        "rights": "Original credit and source retained. Rights remain with the creator.",
+        "promptStatus": "创建一个HTML，内容是SVG绘制一个鹈鹕骑自行车的2D动画。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://www.nodeseek.com/post-1174427-1",
+        "https://www.nodeseek.com/post-1174427-1#7",
+        "https://cdn.nodeimage.com/i/oHV0aebU15AOQ6jsPr1kT6ejBomX19JL.webp"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Grok 5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://www.nodeseek.com/post-1174427-1",
+      "https://www.nodeseek.com/post-1174427-1#7"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Grok5",
+      "sourceCodeAvailable": false,
+      "sourceConditions": "Grok Build · beta · max effort · 18 min (author-reported)"
+    },
+    "sourcePublicationDate": "2027-01-02"
+  },
+  {
+    "id": "x-abhinavflac-infinite-pelican-2027-01-01",
+    "originalId": "x-abhinavflac-infinite-pelican-2027-01-01",
+    "kind": "timeline",
+    "title": "无限鹈鹕 · 从海滨骑行到黑洞",
+    "model": "Grok 5",
+    "author": "Synopsis (@abhinavflac)",
+    "date": "2027-01-01",
+    "month": "2027-01",
+    "notes": "一只系着红围巾的鹈鹕沿海岸骑行，镜头从车轮一路推入细胞、DNA 和星系。作者在原帖和仓库中均标注 Grok 5。单文件 HTML 内嵌图像与字体，使用 WebGL 2 和 Web Audio 播放这部 30 秒短片。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/abhinavflac/status/2138896667256762606",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/x-abhinavflac-infinite-pelican-2027-01-01.png",
+        "source": "https://raw.githubusercontent.com/abhinavflac/single-html/9393574e2a6161aa20b9cada9e5ee831e04cda43/entries/infinite-pelican/index.html",
+        "sha256": "d2e68b54b3db72202f92a76d34ebafa0ae3d5be3423bb7fc2851a86db9824428",
+        "extraction": {
+          "kind": "browser-rendered-frame",
+          "sourceSha256": "29bf8cbe6f5147a2e0441aadf97f7f3638680c162f57112f9d9068f57be5b3ab",
+          "frameSha256": "d2e68b54b3db72202f92a76d34ebafa0ae3d5be3423bb7fc2851a86db9824428",
+          "viewport": {
+            "width": 960,
+            "height": 402
+          },
+          "method": "isolated-Chromium-source-exact"
+        },
+        "caption": "原作运行画面",
+        "captionEn": "Original animation frame",
+        "poster": ""
+      },
+      {
+        "src": "/media/collected/2027-01-02-grok5/x-abhinavflac-infinite-pelican-2027-01-01-original.mp4",
+        "source": "https://video.twimg.com/amplify_video/2138891440688369664/vid/avc1/1920x804/3nLo8d2AsBGN2jHT.mp4?tag=29",
+        "sha256": "115ed735d5ccd066f0b65075fc2884d7fdb69bbda302de9aaccbe7107716eadb",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2138891440688369664/vid/avc1/1920x804/3nLo8d2AsBGN2jHT.mp4?tag=29",
+          "sourceSha256": "115ed735d5ccd066f0b65075fc2884d7fdb69bbda302de9aaccbe7107716eadb",
+          "frameTime": 6,
+          "sha256": "cf6747abc8d0b56e44fd9718556af8da087cd2f4c66f1b2fb2798c8f605ff4d9"
+        },
+        "detailOnly": true,
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": "/media/collected/2027-01-02-grok5/x-abhinavflac-infinite-pelican-2027-01-01-original-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/x-abhinavflac-infinite-pelican-2027-01-01.png",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/abhinavflac/single-html/9393574e2a6161aa20b9cada9e5ee831e04cda43/entries/infinite-pelican/index.html",
+    "path": "/specimens/x-abhinavflac-infinite-pelican-2027-01-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-abhinavflac-infinite-pelican-2027-01-01/",
+    "markdown": "/specimens/x-abhinavflac-infinite-pelican-2027-01-01/index.md",
+    "updated": "2027-01-02",
+    "rights": "作品权利归原作者 Abhinav。仓库的 MIT 许可仅适用于画廊等工具代码。",
+    "i18n": {
+      "en": {
+        "title": "Infinite Pelican",
+        "model": "Grok 5",
+        "notes": "A pelican in a red scarf cycles by the sea. The camera dives from a bicycle wheel into cells, DNA and galaxies. The creator credits Grok 5 in the post and repository. The 30-second film uses WebGL 2 and Web Audio, with images and fonts embedded in a single HTML file.",
+        "rights": "The work belongs to Abhinav. The repository’s MIT license covers only the archive software.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/abhinavflac/status/2138896667256762606",
+        "https://x.com/abhinavflac/status/2138985415420026907",
+        "https://github.com/abhinavflac/single-html/blob/9393574e2a6161aa20b9cada9e5ee831e04cda43/entries/infinite-pelican/meta.json",
+        "https://github.com/abhinavflac/single-html/blob/9393574e2a6161aa20b9cada9e5ee831e04cda43/entries/infinite-pelican/index.html",
+        "https://raw.githubusercontent.com/abhinavflac/single-html/9393574e2a6161aa20b9cada9e5ee831e04cda43/entries/infinite-pelican/index.html",
+        "https://video.twimg.com/amplify_video/2138891440688369664/vid/avc1/1920x804/3nLo8d2AsBGN2jHT.mp4?tag=29",
+        "https://x.com/abhinavflac/status/2138896826560663981"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Grok 5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/abhinavflac/status/2138896667256762606",
+      "https://x.com/abhinavflac/status/2138985415420026907",
+      "https://github.com/abhinavflac/single-html/blob/9393574e2a6161aa20b9cada9e5ee831e04cda43/entries/infinite-pelican/meta.json",
+      "https://github.com/abhinavflac/single-html/blob/9393574e2a6161aa20b9cada9e5ee831e04cda43/entries/infinite-pelican/index.html",
+      "https://raw.githubusercontent.com/abhinavflac/single-html/9393574e2a6161aa20b9cada9e5ee831e04cda43/entries/infinite-pelican/index.html"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Grok 5",
+      "sourceCodeAvailable": true,
+      "routeVerified": false
+    },
+    "sourcePublicationDate": "2027-01-01",
+    "frameProvenance": {
+      "sourceHtml": "https://raw.githubusercontent.com/abhinavflac/single-html/9393574e2a6161aa20b9cada9e5ee831e04cda43/entries/infinite-pelican/index.html",
+      "sourceHtmlSha256": "29bf8cbe6f5147a2e0441aadf97f7f3638680c162f57112f9d9068f57be5b3ab",
+      "frameSha256": "d2e68b54b3db72202f92a76d34ebafa0ae3d5be3423bb7fc2851a86db9824428",
+      "viewport": {
+        "width": 960,
+        "height": 402
+      },
+      "method": "isolated-Chromium-source-exact"
+    }
+  },
+  {
+    "id": "x-cuimao-pro-max-2027-01-01",
+    "originalId": "x-cuimao-pro-max-2027-01-01",
+    "kind": "timeline",
+    "title": "鹈鹕骑自行车 Pro Max",
+    "model": "Grok 5",
+    "author": "CuiMao (@CuiMao)",
+    "date": "2027-01-01",
+    "month": "2027-01",
+    "notes": "铅笔线稿、像素游戏、立体场景和漫画分镜在一分钟内接连切换。CuiMao 标注使用 Grok 5 Max，耗时 40 分钟，提示词来自 @hylarucoder。原帖视频为 1080p，保留了牙盘错位的细节。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/CuiMao/status/2139005364712730741",
+    "format": "animation",
+    "formatLabel": "动画",
+    "originalForm": "animation",
+    "originalLevel": "Max",
+    "promptCategory": "derivative",
+    "promptStatus": "做一个「鹈鹕骑自行车 Pro Max」：零外部素材，竭尽所能的酷炫，包含多画风切换、丝滑的 2D 转 3D、电影级镜头，音乐与音效全部纯代码合成，自由发挥拉满想象力。时长 1 分钟 4k 60 fps。",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/x-cuimao-pro-max-2027-01-01.mp4",
+        "source": "https://video.twimg.com/amplify_video/2139001166315020288/vid/avc1/1920x1080/zJhZjJNvFwnAQte9.mp4?tag=29",
+        "sha256": "bf9542623ce2db4c0ea1dad4a142574640934c26d5113afe202b107d4288ca10",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2139001166315020288/vid/avc1/1920x1080/zJhZjJNvFwnAQte9.mp4?tag=29",
+          "sourceSha256": "bf9542623ce2db4c0ea1dad4a142574640934c26d5113afe202b107d4288ca10",
+          "frameTime": 24,
+          "sha256": "9ae24b2c0b69732fc510ede8a594e3a59c938c63a44cb9e1b4e98fc0651cdcae"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": "/media/collected/2027-01-02-grok5/x-cuimao-pro-max-2027-01-01-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/x-cuimao-pro-max-2027-01-01-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-cuimao-pro-max-2027-01-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-cuimao-pro-max-2027-01-01/",
+    "markdown": "/specimens/x-cuimao-pro-max-2027-01-01/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原作者署名和出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Pelican on a Bicycle Pro Max",
+        "model": "Grok 5",
+        "notes": "A minute of pencil sketches, pixel art, 3D scenes and comic panels. CuiMao reports a 40-minute run with Grok 5 Max and credits @hylarucoder for the prompt. The 1080p post retains the drifting chainring.",
+        "rights": "Original credit and source retained. Rights remain with the creator.",
+        "promptStatus": "做一个「鹈鹕骑自行车 Pro Max」：零外部素材，竭尽所能的酷炫，包含多画风切换、丝滑的 2D 转 3D、电影级镜头，音乐与音效全部纯代码合成，自由发挥拉满想象力。时长 1 分钟 4k 60 fps。",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/CuiMao/status/2139005364712730741",
+        "https://video.twimg.com/amplify_video/2139001166315020288/vid/avc1/1920x1080/zJhZjJNvFwnAQte9.mp4?tag=29",
+        "https://x.com/CuiMao/status/2139005680854196704"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Grok 5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/CuiMao/status/2139005364712730741",
+      "https://video.twimg.com/amplify_video/2139001166315020288/vid/avc1/1920x1080/zJhZjJNvFwnAQte9.mp4?tag=29",
+      "https://x.com/CuiMao/status/2139005680854196704"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Grok 5 Max",
+      "routeVerified": false,
+      "promptCredit": "@hylarucoder",
+      "reportedMinutes": 40,
+      "promptSource": "https://x.com/CuiMao/status/2139005680854196704"
+    },
+    "sourcePublicationDate": "2027-01-01"
+  },
+  {
+    "id": "x-yunfengwilliam-last-lamp-2027-01-02",
+    "originalId": "x-yunfengwilliam-last-lamp-2027-01-02",
+    "kind": "timeline",
+    "title": "港口的最后一盏灯",
+    "model": "GPT-6.3",
+    "author": "苏william (@yunfengwilliam)",
+    "date": "2027-01-02",
+    "month": "2027-01",
+    "notes": "鹈鹕带着车灯穿过港口，沿断桥向灯塔驶去。作者将这段影片标为 GPT-6.3，说明使用代码和 Blender，并附上与 Grok 作品的对照。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/yunfengwilliam/status/2139155340096835967",
+    "format": "3d",
+    "formatLabel": "三维作品",
+    "originalForm": "3d",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/x-yunfengwilliam-last-lamp-2027-01-02.mp4",
+        "source": "https://video.twimg.com/amplify_video/2139154926756642816/vid/avc1/1920x816/Wkzstr5lykFBwZHG.mp4?tag=29",
+        "sha256": "af8a533de65574eb1573d36b49a53753e5a2e3f517411a7247b3bbd3abe07ca7",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2139154926756642816/vid/avc1/1920x816/Wkzstr5lykFBwZHG.mp4?tag=29",
+          "sourceSha256": "af8a533de65574eb1573d36b49a53753e5a2e3f517411a7247b3bbd3abe07ca7",
+          "frameTime": 19,
+          "sha256": "fddbe5873c1eac73d45d6f23550ece1321f8f57383a955210546e99d4f4d9ed0"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": "/media/collected/2027-01-02-grok5/x-yunfengwilliam-last-lamp-2027-01-02-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/x-yunfengwilliam-last-lamp-2027-01-02-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-yunfengwilliam-last-lamp-2027-01-02/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-yunfengwilliam-last-lamp-2027-01-02/",
+    "markdown": "/specimens/x-yunfengwilliam-last-lamp-2027-01-02/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原作者署名和出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "The Last Lamp in the Harbor",
+        "model": "GPT-6.3",
+        "notes": "A pelican carries a light across a harbor toward a lighthouse. The creator credits GPT-6.3, code and Blender, and compares the result with a Grok film.",
+        "rights": "Original credit and source retained. Rights remain with the creator.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/yunfengwilliam/status/2139155340096835967",
+        "https://video.twimg.com/amplify_video/2139154926756642816/vid/avc1/1920x816/Wkzstr5lykFBwZHG.mp4?tag=29"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "GPT-6.3"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/yunfengwilliam/status/2139155340096835967",
+      "https://video.twimg.com/amplify_video/2139154926756642816/vid/avc1/1920x816/Wkzstr5lykFBwZHG.mp4?tag=29"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "GPT-6.3",
+      "routeVerified": false
+    },
+    "sourcePublicationDate": "2027-01-02"
+  },
+  {
+    "id": "x-cuimao-milky-way-postman-2027-01-01",
+    "originalId": "x-cuimao-milky-way-postman-2027-01-01",
+    "kind": "timeline",
+    "title": "天河邮差 · 鹈鹕骑单车",
+    "model": "Grok 5",
+    "author": "CuiMao (@CuiMao)",
+    "date": "2027-01-01",
+    "month": "2027-01",
+    "notes": "CuiMao 以鹈鹕骑行为题制作的多人游戏。这里保存作者的演示视频，联机房间由作者网站提供。",
+    "source": "community",
+    "sourceLabel": "社区记录",
+    "sourceUrl": "https://x.com/CuiMao/status/2139015028141646239",
+    "format": "game",
+    "formatLabel": "游戏 / 交互",
+    "originalForm": "game",
+    "originalLevel": "",
+    "promptCategory": "derivative",
+    "promptStatus": "来源未完整提供逐条提示词，请查看原始链接",
+    "dateBasis": "source-publication",
+    "mediaStatus": "local",
+    "mediaNote": "",
+    "media": [
+      {
+        "src": "/media/collected/2027-01-02-grok5/x-cuimao-milky-way-postman-2027-01-01.mp4",
+        "source": "https://video.twimg.com/amplify_video/2139013273513291776/vid/avc1/1920x1080/W706UK20Uqy3eDmc.mp4?tag=29",
+        "sha256": "a1161f6ff9d4a32d26155dd13058c61f486c3a5c1b793b3f963473605aba8495",
+        "posterProvenance": {
+          "kind": "original-video-frame",
+          "source": "https://video.twimg.com/amplify_video/2139013273513291776/vid/avc1/1920x1080/W706UK20Uqy3eDmc.mp4?tag=29",
+          "sourceSha256": "a1161f6ff9d4a32d26155dd13058c61f486c3a5c1b793b3f963473605aba8495",
+          "frameTime": 15,
+          "sha256": "71df759e50cdc572fcaff499dd8a0aa06036eab27521b123068491641717b74c"
+        },
+        "caption": "原始输出",
+        "captionEn": "Original output",
+        "poster": "/media/collected/2027-01-02-grok5/x-cuimao-milky-way-postman-2027-01-01-poster.jpg"
+      }
+    ],
+    "thumbnail": "/media/collected/2027-01-02-grok5/x-cuimao-milky-way-postman-2027-01-01-poster.jpg",
+    "demoUrl": "",
+    "externalUrl": "https://91cuimao.com/pelican/",
+    "sourceCodeUrl": "",
+    "path": "/specimens/x-cuimao-milky-way-postman-2027-01-01/",
+    "url": "https://pelicanmap.aveniqa.com/specimens/x-cuimao-milky-way-postman-2027-01-01/",
+    "markdown": "/specimens/x-cuimao-milky-way-postman-2027-01-01/index.md",
+    "updated": "2027-01-02",
+    "rights": "保留原作者署名和出处，权利归原权利人。",
+    "i18n": {
+      "en": {
+        "title": "Sky River Post",
+        "model": "Grok 5",
+        "notes": "CuiMao’s multiplayer cycling game. The archive preserves the creator’s video demonstration. Online rooms run on the original site.",
+        "rights": "Original credit and source retained. Rights remain with the creator.",
+        "promptStatus": "The source does not provide the complete per-run prompt; see the original link",
+        "promptCategory": "Source-documented test"
+      }
+    },
+    "ingestion": {
+      "sourceChecked": true,
+      "imagesChecked": true,
+      "sourceVerification": "source-checked",
+      "evidence": [
+        "https://x.com/CuiMao/status/2139015028141646239",
+        "https://video.twimg.com/amplify_video/2139013273513291776/vid/avc1/1920x1080/W706UK20Uqy3eDmc.mp4?tag=29",
+        "https://91cuimao.com/pelican/",
+        "https://91cuimao.com/pelican/assets/app.10fa2f299b27.js",
+        "https://91cuimao.com/pelican/cover.jpg"
+      ]
+    },
+    "unitType": "single-model-output",
+    "reviewedModelNames": [
+      "Grok 5"
+    ],
+    "modelClaimStatus": "source-reported-not-independently-authenticated",
+    "generationMethod": "code-generated",
+    "codeGenerationEvidence": [
+      "https://x.com/CuiMao/status/2139015028141646239",
+      "https://video.twimg.com/amplify_video/2139013273513291776/vid/avc1/1920x1080/W706UK20Uqy3eDmc.mp4?tag=29",
+      "https://91cuimao.com/pelican/",
+      "https://91cuimao.com/pelican/assets/app.10fa2f299b27.js"
+    ],
+    "datePrecision": "day",
+    "generationConditions": {
+      "sourceReported": true,
+      "sourceModelLabel": "Grok 5",
+      "routeVerified": false,
+      "publicClientSha256": "10fa2f299b276175383b6fbd40f26dbfba84ce695d431533715009cd9d18e51b",
+      "multiplayerRequiresOriginalServer": true
+    },
+    "sourcePublicationDate": "2027-01-01"
   }
 ]
