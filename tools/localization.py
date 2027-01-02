@@ -40,6 +40,7 @@ def write_runtime():
     if((m=/^Page (\d+) \/ (\d+)$/.exec(key)))return ru?`Страница ${m[1]} / ${m[2]}`:`Página ${m[1]} / ${m[2]}`;
     if((m=/^Show (\d+) more works (of this version|from this group)$/.exec(key)))return ru?`Ещё ${m[1]} работ ${m[2].startsWith('of')?'этой версии':'этой группы'}`:`Mostrar mais ${m[1]} obras ${m[2].startsWith('of')?'desta versão':'deste grupo'}`;
     if((m=/^Current: (.*); switch to (.*) · (\d+) per page$/.exec(key)))return ru?`Сейчас: ${text(m[1])}; переключить: ${text(m[2])} · ${m[3]} на странице`:`Atual: ${text(m[1])}; mudar para ${text(m[2])} · ${m[3]} por página`;
+    if((m=/^(\d+) entries$/.exec(key)))return ru?'Записей · '+m[1]:m[1]+' registros';
     if((m=/^(↑ |↓ |← )(.*)$/.exec(key)))return m[1]+text(m[2]);
     if((m=/^(.*) →$/.exec(key)))return text(m[1])+' →';
     return value;
@@ -59,6 +60,7 @@ def write_runtime():
     for(const a of root.querySelectorAll?.('a[href^="/en/"]')||[])if(!a.hasAttribute('data-language'))a.setAttribute('href',locale.prefix+a.getAttribute('href').slice(3));
   };
   addEventListener('DOMContentLoaded',()=>{
+    if(document.getElementById('atlas'))return;
     translate(document.body);
     let scheduled=false;
     new MutationObserver(()=>{if(!scheduled){scheduled=true;queueMicrotask(()=>{scheduled=false;translate(document.querySelector('main'));});}}).observe(document.querySelector('main'),{childList:true,subtree:true,characterData:true});
@@ -73,10 +75,23 @@ def translate(text,lang):
     core=text.strip()
     server_strings=LOCALES[lang].get('serverStrings',{})
     if core in server_strings:return text.replace(core,server_strings[core])
-    for label,value in server_strings.items():
-        if core.startswith((label+' #',label+': ')):return text.replace(label,value,1)
     if core in strings:return text.replace(core,strings[core])
+    # Prefixes on detail pages may contain a counter or an unmodified source value.
+    for separator in (' #',': ',' (',' · '):
+        if separator in core:
+            label=core.partition(separator)[0]
+            if label in server_strings:return text.replace(label,server_strings[label],1)
     ru=lang=='ru'
+    if match:=re.fullmatch(r'(Original experiment|Community record|Pelican Zoo|pelicans\.wtf) · ([0-9-]+)',core):
+        return text.replace(match[1],translate(match[1],lang),1)
+    if match:=re.fullmatch(r'([\d-]+) · exact day unknown',core):
+        return text.replace('exact day unknown',translate('exact day unknown',lang))
+    if match:=re.fullmatch(r'(\d+) rows? · (\d+) images?',core):
+        return text.replace(core,f'Записей {match[1]} · изображений {match[2]}' if ru else f'{match[1]} registros · {match[2]} imagens')
+    if match:=re.fullmatch(r'(\d+) originals?',core):
+        return text.replace(core,('Оригиналы · ' if ru else 'Originais · ')+match[1])
+    if core.startswith('Pelican bicycle archive #'):
+        return text.replace('Pelican bicycle archive',strings['Pelican Bicycle Archive'],1)
     if core.startswith('Tihu · Pelican SVG benchmark · '):
         return text.replace('Tihu · Pelican SVG benchmark', translate('Tihu · Pelican SVG benchmark', lang), 1)
     match = re.fullmatch(r'Explore (\d+) Tihu pelican SVG samples from ([\d-]+(?: / [\d-]+)*) by model and effort, excluded from the main collection and timeline\.', core)
@@ -88,7 +103,20 @@ def translate(text,lang):
         return text.replace(core, (f'Оценка рисунков пеликана в OpenEnv для {match[1]}. Записей {match[2]}, доступных изображений {match[3]}. Оценки взяты из источника.' if ru else
             f'Resultados de pelicanos do OpenEnv para {match[1]} com {match[2]} registros e {match[3]} imagens disponíveis. As notas vêm da fonte original.'))
     if core.startswith('LAST UPDATED / '):return text.replace('LAST UPDATED / ','ОБНОВЛЕНО / ' if ru else 'ATUALIZADO EM / ')
-    patterns=[(r'^(\d+) cases · Page (\d+) / (\d+)$',lambda m:f'{m[1]} работ · Страница {m[2]} / {m[3]}' if ru else f'{m[1]} obras · Página {m[2]} / {m[3]}'),
+    if core.endswith(' →'):return text.replace(core,translate(core[:-2],lang)+' →')
+    if core.startswith('← '):return text.replace(core,'← '+translate(core[2:],lang))
+    if core.startswith('VOL. 01 / '):return text.replace('VOL. 01 / ','ВЫП. 01 / ' if ru else 'VOL. 01 / ')
+    if match:=re.match(r'^(\d+) independent works; the (\d+) classic works on the timeline are a subset',core):
+        return (f'В архиве {match[1]} самостоятельных работ. Из них {match[2]} входят в классическую хронологию. Включены работы, созданные с помощью кода, в том числе записи анимации. Прямая генерация видео по тексту исключена. Авторы и модели указаны по источникам без независимой проверки.' if ru else
+                f'O acervo reúne {match[1]} obras independentes, das quais {match[2]} integram a linha do tempo clássica. Inclui obras geradas por código e gravações de animações feitas por código. Vídeos gerados diretamente de texto ficam de fora. Os modelos e créditos seguem as fontes, sem verificação independente.')
+    patterns=[
+      (r'^(\d+) entry points$',lambda m:f'Источников · {m[1]}' if ru else f'{m[1]} fontes'),
+      (r'^(\d+) entries$',lambda m:f'Записей · {m[1]}' if ru else f'{m[1]} registros'),
+      (r'^(\d+) runs? \((.*)\)$',lambda m:f'Запусков · {m[1]} ({m[2]})' if ru else f'{m[1]} '+('execução' if m[1]=='1' else 'execuções')+f' ({m[2]})'),
+      (r'^(\d+) main-task \(\+ (\d+) prompt-coverage\)$',lambda m:f'{m[1]} основных (+ {m[2]} по запросам)' if ru else f'{m[1]} principais (+ {m[2]} de cobertura de prompts)'),
+      (r'^([\d-]+) · (\d+) model labels · (\d+) main-task rows$',lambda m:f'{m[1]} · Моделей {m[2]} · Записей основного задания {m[3]}' if ru else f'{m[1]} · {m[2]} modelos · {m[3]} registros principais'),
+      (r'^Current: (.+); switch to (.+) · (\d+) per page$',lambda m:f'Сейчас {translate(m[1],lang)} · Переключить на {translate(m[2],lang)} · {m[3]} на странице' if ru else f'Atual {translate(m[1],lang)} · Mudar para {translate(m[2],lang)} · {m[3]} por página'),
+      (r'^(\d+) cases · Page (\d+) / (\d+)$',lambda m:f'{m[1]} работ · Страница {m[2]} / {m[3]}' if ru else f'{m[1]} obras · Página {m[2]} / {m[3]}'),
       (r'^(\d+) model labels · (\d+) effort groups · (\d+) samples$',lambda m:f'Моделей: {m[1]} · Групп настроек: {m[2]} · Образцов: {m[3]}' if ru else f'Modelos: {m[1]} · Grupos de esforço: {m[2]} · Amostras: {m[3]}'),
       (r'^(\d+) samples · excluded from case count$',lambda m:f'{m[1]} образцов · вне общего числа работ' if ru else f'{m[1]} amostras · fora do total de obras'),
       (r'^(\d+) samples$',lambda m:f'Образцов: {m[1]}' if ru else f'Amostras: {m[1]}'),
@@ -164,19 +192,114 @@ def shared_head(text,path,lang,version):
     text=text.replace('</head>',alternates(path)+'</head>')
     text=re.sub(r'<details class="language-menu">.*?</details>','',text,flags=re.S)
     text=re.sub(r'<a\b[^>]*\bdata-language(?:="[^"]*")?[^>]*>.*?</a>','',text,flags=re.S)
-    menu=language_links(path,lang)
+    import site_identity as identity
+    text=re.sub(r'<button\b[^>]*data-theme-toggle[^>]*>.*?</button>','',text,flags=re.S)
+    text=re.sub(r'<button\b[^>]*class="nav-toggle"[^>]*>.*?</button>','',text,flags=re.S)
+    text=text.replace('<nav class="nav" aria-label=', '<nav class="nav" id="main-nav" aria-label=',1)
+    text=re.sub(r'<nav\b(?=[^>]*class="nav")(?=[^>]*aria-label=)(?![^>]*id=)', '<nav id="main-nav"',text,count=1)
+    menu=identity.nav_button(lang)+identity.theme_button(lang)+language_links(path,lang)
     text=text.replace('</nav>','</nav>'+menu,1)
     if '/assets/locale-data.js?' not in text:
         # HTML serialization can reorder src/defer attributes in added editions.
         text=re.sub(r'(<script\b(?=[^>]*\bsrc="/assets/site\.js)[^>]*>)',lambda m:f'<script src="/assets/locale-data.js?v={version}" defer></script>'+m[0],text,count=1)
     else:
         text=re.sub(r'/assets/locale-data\.js\?v=[a-f0-9]{12}',f'/assets/locale-data.js?v={version}',text)
-    return text
+    return identity.reading_page(text,path,lang)
+
+def work_unit(lang,n):
+    if lang=='pt-BR':return 'obra' if n==1 else 'obras'
+    if n%100 in (11,12,13,14):return 'работ'
+    return 'работа' if n%10==1 else 'работы' if n%10 in (2,3,4) else 'работ'
+
+
+def edition_overview(lang,counts):
+    def number(n):
+        return f"{int(n):,}".replace(',', '\u00a0' if lang=='ru' else '.')
+    total=number(counts['cases'])
+    timeline=number(counts['timeline'])
+    refs=number(counts['referenceRecords'])
+    if lang=='ru':
+        return (f'В интерактивном архиве PelicanMap — {total} {work_unit(lang,counts["cases"])}. Все они созданы с помощью кода. '
+                f'В хронологию классического задания включено {timeline} из них. '
+                'Каждая работа сохраняет ссылку на источник. Модели указаны по данным авторов без независимой проверки. '
+                f'Тестовые примеры хранятся отдельно ({refs}) и в число работ не входят.')
+    return (f'O acervo interativo PelicanMap reúne {total} obras geradas por código. '
+            f'Desse total, {timeline} aparecem na linha do tempo do desafio clássico. '
+            'Cada obra preserva sua fonte. Os modelos são informados pelos autores, sem autenticação independente. '
+            f'Outras {refs} amostras de benchmarks estão em uma seção de referência e ficam fora desse total.')
+
+
+def atlas_meta(lang,counts):
+    num=f"{counts['cases']:,}".replace(',', '\u00a0' if lang=='ru' else '.')
+    if lang=='ru':
+        return ('Пеликаны на велосипедах в 3D',f'В PelicanMap — {num} {work_unit(lang,counts["cases"])}. Выбирайте семейство модели, формат и год. Сравнивайте контуры и открывайте оригиналы с указанием источника.')
+    return ('Pelicanos de bicicleta em 3D',f'Explore {num} obras no PelicanMap por família de modelos, formato e ano. Compare contornos e consulte os originais e suas fontes.')
+
+
+def localize_overview(soup,lang,counts):
+    """Use the same measured counts for readers, search previews and linked data."""
+    title,description=atlas_meta(lang,counts)
+    summary=edition_overview(lang,counts)
+    brand=LOCALES[lang]['strings']['Pelican Bicycle Archive']
+    soup.title.string=title+' · '+brand+' (PelicanMap)'
+    for tag in soup.select('meta[name=description],meta[property="og:description"],meta[name="twitter:description"]'):
+        tag['content']=description
+    for tag in soup.select('meta[property="og:title"],meta[name="twitter:title"]'):
+        tag['content']=title
+    soup.select_one('#overview [data-geo-summary="archive-overview"] > p').string=summary
+    # Keep the unformatted counter machine-readable. The text is a unit label.
+    unit=work_unit(lang,counts['cases'])
+    box=soup.select_one('#overview .edition-count')
+    number=box.select_one('[data-total-records]').extract()
+    box.clear()
+    box.append(number)
+    box.append(' '+unit)
+    for cell in soup.select('#overview .edition-years span, #overview .geo-table td'):
+        if cell.string and re.fullmatch(r'\d{1,3}(?:,\d{3})+',cell.string):
+            cell.string=cell.string.replace(',', '\u00a0' if lang=='ru' else '.')
+    for tag in soup.select('script[type="application/ld+json"]'):
+        value=json.loads(tag.string)
+        kind=value.get('@type')
+        if kind=='CollectionPage':
+            value.update(name=title,description=description)
+        elif kind=='Dataset':
+            name='Каталог PelicanMap' if lang=='ru' else 'Catálogo do PelicanMap'
+            value.update(name=name,description=summary)
+        else:
+            continue
+        tag.string=json.dumps(value,ensure_ascii=False).replace('<','\\u003c')
+
+
+def edition_guide(lang,counts):
+    """The HTTP guide shares its explanations with the localized developer page."""
+    home=f'{BASE}/{lang}/'
+    locale=LOCALES[lang]
+    if lang=='ru':
+        scopes=(f'Всего работ {counts["cases"]}. В том числе {counts["timeline"]} на классическую тему '
+                f'и {counts["derivatives"]} на производные темы. Повторно их не суммируйте.')
+        evidence=('Поля referenceOnly и caseVisible отделяют справочные записи от работ. '
+                  'Дата работы и подтверждённая дата выпуска модели modelTimeline.releaseDate различаются. '
+                  'Оценочное положение на шкале времени не доказывает дату выпуска. '
+                  'При поступлении новой работы необходимы свидетельства генерации кодом codeGenerationEvidence.')
+    else:
+        scopes=(f'O acervo tem {counts["cases"]} obras. Desse total, {counts["timeline"]} seguem a proposta clássica '
+                f'e {counts["derivatives"]} são derivadas. Cada obra entra uma vez na contagem.')
+        evidence=('Os campos referenceOnly e caseVisible separam referências de obras. '
+                  'A data da obra difere da data comprovada de lançamento do modelo em modelTimeline.releaseDate. '
+                  'Uma posição estimada na linha do tempo não comprova o lançamento. '
+                  'Novas obras exigem evidência de geração por código em codeGenerationEvidence.')
+    return '\n\n'.join(['# '+locale['strings']['Pelican Bicycle Archive']+' (PelicanMap)',home,
+        scopes,locale['notice'],*locale['editorial']['developers']['paragraphs'],evidence,
+        '\n'.join((home+'about/',home+'developers/',home+'data/catalog.json',home+'data/catalog.csv',
+                   f'GET {BASE}/api/v1/overview?lang={lang}',BASE+'/openapi.json',BASE+'/mcp',
+                   BASE+'/.well-known/agent-card.json',BASE+'/data/model-releases.json'))])+'\n'
+
 
 def localized_html(text,path,lang,version,counts=None):
     from seo_geo import clean_meta_description
     soup=BeautifulSoup(text,'html.parser')
-    if path == '/' and (film := soup.select_one('.home-film')):
+    from site_identity import nav,INTRO,HEADINGS,CODES,NOSCRIPT
+    if path == '/about/' and (film := soup.select_one('.home-film')):
         from editorial_content import home_film
         film.replace_with(BeautifulSoup(home_film(lang), 'html.parser'))
     soup.html['lang']=LOCALES[lang]['tag']
@@ -188,7 +311,14 @@ def localized_html(text,path,lang,version,counts=None):
             labels={'ru':['Все работы','Обычная хронология','Производные работы'],'pt-BR':['Todas as obras','Linha do tempo regular','Obras derivadas']}[lang]
             content+='<div class="stats-strip">'+''.join(f'<div><strong data-stat="{key}">{counts[key]}</strong><span>{label}</span></div>' for key,label in zip(('cases','timeline','derivatives'),labels))+'</div>'
         content+='<p>'+''.join(f'<a href="/{lang}/{target}">{label}</a> · ' for target,label in [('specimens/',LOCALES[lang]['strings']['All works']),('derivatives/',LOCALES[lang]['strings']['Derivative works']),('data/catalog.json','JSON'),('data/catalog.csv','CSV'),('llms.txt','Agent'),('developers/', 'HTTP / MCP')])+'<a href="https://github.com/UncleK/pelicanmap/issues">GitHub Issues ↗</a></p>'
-        if path=='/developers/':content+='<pre>GET /api/v1/stats\nGET /api/v1/specimens?lang='+lang+'&amp;limit=10\nGET /api/v1/timeline?lang='+lang+'\nMCP https://pelicanmap.aveniqa.com/mcp</pre>'
+        if path=='/developers/':
+            content+=('<pre>GET /api/v1/stats\nGET /api/v1/overview?lang='+lang+'&amp;family=GPT&amp;limit=10'
+                      '\nGET /api/v1/specimens?lang='+lang+'&amp;limit=10\nGET /api/v1/timeline?lang='+lang+
+                      '\nMCP https://pelicanmap.aveniqa.com/mcp</pre>')
+        if path=='/about/':
+            old_intro=soup.select_one('[data-about-intro]')
+            if old_intro:
+                content=str(old_intro)+'<section id="methods">'+content.replace('<h1>','<h2>').replace('</h1>','</h2>')+'</section>'
         soup.select_one('main').clear()
         soup.select_one('main').append(BeautifulSoup(content,'html.parser'))
         soup.title.string=editorial['title']+' · Pelican Bicycle Archive'
@@ -212,25 +342,50 @@ def localized_html(text,path,lang,version,counts=None):
         if tag.name=='script' and tag.get('type')=='application/ld+json':
             data=json.loads(tag.string)
             schema_type=data.get('@type')
-            if editorial and schema_type=='CollectionPage':data.update(name=editorial['title'],description=editorial['paragraphs'][0])
-            def localized(value,preserve_urls=False):
-                if isinstance(value,dict):
-                    return {k:(LOCALES[lang]['tag'] if k=='inLanguage' and isinstance(v,str) else localized(v,preserve_urls or k in ('distribution','sameAs'))) for k,v in value.items()}
-                if isinstance(value,list):return [localized(v,preserve_urls) for v in value]
-                if isinstance(value,str):return value if preserve_urls else translate(rewrite_url(value,lang),lang)
+            if editorial and schema_type in ('CollectionPage','AboutPage'):data.update(name=editorial['title'],description=editorial['paragraphs'][0])
+            def localized(value,key=''):
+                # JSON-LD vocabulary, archive IDs, formats and immutable export links are data.
+                if key in ('@type','@context','identifier','encodingFormat','distribution','sameAs','license'):
+                    return value
+                if isinstance(value,dict):return {k:localized(v,k) for k,v in value.items()}
+                if isinstance(value,list):
+                    return value if key=='inLanguage' else [localized(v,key) for v in value]
+                if not isinstance(value,str):return value
+                if key=='inLanguage':return LOCALES[lang]['tag']
+                if key in ('name','description','headline','abstract','alternateName'):
+                    return translate(value,lang)
+                if key in ('url','@id','item','mainEntityOfPage'):return rewrite_url(value,lang)
                 return value
             tag.string=json.dumps(localized(data),ensure_ascii=False).replace('<','\\u003c')
     for node in list(soup.find_all(string=True)):
         if node.parent.name in ('script','style','code','pre') or not str(node).strip():continue
         # Source descriptions, prompts, proper model names and historical quotations are archival text.
-        if node.find_parent(attrs={'data-preserve-source':True}):continue
+        if (node.find_parent(attrs={'data-preserve-source':True}) or
+                node.find_parent(class_=['model-name','timeline-model','note','prompt-text']) or
+                (node.parent.name=='p' and node.find_parent(class_='detail-notes'))):continue
         value=translate(str(node),lang)
         if value!=str(node):node.replace_with(value)
     title = soup.title.get_text().removesuffix(' · PelicanMap').split(' · Pelican Bicycle Archive')[0]
     soup.title.string=translate(title,lang)+' · '+LOCALES[lang]['strings']['Pelican Bicycle Archive']+' (PelicanMap)'
     notice=soup.new_tag('p',attrs={'class':'locale-notice','data-translation-scope':'interface'})
     notice.string=LOCALES[lang]['notice']
-    soup.select_one('main').insert(0,notice)
+    if path=='/' and soup.select_one('#overview'):
+        localize_overview(soup,lang,counts)
+        if fallback:=soup.select_one('#atlas noscript'):fallback.string=NOSCRIPT[CODES.index(lang)]
+        title=soup.select_one('#overview h1')
+        title.string=HEADINGS[CODES.index(lang)]
+        soup.select_one('.read-atlas').string=INTRO[CODES.index(lang)]
+        soup.select_one('#overview').append(notice)
+    elif path=='/about/' and soup.select_one('#methods'):
+        soup.select_one('#methods').insert(0,notice)
+    else:
+        soup.select_one('main').insert(0,notice)
+    menu=soup.select_one('.site-head nav.nav')
+    if menu:
+        selected=menu.select_one('[aria-current="page"]')
+        active=selected['href'].removeprefix('/'+lang) if selected else ''
+        menu.clear()
+        menu.append(BeautifulSoup(nav(active,lang),'html.parser'))
     # Mark untranslated source prose for assistive reading; never invent a translated prompt.
     for tag in soup.select('.card-body .note, blockquote, pre, .prompt-text'):
         tag['lang']='en'
@@ -242,6 +397,9 @@ def _render_edition(job):
     dest, text, path, lang, version, counts = job
     result = localized_html(text, path, lang, version, counts)
     body = BeautifulSoup(result, 'html.parser').select_one('main')
+    if path=='/':
+        from site_identity import overview_markdown
+        return dest,result,overview_markdown(body,lang)
     markdown = ('# ' + LOCALES[lang]['strings']['Pelican Bicycle Archive'] + '\n\n'
                 + body.get_text('\n', strip=True) + '\n\n' + BASE + locale_path(path, lang) + '\n')
     return dest, result, markdown
@@ -281,7 +439,7 @@ def _edition_jobs(output, cache, code, version, counts, sources):
                 write_text(target, final_english if target == source else
                            shared_head(target.read_text(encoding='utf8'), path, lang, version))
         dependency = [code, version, hashlib.sha256(final_english.encode()).hexdigest()]
-        if path == '/about/':
+        if path in ('/','/about/'):
             dependency.append(counts)
         for lang in ('ru', 'pt-BR'):
             dest = output/lang/relative
@@ -315,10 +473,7 @@ def build(output,cache=None):
         value=localized_catalog(english,lang)
         write(f'{lang}/data/catalog.json',json.dumps(value,ensure_ascii=False,separators=(',',':')))
         write(f'{lang}/data/catalog.csv',csv_text(value['items']))
-        guide=LOCALES[lang]['notice']+'\n\n'+f"{stats['works']} / {stats['timeline']} / {stats['derivatives']} (all / classic timeline / derivatives; subsets, do not add).\n"
-        guide+='\n'.join(f'{name}: {BASE}/{lang}/{target}' for name,target in [('JSON','data/catalog.json'),('CSV','data/catalog.csv'),('Guide','developers/')])
-        guide+=f'\nHTTP / MCP: lang={lang}; stable IDs, dates and original media.\n'+english['countingNote']
-        write(f'{lang}/llms.txt',guide)
+        write(f'{lang}/llms.txt',edition_guide(lang,counts))
         timeline_items=[x for x in value['items'] if in_timeline(x)]
         feed_items=group_records(sorted(timeline_items,key=lambda x:x['date'],reverse=True))[:30]
         feed_title=LOCALES[lang]['strings']['Pelican Bicycle Archive']+' (PelicanMap)'

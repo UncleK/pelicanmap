@@ -81,14 +81,18 @@ def timeline_card(x):
 def top(title,desc,eyebrow='THE COLLECTION'):return f'<div class="page-top"><div class="eyebrow">{E(eyebrow)}</div><h1>{E(title)}</h1>{('<p>'+E(desc)+'</p>') if desc else ''}</div>'
 
 def page(path,title,desc,body,nav='',schema=None,noindex=False,extra_schemas=None):
-    social_style, social_link = home_social('en') if path == '/' else ('', '')
+    import site_identity as identity
+    social_style, social_link = home_social('en') if path == '/about/' else ('', '')
+    if path=='/about/':nav=path
+    if path=='/':social_link=home_social('en')[1];social_style='<link rel="stylesheet" href="/assets/home-social.css?v='+ASSET_VERSION+'">'
+    social_style=identity.assets(path,ASSET_VERSION)+social_style
     if 'data-browser data-scope=' in body or path in ['/tags/benchmark/', '/sources/']:
         body += listing_notes(COUNTS, nav.strip('/').replace('tags/', ''), 'en')
     en=local(path); canonical=BASE+en
-    navitems=[('/','Home'),('/timeline/','Timeline'),('/specimens/','Collection'),('/derivatives/','Derivative works'),('/play/','Play'),('/tags/benchmark/','Benchmarks'),('/sources/','Sources')]
-    navigation=''.join(f'<a href="{local(p)}"'+(' aria-current="page"' if p==nav else '')+f'>{label}</a>' for p,label in navitems)
+    navigation=identity.nav(nav,'en')
     meta_desc=clean_meta_description(desc,170,'en')
     schema=schema or {'@context':'https://schema.org','@type':'CollectionPage','name':title,'description':meta_desc,'url':canonical,'inLanguage':'en','isPartOf':website_schema(),'dateModified':UPDATED}
+    if path=='/about/':schema.update({'@type':'AboutPage','abstract':HOME_COPY['en']['description']})
     all_extra=[breadcrumb_schema(path,title,'en',nav)]+list(extra_schemas or [])
     if BUILD_CACHE:
         dest=OUT/en.strip('/')/'index.html' if path.endswith('/') else OUT/en.lstrip('/')
@@ -113,15 +117,18 @@ def page(path,title,desc,body,nav='',schema=None,noindex=False,extra_schemas=Non
 <meta property="og:type" content="{social_type}"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="zh_CN"><meta property="og:site_name" content="{BRAND_EN}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(meta_desc)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{E(social_image)}"><meta property="og:image:alt" content="{E(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(meta_desc)}"><meta name="twitter:image" content="{E(social_image)}"><meta name="twitter:image:alt" content="{E(title)}">
 <link rel="describedby" href="/en/llms.txt"><link rel="alternate" type="application/rss+xml" title="Archive updates" href="/en/feed.xml">{f'<link rel="alternate" type="text/markdown" href="{md}">' if md else ''}
 <script type="application/ld+json">{serialized}</script>{extra_scripts}<script src="/assets/site.js?v={ASSET_VERSION}" defer></script>{browse_script}<script type="module" src="/assets/motion.js?v={ASSET_VERSION}"></script></head>
-<body id="top"><a class="skip" href="#main">Skip to content</a><header class="site-head"><div class="wrap head-inner"><a class="brand" href="/en/"><img src="/assets/logo-a.png" width="56" height="56" alt=""><span><strong>Pelican Bicycle Archive</strong><small>AN AI FIELD GUIDE</small></span></a><nav class="nav" aria-label="Main navigation">{navigation}<a class="language-switch" data-language href="{path}" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中文</a></nav>{social_link}</div></header>
-<main id="main" class="wrap">{body}</main><footer class="site-footer"><div class="wrap"><div class="footer-top"><div class="footer-brand">One bird. Two wheels. A little history of AI.</div><div class="footer-links"><a href="/en/about/">About & methods</a><a href="/en/rights/">Credits & use</a><a href="/en/developers/">Data & agents</a><a href="/en/feed.xml">RSS</a><a href="#top">Back to top ↑</a></div></div>{footer_ecosystem_html('en')}<div class="footer-bottom"><p class="small">Pelican Bicycle Archive</p><p class="copyright">Creator-owned works · Unverified model labels</p></div></div></footer></body></html>'''
+<body id="top"><a class="skip" href="#main">Skip to content</a><header class="site-head"><div class="wrap head-inner"><a class="brand" href="/en/"><img src="/assets/logo-a.png" width="56" height="56" alt=""><span><strong>Pelican Bicycle Archive</strong><small>PelicanMap</small></span></a><nav class="nav" aria-label="Main navigation">{navigation}<a class="language-switch" data-language href="{path}" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中文</a></nav>{social_link}</div></header>
+<main id="main" class="{'atlas-main' if path=='/' else 'wrap'}">{body}</main><footer class="site-footer"><div class="wrap"><div class="footer-top"><div class="footer-brand">One bird. Two wheels. A little history of AI.</div><div class="footer-links"><a href="/en/about/">About & methods</a><a href="/en/rights/">Credits & use</a><a href="/en/developers/">Data & agents</a><a href="/en/feed.xml">RSS</a><a href="#top">Back to top ↑</a></div></div>{footer_ecosystem_html('en')}<div class="footer-bottom"><p class="small">Pelican Bicycle Archive</p><p class="copyright">Creator-owned works · Unverified model labels</p></div></div></footer></body></html>'''
     dest=OUT/en.strip('/')/'index.html' if path.endswith('/') else OUT/en.lstrip('/')
     dump(dest,result)
     if md:
         soup=BeautifulSoup(body,'html.parser')
-        text=soup.get_text('\n',strip=True)
-        refs='\n'.join(f'- {a.get_text(" ",strip=True)}: {BASE+a["href"] if a["href"].startswith("/") else a["href"]}' for a in soup.select('a[href]'))
-        dump(OUT/md.lstrip('/'),f'# {title}\n\n{text}\n\n## Links\n{refs}\n')
+        if path=='/':
+            dump(OUT/md.lstrip('/'),identity.overview_markdown(soup,'en'))
+        else:
+            text=soup.get_text('\n',strip=True)
+            refs='\n'.join(f'- {a.get_text(" ",strip=True)}: {BASE+a["href"] if a["href"].startswith("/") else a["href"]}' for a in soup.select('a[href]'))
+            dump(OUT/md.lstrip('/'),f'# {title}\n\n{text}\n\n## Links\n{refs}\n')
     if not noindex:PAGES.append(en)
 
 def search_form():
@@ -165,7 +172,7 @@ def detail(x,items,related):
     if x['id']==HISTORY_ID:md+=historical_markdown('en')
     dump(OUT/x['markdown'].lstrip('/'),md+'\n')
 
-def build_editorial(items,byid,data):
+def build_editorial(items,byid,data,about_story):
     content={
     '/about/':('About & methods','An archive of a small question',[
       ('What this is',direct_answer_text(COUNTS,items,'en')),
@@ -225,6 +232,8 @@ def build_editorial(items,byid,data):
             lead_html=''.join(f'<h2>{E(h)}</h2><p>{E(p)}</p>' for h,p in sections[:split_idx])
             rest_html=''.join(f'<h2>{E(h)}</h2><p>{E(p)}</p>' for h,p in sections[split_idx:])
             body=top(heading,'An AI field guide · '+BRAND_EN)+'<article class="prose">'+lead_html+'</article>'+about_geo_tables(items,ROOT,'en')+'<article class="prose">'+rest_html+'</article>'
+            from site_identity import about as about_layout
+            body=about_layout(about_story,body)
             page_desc=f'{BRAND_EN}: scope, counting rules, provenance standards, and factual coverage data for {COUNTS["cases"]} LLM code-generated pelican bicycle works.'
             extras=[dataset_schema(COUNTS,items,UPDATED,'en')]
         elif path.endswith('origins/'):
@@ -242,7 +251,8 @@ def build_editorial(items,byid,data):
     page('/sources/','Sources & repositories','Original repositories, runnable demos and the story behind Simon Willison’s pelican bicycle experiment.',render(data,[x for x in items if not x.get('referenceOnly')],'en'),nav='/sources/')
     body=top('An archive that agents can read','Public, read-only and source-attributed. The same records power the website and data exports.','DATA & AGENTS')+f'''<article class="prose"><h2>Download & cite</h2><p><a href="/en/data/catalog.json">English JSON</a> · <a href="/en/data/catalog.csv">English CSV</a> · <a href="/en/llms.txt">Agent guide</a> · <a href="/openapi.json">OpenAPI</a> · <a href="/.well-known/agent-card.json">Agent Card</a></p><p>Catalog version {CATALOG_VERSION}, compiled {UPDATED}. Website, exports and public API use the same reviewed catalog.</p>{sections_html(scope_sections(COUNTS,'en'))}<h2>Read-only HTTP API</h2><pre>GET /api/v1/specimens?q=Gemini&amp;lang=en&amp;limit=10
 GET /api/v1/specimens/{{id}}?lang=en
-GET /api/v1/timeline?family=Gemini&amp;sort=oldest&amp;lang=en&amp;limit=20</pre>{sections_html(agent_sections('en'))}<h2>Connect with MCP</h2><p>Add this Streamable HTTP server to a compatible MCP client:</p><pre>{BASE}/mcp</pre><p>search_specimens, get_specimen and get_timeline support lang: zh/en/ru/pt-BR and the same filtering and pagination as HTTP. No login is required.</p></article>'''
+GET /api/v1/timeline?family=Gemini&amp;sort=oldest&amp;lang=en&amp;limit=20
+GET /api/v1/overview?lang=en&amp;family=GPT&amp;year=2026&amp;quarter=2</pre>{sections_html(agent_sections('en'))}<h2>Connect with MCP</h2><p>Add this Streamable HTTP server to a compatible MCP client:</p><pre>{BASE}/mcp</pre><p>search_specimens, get_specimen, get_timeline and get_overview support zh, en, ru and pt-BR and the same filtering and pagination as HTTP. No login is required.</p><p>The overview groups works by recorded artwork date. Select a year to see quarters. Family is the primary catalog label, form is the display form and scope separates the full collection, classic works and variations. Follow viewUrl to open the matching slice.</p></article>'''
     from ingestion_docs import section
     body+=section(True)
     page('/developers/','Data & agent access','JSON, CSV, Markdown, a read-only HTTP API and MCP tools for exploring the archive with attribution.',body)
@@ -275,10 +285,14 @@ def build():
     body=f'''<section class="hero"><div><div class="hero-kicker"><span class="eyebrow">THE PELICAN QUESTION</span><span class="edition">VOL. 01 / {artwork_year_range(items)}</span></div><h1 class="hero-title"><span>One pelican.</span><span class="hero-second">Endless <em>possibilities.</em></span></h1><div class="hero-subline">A SMALL PROMPT. AN UNFOLDING STORY.</div><p class="hero-question">{E(HOME_COPY['en']['question'])}</p><p class="intro">{E(HOME_COPY['en']['description'])}</p><div class="actions"><a class="button" href="/en/timeline/">Timeline <span>↗</span></a><a class="button secondary" href="/en/specimens/">All works <span>→</span></a></div><p class="small">An evolving archive · Source-reported models, not independently authenticated</p></div>{historical_hero(items,'en')}</section>
 <div class="stats-strip"><div><strong data-stat="cases" data-total-records data-total-cases>{COUNTS['cases']}</strong><span>independent works · settings included</span></div><div><strong data-stat="timeline">{COUNTS["timeline"]}</strong><span>classic timeline works · all settings</span></div><div><strong data-stat="sourceIndex">{COUNTS["sourceIndex"]}</strong><span>Simon sources · not artworks</span></div><div><strong data-stat="benchmarkCollections">{COUNTS["benchmarkCollections"]}</strong><span>Benchmark collections · separate</span></div><span class="updated">LAST UPDATED / {UPDATED}</span></div>'''
     topics=[('origins','01 / THE BEGINNING','Why a pelican on a bicycle?','Start with the original repository and a very specific question.'),('beyond-svg','02 / ACROSS MEDIA','Explorations beyond SVG','Animation, 3D and interactions with their generation conditions preserved.'),('reading-the-test','03 / A CLOSER LOOK','What can one image tell us?','Read the conditions behind each comparison.')]
-    body+='<section class="section"><div class="section-head"><div class="eyebrow">FIELD NOTES</div><h2>Bring a question</h2></div><div class="topics">'+''.join(f'<a class="topic" href="/en/collections/{slug}/"><span class="eyebrow">{ey}</span><h3>{title}</h3><p>{desc}</p><span>Read the field note →</span></a>' for slug,ey,title,desc in topics)+'</div></section>'+home_geo_section(COUNTS,items,'en')+'<section class="quote-band"><h2>Keep the beautiful.<br>Keep the failures, too.</h2><div><p>Preserving the model, date, media and source makes it possible to observe how one question is understood, reinterpreted and changed.</p><p><a href="/en/about/">About the archive →</a></p></div></section>'
+    body+='<section class="section"><div class="section-head"><div class="eyebrow">FIELD NOTES</div><h2>Bring a question</h2></div><div class="topics">'+''.join(f'<a class="topic" href="/en/collections/{slug}/"><span class="eyebrow">{ey}</span><h3>{title}</h3><p>{desc}</p><span>Read the field note →</span></a>' for slug,ey,title,desc in topics)+'</div></section>' + '<section class="quote-band"><h2>Keep the beautiful.<br>Keep the failures, too.</h2><div><p>Preserving the model, date, media and source makes it possible to observe how one question is understood, reinterpreted and changed.</p><p><a href="/en/about/">About the archive →</a></p></div></section>'
+    about_story=body
+    from site_identity import home
+    body=home(COUNTS,items,'en',home_geo_section(COUNTS,items,'en'))
     schema=home_schema('AI-generated pelicans riding bicycles','en')
     schema['dateModified']=UPDATED
     home_desc=f'{BRAND_EN}: {COUNTS["cases"]:,} verified LLM code-generated pelican bicycle works ({COUNTS["timeline"]:,} timeline works) with original media and sources.'
+    schema['description']=home_desc
     page('/','AI-generated pelicans riding bicycles',home_desc,body,nav='/',schema=schema,extra_schemas=[dataset_schema(COUNTS,items,UPDATED,'en')])
     ordered_cases=group_records(ordered_artworks([x for x in items if is_case(x)]))
     total=math.ceil(len(items)/24)
@@ -329,7 +343,7 @@ def build():
     for path, title, description, body, extras in play_pages(items, card, top, 'en'):
         page(path,title,description,body,nav='/play/',noindex=path!='/play/',extra_schemas=extras)
     data=json.loads((ROOT/'pelican-web/data.js').read_text(encoding='utf-8').split('=',1)[1].strip().rstrip(';'))
-    build_editorial(items,byid,data)
+    build_editorial(items,byid,data,about_story)
     archives=[x for x in items if not is_case(x) and not x.get('referenceOnly')]
     page('/collections/source-records/','Source collections & archives','Original compilations, duplicates and unresolved attribution are preserved without adding artwork counts.',top('Source collections & archives','Original compilations and context are retained here, not counted as additional artworks.')+'<ul>'+''.join('<li>'+link(x['path'],x['date']+' · '+x['title'])+'</li>' for x in archives)+'</ul>',nav='/sources/')
     page('/404.html','Page not found','This address may be incorrect or the record may have moved.',top('This specimen is not here','Try searching the collection.')+link('/en/specimens/','Back to the archive','button'),noindex=True)

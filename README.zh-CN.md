@@ -1,4 +1,4 @@
-<p align="center"><a href="https://pelicanmap.aveniqa.com/specimens/?view=images"><img src="docs/assets/social-preview.png?v=20261015-archive" alt="鹈鹕骑车标本馆 · 大模型代码作品档案" width="100%"></a></p>
+<p align="center"><a href="https://pelicanmap.aveniqa.com/"><img src="docs/assets/social-preview.png?v=20261015-archive" alt="鹈鹕骑车标本馆 · 大模型代码作品档案" width="100%"></a></p>
 
 <p align="center"><a href="https://pelicanmap.aveniqa.com/specimens/?view=images">浏览馆藏 ↗</a> · <a href="https://unclek.github.io/pelicanmap/zh/">项目首页</a> · <a href="README.md">English</a></p>
 
@@ -13,6 +13,10 @@
 </p>
 
 [在线统计图 ↗](https://unclek.github.io/pelicanmap/zh/#statistics) · 徽章自动读取在线接口，受图片缓存影响。时间线为作品子集，评分资料单列。
+
+[打开三维全览](https://pelicanmap.aveniqa.com/) · [黑金配色](https://pelicanmap.aveniqa.com/?theme=gold) · [正视粒子叠加](https://pelicanmap.aveniqa.com/#view=front&show=points) · [关于与影片](https://pelicanmap.aveniqa.com/about/)
+
+拖动旋转，点坐标名称选择切片。全览按作品记录年份分层，选择一年就能看各季度。家族菜单可多选。正视、侧视、俯视支持作品墙、单幅和粒子叠加。漫游、同期轮播和格内轮播各有五档速度与暂停键。
 
 <!-- collection-stats:start -->
 馆藏快照（2027-01-02）：**2,792** 件作品 · **2,369** 件常规作品 · **423** 件衍生作品。后两项是总数的分项。 [在线统计](https://pelicanmap.aveniqa.com/api/v1/stats) · 此区由 `npm run build:project` 自动生成。
@@ -46,7 +50,7 @@ curl 'https://pelicanmap.aveniqa.com/api/v1/specimens?q=Gemini&limit=3'
 
 ```text
 MCP  https://pelicanmap.aveniqa.com/mcp
-     search_specimens · get_specimen · get_timeline
+     search_specimens · get_specimen · get_timeline · get_overview
 ```
 
 [JSON](https://pelicanmap.aveniqa.com/data/catalog.json) · [CSV](https://pelicanmap.aveniqa.com/data/catalog.csv) · [OpenAPI](https://pelicanmap.aveniqa.com/openapi.json) · [Agent 导读](https://pelicanmap.aveniqa.com/llms.txt) · [接入文档](https://pelicanmap.aveniqa.com/developers/) · [接入示例](docs/INTEGRATIONS.zh-CN.md)

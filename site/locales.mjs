@@ -1,11 +1,21 @@
 import locales from './i18n/locales.json' with {type:'json'};
 export const localeKeys=Object.keys(locales);
+export function editionInstructions(lang,counts){
+  if(lang!=='ru'&&lang!=='pt-BR')return '';
+  const summary=lang==='ru'?
+    `В архиве PelicanMap ${counts.cases} работ. В классическую хронологию входят ${counts.timeline} из них. В обзоре используйте год работы, в хронологии — позицию модели.`:
+    `O PelicanMap reúne ${counts.cases} obras. Desse total, ${counts.timeline} integram a linha do tempo clássica. A visão geral usa o ano da obra e a linha do tempo usa a posição do modelo.`;
+  return [summary,...locales[lang].editorial.developers.paragraphs,''].join('\n\n');
+}
 const cache=new WeakMap();
 export function editions(catalogs){
   if(cache.has(catalogs))return cache.get(catalogs);
   const result={...catalogs};
   for(const lang of localeKeys.filter(x=>!result[x])){
-    const data=structuredClone(catalogs.en),prefix=locales[lang].prefix;
+    // Keep heavy read-only evidence, frame lists and media shared. Clone only
+    // the labels, links and batch object which this edition actually rewrites.
+    const data={...catalogs.en,items:catalogs.en.items.map(item=>item.batch?
+      {...item,batch:{...item.batch}}:{...item})},prefix=locales[lang].prefix;
     const rewrite=value=>value?.replace(/^(https:\/\/pelicanmap\.aveniqa\.com)?\/en\//,(_,host)=>(host||'')+prefix+'/');
     Object.assign(data,{language:lang,recordTextLanguage:'en',translationScope:'interface; archival descriptions retain their existing English translation or source language',translationNotice:locales[lang].notice,benchmarkUrl:prefix+'/tags/benchmark/'});
     for(const item of data.items){
@@ -15,7 +25,7 @@ export function editions(catalogs){
     }
     result[lang]=data;
   }
-  cache.set(catalogs,result);return result;
+  cache.set(catalogs,result);cache.set(result,result);return result;
 }
 export function statistics(catalog){
   const works=catalog.items.filter(x=>!x.referenceOnly&&x.caseVisible!==false);

@@ -3,7 +3,7 @@ import hashlib,json,unittest
 from pathlib import Path
 from PIL import Image
 from bs4 import BeautifulSoup
-from archival_test_assertions import USER_REMOVED, user_requested_context_change
+from archival_test_assertions import assert_preserved_source, USER_REMOVED, user_requested_context_change
 ROOT=Path(__file__).resolve().parents[1]
 DIR=ROOT/'pelican-archive/research/2026-10-02-reddit-x-history'
 AUDIT=json.loads((DIR/'import-audit.json').read_text())
@@ -70,6 +70,6 @@ class RedditXHistoryTests(unittest.TestCase):
                 if x['media'][0]['src'].endswith(('.mp4','.webm')):
                     self.assertEqual(len(doc.select('.detail-motion video')),1)
         for old in json.loads((DIR/'before-catalog.json').read_text())['items']:
-            for k in ['id','model','date','author','sourceUrl','updated','media']:self.assertEqual(BY[old['id']][k],old[k])
+            assert_preserved_source(self,old,BY[old['id']])
 
 if __name__=='__main__':unittest.main()

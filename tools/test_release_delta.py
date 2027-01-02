@@ -59,6 +59,23 @@ class ReleaseDeltaTests(unittest.TestCase):
             delta.apply(self.archive, self.previous, self.root/'new')
         self.assertFalse((self.root/'new').exists())
 
+    def test_archive_index_rejects_duplicate_and_unlisted_files(self):
+        for extra,reason in [('site/media/replaced.svg','unique regular'),('site/index.html','reviewed file manifest')]:
+            bad=self.root/'extra.tar.gz'
+            with tarfile.open(self.archive) as original, tarfile.open(bad,'w:gz') as output:
+                for info in original.getmembers():
+                    output.addfile(info,original.extractfile(info))
+                output.addfile(tarfile.TarInfo(extra))
+            with self.assertRaisesRegex(ValueError,reason):
+                delta.apply(bad,self.previous,self.root/'new')
+            self.assertFalse((self.root/'new').exists())
+
+    def test_candidate_uses_tar_entries_without_repeated_name_scans(self):
+        from unittest.mock import patch
+        with patch.object(tarfile.TarFile,'getmember',side_effect=AssertionError('unexpected linear lookup')):
+            result=delta.apply(self.archive,self.previous,self.root/'new')
+        self.assertEqual(result['verifiedFiles'],result['changedFiles'])
+
     def test_unchanged_files_share_storage_and_replacements_preserve_rollback(self):
         target = self.root/'new'
         result = delta.apply(self.archive, self.previous, target)

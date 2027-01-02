@@ -3,7 +3,7 @@ import hashlib,json,unittest
 from pathlib import Path
 from PIL import Image
 from bs4 import BeautifulSoup
-from archival_test_assertions import reviewed_context_change
+from archival_test_assertions import reviewed_context_change, assert_reference_inventory
 ROOT=Path(__file__).resolve().parents[1]
 AUDIT=ROOT/'pelican-archive/research/2026-10-01-x-browser-batch'
 CAT=json.loads((ROOT/'site/catalog.json').read_text(encoding='utf8'))
@@ -47,7 +47,7 @@ class XBrowserBatchTests(unittest.TestCase):
   before=json.loads((AUDIT/'before-catalog.json').read_text(encoding='utf8'))
   self.assertGreaterEqual(CAT['counts']['cases'],before['counts']['cases']+5)
   self.assertGreaterEqual(CAT['counts']['timeline'],before['counts']['timeline']+5)
-  self.assertEqual(CAT['counts']['referenceRecords'],before['counts']['referenceRecords'])
+  assert_reference_inventory(self,before,CAT)
   for x in before['items']:
    for key in ['date','model','author','sourceUrl','media','thumbnail','caseVisible','timelineVisible']:
     if reviewed_context_change(self,x,BY[x['id']],key,BY):continue

@@ -3,6 +3,7 @@ import hashlib,json,unittest
 from pathlib import Path
 from PIL import Image
 from bs4 import BeautifulSoup
+from archival_test_assertions import assert_preserved_source
 from case_policy import is_derivative
 ROOT=Path(__file__).resolve().parents[1]
 DIR=ROOT/'pelican-archive/research/2026-10-02-community-splits'
@@ -57,7 +58,7 @@ class CommunitySplitsTests(unittest.TestCase):
                     self.assertLess(html.index('data-setting-comparison'),html.index('class="detail-layout"'))
     def test_old_fields_stable_and_claims_not_certified(self):
         for old in json.loads((DIR/'before-catalog.json').read_text())['items']:
-            for key in ['id','model','date','author','sourceUrl','updated','media']:self.assertEqual(BY[old['id']][key],old[key])
+            assert_preserved_source(self,old,BY[old['id']])
         claimed=next(x for x in NEW if 'ga-claim' in x['id'])
         self.assertTrue(claimed['generationConditions']['modelIdentityUnverified'])
         self.assertIn('作者声称',claimed['title'])

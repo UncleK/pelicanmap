@@ -69,10 +69,7 @@ function initHomeFilms(figure) {
     touch = null;
   }, { passive: true });
   show(modern, false);
-  document.addEventListener('DOMContentLoaded', () => {
-    const toggle = document.querySelector('[data-motion-toggle]');
-    if (toggle) figure.append(toggle);
-  }, { once: true });
+
 }
 
 const homeFigure = document.querySelector('[data-historical-hero]');

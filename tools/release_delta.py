@@ -196,25 +196,32 @@ def package(root, baseline, destination, *, include_runtime=True):
             'hashing': hash_cache.stats}
 
 
+def index_delta(archive):
+    """Look up each unique member once, even for a complete four-edition refresh."""
+    members = archive.getmembers()
+    names = [x.name for x in members]
+    if len(names) != len(set(names)) or names.count(MANIFEST) != 1 or any(not x.isfile() for x in members):
+        raise ValueError('Delta archive must contain unique regular files and one manifest')
+    indexed = {member.name: member for member in members}
+    manifest = json.load(archive.extractfile(indexed.pop(MANIFEST)))
+    if manifest.get('version') != 1:
+        raise ValueError('Unsupported release delta')
+    if set(indexed) != set(manifest['changed']):
+        raise ValueError('Archive payload differs from its reviewed file manifest')
+    return indexed, manifest
+
+
 def apply(archive_path, previous, target, *, cache_dir=None):
     previous = Path(previous).resolve(strict=True)
     target = Path(target)
     if target.exists() or target.is_symlink():
         raise ValueError('Target release must not exist')
     with tarfile.open(archive_path, 'r:gz') as archive:
-        members = archive.getmembers()
-        names = [x.name for x in members]
-        if len(names) != len(set(names)) or names.count(MANIFEST) != 1 or any(not x.isfile() for x in members):
-            raise ValueError('Delta archive must contain unique regular files and one manifest')
-        manifest = json.load(archive.extractfile(MANIFEST))
-        if manifest.get('version') != 1:
-            raise ValueError('Unsupported release delta')
+        indexed, manifest = index_delta(archive)
         baseline = manifest['baseline']
         actual = cached_inventory(previous, cache_dir) if cache_dir else inventory(previous)
         if previous.name != baseline['release'] or actual != baseline:
             raise ValueError('Live baseline changed; rebuild the delta instead of overwriting it')
-        if set(names) != {MANIFEST, *manifest['changed']}:
-            raise ValueError('Archive payload differs from its reviewed file manifest')
         expected = {**baseline['files'], **manifest['changed']}
         for name, row in manifest['removed'].items():
             relative_path(name)
@@ -224,9 +231,9 @@ def apply(archive_path, previous, target, *, cache_dir=None):
         if manifest['files'] != expected:
             raise ValueError('Final release manifest drops or changes unlisted files')
         # Validate every uploaded byte before creating a candidate release.
-        for name, row in manifest['changed'].items():
+        for name, member in indexed.items():
+            row = manifest['changed'][name]
             relative_path(name)
-            member = archive.getmember(name)
             with archive.extractfile(member) as stream:
                 digest = hashlib.file_digest(stream, 'sha256').hexdigest()
             if member.size != row['bytes'] or digest != row['sha256']:
@@ -234,13 +241,13 @@ def apply(archive_path, previous, target, *, cache_dir=None):
         # Immutable old files are shared. Every replacement uses a new inode,
         # preserving the previous release and avoiding a full media copy.
         shutil.copytree(previous, target, symlinks=True, copy_function=os.link)
-        for name in manifest['changed']:
+        for name, member in indexed.items():
             path = safe_file(target, name)
             if path.is_symlink():
                 raise ValueError('Cannot replace a release symlink: ' + name)
             path.parent.mkdir(parents=True, exist_ok=True)
             temporary = path.with_name(path.name + '.delta-tmp')
-            with archive.extractfile(name) as source, temporary.open('xb') as output:
+            with archive.extractfile(member) as source, temporary.open('xb') as output:
                 shutil.copyfileobj(source, output)
             temporary.replace(path)
         for name in manifest['removed']:

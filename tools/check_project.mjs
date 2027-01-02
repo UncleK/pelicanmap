@@ -16,11 +16,15 @@ assert.equal(zh.items.filter(isCase).length,zh.counts.cases);
 assert.equal(zh.items.filter(inTimeline).length,zh.counts.timeline);
 assert.equal(new Set(zh.items.map(x=>x.id)).size,zh.items.length);
 let links=0;
-for(const file of ['docs/index.html','docs/en/index.html','docs/zh/index.html']){
+for(const file of ['docs/index.html','docs/en/index.html','docs/zh/index.html','docs/ru/index.html','docs/pt-BR/index.html']){
   const doc=read(file);
-  assert.match(doc,/<html lang="(?:zh-CN|en)"/);
+  assert.match(doc,/<html lang="(?:zh-CN|en|ru|pt-BR)"/);
   if(!file.includes('/zh/'))assert.ok(!/[\u3400-\u9fff]/.test(withoutChineseSwitch(doc)),'English page contains Chinese text: '+file);
   assert.match(doc,/name="viewport"/);
+  assert.match(doc,/data-theme-toggle/);
+  assert.match(doc,/get_overview/);
+  assert.match(doc,/api\/v1\/overview/);
+  for(const lang of ['zh-CN','en','ru','pt-BR'])assert.ok(doc.includes('hreflang="'+lang+'"'));
   for(const match of doc.matchAll(/(?:href|src)="([^"#]+)"/g)){
     const target=match[1];
     if(/^(?:https?:|data:|mailto:)/.test(target))continue;
@@ -51,4 +55,4 @@ for(const p of ['docs/INTEGRATIONS.md','docs/INTEGRATIONS.zh-CN.md']){
   for(const term of ['model-release','artwork-date','releaseDate','detailFrames','referenceOnly','Streamable HTTP','tools/list','resources/list'])assert.ok(read(p).includes(term),p+' missing '+term);
 }
 assert.match(read('NOTICE.md'),/does not relicense/);
-console.log(JSON.stringify({editions:2,works:zh.counts.cases,timeline:zh.counts.timeline,records:zh.items.length,localPageLinks:links}));
+console.log(JSON.stringify({editions:4,works:zh.counts.cases,timeline:zh.counts.timeline,records:zh.items.length,localPageLinks:links}));

@@ -4,7 +4,7 @@ from pathlib import Path
 from PIL import Image
 from bs4 import BeautifulSoup
 from case_policy import apply_case_policy
-from archival_test_assertions import reviewed_context_change, reviewed_motion_append
+from archival_test_assertions import reviewed_context_change, reviewed_motion_append, assert_reference_inventory
 
 ROOT=Path(__file__).resolve().parents[1]
 AUDIT=ROOT/'pelican-archive/research/2026-10-01-nile-late'
@@ -130,7 +130,7 @@ class NileLateTests(unittest.TestCase):
     elif key!='caseNumber':self.assertEqual(old[key],BY[old['id']].get(key),(old['id'],key))
   self.assertGreaterEqual(CAT['counts']['cases'],before['counts']['cases']+44)
   self.assertGreaterEqual(CAT['counts']['timeline'],before['counts']['timeline']+32)
-  self.assertEqual(CAT['counts']['referenceRecords'],before['counts']['referenceRecords'])
+  assert_reference_inventory(self,before,CAT)
   self.assertEqual(CAT['items'],apply_case_policy(CAT['items'],ROOT/'public-site'))
 
 if __name__=='__main__':unittest.main()

@@ -2,7 +2,8 @@ import tarfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 files=['tools/ingestion.py','tools/build_public_site.py','tools/build_english.py','tools/source_layout.py','pelican-web/data.js','site/captures/manifest.json','site/publication-exclusions.json','site/i18n/record-strings.json','site/i18n/records.en.txt']
-files += ['tools/ingestion_docs.py']
+files += ['tools/ingestion_docs.py','tools/site_identity.py','tools/public_atlas.py','tools/atlas_frames.mjs',
+          'site/cube/template.html','site/atlas.json','tools/taxonomy_release.py','tools/collection_taxonomy.py']
 files += ['tools/release_retention.py']
 files += ['tools/release_delta.py']
 files += ['tools/activate_incremental.py']

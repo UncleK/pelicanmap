@@ -158,7 +158,10 @@ class SeoGeoRenderedTests(unittest.TestCase):
         self.assertEqual(meta_desc, og_desc)
         self.assertNotIn('Variora', meta_desc)
         self.assertNotIn('Variora', schema['description'])
-        headings = [h.get_text(strip=True) for h in soup.select('main h2')]
+        self.assertTrue(soup.select_one('main > [data-about-intro] + #methods'))
+        self.assertEqual(len(soup.select('main h1')),1)
+        self.assertTrue(soup.select_one('[data-about-intro] h1.hero-title'))
+        headings = [h.get_text(strip=True) for h in soup.select('#methods h2:not(.page-top > h2)')]
         self.assertEqual(headings[0], 'What this is')
         self.assertEqual(headings[1], 'Scope and counts')
         oct_idx = next(i for i, h in enumerate(headings) if 'October' in h)
@@ -192,6 +195,13 @@ class SeoGeoRenderedTests(unittest.TestCase):
         card = json.loads((OUT / '.well-known/agent-card.json').read_text(encoding='utf8'))
         self.assertEqual(card['endpoints']['mcp']['url'], BASE + '/mcp')
         self.assertEqual(card['endpoints']['openapi'], BASE + '/openapi.json')
+        self.assertEqual(card['endpoints']['overview'], BASE + '/api/v1/overview')
+        self.assertIn('get_overview',card['endpoints']['mcp']['tools'])
+        self.assertIn('get_overview',{skill['id'] for skill in card['skills']})
+        for lang in ('', 'en', 'ru', 'pt-BR'):
+            text=(OUT/lang/'llms.txt').read_text(encoding='utf8')
+            self.assertIn('/api/v1/overview',text)
+            self.assertIn('get_overview',text)
         self.assertEqual(card['counts']['cases'], self.zh_catalog['counts']['cases'])
 
     def test_feeds_across_all_locales(self):

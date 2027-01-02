@@ -3,6 +3,7 @@ import hashlib,json,unittest
 from pathlib import Path
 from PIL import Image
 from bs4 import BeautifulSoup
+from archival_test_assertions import assert_preserved_source
 ROOT=Path(__file__).resolve().parents[1]
 DIR=ROOT/'pelican-archive/research/2026-10-02-motion-recovery'
 A=json.loads((DIR/'import-audit.json').read_text())
@@ -70,6 +71,5 @@ class MotionRecoveryTests(unittest.TestCase):
         self.assertEqual(len(reviews[restored]['verifiedActions']),4)
     def test_prior_media_and_dates_preserved(self):
         for old in json.loads((DIR/'before-catalog.json').read_text())['items']:
-            for key in ['id','model','date','author','sourceUrl','updated','media']:
-                self.assertEqual(BY[old['id']][key],old[key])
+            assert_preserved_source(self,old,BY[old['id']])
 if __name__=='__main__':unittest.main()

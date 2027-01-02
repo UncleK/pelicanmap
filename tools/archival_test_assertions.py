@@ -1,4 +1,4 @@
-"""Narrow regression allowance for one source-reviewed composite replacement."""
+"""Reconcile historical fixtures with specific, source-reviewed archive decisions."""
 import hashlib
 import json
 from functools import lru_cache
@@ -8,13 +8,107 @@ ROOT = Path(__file__).resolve().parents[1]
 USER_REMOVED = 'x-keth-space-bunny-alpha-animation-2026-09-30'
 
 @lru_cache(maxsize=1)
-def _published_numbers():
+def _published_rows():
     """The October curation predates stable numbering. Pin the subsequent release."""
     source=ROOT/'pelican-archive/research/2026-12-28-1500-daily/catalog-before.json'
     content=source.read_bytes()
     if hashlib.sha256(content).hexdigest()!='0c382fdc440b425dcdc2585b4c5fb5d27d7dd2caeee1782fd58a54e2c0d5fb40':
         raise AssertionError('Published numbering baseline changed')
-    return {x['id']:x['caseNumber'] for x in json.loads(content)['items']}
+    return {x['id']:x for x in json.loads(content)['items']}
+
+
+@lru_cache(maxsize=1)
+def _published_numbers():
+    return {k:row['caseNumber'] for k,row in _published_rows().items()}
+
+
+@lru_cache(maxsize=1)
+def _source_reviews():
+    # Two original SVGs received the authors' own later animations. Five mirrors
+    # point back to canonical works. One game was attributed to its creator.
+    ids={'origin-gemini-exp-1206-svg-9bee0291','history-5b61866c-0-0',
+         'zoo-gemini-exp-1206-animated-aa44b6ec','zoo-gemini-exp-1206-2c4a9bff',
+         'zoo-gemini-2-5-flash-preview-05-20-animated-fe56ccbe',
+         'x-simon-gemini-exp1206-2024-12-06-d6d74cb1','x-1865186263713849592-3be5f912',
+         'claude-opus-playable-coast-f678d85a'}
+    reviews=json.loads((ROOT/'site/case-reviews.json').read_bytes())
+    subset={ident:reviews[ident] for ident in ids}
+    content=json.dumps(subset,sort_keys=True,ensure_ascii=False,separators=(',',':')).encode('utf8')
+    if hashlib.sha256(content).hexdigest()!='59046e8101f15d964eb74a4895a3aab3986a86ffefe16131f008293f4ace4ea9':
+        raise AssertionError('Review of original sources and their mirrors changed')
+    return subset
+
+
+def reviewed_source_update(test,previous,current,key):
+    if previous.get(key)==current.get(key):return False
+    ident=previous['id']
+    review=_source_reviews().get(ident)
+    if not review:return False
+    if key not in review['fields'] and key not in ('caseReview','caseRole','caseVisible','timelineVisible','duplicateIds'):
+        return False
+    # Require both the source review and the independently pinned release, even
+    # for computed fields. A new correction cannot silently use this decision.
+    published=_published_rows()[ident]
+    test.assertEqual(current[key],published[key],(ident,key))
+    test.assertEqual(current['id'],ident)
+    test.assertEqual(previous['sourceUrl'],review['sourceUrl'])
+    test.assertEqual(current['sourceUrl'],review['sourceUrl'])
+    test.assertTrue(review['evidence'])
+    for field in ('reason','evidence'):
+        test.assertEqual(current['caseReview'][field],review[field])
+    test.assertEqual(current['caseRole'],review['role'])
+    test.assertEqual(current['caseNumber'],published['caseNumber'])
+    if key in review['fields']:
+        test.assertEqual(current[key],review['fields'][key],(ident,key))
+    for field in ('date','author','model','thumbnail','updated'):
+        if previous.get(field)!=current.get(field):
+            test.assertIn(field,review['fields'])
+            test.assertEqual(current['originalMetadata'][field],previous[field])
+            test.assertEqual(current[field],review['fields'][field])
+    test.assertEqual(current['media'][:len(previous['media'])],previous['media'])
+    if 'media' in review['fields']:
+        test.assertEqual(current['media'],review['fields']['media'])
+        motion=current['media'][-1]
+        test.assertEqual(current['motionPreview'],{'type':'image','src':motion['src']})
+        test.assertEqual(hashlib.sha256((ROOT/'public-site'/motion['src'].lstrip('/')).read_bytes()).hexdigest(),motion['sha256'])
+    if review['role']=='duplicate':
+        test.assertFalse(current['caseVisible'] or current['timelineVisible'])
+        test.assertIsNone(current['caseNumber'])
+        test.assertEqual(current['canonicalId'],review['fields']['canonicalId'])
+        test.assertIn(ident,_published_rows()[current['canonicalId']]['duplicateIds'])
+    return True
+
+
+def assert_preserved_source(test,previous,current):
+    for key in ('id','model','date','author','sourceUrl','updated','media'):
+        if not reviewed_source_update(test,previous,current,key):
+            test.assertEqual(current[key],previous[key],(previous['id'],key))
+
+
+def assert_reference_inventory(test,before,catalog):
+    """Keep the original OpenEnv group intact and verify every later indexed Tihu row."""
+    import tihu_benchmark
+    old={x['id']:x for x in before['items'] if x.get('referenceOnly')}
+    test.assertEqual(len(old),138)
+    test.assertEqual(len(old),before['counts']['referenceRecords'])
+    rows=[r for collection in tihu_benchmark.collections() for r in tihu_benchmark.load(collection)['rows']
+          if r.get('specimenPath')]
+    tihu={r['id']:r for r in rows}
+    test.assertEqual(len(tihu),len(rows))
+    test.assertTrue(old.keys().isdisjoint(tihu))
+    refs={x['id']:x for x in catalog['items'] if x.get('referenceOnly')}
+    test.assertEqual(set(refs),set(old)|set(tihu))
+    test.assertEqual(len(refs),catalog['counts']['referenceRecords'])
+    for ident,item in refs.items():
+        test.assertFalse(item['caseVisible'] or item['timelineVisible'])
+        test.assertIsNone(item['caseNumber'])
+        if ident in old:
+            for field in ('sourceUrl','media','date','model'):
+                test.assertEqual(item.get(field),old[ident].get(field),(ident,field))
+        else:
+            source=tihu[ident]
+            test.assertEqual(item['path'],source['specimenPath'])
+            test.assertEqual(item['sourceUrl'],source['sourceUrl'])
 
 @lru_cache(maxsize=1)
 def _all_classic_timeline_review():
@@ -124,6 +218,8 @@ def reviewed_context_change(test, previous, current, key, by_id):
     No generic exemption: exactly this reviewed parent, four documented children,
     unchanged historical identity/media, and four policy fields only.
     """
+    if reviewed_source_update(test,previous,current,key):
+        return True
     if reviewed_all_classic_timeline_change(test, previous, current, key):
         return True
     if reviewed_derivative_classification_change(test, previous, current, key):
@@ -245,6 +341,8 @@ def reviewed_complete_motion_restoration(test, previous, current, key):
 
 def reviewed_swe_motion_restoration(test, previous, current, key):
     """Individually reviewed pinned MIT originals, never a blanket exemption."""
+    if reviewed_source_update(test,previous,current,key):
+        return True
     if reviewed_all_classic_timeline_change(test, previous, current, key):
         return True
     if reviewed_derivative_classification_change(test, previous, current, key):

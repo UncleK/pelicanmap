@@ -1,0 +1,198 @@
+{
+  "Pelican Bicycle Archive · AI-generated pelicans riding bicycles": [
+    "Архив пеликанов на велосипедах · Рисунки, созданные ИИ",
+    "Arquivo de Pelicanos de Bicicleta · Obras criadas por IA"
+  ],
+  "Collecting documented LLM code-generated pelicans across dates, from SVG to animation, 3D and interactive works.": [
+    "Архив пеликанов на велосипедах, созданных кодом языковых моделей. Здесь собраны SVG, анимации, 3D и интерактивные работы разных лет с указанием источников.",
+    "Obras de pelicanos de bicicleta geradas por código de modelos de linguagem. O acervo documenta SVGs, animações, 3D e obras interativas de vários períodos."
+  ],
+  "Works": [
+    "Работы",
+    "Obras"
+  ],
+  "Classic timeline works · a subset": [
+    "Из них в классической хронологии",
+    "Obras da linha do tempo clássica"
+  ],
+  "Source categories": [
+    "Категории источников",
+    "Categorias de fontes"
+  ],
+  "Years represented": [
+    "Представлено лет",
+    "Anos representados"
+  ],
+  "Original experiment": [
+    "Исходный эксперимент",
+    "Experimento original"
+  ],
+  "Community · X, forums &amp; GitHub": [
+    "Сообщество · X, форумы и GitHub",
+    "Comunidade · X, fóruns e GitHub"
+  ],
+  "Collection statistics": [
+    "Статистика коллекции",
+    "Estatísticas do acervo"
+  ],
+  "A GROWING COLLECTION": [
+    "ПОПОЛНЕНИЕ АРХИВА",
+    "ACERVO EM EXPANSÃO"
+  ],
+  "The flock keeps growing.": [
+    "Коллекция растёт.",
+    "O acervo continua crescendo."
+  ],
+  "Refresh data ↻": [
+    "Обновить данные ↻",
+    "Atualizar dados ↻"
+  ],
+  "Works by year": [
+    "Работы по годам",
+    "Obras por ano"
+  ],
+  "Works by source": [
+    "Работы по источникам",
+    "Obras por fonte"
+  ],
+  "Snapshot": [
+    "Данные на",
+    "Dados de"
+  ],
+  "Checks the live catalog every 5 minutes. All classic works enter the timeline; derivatives are separate subsets; benchmark references stay separate.": [
+    "Сверяемся с каталогом каждые 5 минут. Хронология охватывает классические работы. Вариации выделены отдельно. Оценочные примеры не входят в число работ.",
+    "O catálogo é consultado a cada cinco minutos. A linha do tempo cobre o desafio clássico. As variações ficam em uma seção própria e os benchmarks são referências externas."
+  ],
+  "The earlier answers.": [
+    "Первые ответы.",
+    "As primeiras respostas."
+  ],
+  "Twenty documented outputs from 2025": [
+    "Двадцать работ 2025 года",
+    "Vinte obras documentadas de 2025"
+  ],
+  "Every image has a story.": [
+    "У каждой работы своя история.",
+    "Cada imagem tem uma história."
+  ],
+  "Selected works with models, dates and original sources": [
+    "Избранные работы с указанием моделей, дат и источников",
+    "Obras selecionadas com modelos, datas e fontes originais"
+  ],
+  "Open the archive ↗": [
+    "Открыть архив ↗",
+    "Abrir o acervo ↗"
+  ],
+  "Skip to content": [
+    "Перейти к содержанию",
+    "Ir para o conteúdo"
+  ],
+  "Pelican Bicycle Archive": [
+    "Архив пеликанов на велосипедах",
+    "Arquivo de Pelicanos de Bicicleta"
+  ],
+  "AI-GENERATED PELICANS ON BICYCLES": [
+    "ПЕЛИКАНЫ НА ВЕЛОСИПЕДАХ И ИИ",
+    "PELICANOS DE BICICLETA CRIADOS POR IA"
+  ],
+  "Main navigation": [
+    "Основное меню",
+    "Navegação principal"
+  ],
+  "Gallery": [
+    "Галерея",
+    "Galeria"
+  ],
+  "Live stats": [
+    "Статистика",
+    "Estatísticas"
+  ],
+  "中文": [
+    "中文",
+    "中文"
+  ],
+  "ACTUAL OUTPUTS. ORIGINAL SOURCES.": [
+    "РАБОТЫ И ИХ ПЕРВОИСТОЧНИКИ",
+    "OBRAS REAIS E FONTES ORIGINAIS"
+  ],
+  "One prompt.<br><em>A whole flock.</em>": [
+    "Один запрос.<br><em>Целая стая.</em>",
+    "Um prompt.<br><em>Um bando inteiro.</em>"
+  ],
+  "Browse all works": [
+    "Все работы",
+    "Todas as obras"
+  ],
+  "Thirty actual outputs in the collection’s image-only view": [
+    "Тридцать работ в галерее изображений",
+    "Trinta obras na galeria de imagens"
+  ],
+  "30 documented outputs. Follow the images to their sources.": [
+    "30 работ. Перейдите в галерею, чтобы открыть источники.",
+    "30 obras documentadas. Abra as imagens para consultar as fontes."
+  ],
+  "Images-only view ↗": [
+    "Только изображения ↗",
+    "Somente imagens ↗"
+  ],
+  "DATA &amp; AGENTS": [
+    "ДАННЫЕ И АГЕНТЫ",
+    "DADOS E AGENTES"
+  ],
+  "Read the archive.": [
+    "Доступ к данным.",
+    "Consulte os dados."
+  ],
+  "Agent guide": [
+    "Руководство для агентов",
+    "Guia para agentes"
+  ],
+  "Release evidence": [
+    "Источники дат выпуска",
+    "Fontes de lançamento"
+  ],
+  "Docs": [
+    "Документация",
+    "Documentação"
+  ],
+  "Public API/MCP is read-only. All works shows the latest artwork dates first; Timeline keeps model-month groups with latest-work priority within each month; missing release evidence uses the earliest source-work month as an explicit provisional position, not a launch fact or an artwork-date replacement. All classic works enter the timeline; derivatives are separate subsets; frames add no works, and Benchmarks stay separate.": [
+    "Публичные API и MCP доступны для чтения. В обзоре используется год работы, в хронологии — месяц модели. Если дата выпуска неизвестна, для сортировки применяется первый месяц с работой из источника. Исходная дата работы сохраняется. Хронология и вариации входят в общее число работ. Кадры и тесты к нему не прибавляются.",
+    "A API e o MCP públicos permitem leitura. A visão geral usa o ano da obra. A linha do tempo usa o mês da versão do modelo. Na falta de data confirmada, o primeiro mês de uma obra serve como posição provisória. As datas originais são preservadas. Obras clássicas e variações já estão no total. Quadros e benchmarks ficam fora da contagem."
+  ],
+  "One bird. One bicycle. A small history of AI.": [
+    "Одна птица. Один велосипед. Краткая история ИИ.",
+    "Uma ave. Uma bicicleta. Uma breve história da IA."
+  ],
+  "Method": [
+    "Методика",
+    "Método"
+  ],
+  "Credits": [
+    "Права и источники",
+    "Créditos"
+  ],
+  "Submit a case": [
+    "Предложить работу",
+    "Sugerir uma obra"
+  ],
+  "Screenshots from the live archive. Artwork rights remain with the creators. Source-reported models are not independently authenticated; selections are not rankings.": [
+    "Снимки страниц из архива. Права на работы остаются у авторов. Обозначения моделей взяты из источников без независимой проверки. Порядок показа не отражает рейтинг.",
+    "Capturas do acervo. Os direitos das obras pertencem aos criadores. Os modelos seguem as fontes, sem verificação independente. A seleção não expressa uma classificação."
+  ],
+  "Open the 3D overview": [
+    "Открыть обзор 3D",
+    "Abrir visão geral 3D"
+  ],
+  "Drag to orbit and select a year to explore quarters.": [
+    "Вращайте обзор и выберите год, чтобы увидеть кварталы.",
+    "Arraste para girar e escolha um ano para ver os trimestres."
+  ],
+  "Interactive archive of pelicans riding bicycles": [
+    "Интерактивный архив пеликанов на велосипедах",
+    "Acervo interativo de pelicanos de bicicleta"
+  ],
+  "Language": [
+    "Язык",
+    "Idioma"
+  ]
+}

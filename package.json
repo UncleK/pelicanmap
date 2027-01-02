@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "A bilingual, source-linked field guide to AI pelicans riding bicycles.",
+  "description": "A four-language, source-linked archive and interactive atlas of AI pelicans riding bicycles.",
   "license": "MIT",
   "homepage": "https://pelicanmap.aveniqa.com/",
   "repository": {
@@ -14,12 +14,15 @@
     "node": ">=24"
   },
   "scripts": {
+    "build:atlas": "node tools/build_atlas_ui.mjs",
+    "check:atlas": "node tools/build_atlas_ui.mjs --check",
     "start:api": "node site/start.mjs",
     "build:project": "python -B tools/build_project_pages.py",
     "check:project": "node tools/check_project.mjs",
     "build": "node tools/run_python.mjs tools/incremental_site.py",
     "build:full": "node tools/run_python.mjs tools/build_public_site.py",
-    "test": "node --test site/worker.test.mjs site/server.test.mjs site/browse.test.mjs site/motion.test.mjs tools/import_collection_batch.test.mjs tools/live_stats.test.mjs tools/browser_output_identity.test.mjs tools/reviewed_source_assets.test.mjs tools/reviewed_video_crop.test.mjs tools/reviewed_video_panel.test.mjs tools/reviewed_video_segment.test.mjs",
+    "pretest": "npm run check:atlas",
+    "test": "node --test site/atlas.test.mjs site/worker.test.mjs site/server.test.mjs site/browse.test.mjs site/motion.test.mjs tools/import_collection_batch.test.mjs tools/live_stats.test.mjs tools/browser_output_identity.test.mjs tools/reviewed_source_assets.test.mjs tools/reviewed_video_crop.test.mjs tools/reviewed_video_panel.test.mjs tools/reviewed_video_segment.test.mjs",
     "test:pages": "python -B tools/test_public_site.py",
     "bundle:server": "node tools/bundle_server.mjs",
     "package:vps": "node tools/bundle_server.mjs && python -B tools/package_vps.py",

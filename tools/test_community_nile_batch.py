@@ -3,7 +3,7 @@ import hashlib,json,unittest
 from pathlib import Path
 from PIL import Image
 from bs4 import BeautifulSoup
-from archival_test_assertions import reviewed_original_animation
+from archival_test_assertions import assert_preserved_source, reviewed_original_animation
 ROOT=Path(__file__).resolve().parents[1]
 DIR=ROOT/'pelican-archive/research/2026-10-01-evening-discovery'
 AUDIT=json.loads((DIR/'import-audit.json').read_text())
@@ -53,8 +53,7 @@ class CommunityNileTests(unittest.TestCase):
         before=json.loads((DIR/'before-catalog.json').read_text())['items']
         for old in before:
             now=BY[old['id']]
-            for key in ['id','date','model','author','sourceUrl','updated']:
-                self.assertEqual(now[key],old[key])
+            assert_preserved_source(self,old,now)
             self.assertTrue({m['src'] for m in old['media']}<={m['src'] for m in now['media']})
         for x in NEW:
             if x.get('parentId'):

@@ -52,7 +52,7 @@ def main():
                     assert actual['items']==[by[x['id']] for x in ordered_timeline(expected,sort)[:50]]
         for path in ['/timeline/','/timeline/2025/','/timeline/unknown/']:
             page=BeautifulSoup(get(prefix+path),'html.parser')
-            assert not page.select_one('[data-model-collapse]').has_attr('checked')
+            assert page.select_one('[data-model-collapse][checked]'),path
             for asset in page.select('script[src]'):
                 src=asset['src'].split('?')[0]
                 if src.startswith('/assets/'):

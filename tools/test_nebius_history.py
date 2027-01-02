@@ -12,7 +12,10 @@ BATCH = '2026-10-05-nebius-historical'
 class NebiusHistory(unittest.TestCase):
     def test_original_units_dates_and_permission(self):
         catalog = json.loads((ROOT / 'site/catalog.json').read_text(encoding='utf8'))
-        records = [x for x in catalog['items'] if x['id'].startswith('nebius-')]
+        # Later Nebius collections share the prefix. This license covers this batch only.
+        prefix='/media/collected/'+BATCH+'/'
+        records = [x for x in catalog['items'] if any(m['src'].startswith(prefix) for m in x['media'])]
+        self.assertTrue(all(x['id'].startswith('nebius-') for x in records))
         self.assertEqual(len(records), 11)
         self.assertEqual(sum(x['timelineVisible'] for x in records), 11)
         self.assertEqual({x['date'] for x in records}, {'2025-08-05', '2025-08-07', '2025-08-08'})

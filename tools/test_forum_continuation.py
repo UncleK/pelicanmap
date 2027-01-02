@@ -3,7 +3,7 @@ import hashlib,json,unittest
 from pathlib import Path
 from PIL import Image
 from bs4 import BeautifulSoup
-from archival_test_assertions import reviewed_original_animation
+from archival_test_assertions import assert_preserved_source, reviewed_original_animation
 ROOT=Path(__file__).resolve().parents[1]
 DIR=ROOT/'pelican-archive/research/2026-10-02-forum-continuation'
 AUDIT=json.loads((DIR/'import-audit.json').read_text())
@@ -71,7 +71,6 @@ class ForumContinuationTests(unittest.TestCase):
         self.assertEqual(jae['media'][0]['posterProvenance']['frameTime'],1)
         self.assertEqual(jae['date'],'2026-10-01')
         for old in json.loads((DIR/'before-catalog.json').read_text())['items']:
-            for key in ['id','model','date','author','sourceUrl','updated','media']:
-                self.assertEqual(BY[old['id']][key],old[key])
+            assert_preserved_source(self,old,BY[old['id']])
 
 if __name__=='__main__':unittest.main()

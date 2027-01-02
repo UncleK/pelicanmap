@@ -1,4 +1,5 @@
 import io
+from http.client import IncompleteRead
 import json
 from pathlib import Path
 import tarfile
@@ -31,6 +32,14 @@ class CanonicalCacheTests(unittest.TestCase):
             self.assertEqual(result['status'], 'cache-refresh-required')
             self.assertEqual(result['stale'][0]['url'], 'https://pelicanmap.aveniqa.com/data/catalog.json')
             self.assertNotIn('?v=', fetch.call_args.args[0].full_url)
+            class Fresh(Response):
+                def read(self):return payload
+            with patch('check_incremental_cache.urllib.request.urlopen',side_effect=[IncompleteRead(b'part'),Fresh()]) as fetch:
+                result=check_cache(archive)
+            self.assertEqual(fetch.call_count,2)
+            self.assertEqual(result['status'],'passed')
+            self.assertEqual(result['checked'][0]['headers']['Age'],'47384')
+            self.assertNotIn('?',fetch.call_args.args[0].full_url)
 
 
 if __name__ == '__main__':unittest.main()

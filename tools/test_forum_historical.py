@@ -3,6 +3,7 @@ import hashlib,json,unittest
 from pathlib import Path
 from PIL import Image,ImageSequence
 from bs4 import BeautifulSoup
+from archival_test_assertions import assert_preserved_source
 ROOT=Path(__file__).resolve().parents[1]
 DIR=ROOT/'pelican-archive/research/2026-10-02-forum-historical'
 AUDIT=json.loads((DIR/'import-audit.json').read_text())
@@ -61,7 +62,7 @@ class ForumHistoricalTests(unittest.TestCase):
 
     def test_old_units_remain_and_reused_panels_not_redated(self):
         for old in json.loads((DIR/'before-catalog.json').read_text())['items']:
-            for key in ['id','model','date','author','sourceUrl','updated','media']:self.assertEqual(BY[old['id']][key],old[key])
+            assert_preserved_source(self,old,BY[old['id']])
         fc=[x for x in NEW if 'reddit-fc6808-' in x['id']]
         self.assertEqual(sorted((x['model'],x['date']) for x in fc),[('Opus 4.5','2026-02-06'),('Opus 4.6','2026-02-06'),('Opus 4.7','2026-04-16')])
         self.assertTrue(all(not x.get('prompt') for x in NEW if 'reddit-ivampirepapi' in x['id']))

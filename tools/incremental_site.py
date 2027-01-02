@@ -12,7 +12,7 @@ from content_cache import cached_hashes, identity, save_json, sha256_file
 
 ROOT = Path(__file__).resolve().parents[1]
 CURRENT = None
-RENDER_MODULES = ('build_public_site', 'build_english', 'incremental_site', 'localization', 'editorial_content',
+RENDER_MODULES = ('build_public_site', 'build_english', 'site_identity', 'incremental_site', 'localization', 'editorial_content',
     'seo_geo', 'detail_presentation', 'case_policy', 'collection_views', 'card_metadata', 'model_chronology',
     'experiment_batches', 'benchmark_reference', 'tihu_benchmark', 'historical_context', 'thumbnail_overrides',
     'record_overrides', 'detail_frames', 'source_layout', 'catalog_policy', 'generation_scope', 'motion_restorations')

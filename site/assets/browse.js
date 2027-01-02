@@ -129,49 +129,61 @@ export function rowTextHeight(heights, limit=190) {
   return Math.ceil(Math.min(limit,Math.max(72,...heights.filter(Number.isFinite))));
 }
 
-function bootAdaptiveCardRows(main) {
-  let pending=false;
-  const widths=new WeakMap(),watched=new Set();
-  const schedule=()=>{
-    if(pending)return;
-    pending=true;
-    requestAnimationFrame(()=>{pending=false;layout();});
-  };
-  const resize=new ResizeObserver(entries=>{
-    for(const entry of entries){
-      const width=entry.contentRect.width;
-      if(widths.get(entry.target)!==width){widths.set(entry.target,width);schedule();}
-    }
+// Every model shares a shard with all of its runs. An expanded timeline card
+// only needs the one shard. Search and filtering combine the same small tables.
+export const browseParts = 6;
+export function browsePart(item) {
+  let value=0;
+  for (const ch of modelKey(item)) value=(Math.imul(value,31)+ch.charCodeAt(0))>>>0;
+  return value % browseParts;
+}
+
+export function decodeTable(table,part){
+  if(table.schema!==1 || part!==table.part || table.parts!==browseParts || !Array.isArray(table.rows) ||
+    !Array.isArray(table.fields)||!table.fields.includes('id')||!table.fields.includes('path')||
+    !/^[a-f0-9]{12}$/.test(table.version))throw Error('Invalid browsing table');
+  const items=table.rows.map(values=>{
+    const item=Object.fromEntries(table.fields.map((f,i)=>[f,values[i]]));
+    if(!item.path?.startsWith('/')||item.path.startsWith('//')||!item.id||browsePart(item)!==part)throw Error('Invalid browsing row');
+    return item;
   });
-  function layout(){
-    const grids=new Set(main.querySelectorAll('.grid'));
-    for(const grid of watched)if(!grids.has(grid)){resize.unobserve(grid);watched.delete(grid);}
-    for(const grid of grids){
-      if(!watched.has(grid)){watched.add(grid);resize.observe(grid);}
-      const rows=[];
-      for(const card of grid.children){
-        if(!card.classList.contains('specimen-card'))continue;
-        const body=card.querySelector('.card-body');
-        if(!body || getComputedStyle(body).display==='none')continue;
-        const style=getComputedStyle(body),top=card.getBoundingClientRect().top;
-        let natural=parseFloat(style.paddingTop)+parseFloat(style.paddingBottom);
-        for(const child of body.children){
-          const childStyle=getComputedStyle(child);
-          natural+=child.getBoundingClientRect().height+parseFloat(childStyle.marginTop)+parseFloat(childStyle.marginBottom);
-        }
-        let row=rows.find(x=>Math.abs(x.top-top)<2);
-        if(!row){row={top,cards:[],heights:[],limit:parseFloat(getComputedStyle(card).getPropertyValue('--card-text-limit'))||190};rows.push(row);}
-        row.cards.push(card);row.heights.push(natural);
-      }
-      for(const row of rows){
-        const height=rowTextHeight(row.heights,row.limit)+'px';
-        for(const card of row.cards)if(card.style.getPropertyValue('--card-text')!==height)card.style.setProperty('--card-text',height);
-      }
-    }
+  return {items,version:table.version};
+}
+
+async function fetchPageData(url) {
+  const compressed=typeof DecompressionStream==='function';
+  if(compressed) {
+    try {
+      const response=await fetch(url.replace('.json?','.bin?'),{signal:AbortSignal.timeout(16000)});
+      if(response.ok && response.body)
+        return await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).json();
+    } catch { /* Older caches might not know about precompressed files. */ }
   }
-  new MutationObserver(schedule).observe(main,{childList:true,subtree:true});
-  document.fonts.ready.then(schedule);
-  schedule();
+  const response=await fetch(url,{signal:AbortSignal.timeout(24000)});
+  if(!response.ok)throw Error('Missing browsing table');
+  return response.json();
+}
+
+export function browseReader(language,collection) {
+  const locale=['en','ru','pt-BR'].includes(language)?language:'zh';
+  const base='/data/browse/'+locale+'/';
+  const tables=new Map();
+  const read=(part,expected)=>{
+    const key=/^[a-f0-9]{12}$/.test(expected)?expected:String(collection||'').slice(0,12);
+    const id=key+'-'+part;
+    if(!tables.has(id))tables.set(id,fetchPageData(base+'table-'+part+'.json?v='+encodeURIComponent(key)).then(raw=>{
+      const table=decodeTable(raw,part);
+      if(expected && expected!==table.version)throw Error('A newer edition is available');
+      return table;
+    }).catch(error=>{tables.delete(id);throw error;}));
+    return tables.get(id);
+  };
+  return async (expected,group)=>{
+    if(group) return read(browsePart(group),expected);
+    const all=await Promise.all(Array.from({length:browseParts},(_,part)=>read(part,expected)));
+    if(new Set(all.map(x=>x.version)).size!==1)throw Error('Mixed archive editions');
+    return {items:all.flatMap(x=>x.items).sort((a,b)=>a.ordinal-b.ordinal),version:all[0].version};
+  };
 }
 
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
@@ -312,17 +324,22 @@ function bootBrowser(root) {
   }
   let currentPage = params.get('page') || root.dataset.initialPage || 1;
   let renderedSize = viewPageSize(view, innerWidth);
-  let catalogPromise, revision = 0;
+  let catalogPromise, front, edition, revision=0;
+  const readTables=browseReader(document.documentElement.lang,root.dataset.catalogVersion);
+  const readFront=()=>{
+    if(!root.dataset.browseIndex)return null;
+    return front??=fetchPageData(root.dataset.browseIndex).then(index=>{
+      if(!Array.isArray(index.cards)||!index.version)throw Error('No browse version');
+      edition=index.version;
+      return index;
+    }).catch(()=>{front=null;return null;});
+  };
   const card = x => renderCard(x,{view,english,timeline:root.dataset.scope==='timeline'});
   const values = () => ({...Object.fromEntries(new FormData(form)), view});
   const showModelWorks=root.dataset.scope==='timeline'?modelWorksDialog(root,t):null;
   let shownGroups=[];
-  const loadCatalog = () => {
-    catalogPromise ||= fetch(catalogHref(document.documentElement.lang,root.dataset.catalogVersion))
-      .then(r => {if (!r.ok) throw Error('catalog'); return r.json();})
-      .catch(error => {catalogPromise = undefined; throw error;});
-    return catalogPromise;
-  };
+  const loadCatalog = () => catalogPromise ||= readTables(edition)
+    .catch(error => {catalogPromise=undefined; throw error;});
   results.addEventListener('click',async event=>{
     const button=event.target.closest('[data-model-more]');
     let group=button && shownGroups[Number(button.dataset.modelMore)];
@@ -330,7 +347,7 @@ function bootBrowser(root) {
     if(!group.modelMembers){
       button.disabled=true;
       try {
-        const {items}=await loadCatalog();
+        const {items}=catalogPromise?await catalogPromise:await readTables(edition,group);
         group=groupModelRecords(groupRecords(selectRecords(items,{scope:'timeline'})))
           .find(x=>modelKey(x)===(group.groupKey||modelKey(group)));
       } catch {
@@ -340,14 +357,16 @@ function bootBrowser(root) {
     if(group?.modelMembers&&button.isConnected)showModelWorks(group,{view,english},button);
   });
   async function render(requested = 1, updateUrl = true) {
-    const turn = ++revision;
+    const turn=++revision;
+    results.setAttribute('aria-busy','true');
     root.classList.toggle('compact-view', view === 'compact');
     root.classList.toggle('image-view', view === 'images');
     root.dataset.view = view;
+    document.documentElement.classList.remove('compact-view','image-view');
     densityButton.setAttribute('aria-pressed', String(view !== 'standard'));
     const labels = Object.fromEntries(Object.keys(viewSizes).map(key=>[key,viewLabel(key,english)]));
     const next = nextView(view);
-    densityButton.querySelector('span').textContent = labels[view];
+    densityButton.querySelector('span').textContent = english?t('',labels[view]):labels[view];
     const nextSize = viewPageSize(next, innerWidth);
     densityButton.title = t(`当前：${labels[view]}；点击切换：${labels[next]} · 每页 ${nextSize} 张`,`Current: ${labels[view]}; switch to ${labels[next]} · ${nextSize} per page`);
     const filters = values();
@@ -362,14 +381,16 @@ function bootBrowser(root) {
     sortButton.textContent = filters.sort === 'oldest' ? '↑ '+t('最早在前','Oldest first') : '↓ '+t('最新在前','Newest first');
     try {
       const folded=root.dataset.scope==='timeline'&&filters.collapse==='1';
-      const indexUrl = turn===1 && Number(requested)===1 && !searchActive && filters.sort==='newest' &&
-        (root.dataset.scope!=='timeline'||folded) ? root.dataset.browseIndex : '';
-      const index = indexUrl ? await fetch(indexUrl).then(r=>r.ok?r.json():null).catch(()=>null) : null;
-      const catalog = index ? null : await loadCatalog();
-      if (turn !== revision) return;
-      const selected=index?null:groupRecords(selectRecords(catalog.items,{scope:root.dataset.scope,...filters}),root.dataset.scope==='play');
       const size=viewPageSize(view,innerWidth);
-      const page=index?{items:index.cards.slice(0,size),page:1,pages:Math.max(1,Math.ceil(index.total/size)),total:index.total,size}
+      const canUseFront=Number(requested)>=1 && Number(requested)*size<=120 && !searchActive &&
+        filters.sort==='newest' && (root.dataset.scope!=='timeline'||folded);
+      const first=canUseFront && !catalogPromise ? await readFront() : null;
+      const index=first && (Number(requested)-1)*size<first.cards.length ? first : null;
+      const catalog=index?null:await loadCatalog();
+      if (turn!==revision) return;
+      const selected=index?null:groupRecords(selectRecords(catalog.items,{scope:root.dataset.scope,...filters}),root.dataset.scope==='play');
+      const page=index?{items:index.cards.slice((Number(requested)-1)*size,Number(requested)*size),
+        page:Number(requested),pages:Math.max(1,Math.ceil(index.total/size)),total:index.total,size}
         :paginate(folded?groupModelRecords(selected):selected, requested, view, innerWidth);
       const caseCount=index?.cases ?? selected.length;
       shownGroups=folded?page.items:[];
@@ -392,7 +413,16 @@ function bootBrowser(root) {
         }
         if (month) content += '</div></section>';
       } else content = '<div class="grid">'+page.items.map(card).join('')+'</div>';
-      results.innerHTML = page.total ? content : `<p class="result-empty">${t('没有找到相关标本。试试其他年份或减少筛选条件。','No matching records. Try another year or fewer filters.')}</p>`;
+      // Keep decoded thumbnails and active media when the server gave us the
+      // first row already. Compact mobile views just append the missing cards.
+      const serverCards=results.querySelectorAll(':scope > .grid > .card');
+      const reuse=turn===1&&index&&Number(requested)===1&&view!=='images'&&serverCards.length>0&&
+        serverCards.length<=page.items.length&&Array.from(serverCards).every((node,i)=>
+          node.querySelector('.card-cover')?.getAttribute('href')===page.items[i].path);
+      if(reuse){
+        if(page.items.length>serverCards.length)
+          results.querySelector('.grid').insertAdjacentHTML('beforeend',page.items.slice(serverCards.length).map(card).join(''));
+      } else results.innerHTML = page.total ? content : `<p class="result-empty">${t('没有找到相关标本。试试其他年份或减少筛选条件。','No matching records. Try another year or fewer filters.')}</p>`;
       const samplesOnly = page.total && page.items.every(x=>x.batch && !x.isBatch);
       count.textContent = folded?t(`${caseCount} 个案例 · ${page.total} 个型号 · 第 ${page.page} / ${page.pages} 页`,`${caseCount} cases · ${page.total} model versions · Page ${page.page} / ${page.pages}`):samplesOnly ? t(`${page.total} 个匹配样本 · 第 ${page.page} / ${page.pages} 页`,`${page.total} matching samples · Page ${page.page} / ${page.pages}`) : t(`${page.total} 个案例 · 第 ${page.page} / ${page.pages} 页`,`${page.total} cases · Page ${page.page} / ${page.pages}`);
       const pageLink = (number, text, rel) => `<a href="${esc(pageHref(root.dataset.base,number,filters))}" data-page="${number}" rel="${rel}">${text}</a>`;
@@ -402,8 +432,9 @@ function bootBrowser(root) {
         + `<form data-page-jump><label>${t('跳至','Go to')} <input name="page" type="number" min="1" max="${page.pages}" value="${page.page}" required aria-label="${t('页码','Page number')}"></label><button type="submit">${t('跳转','Go')}</button></form>`;
       if (updateUrl) history.replaceState(null,'',pageHref(root.dataset.base,page.page,filters));
     } catch {
+      if(turn!==revision)return;
       count.textContent = t('检索暂时不可用，请通过下方分页浏览。','Search is unavailable; use the page links below.');
-    }
+    } finally {if(turn===revision)results.setAttribute('aria-busy','false');}
   }
   form.addEventListener('submit', event => {event.preventDefault(); render(1);});
   let timer;
@@ -445,7 +476,7 @@ function bootBrowser(root) {
   render(currentPage);
 }
 if (typeof document !== 'undefined') document.querySelectorAll('[data-browser]').forEach(bootBrowser);
-if (typeof document !== 'undefined' && document.querySelector('main')) bootAdaptiveCardRows(document.querySelector('main'));
+
 
 function bootBatch(root) {
   const english=document.documentElement.lang!=='zh-CN';

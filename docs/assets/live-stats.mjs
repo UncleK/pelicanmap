@@ -1,5 +1,7 @@
 const API = 'https://pelicanmap.aveniqa.com/api/v1/';
 const sourceLabels = {
+  ru: {origin:'Исходный эксперимент',zoo:'Pelican Zoo',wtf:'pelicans.wtf',community:'Сообщество · X, форумы и GitHub'},
+  'pt-BR': {origin:'Experimento original',zoo:'Pelican Zoo',wtf:'pelicans.wtf',community:'Comunidade · X, fóruns e GitHub'},
   en: {origin:'Original experiment', zoo:'Pelican Zoo', wtf:'pelicans.wtf', community:'Community · X, forums & GitHub'},
   zh: {origin:'原点实验', zoo:'Pelican Zoo', wtf:'pelicans.wtf', community:'社区 · X、论坛与 GitHub'}
 };
@@ -25,14 +27,14 @@ function chart(container, rows, lang, total) {
   for (const row of rows) {
     const item = document.createElement('li');
     const link = document.createElement('a');
-    const destination = new URL((lang==='en'?'/en':'')+'/specimens/', 'https://pelicanmap.aveniqa.com');
+    const destination = new URL((lang==='zh'?'':'/'+lang)+'/specimens/', 'https://pelicanmap.aveniqa.com');
     destination.searchParams.set(container.dataset.chart==='years'?'year':'source', row.key);
     destination.searchParams.set('view','images');
     link.href = destination;
     const label = document.createElement('span');
     label.textContent = sourceLabels[lang][row.key] || row.key;
     const count = document.createElement('strong');
-    count.textContent = row.total.toLocaleString(lang==='en'?'en-US':'zh-CN');
+    count.textContent = row.total.toLocaleString(lang==='zh'?'zh-CN':lang);
     const track = document.createElement('span');
     track.className = 'bar-track';
     track.setAttribute('aria-hidden','true');
@@ -49,7 +51,7 @@ function chart(container, rows, lang, total) {
 export function startLiveStats() {
   const section = document.querySelector('[data-live-stats]');
   if (!section) return;
-  const lang = document.documentElement.lang==='en'?'en':'zh';
+  const lang=Object.hasOwn(sourceLabels,document.documentElement.lang)?document.documentElement.lang:'zh';
   const status = document.querySelector('[data-stats-status]');
   const button = document.querySelector('[data-refresh-stats]');
   let busy = false, loaded = false;
@@ -61,14 +63,14 @@ export function startLiveStats() {
     try {
       const result = await loadLiveStats();
       const values = {cases:result.works,timeline:result.timeline,sourceCategories:result.sources.filter(r=>r.total>0).length,years:result.years.filter(r=>r.total>0).length};
-      for (const [key,value] of Object.entries(values)) section.querySelector(`[data-stat="${key}"]`).textContent=value.toLocaleString(lang==='en'?'en-US':'zh-CN');
+      for (const [key,value] of Object.entries(values)) section.querySelector(`[data-stat="${key}"]`).textContent=value.toLocaleString(lang==='zh'?'zh-CN':lang);
       for (const kind of ['years','sources']) chart(section.querySelector(`[data-chart="${kind}"]`), result[kind],lang,result.works);
-      const time = new Date().toLocaleTimeString(lang==='en'?'en-GB':'zh-CN',{hour:'2-digit',minute:'2-digit'});
-      status.textContent = lang==='en'?`Live data · catalog ${result.updated} · checked ${time}`:`在线数据 · 目录 ${result.updated} · ${time} 已同步`;
+      const time = new Date().toLocaleTimeString(lang==='zh'?'zh-CN':lang,{hour:'2-digit',minute:'2-digit'});
+      status.textContent = lang==='ru'?`Каталог от ${result.updated} · проверено в ${time}`:lang==='pt-BR'?`Catálogo de ${result.updated} · atualizado às ${time}`:lang==='en'?`Live data · catalog ${result.updated} · checked ${time}`:`在线数据 · 目录 ${result.updated} · ${time} 已同步`;
       status.dataset.state = 'live';
       loaded = true;
     } catch {
-      status.textContent = lang==='en'?(loaded?'Last successful update · retrying in 5 minutes':`Snapshot ${section.dataset.snapshot} · live data temporarily unavailable`):(loaded?'保留上次同步结果 · 5 分钟后重试':`${section.dataset.snapshot} 快照 · 在线数据暂不可用`);
+      status.textContent = lang==='ru'?'Данные на момент последней проверки · повторим через 5 минут':lang==='pt-BR'?'Últimos dados disponíveis · nova tentativa em 5 minutos':lang==='en'?(loaded?'Last successful update · retrying in 5 minutes':`Snapshot ${section.dataset.snapshot} · live data temporarily unavailable`):(loaded?'保留上次同步结果 · 5 分钟后重试':`${section.dataset.snapshot} 快照 · 在线数据暂不可用`);
       status.dataset.state = 'snapshot';
     } finally {
       section.removeAttribute('aria-busy');

@@ -28,7 +28,10 @@ assert catalog==LOCAL,'Published catalog differs from the approved local build'
 by={x['id']:x for x in catalog['items']}
 parent='reddit-emu001-codex-pelican-matrix-2026-09-26'
 members=[x for x in catalog['items'] if x.get('parentId')==parent]
-assert len(members)==35 and sum(x['timelineVisible'] for x in members)==7
+assert len(members)==35 and all(x['timelineVisible'] for x in members)
+defaults=[x for x in members if not x.get('representativeOf')]
+assert len(defaults)==7 and all(x['originalLevel']=='medium' for x in defaults)
+assert len({x['caseNumber'] for x in members})==35
 assert all(x['caseVisible'] and x['caseNumber'] for x in members)
 
 
@@ -77,6 +80,7 @@ for lang in ['zh','en']:
 
 assert data('/data/collecting-policy.json')==json.loads((ROOT/'site/collecting-policy.json').read_text(encoding='utf8'))
 print(json.dumps({'cases':catalog['counts']['cases'],'timeline':catalog['counts']['timeline'],
-                  'raw_records':catalog['counts']['records'],'matrix_cases':35,'matrix_timeline':7,
+                  'raw_records':catalog['counts']['records'],'matrix_cases':len(members),
+                  'matrix_timeline':sum(x['timelineVisible'] for x in members),'matrix_defaults':len(defaults),
                   'bilingual_matrix_details_and_id_api':len(verified),'june_model_panels':22,
                   'family_chronology_reference_exclusion':'passed','published_catalog':'byte-content identical'}))

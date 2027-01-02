@@ -2,7 +2,7 @@ const english=document.documentElement.lang!=='zh-CN';
 const t=(zh,en)=>english?(globalThis.PelicanI18n?.text(en)||en):zh;
 // Update every bound statistic from one release, without replacing source text.
 async function refreshCollectionStats(){
-  if(!document.querySelector('[data-stat]'))return;
+  if(document.querySelector('#atlas')||!document.querySelector('[data-stat]'))return;
   try{
     const response=await fetch('/api/v1/stats',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(10000)});
     if(!response.ok)return;
@@ -56,28 +56,24 @@ function filterSources(){
 sourceSearch?.addEventListener('input',filterSources);
 sourceYear?.addEventListener('change',filterSources);
 
-// Fit all source-labelled models onto one line, including dynamically paged cards.
-const fittedModelRows=new WeakSet();
-function fitModelRow(row){
-  let size=row.classList.contains('timeline-model')?(row.closest('.compact-view')?12:15):(row.closest('.compact-view')?11:12);
-  row.style.fontSize=size+'px';
-  while(row.clientWidth>0&&row.scrollWidth>row.clientWidth&&size>8){
-    size-=0.5;row.style.fontSize=size+'px';
+// Preserve the full label. Ellipsis is CSS-only so a changing grid never forces
+// a synchronous measurement per glyph, per card, per resize.
+function nameModels(root) {
+  for (const row of root.querySelectorAll('.specimen-card .card-models,.timeline-card .timeline-model')) {
+    if (!row.hasAttribute('title')) row.title=row.textContent.trim();
   }
 }
-const modelRowResize=new ResizeObserver(entries=>entries.forEach(entry=>fitModelRow(entry.target)));
-function watchModelRows(){
-  document.querySelectorAll('.specimen-card .card-models,.timeline-card .timeline-model').forEach(row=>{
-    if(fittedModelRows.has(row))return;
-    fittedModelRows.add(row);modelRowResize.observe(row);fitModelRow(row);
-  });
-}
-watchModelRows();
-new MutationObserver(watchModelRows).observe(document.querySelector('main'),{childList:true,subtree:true});
-document.fonts.ready.then(()=>document.querySelectorAll('.specimen-card .card-models,.timeline-card .timeline-model').forEach(fitModelRow));
+const listing=document.querySelector('[data-browser]');
+if(listing){
+  nameModels(listing);
+  new MutationObserver(changes=>{
+    for (const {addedNodes} of changes) for(const node of addedNodes)
+      if(node.nodeType===1)nameModels(node);
+  }).observe(listing,{childList:true,subtree:true});
+}else nameModels(document);
 
 // Keep long timelines and filtered collections easy to navigate.
-if (/^\/(?:(?:en|ru|pt-BR)\/)?(?:timeline|specimens|play|collections)(?:\/|$)/.test(location.pathname)) {
+if (/^\/(?:(?:en|ru|pt-BR)\/)?(?:timeline|specimens|derivatives|play|collections)(?:\/|$)/.test(location.pathname)) {
   const backToTop=document.createElement('button');
   backToTop.type='button';
   backToTop.className='floating-top';

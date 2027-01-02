@@ -58,7 +58,15 @@ class XSeptemberContinuationTests(unittest.TestCase):
                     self.assertFalse(doc.select_one('[data-preview-only]'))
                 else:
                     self.assertFalse(item.get('motionPreview'))
-                    self.assertFalse(doc.select_one('video[data-motion-kind]'))
+                    # A recommendation may play its own video beside a still-only record.
+                    for layer in doc.select('video[data-motion-kind]'):
+                        card=layer.find_parent(class_='card')
+                        self.assertIsNotNone(card)
+                        href=card.select_one('.card-cover')['href']
+                        other=next(x for x in BY.values() if href=='/'+prefix+x['path'].lstrip('/'))
+                        self.assertNotEqual(other['id'],ident)
+                        self.assertEqual(layer['data-motion-src'],other['motionPreview']['src'])
+                    self.assertFalse(doc.select_one('.detail-motion video, .detail-layout video, .detail-attachments video'))
                     self.assertEqual(doc.select_one('.detail-layout figure')['data-media-src'],item['media'][0]['src'])
                     self.assertIn('motion is not invented' if prefix else '不把截图伪装成可动原件',doc.get_text())
                 self.assertFalse(doc.select_one('iframe[data-local-demo]'))

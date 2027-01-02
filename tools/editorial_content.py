@@ -165,6 +165,10 @@ def agent_guide(counts, updated, language='zh'):
         guide = f'# Pelican Bicycle Archive (PelicanMap)\n\n> {INTRO["en"]}\n\nCatalog {CATALOG_VERSION} · {updated}\n\n'
         for title, text in scope_sections(counts, 'en') + agent_sections('en'):
             guide += '## ' + title + '\n\n' + text + '\n\n'
+        guide += ('## Interactive overview\n\nOpen [the atlas]('+BASE+'/en/) or use GET '+BASE+'/api/v1/overview?lang=en. '
+                  'The read-only get_overview tool groups counted works by primary family, display form and the recorded artwork year. '
+                  'Select a year for quarters. The viewUrl field opens the same slice. Unclassified families use Other. '
+                  'Counts describe coverage. Full collection totals already include the classic and derivative subsets.\n\n')
         guide += '## Data and interfaces\n\n'
         for title, path in [
             ('Agent Card (A2A discovery)', '/.well-known/agent-card.json'),
@@ -181,7 +185,7 @@ def agent_guide(counts, updated, language='zh'):
             ('Model Release Evidence', '/data/model-releases.json'),
         ]:
             guide += '- [' + title + '](' + BASE + path + ')\n'
-        guide += '\nGET ' + BASE + '/api/v1/specimens?lang=en\nGET ' + BASE + '/api/v1/stats\n\nMCP: ' + BASE + '/mcp (Streamable HTTP: search_specimens, get_specimen, get_timeline; lang: zh/en/ru/pt-BR).\n'
+        guide += '\nGET ' + BASE + '/api/v1/specimens?lang=en\nGET ' + BASE + '/api/v1/stats\n\nMCP: ' + BASE + '/mcp (Streamable HTTP: search_specimens, get_specimen, get_timeline, get_overview; lang: zh/en/ru/pt-BR).\n'
         return guide
 
     # Root /llms.txt is English-first bilingual while retaining all Chinese scope sections.
@@ -199,14 +203,18 @@ def agent_guide(counts, updated, language='zh'):
         f'- [English Catalog CSV (/en/data/catalog.csv)]({BASE}/en/data/catalog.csv)\n'
         f'- [Chinese Catalog JSON (/data/catalog.json)]({BASE}/data/catalog.json)\n'
         f'- [Chinese Catalog CSV (/data/catalog.csv)]({BASE}/data/catalog.csv)\n'
+        f'- [Interactive archive overview]({BASE}/en/) · [Read-only overview API]({BASE}/api/v1/overview?lang=en)\n'
         f'- [Atomic Statistics Snapshot (/api/v1/stats)]({BASE}/api/v1/stats)\n'
         f'- [About & Methodology (EN)]({BASE}/en/about/index.md)\n\n'
         '## English Overview\n\n'
         f'{scope_sections(counts, "en")[0][1]}\n\n'
         f'Read-only HTTP API: `GET {BASE}/api/v1/specimens?lang=en&limit=20` · `GET {BASE}/api/v1/timeline?lang=en` · `GET {BASE}/api/v1/stats`\n\n'
-        f'MCP (Streamable HTTP, no auth): `{BASE}/mcp` — tools: `search_specimens`, `get_specimen`, `get_timeline` (`lang`: `zh`, `en`, `ru`, `pt-BR`).\n\n'
+        f'MCP (Streamable HTTP, no auth): `{BASE}/mcp` — tools: `search_specimens`, `get_specimen`, `get_timeline`, `get_overview` (`lang`: `zh`, `en`, `ru`, `pt-BR`).\n\n'
         f'---\n\n> {INTRO["zh"]}\n\n'
     )
+    guide += ('## 馆藏全览\n\n[全览]('+BASE+'/) 按主家族、作品形态和作品记录年份组织。进入一年后可筛季度。'
+              'GET '+BASE+'/api/v1/overview 或 get_overview 返回切片统计、稳定 ID 和 viewUrl。Other 为待归类。'
+              '数量只反映馆藏覆盖，常规作品和衍生作品均已包含在总数中。\n\n')
     for title, text in scope_sections(counts, 'zh') + agent_sections('zh'):
         guide += '## ' + title + '\n\n' + text + '\n\n'
     guide += '## 数据与接口\n\n'
@@ -223,7 +231,7 @@ def agent_guide(counts, updated, language='zh'):
         ('Model release evidence', '/data/model-releases.json'),
     ]:
         guide += '- [' + title + '](' + BASE + path + ')\n'
-    guide += '\nGET ' + BASE + '/api/v1/specimens\n\nMCP: ' + BASE + '/mcp (Streamable HTTP: search_specimens, get_specimen, get_timeline; lang: zh/en/ru/pt-BR).\n'
+    guide += '\nGET ' + BASE + '/api/v1/specimens\n\nMCP: ' + BASE + '/mcp (Streamable HTTP: search_specimens, get_specimen, get_timeline, get_overview; lang: zh/en/ru/pt-BR).\n'
     return guide
 
 
@@ -279,6 +287,21 @@ def openapi():
         'offset':({'type':'integer','minimum':0,'maximum':100000,'default':0},'Pagination offset.'),
     }
     params = [{'name':key,'in':'query','schema':schema,'description':desc} for key,(schema,desc) in definitions.items()]
+    overview_fields={
+        'lang': definitions['lang'],
+        'scope': ({'type':'string','enum':['collection','standard','derivative'],'default':'collection'}, 'The whole collection, its classic subset, or the remaining variations.'),
+        'family': ({'type':'string','maxLength':80,'default':''}, 'Exact primary family from facets.families. Other means unclassified.'),
+        'form': ({'type':'string','enum':['','static','motion','3d-game','unknown'],'default':''}, 'Grouped display form used by the atlas.'),
+        'year': ({'type':'string','pattern':r'^(?:\d{4})?$','default':''}, 'Source-recorded artwork year, independent of model releases.'),
+        'quarter': ({'type':'integer','minimum':1,'maximum':4}, 'Calendar quarter within the selected artwork year. Requires year.'),
+        'limit': ({'type':'integer','minimum':1,'maximum':50,'default':12}, 'Number of links returned. All facet totals are computed before pagination.'),
+        'offset': definitions['offset'],
+    }
+    overview_params=[{'name':key,'in':'query','schema':schema,'description':desc} for key,(schema,desc) in overview_fields.items()]
+    overview_response={'200':{'description':'Overview of the counted works matching all filters.',
+                            'content':{'application/json':{'schema':{'$ref':'#/components/schemas/Overview'}}}},
+                       '400':{'description':'Invalid, duplicate or unknown filter, or quarter without a year.'},
+                       '503':{'description':'This edition has no matching coordinate index.'}}
     ref = lambda name: {'$ref':'#/components/schemas/'+name}
     response = {'200':{'description':'Matched visible works before pagination; context and Benchmark references excluded.',
                         'content':{'application/json':{'schema':ref('SearchResult')}}},
@@ -286,12 +309,26 @@ def openapi():
     return {'openapi':'3.1.0','info':{'title':'Pelican Bicycle Archive Read-only API','version':CATALOG_VERSION,
               'description':'Source-attributed independent outputs. Timeline contains all counted classic works; referenceOnly scores and uncounted source archives are excluded from search but remain readable by ID. Upstream outputs, not a Pelican Bicycle Archive ranking.'},
             'servers':[{'url':BASE}],
-            'paths':{'/api/v1/stats':{'get':{'operationId':'getStatistics','description':'One atomic catalog snapshot: counts, classic timeline, derivatives, work-year and source partitions. No parameters. Browser-like requests and site traffic are not artwork counts.','responses':{'200':{'description':'Consistent current catalog statistics; Cache-Control: no-store'}}}},
+            'paths':{'/api/v1/overview':{'get':{'operationId':'getOverview','description':'Count independent works on the same family, form and recorded date axes as the full-site overview. Select a year for calendar quarters. Coverage reflects the collection.','parameters':overview_params,'responses':overview_response}},
+                     '/api/v1/stats':{'get':{'operationId':'getStatistics','description':'One atomic catalog snapshot: counts, classic timeline, derivatives, work-year and source partitions. No parameters. Browser-like requests and site traffic are not artwork counts.','responses':{'200':{'description':'Consistent current catalog statistics; Cache-Control: no-store'}}}},
                      '/api/v1/specimens':{'get':{'operationId':'searchSpecimens','parameters':params,'responses':response}},
                      '/api/v1/timeline':{'get':{'operationId':'getTimeline','description':'All counted classic works on the shared version axis; derivatives are excluded. Missing release evidence uses the earliest counted source-work month as an explicit provisional position, integrated without a separate UI label. Record date remains the artwork date. A subset, not additional works.','parameters':params,'responses':response}},
                      '/api/v1/specimens/{id}':{'get':{'operationId':'getSpecimen','parameters':[{'name':'id','in':'path','required':True,'schema':{'type':'string'}},next(p for p in params if p['name']=='lang')],
                        'responses':{'200':{'description':'One preserved record, including reference or source context IDs.','content':{'application/json':{'schema':ref('Record')}}},'400':{'description':'Invalid language'},'404':{'description':'Unknown record'}}}}},
             'components':{'schemas':{
+                'Overview':{'type':'object','required':['version','updated','lang','basis','total','axes','filters','facets','viewUrl','offset','limit','items'],
+                    'properties':{
+                        'version':{'type':'string'},'updated':{'type':'string'},'lang':definitions['lang'][0],
+                        'basis':{'const':'artwork-date'},'axes':{'type':'object','required':['X','Y','Z'],
+                            'properties':{'X':{'const':'family'},'Y':{'const':'form'},'Z':{'enum':['year','quarter']}}},
+                        'filters':{'type':'object'},'total':{'type':'integer','minimum':0},
+                        'viewUrl':{'type':['string','null'],'description':'Localized atlas link, null for empty results.'},
+                        'limit':overview_fields['limit'][0],'offset':definitions['offset'][0],
+                        'facets':{'type':'object','required':['years','families','forms','scopes'],
+                            'additionalProperties':{'type':'array','items':{'type':'object','required':['key','total'],
+                              'properties':{'key':{'type':['string','integer']},'total':{'type':'integer','minimum':0}}}}},
+                        'items':{'type':'array','items':{'type':'object','required':['id','date','family','form','scope','url','sourceUrl'],
+                            'properties':{k:{'type':'string'} for k in ('id','date','family','form','scope','url','sourceUrl','year','title','model')}}}}},
                 'Record':{'type':'object','required':['id','model','sourceUrl','url','date'],
                     'properties':{'id':{'type':'string'},'model':{'type':'string','description':'Source-reported, not independently authenticated.'},
                        'sourceUrl':{'type':'string','format':'uri'},'url':{'type':'string','format':'uri'},'markdown':{'type':'string'},

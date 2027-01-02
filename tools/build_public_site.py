@@ -176,14 +176,18 @@ def top(title, desc, eyebrow='THE COLLECTION'):
     return f'<div class="page-top"><div class="eyebrow">{eyebrow}</div><h1>{e(title)}</h1>{('<p>'+e(desc)+'</p>') if desc else ''}</div>'
 
 def page(path, title, description, body, nav='', schema=None, markdown=None, noindex=False, extra_schemas=None):
-    social_style, social_link = home_social('zh') if path == '/' else ('', '')
+    import site_identity as identity
+    social_style, social_link = home_social('zh') if path == '/about/' else ('', '')
+    if path=='/about/':nav=path
+    if path=='/':social_link=home_social('zh')[1];social_style='<link rel="stylesheet" href="/assets/home-social.css?v='+ASSET_VERSION+'">'
+    social_style=identity.assets(path,ASSET_VERSION)+social_style
     if 'data-browser data-scope=' in body or path in ['/tags/benchmark/', '/sources/']:
         body += listing_notes(COUNTS, nav.strip('/').replace('tags/', ''))
     canonical = BASE + path
-    navitems = [('/','首页'),('/timeline/','时间线'),('/specimens/','全部作品'),('/derivatives/','衍生作品'),('/play/','可玩演示'),('/tags/benchmark/','Benchmark'),('/sources/','资料与来源')]
-    navigation = ''.join(f'<a href="{p}"'+(' aria-current="page"' if p==nav else '')+f'>{t}</a>' for p,t in navitems)
+    navigation=identity.nav(nav,'zh')
     meta_desc = clean_meta_description(description, 160, 'zh')
     schema = schema or {'@context':'https://schema.org','@type':'CollectionPage','name':title,'description':meta_desc,'url':canonical,'inLanguage':'zh-CN','isPartOf':website_schema(),'dateModified':UPDATED}
+    if path=='/about/':schema.update({'@type':'AboutPage','abstract':HOME_COPY['zh']['description']})
     all_extra = [breadcrumb_schema(path, title, 'zh', nav)] + list(extra_schemas or [])
     if BUILD_CACHE:
         dest = OUT/path.strip('/')/'index.html' if path.endswith('/') else OUT/path.lstrip('/')
@@ -210,8 +214,8 @@ def page(path, title, description, body, nav='', schema=None, markdown=None, noi
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(meta_desc)}"><meta name="twitter:image" content="{e(social_image)}"><meta name="twitter:image:alt" content="{e(title)}">
 <link rel="stylesheet" href="/assets/site.css?v={ASSET_VERSION}">{social_style}{alternate}<link rel="describedby" href="/llms.txt"><link rel="alternate" type="application/rss+xml" title="馆藏更新" href="/feed.xml">
 <script type="application/ld+json">{serialized}</script>{extra_scripts}<script src="/assets/site.js?v={ASSET_VERSION}" defer></script>{browse_script}<script type="module" src="/assets/motion.js?v={ASSET_VERSION}"></script></head>
-<body id="top"><a class="skip" href="#main">跳到正文</a><header class="site-head"><div class="wrap head-inner"><a class="brand" href="/"><img src="/assets/logo-a.png" width="56" height="56" alt=""><span><strong>{SITE}</strong><small>PELICAN BICYCLE ARCHIVE</small></span></a><nav class="nav" aria-label="主导航">{navigation}</nav>{social_link}</div></header>
-<main id="main" class="wrap">{body}</main><footer class="site-footer"><div class="wrap"><div class="footer-top"><div class="footer-brand">一只鸟，一辆车，一段 AI 小史。</div><div class="footer-links"><a href="/about/">关于与收录方法</a><a href="/rights/">来源与使用说明</a><a href="/developers/">数据与 Agent</a><a href="/feed.xml">RSS</a><a href="#top">回到顶部 ↑</a></div></div>{footer_ecosystem_html('zh')}<div class="footer-bottom"><p class="small">{SITE}</p><p class="copyright">作品归原作者 · 模型标注未独立认证</p></div></div></footer></body></html>'''
+<body id="top"><a class="skip" href="#main">跳到正文</a><header class="site-head"><div class="wrap head-inner"><a class="brand" href="/"><img src="/assets/logo-a.png" width="56" height="56" alt=""><span><strong>{SITE}</strong><small>PelicanMap</small></span></a><nav class="nav" aria-label="主导航">{navigation}</nav>{social_link}</div></header>
+<main id="main" class="{'atlas-main' if path=='/' else 'wrap'}">{body}</main><footer class="site-footer"><div class="wrap"><div class="footer-top"><div class="footer-brand">一只鸟，一辆车，一段 AI 小史。</div><div class="footer-links"><a href="/about/">关于与收录方法</a><a href="/rights/">来源与使用说明</a><a href="/developers/">数据与 Agent</a><a href="/feed.xml">RSS</a><a href="#top">回到顶部 ↑</a></div></div>{footer_ecosystem_html('zh')}<div class="footer-bottom"><p class="small">{SITE}</p><p class="copyright">作品归原作者 · 模型标注未独立认证</p></div></div></footer></body></html>'''
     dest = OUT / path.strip('/') / 'index.html' if path.endswith('/') else OUT / path.lstrip('/')
     dump(dest, result)
     if not noindex:
@@ -373,6 +377,8 @@ def build(items=None,prepare=True,prior_catalog=None):
     items=apply_motion_previews(items,OUT)
     items=apply_detail_frames(items,OUT)
     COUNTS.update(case_counts(items),sourceIndex=len(DATA['simon']),benchmarkCollections=len(json.loads((ROOT/'site/benchmarks/index.json').read_text(encoding='utf8'))))
+    from public_atlas import overview
+    overview(OUT,{'items':items,'counts':dict(COUNTS),'updated':UPDATED})
     assert all(x['thumbnail'] and x['media'] for x in items), 'Public works need visible media'
     removed_paths=[]
     for item in excluded:
@@ -392,15 +398,18 @@ def build(items=None,prepare=True,prior_catalog=None):
 <div class="stats-strip"><div><strong data-stat="cases" data-total-records data-total-cases>{COUNTS['cases']}</strong><span>独立作品 · 含不同档位输出</span></div><div><strong data-stat="timeline">{COUNTS["timeline"]}</strong><span>时间线常规作品 · 全部档位</span></div><div><strong data-stat="sourceIndex">{COUNTS["sourceIndex"]}</strong><span>Simon 来源索引 · 不计作品</span></div><div><strong data-stat="benchmarkCollections">{COUNTS["benchmarkCollections"]}</strong><span>Benchmark 合集 · 单列参考</span></div><span class="updated">LAST UPDATED / {UPDATED}</span></div>'''
     topics=[('origins','01 / THE BEGINNING','为什么是鹈鹕骑车？','从原点仓库开始，认识这个小题目。'),('beyond-svg','02 / ACROSS MEDIA','跨介质探索','动画、三维与交互，保留各自生成条件。'),('reading-the-test','03 / A CLOSER LOOK','一张图能说明什么？','了解提示词、版本与比较的边界。')]
     body+='<section class="section"><div class="section-head"><div><div class="eyebrow">FIELD NOTES</div><h2>带着问题逛一逛</h2></div></div><div class="topics">'+''.join(f'<a class="topic" href="/collections/{slug}/"><span class="eyebrow">{ey}</span><h3>{title}</h3><p>{desc}</p><span>阅读专题 →</span></a>' for slug,ey,title,desc in topics)+'</div></section>'
-    body+=home_geo_section(COUNTS,items,'zh')
+    # The archived introduction lives on About. The data tables stay on the landing page.
     body+='<section class="quote-band"><h2>好作品值得停留，<br>失败也值得收藏。</h2><div><p>每一份记录尽量保留模型、时间、媒体与原始出处。这里的并置是一种观察：同一题目如何被理解，又如何不断被改写。</p><p><a href="/about/">了解收录方法 →</a></p></div></section>'
+    about_story=body
+    from site_identity import home, overview_markdown
+    body=home(COUNTS,items,'zh',home_geo_section(COUNTS,items,'zh'))
     schema=home_schema('AI 代码生成的鹈鹕骑车作品档案')
+    schema['description']=INTRO
     schema['dateModified']=UPDATED
     page('/','AI 代码生成的鹈鹕骑车作品档案',INTRO,body,nav='/',schema=schema,markdown='/index.md',extra_schemas=[dataset_schema(COUNTS,items,UPDATED,'zh')])
     from bs4 import BeautifulSoup
     home_soup=BeautifulSoup(body,'html.parser')
-    home_links='\n'.join('- '+a.get_text(' ',strip=True)+': '+(BASE+a['href'] if a['href'].startswith('/') else a['href']) for a in home_soup.select('a[href]'))
-    dump(OUT/'index.md','# AI 代码生成的鹈鹕骑车作品档案\n\n'+home_soup.get_text('\n',strip=True)+'\n\n## 链接\n'+home_links+'\n')
+    dump(OUT/'index.md',overview_markdown(home_soup,'zh'))
     ordered_cases=group_records(ordered_artworks([x for x in items if is_case(x)]))
     for n in range(math.ceil(len(items)/24)):
         path='/specimens/' if n==0 else f'/specimens/page/{n+1}/'
@@ -451,7 +460,7 @@ def build(items=None,prepare=True,prior_catalog=None):
         page(path,title,description,benchmark_body,nav='/tags/benchmark/',markdown=path+'index.md',extra_schemas=extras)
         dump(OUT/(path+'index.md').lstrip('/'), '# '+title+'\n\n'+BeautifulSoup(benchmark_body,'html.parser').get_text('\n',strip=True)+'\n')
     jdump(OUT/'data/benchmark.json',load_benchmark())
-    build_editorial(items,by_original)
+    build_editorial(items,by_original,about_story)
     build_sources(items)
     archives=[x for x in items if not is_case(x) and not x.get('referenceOnly')]
     archive_body=top('原帖合集与来源存档','已拆分的合集、转载和归属待核对资料保留在这里，不重复计作品数。')+'<ul>'+''.join('<li>'+link(x['path'],x['date']+' · '+x['title'])+'</li>' for x in archives)+'</ul>'
@@ -482,7 +491,7 @@ def build(items=None,prepare=True,prior_catalog=None):
     dump(OUT/'_headers',headers)
     print(json.dumps({'pages':len(PAGES),'cases':COUNTS['cases'],'records':len(items),'batch_samples':COUNTS['samples'],'demo_origin':DEMO_BASE,'output':str(OUT)},ensure_ascii=False))
 
-def build_editorial(items, by_id):
+def build_editorial(items, by_id, about_story):
     origin=by_id['github-simonw-pelican-bicycle']
     for path, title, description, body, extras in play_pages(items, card, top, 'zh'):
         page(path,title,description,body,nav='/play/',noindex=path!='/play/',extra_schemas=extras)
@@ -532,6 +541,8 @@ def build_editorial(items, by_id):
     about+='<h3>2026-10-03 Gist 原预览补档</h3><p>核验原作者 Gist 固定版本及本人评论，新增三件五月／六月真实输出：DiffusionGemma 一件，grok 4.3 的 bike／bicycle 题面各一件。保留作者已发布的原始 PNG、署名、UTC 公开日与哈希，不以本次收录日改写作品日期。两个 Grok 输出是追加题面对照，不冒充推理档位或新会话；没有明确默认／medium 时仅计全部作品，DiffusionGemma 进入时间线。两份原 SVG 有重复属性无法解码，不修复、补画或镜像未核许可代码；此批只展示来源真实预览，无新增动画、Play 或 Benchmark。公开仓库缺逐型号对应或原预览的候选继续暂缓，不按数量充数。</p>'
     about+='<h3>2026-10-03 代码生成收录范围更新</h3><p>标本馆主要收藏大模型生成代码的作品。SVG、网页动画、三维场景与交互项目，以及这些代码作品的真实录屏仍可收；不按视频文件后缀排除作品。四条明确的直接文生视频旧记录转为不计数资料，原 ID、来源、日期、详情与媒体保留，按 ID 可查，不进入主馆、时间线、编号或默认搜索。尚未发布的四个 Veo 2 拆分输出撤回，研究证据保留，不作为新增。后续导入须记录代码生成方式与公开来源证据；过程不明暂缓，不猜模型能力或日期。首页原文、动态展示、Play 与 Benchmark 参考边界保持。</p>'
     about_html=top('把作品留下，把出处讲清楚','ABOUT PELICAN BICYCLE ARCHIVE')+'<article class="prose">'+about.split('<h2>收录方法</h2>',1)[0]+'</article>'+about_tables+'<article class="prose"><h2>收录方法</h2>'+about.split('<h2>收录方法</h2>',1)[1]+'</article>'
+    from site_identity import about as about_layout
+    about_html=about_layout(about_story,about_html)
     page('/about/','关于与收录方法','Pelican Bicycle Archive (PelicanMap) 的定位、馆藏范围、统计口径、覆盖数据与维护记录。',about_html,markdown='/about/index.md',extra_schemas=[dataset_schema(COUNTS,items,UPDATED,'zh')])
     from bs4 import BeautifulSoup
     dump(OUT/'about/index.md','# Pelican Bicycle Archive (PelicanMap) / 鹈鹕骑车标本馆\n\n'+BeautifulSoup(about_html,'html.parser').get_text('\n',strip=True)+'\n')
@@ -560,7 +571,8 @@ def build_machine_data(items, last_case_number):
     body=top('让资料也能被程序读懂','公开、只读、带出处。与网页使用同一份目录数据。','DATA & AGENTS')
     body+=f'''<article class="prose"><h2>下载与引用</h2><p>{link('/data/catalog.json','完整 JSON')} · {link('/data/catalog.csv','CSV 目录')} · {link('/llms.txt','Agent 导读')} · {link('/openapi.json','OpenAPI 说明')} · {link('/.well-known/agent-card.json','Agent Card')}</p><p>目录版本 {CATALOG_VERSION}，更新于 {UPDATED}。网页、导出和公开 API 使用同一份审核目录。</p>{sections_html(scope_sections(COUNTS))}<h2>只读 HTTP API</h2><pre>GET /api/v1/specimens?q=Gemini&amp;format=svg&amp;limit=10
 GET /api/v1/specimens/{{id}}?lang=en
-GET /api/v1/timeline?family=Gemini&amp;sort=oldest&amp;limit=20</pre>{sections_html(agent_sections())}<h2>连接 MCP</h2><p>在支持远程 MCP 的客户端中添加 Streamable HTTP 地址：</p><pre>{BASE}/mcp</pre><p>search_specimens、get_specimen、get_timeline 三个只读工具支持 lang: zh/en/ru/pt-BR，过滤和分页与 HTTP 一致，无需登录。</p></article>'''
+GET /api/v1/timeline?family=Gemini&amp;sort=oldest&amp;limit=20
+GET /api/v1/overview?family=GPT&amp;year=2026&amp;quarter=2</pre>{sections_html(agent_sections())}<h2>连接 MCP</h2><p>在支持远程 MCP 的客户端中添加 Streamable HTTP 地址：</p><pre>{BASE}/mcp</pre><p>search_specimens、get_specimen、get_timeline、get_overview 四个只读工具支持中、英、俄和巴西葡萄牙语。过滤和分页与 HTTP 一致，无需登录。</p><p>全览按作品记录日期分年，选定年份后可以筛季度。family 是归档主家族，form 是展示形态，scope 区分全部、常规和衍生。返回的 viewUrl 可以直接打开相关切片。</p></article>'''
     from ingestion_docs import section
     body+=section()
     page('/developers/','数据与 Agent 接入','JSON、CSV、Markdown、只读 HTTP API 与 MCP 接口，检索鹈鹕骑车馆藏并保留出处。',body,markdown='/developers/index.md')

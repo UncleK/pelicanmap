@@ -15,6 +15,3 @@
   .hero-figure:has(.film-stage) .plate-no { top: 17px; left: 20px; font-size: 9px; padding: 0 5px; }
   .hero-figure:has(.film-stage) figcaption { flex-wrap: wrap; gap: 4px 8px; }
 }
-@media (max-width: 720px) {
-  .hero-figure .floating-motion { position: static; margin: 12px 0 0; transform: none; box-shadow: none; }
-}

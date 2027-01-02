@@ -7,9 +7,11 @@ import urllib.error
 import time
 from pathlib import Path
 from live_http import live_urlopen
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 from bs4 import BeautifulSoup
 from experiment_batches import group_records
+from catalog_policy import playable_records
+from model_chronology import ordered_artworks
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://pelicanmap.aveniqa.com'
@@ -39,8 +41,15 @@ assert len(numbers)==catalog['counts']['cases']
 assert all(type(n) is int and 0 < n <= catalog['caseNumberHighWaterMark'] for n in numbers)
 assert len({x['caseNumber'] for x in catalog['items'] if x.get('batch')})==1
 play_ids = set()
+reference_source = json.loads((ROOT/'site/benchmarks/openenv-2026-07-29.json').read_text(encoding='utf8'))
+plays = group_records(ordered_artworks([x for x in playable_records(local['items'])
+                                        if not x.get('referenceOnly')]), include_references=True)
+plays_by_path = {x['path']: x for x in plays}
+assert len(plays_by_path) == len(plays) == len({x['demoUrl'] for x in plays})
 for prefix in ['', '/en']:
-    for path in ['/timeline/', '/specimens/', '/play/']:
+    play_pages = ['/play/'] + [f'/play/page/{i}/' for i in range(2, (len(plays)+23)//24+1)]
+    edition_plays = []
+    for path in ['/timeline/', '/specimens/', *play_pages]:
         content, headers = get(BASE+prefix+path)
         page = BeautifulSoup(content, 'html.parser')
         assert page.select_one('[data-sort-toggle]') and page.select_one('[data-density-toggle]')
@@ -50,17 +59,19 @@ for prefix in ['', '/en']:
         for card in page.select('[data-results] .specimen-card'):
             assert [child['class'][0] for child in card.find_all(recursive=False)]==['card-cover','card-body','card-foot']
             assert card.select_one('.card-body')['tabindex']=='0'
-            assert card.select_one('.case-number').get_text().startswith('#') or path=='/play/'
+            assert card.select_one('.case-number').get_text().startswith('#') or path in play_pages
             assert card.select('.model-name') and not card.select('.card-foot a')
-        if path == '/play/':
+        if path in play_pages:
             for card in page.select('[data-results] .card'):
                 href = card.select_one('.card-cover')['href']
-                item = next(x for x in catalog['items'] if href.endswith(x['path']))
+                item = plays_by_path[href.removeprefix(prefix)]
+                edition_plays.append(item['id'])
                 assert item['interactive'] and urlsplit(item['demoUrl']).netloc == 'pelicanmap-demos.aveniqa.com'
                 detail = BeautifulSoup(get(BASE+href)[0], 'html.parser')
                 assert detail.select_one('iframe[data-local-demo]')['src'] == item['demoUrl']
                 assert detail.select_one('a[href="#demo"]')
                 play_ids.add(item['id'])
+    assert edition_plays == [x['id'] for x in plays], prefix
     home = BeautifulSoup(get(BASE+prefix+'/')[0], 'html.parser')
     assert int(home.select_one('[data-total-records]').get_text()) == catalog['counts']['cases']
 english=json.loads(get(BASE+'/en/data/catalog.json')[0])
@@ -83,17 +94,18 @@ for prefix in ['', '/en']:
     assert not index.select_one('.page-top p')
     assert not index.select_one('.benchmark-disclaimer')
     assert batch.select_one('.benchmark-disclaimer')
-    disclaimer='Upstream outputs, not a Pelican Bicycle Archive ranking' if prefix else '上游输出，非本馆排名'
+    disclaimer=reference_source['disclaimer']['en' if prefix else 'zh']
     assert disclaimer in batch.select_one('.benchmark-disclaimer').get_text()
     assert all(x.get('caseNumber') is None for x in catalog['items'] if x.get('referenceOnly'))
     assert parent['referenceOnly']
-    assert catalog['counts']['referenceRecords']==138
+    assert sum(bool(x.get('batch')) and x.get('referenceOnly',False) for x in catalog['items'])==138
+    assert catalog['counts']['referenceRecords']==sum(bool(x.get('referenceOnly')) for x in local['items'])
     assert catalog['counts']['mainRecords']==catalog['counts']['cases']+catalog['counts']['contextRecords']
 
 additions = json.loads((ROOT/'site/additions.json').read_text(encoding='utf8'))
 media = {m['src'] for x in additions for m in x['media'] if m['src'].startswith('/media/')}
 reference=json.loads(get(BASE+'/data/benchmark.json')[0])
-assert reference==json.loads((ROOT/'site/benchmarks/openenv-2026-07-29.json').read_text(encoding='utf8'))
+assert reference==reference_source
 assert len(reference['rows'])==169
 media.update(x[key] for x in reference['rows'] for key in ['localSvg','localPng'] if x.get(key))
 overrides=json.loads((ROOT/'site/thumbnail-overrides.json').read_text(encoding='utf8'))
@@ -113,7 +125,7 @@ for prefix in ['', '/en']:
         page=BeautifulSoup(get(BASE+prefix+model_path(model))[0],'html.parser')
         assert len(page.select('.benchmark-representatives .benchmark-sample'))==2
         assert page.select_one('.benchmark-disclaimer')
-        disclaimer='Upstream outputs, not a Pelican Bicycle Archive ranking' if prefix else '上游输出，非本馆排名'
+        disclaimer=reference_source['disclaimer']['en' if prefix else 'zh']
         assert disclaimer in page.select_one('.benchmark-disclaimer').get_text()
 
 
@@ -126,8 +138,17 @@ def check_media(path):
 with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
     list(pool.map(check_media, media))
 for url in {x['demoUrl'] for x in catalog['items'] if x.get('interactive')}:
-    content, _ = get(url)
-    assert b'<html' in content.lower()
-assert len(play_ids)==5,'Four legacy demos plus one verified restored interactive work'
+    parsed = urlsplit(url)
+    assert parsed.scheme=='https' and parsed.netloc=='pelicanmap-demos.aveniqa.com'
+    base = (ROOT/'public-demos').resolve()
+    path = (base/unquote(parsed.path).lstrip('/')).resolve()
+    if path.is_dir():
+        path = (path/'index.html').resolve()
+    assert path.is_relative_to(base) and path.suffix.lower() in {'.html','.htm'}, url
+    # Some source pages omit the optional <html> tag. Verify every byte of the reviewed entry.
+    content, headers = get(url)
+    assert next(v for k,v in headers.items() if k.lower()=='content-type').lower().startswith('text/html')
+    assert content and hashlib.sha256(content).digest() == hashlib.sha256(path.read_bytes()).digest(), url
+assert play_ids=={x['id'] for x in plays}
 assert 'variora-gemini-3-8-flash-2026-09-20' in play_ids
 print(json.dumps({'cases': catalog['counts']['cases'], 'raw_records': len(catalog['items']), 'reference_records': catalog['counts']['referenceRecords'], 'benchmark_rows': len(reference['rows']), 'timeline': catalog['counts']['timeline'], 'playable_demos': len(play_ids), 'archived_media_byte_identical': len(media), 'bilingual_browse_and_local_iframes': 'passed', 'stable_numbers_and_card_regions': 'passed'}))

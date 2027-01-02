@@ -6,7 +6,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 from PIL import Image
 from case_policy import apply_case_policy
-from archival_test_assertions import reviewed_context_change
+from archival_test_assertions import reviewed_context_change, assert_reference_inventory, assert_preserved_source
 
 ROOT=Path(__file__).resolve().parents[1]
 AUDIT=ROOT/'pelican-archive/research/2026-10-01-community-all-media'
@@ -15,6 +15,19 @@ CAT=json.loads((ROOT/'site/catalog.json').read_text(encoding='utf8'))
 BY={x['id']:x for x in CAT['items']}
 
 class CommunityMediaTests(unittest.TestCase):
+    def test_reviewed_corrections_cannot_mask_an_unreviewed_edit(self):
+        previous={x['id']:x for x in json.loads((AUDIT/'before-catalog.json').read_bytes())['items']}
+        for ident,key in [('claude-opus-playable-coast-f678d85a','model'),
+                          ('claude-opus-playable-coast-f678d85a','author'),
+                          ('origin-gemini-exp-1206-svg-9bee0291','media'),
+                          ('history-5b61866c-0-0','sourceUrl')]:
+            with self.subTest(ident=ident,key=key):
+                old,current=previous[ident],BY[ident]
+                assert_preserved_source(self,old,current)
+                changed={**current,key:[] if key=='media' else 'unreviewed change'}
+                with self.assertRaises(AssertionError):
+                    assert_preserved_source(self,old,changed)
+
     def test_twenty_six_outputs_and_eighteen_representatives(self):
         self.assertEqual(len(MANIFEST['cases']),26)
         entries=[BY[c['id']] for c in MANIFEST['cases']]
@@ -75,7 +88,7 @@ class CommunityMediaTests(unittest.TestCase):
                 self.assertEqual(now.get(key),previous.get(key),(previous['id'],key))
         self.assertGreaterEqual(CAT['counts']['cases'],before['counts']['cases']+26)
         self.assertGreaterEqual(CAT['counts']['timeline'],before['counts']['timeline']+18)
-        self.assertEqual(CAT['counts']['referenceRecords'],before['counts']['referenceRecords'])
+        assert_reference_inventory(self,before,CAT)
         self.assertEqual(CAT['items'],apply_case_policy(CAT['items'],ROOT/'public-site'))
 
 if __name__=='__main__':unittest.main()

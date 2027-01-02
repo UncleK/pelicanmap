@@ -2,18 +2,32 @@ import http from 'node:http';
 import {Readable} from 'node:stream';
 import fs from 'node:fs';
 import path from 'node:path';
-import worker from './worker.mjs';
+import {fileURLToPath} from 'node:url';
+import api from './api.mjs';
+
+// In production the symlink to the release can change without restarting Node.
+// Resolve once per request so a switch never mixes languages or coordinate tables.
+const here=fileURLToPath(new URL('.',import.meta.url));
 let loadedCatalogs,loadedVersion;
 function liveCatalogs(){
   const root=process.env.PELICAN_CATALOG_ROOT;
-  if(!root)return undefined;
-  const real=fs.realpathSync(root),file=path.join(real,'data/catalog.json');
-  const version=real+':'+fs.statSync(file).mtimeMs;
+  // Both a packaged runtime beside /site and a source checkout work offline.
+  const sibling=path.resolve(here,'../site');
+  const real=fs.realpathSync(root||sibling);
+  const source=!root&&!fs.existsSync(path.join(real,'data/catalog.json'));
+  const file=path.join(real,source?'catalog.json':'data/catalog.json');
+  const translated=path.join(real,source?'catalog.en.json':'en/data/catalog.json');
+  const coordinates=path.join(real,source?'atlas.json':'data/atlas/coordinates.json');
+  const stat=fs.statSync(coordinates,{throwIfNoEntry:false});
+  const version=[real,fs.statSync(file).mtimeMs,fs.statSync(translated).mtimeMs,stat?.mtimeMs].join(':');
   if(version!==loadedVersion){
     const zh=JSON.parse(fs.readFileSync(file,'utf8'));
-    const en=JSON.parse(fs.readFileSync(path.join(real,'en/data/catalog.json'),'utf8'));
-    if(zh.items.length!==en.items.length)throw Error('Catalog editions do not match');
-    loadedCatalogs={zh,en};loadedVersion=version;
+    const en=JSON.parse(fs.readFileSync(translated,'utf8'));
+    if(zh.items.length!==en.items.length || zh.updated!==en.updated || zh.counts.cases!==en.counts.cases)
+      throw Error('Catalog editions do not match');
+    // A previous release can still serve the other endpoints without an atlas.
+    const atlas=stat?JSON.parse(fs.readFileSync(coordinates,'utf8')):null;
+    loadedCatalogs={zh,en,atlas};loadedVersion=version;
   }
   return loadedCatalogs;
 }
@@ -36,7 +50,7 @@ export function createArchiveServer(){
         method,headers:req.headers,
         ...(['GET','HEAD'].includes(method)?{}:{body:Buffer.concat(chunks)})
       });
-      const response=await worker.fetch(request,{CATALOGS:liveCatalogs(),ASSETS:{fetch:()=>new Response(null,{status:404})}});
+      const response=await api.fetch(request,{CATALOGS:liveCatalogs(),ASSETS:{fetch:()=>new Response(null,{status:404})}});
       res.writeHead(response.status,Object.fromEntries(response.headers));
       if(!response.body||method==='HEAD'){res.end();return;}
       Readable.fromWeb(response.body).on('error',()=>res.destroy()).pipe(res);

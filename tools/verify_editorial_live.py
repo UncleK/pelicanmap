@@ -36,14 +36,18 @@ for lang in ['zh','en']:
     assert catalog['version']==CATALOG_VERSION
     by={x['id']:x for x in catalog['items']}
     home=BeautifulSoup(request(prefix+'/'),'html.parser')
-    assert home.select_one('.hero-title').get_text(' ',strip=True).replace(' ','')==HOME_COPY[lang]['title'].replace(' ','')
-    assert home.select_one('.hero-question').get_text()==HOME_COPY[lang]['question']
-    assert home.select_one('.hero .intro').get_text()==HOME_COPY[lang]['description']
+    assert home.select_one('#atlas #exhibit #stage')
+    about=BeautifulSoup(request(prefix+'/about/'),'html.parser')
+    assert about.select_one('.nav a[aria-current=page][href$="/about/"]')
+    assert about.select_one('[data-historical-hero] .home-film a')
+    assert about.select_one('.hero-title').get_text(' ',strip=True).replace(' ','')==HOME_COPY[lang]['title'].replace(' ','')
+    assert about.select_one('.hero-question').get_text()==HOME_COPY[lang]['question']
+    assert about.select_one('.hero .intro').get_text()==HOME_COPY[lang]['description']
     assert not home.select('#featured, .specimen-card')
-    assert home.select_one('.nav a').get_text()==('Home' if lang=='en' else '首页')
+    assert home.select_one('.nav a').get_text()==('Overview' if lang=='en' else '全览')
     assert home.select_one('.nav a')['href']==prefix+'/'
     footer=home.select_one('.footer-bottom')
-    assert footer.select_one('.small').get_text()=='Pelican Bicycle Archive' if lang=='en' else '鹈鹕骑车标本馆'
+    assert footer.select_one('.small').get_text()==('Pelican Bicycle Archive' if lang=='en' else '鹈鹕骑车标本馆')
     assert footer.select_one('.copyright').get_text()==('Creator-owned works · Unverified model labels' if lang=='en' else '作品归原作者 · 模型标注未独立认证')
     schema=json.loads(home.select_one('script[type="application/ld+json"]').string)
     assert 'mainEntity' not in schema
@@ -53,7 +57,7 @@ for lang in ['zh','en']:
         page=BeautifulSoup(request(path),'html.parser')
         assert page.html['lang']==('en' if lang=='en' else 'zh-CN'),path
         assert page.select_one('link[rel=canonical]')['href']==BASE+path,path
-        assert {x['hreflang'] for x in page.select('link[hreflang]')}=={'zh-CN','en','x-default'}
+        assert {x['hreflang'] for x in page.select('link[hreflang]')}=={'zh-CN','en','ru','pt-BR','x-default'}
         assert page.select_one('meta[property="og:image:alt"]'),path
         assert page.select_one('meta[name="twitter:image:alt"]'),path
         for stale in ['实验批次计 1 个','one per experiment batch','目录版本 1.1','Catalog version 1.1','counts are not a total of unique works']:
@@ -97,18 +101,23 @@ init=rpc('initialize',{'protocolVersion':'2025-03-26','capabilities':{},'clientI
 assert init['serverInfo']['version']==CATALOG_VERSION
 assert all(text in init['instructions'] for text in ['counts.cases','counts.timeline','datePrecision','referenceOnly','not independently authenticated'])
 resources=rpc('resources/list',{})['resources']
-assert {x['uri'] for x in resources}=={BASE+'/llms.txt',BASE+'/en/llms.txt'}
+assert {x['uri'] for x in resources}=={BASE+prefix+'/llms.txt' for prefix in ('','/en','/ru','/pt-BR')}
 for resource in resources:
     guide=rpc('resources/read',{'uri':resource['uri']})['contents'][0]['text']
-    english='/en/' in resource['uri']
+    english=resource['uri']!=BASE+'/llms.txt'
     assert str(catalog['counts']['cases'])+(' independent works' if english else ' 个独立作品') in guide
-    assert str(catalog['counts']['timeline'])+(' timeline representatives across all media are a subset' if english else ' 件全媒体时间线代表为其中子集') in guide
+    assert str(catalog['counts']['timeline'])+(' classic timeline works across all media are a subset' if english else ' 件时间线常规作品为其中子集') in guide
     assert 'referenceOnly' in guide and 'Records overlap' not in guide
     assert all(term in guide for term in ['modelTimeline.releaseDate','datePrecision','detailFrames','model-releases.json'])
 tools=rpc('tools/list',{})['tools']
-assert {x['name'] for x in tools}=={'search_specimens','get_specimen','get_timeline'}
+assert {x['name'] for x in tools}=={'search_specimens','get_specimen','get_timeline','get_overview'}
 for tool in tools:assert tool['annotations']['readOnlyHint'] and not tool['annotations']['destructiveHint']
-for language in ['zh','en']:
+for language in ['zh','en','ru','pt-BR']:
+    result=rpc('tools/call',{'name':'get_overview','arguments':{'lang':language,'limit':2,'family':'GPT','year':'2026','quarter':2}})
+    http_result=json.loads(request('/api/v1/overview?lang='+language+'&limit=2&family=GPT&year=2026&quarter=2'))
+    assert http_result==json.loads(result['content'][0]['text'])
+    assert http_result['total']>0 and http_result['axes']['Z']=='quarter'
+    assert http_result['viewUrl'].startswith(BASE+('' if language=='zh' else '/'+language)+'/#view=front')
     payload={'name':'search_specimens','arguments':{'lang':language,'limit':2,'family':'Gemini'}}
     result=rpc('tools/call',payload)
     assert json.loads(result['content'][0]['text'])==json.loads(request('/api/v1/specimens?lang='+language+'&limit=2&family=Gemini'))

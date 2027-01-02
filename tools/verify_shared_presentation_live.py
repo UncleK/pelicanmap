@@ -42,7 +42,9 @@ def main():
         history=next(x for x in localized['items'] if x['id']==HISTORY_ID)
         assert history['date']=='1988' and not history['caseVisible'] and not history['timelineVisible'] and history['caseNumber'] is None
         home=BeautifulSoup(get(prefix+'/'),'html.parser')
-        hero=home.select_one('[data-historical-hero]')
+        assert home.select_one('#atlas #stage')
+        about=BeautifulSoup(get(prefix+'/about/'),'html.parser')
+        hero=about.select_one('[data-historical-hero]')
         assert hero.select_one('.hero-media')['href']==history['path']
         assert hero.select_one('video')['data-motion-src']==history['media'][0]['src']
         detail=BeautifulSoup(get(history['path']),'html.parser')

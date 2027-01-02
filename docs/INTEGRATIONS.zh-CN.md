@@ -14,7 +14,7 @@ curl 'https://pelicanmap.aveniqa.com/api/v1/timeline?family=Gemini&sort=oldest&l
 curl 'https://pelicanmap.aveniqa.com/api/v1/timeline?year=unknown&limit=3'
 ```
 
-`lang` 为 `zh`（默认）或 `en`，`sort` 为 `newest`（默认）或 `oldest`。分页 `limit` 1–50（默认 20），`offset` 0–100000（默认 0）；每次按实际返回条数推进 offset，直到 total。还支持 `q`（最多 200 字符）、`source`、`format`、`family`、`year`、`kind`，有效值见 OpenAPI。参数错误返回 400；列表只接受 GET/HEAD/OPTIONS，写入方法返回 405。`/api/v1/specimens/{id}?lang=zh` 未找到则返回 404。
+检索和时间线支持 `lang=zh`（默认）、`en`、`ru`、`pt-BR`。`sort` 取 `newest`（默认）或 `oldest`。`limit` 为 1–50，默认 20。`offset` 为 0–100000，默认 0。以返回条数推进 offset，直到 total。也可筛选 `q`、`source`、`format`、`family`、`year`、`kind`。有效值见 OpenAPI。未知参数返回 400。列表接受 GET、HEAD、OPTIONS。写入方法返回 405，未知记录 ID 返回 404。
 
 全部作品／普通搜索返回 `sortBasis=artwork-date`：按作品记录日期、稳定 ID 排列，默认最新在前。`/timeline` 和 `kind=timeline` 保留 `sortBasis=model-release`：按 `modelTimeline.sortDate` 月份分组，同月按 `latestArtworkDate`／`latestArtworkId`，型号内再按作品日期／ID 排列。最新作品字段只表示计数来源作品活动，不是模型发布日期。有据可查的首次公开时间（含预览）另存 `modelTimeline.releaseDate`。缺少发布依据时采用该标签最早计数作品月份作暂定位置，`status=inferred-position`、`sortBasis=earliest-source-work`、`estimatedFrom` 保留依据；不是发布事实，`releaseDate` 保持缺失。界面不单列待核标签或分区。时间线 `year` 筛有效排序年份，普通搜索仍筛作品年份；旧 API `year=unknown` 兼容筛无已核实发布时间的记录。`date`、`datePrecision` 保持来源事实，sortDate 与 releaseDate 都不能证明生成日期。明确快照不合并；月精度不能证明同月内精确先后。
 
@@ -29,7 +29,7 @@ curl 'https://pelicanmap.aveniqa.com/mcp' \
   --data '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-03-26","capabilities":{},"clientInfo":{"name":"archive-reader","version":"1.0"}}}'
 ```
 
-完成正常初始化流程后，用 `tools/list`、`resources/list` 发现接口。工具：`search_specimens`（同列表参数）、`get_timeline`（同参数，模型发布轴）、`get_specimen`（`id` 和可选 `lang`）。ID 缺失返回 `isError=true` 工具结果，不编造记录。两个资源分别提供中文、英文馆藏导读。带外站 Origin 的请求会拒绝；无写入工具，不采集登录凭据。
+完成初始化后，用 `tools/list` 和 `resources/list` 发现接口。四个只读工具是 `search_specimens`、`get_specimen`、`get_timeline` 和 `get_overview`。`get_specimen` 需要 `id`，可选 `lang`。未知 ID 返回 `isError=true`。四个资源分别提供中文、英文、俄文与巴西葡萄牙文导读。带站外 Origin 的请求会被拒绝。
 
 ## 计数、媒体与引用
 
@@ -40,3 +40,14 @@ curl 'https://pelicanmap.aveniqa.com/mcp' \
 - 引用原始 `sourceUrl` 与本馆语言对应的 `url`；保留作者、模型标签、题面、日期精度、工具及迭代过程，不推测缺失值，不把发布顺序当能力排名。同型号折叠默认关闭，不改变 API 总数。
 
 [模型发布依据](https://pelicanmap.aveniqa.com/data/model-releases.json) · [中文 Agent 导读](https://pelicanmap.aveniqa.com/llms.txt) · [英文 Agent 导读](https://pelicanmap.aveniqa.com/en/llms.txt)
+
+## 全览切片
+
+`GET /api/v1/overview` 和 MCP `get_overview` 使用同一份坐标表。查询 [GPT 2026 年第二季度的静态作品](https://pelicanmap.aveniqa.com/api/v1/overview?family=GPT&year=2026&quarter=2&form=static) 可同时获得数量、分页结果和返回三维馆藏的链接。
+
+- X 为归档主家族。用 `facets.families` 返回的准确名称筛选。`Other` 表示待归类。多个标签的同一作品只计一次。
+- Y 为展示形态。用 `form=static`、`motion`、`3d-game` 或 `unknown` 选择。
+- Z 为作品记录年 `year`，指定后可选 `quarter=1` 到 `4`。与时间线的型号月份分开计算。
+- `scope` 可选 `collection`（全部）、`standard`（常规）、`derivative`（衍生）。全览默认返回 12 条，最多 50 条。各组统计在分页之前计算。无匹配时 `viewUrl` 为空。版本缺失或不一致时返回 503。
+
+示例链接中的 `viewUrl` 指向对应语言的正视图。作品引用请保留稳定 ID、来源、日期与精度。轮廓取自可核验的作品预览，缺少轮廓的作品仍保留在作品墙里。

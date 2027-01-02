@@ -14,6 +14,7 @@ import uuid
 
 import media_transport
 import release_bundle
+import taxonomy_release
 from catalog_policy import merge_additions
 from package_publisher import ROOT, publisher_files
 from release_delta import metadata, package
@@ -82,7 +83,7 @@ def prepare(batch, connection):
 from pathlib import Path
 sys.path.insert(0, STAGE)
 from release_delta import cached_inventory,metadata
-from asset_versions import asset_version as compute_asset_version
+from asset_versions import asset_version as compute_asset_version, WEBSITE_ASSETS
 root=Path('/srv/pelicanmap')
 with (root/'state/publish.lock').open('a') as lock:
     fcntl.flock(lock,fcntl.LOCK_EX)
@@ -92,10 +93,10 @@ with (root/'state/publish.lock').open('a') as lock:
     baseline=cached_inventory(current,cache)
     additions=root/'state/additions.json'
     asset_version=compute_asset_version(root/'publisher/site/assets', current/'site/assets')
-    asset_names=['site.css','site.js','browse.js','motion.js']
+    asset_names=[name for name in WEBSITE_ASSETS if (root/'publisher/site/assets'/name).is_file()]
     semantic_hashes={name:hashlib.sha256((root/'publisher/site/assets'/name).read_bytes().replace(b'\\r\\n',b'\\n')).hexdigest() for name in asset_names}
     sources={}
-    for name in NAMES:
+    for name in PUBLISHER_PATHS:
         path=root/'publisher'/name
         sources[name]=metadata(path) if path.is_file() else None
     print(json.dumps({'baseline':baseline,'catalog':json.loads((current/'site/data/catalog.json').read_text()),
@@ -104,7 +105,7 @@ with (root/'state/publish.lock').open('a') as lock:
         'assetVersion':asset_version,'assetSemanticHashes':semantic_hashes,
         'serverPending':[p.name for p in (root/'state/pending').iterdir() if p.is_file()],
         'serverSubmissions':[json.loads((root/'state/jobs'/(p.stem+'.json')).read_text()) for p in (root/'state/pending').iterdir() if p.is_file() and re.fullmatch(r'[a-f0-9]{24}\\.job',p.name)]}))
-'''.replace('STAGE', repr(stage)).replace('NAMES', repr(names))
+'''.replace('STAGE', repr(stage)).replace('PUBLISHER_PATHS', repr(names))
     # The locked snapshot includes the catalog, inventory and additions.
     snapshot = connection.python(script, timeout=600)
     write_json(batch/'baseline.json', snapshot['baseline'])
@@ -206,6 +207,7 @@ def build(batch, include_runtime=False, *, shared_code=False, built_tree=None):
     else:
         import os
         env = os.environ.copy()
+        env['PELICAN_ATLAS_BATCH'] = str(batch.resolve())
         env.setdefault('PELICAN_LOCALE_WORKERS', str(min(6, max(1, (os.cpu_count() or 2)//2))))
         result = subprocess.run([sys.executable, '-B', '-c', entry, prepared['assetVersion'], str(ROOT/'tools'), compiled,
                                  str(batch/'catalog-before.json')],
@@ -259,11 +261,14 @@ def build(batch, include_runtime=False, *, shared_code=False, built_tree=None):
         'counts': checked['counts'], 'affectedRecords': checked['affectedRecords'],
         'reviewedManifestSha256': metadata(batch/'reviewed-manifest.json')['sha256'],
         'gatesSha256': metadata(batch/'gates.json')['sha256']}
+    labels = taxonomy_release.stage(ROOT, batch, delta, payloads[archive.name]['sha256'], site_tree=site_tree)
+    if labels:
+        request['taxonomySnapshot'] = labels['snapshot']
     write_json(batch/'deployment.json', request)
     write_json(batch/'build-status.json', {'status': 'ready-to-upload'})
     return {'status': 'ready-to-upload', 'websitePackage': packaged,
             'publisherChangedFiles': list(changes), 'publisherPackageBytes': publisher_archive.stat().st_size,
-            'localChecks': checked}
+            'localChecks': checked, 'taxonomy': labels}
 
 
 def verify(batch):
@@ -286,6 +291,14 @@ def verify(batch):
               'publisherChangedFiles': len(request['publisherChanges']),
               'publisherPackageBytes': (batch/'publisher-update.tar.gz').stat().st_size,
               'activation': activation, 'live': live, 'serverStage': prepared['stage']}
+    try:
+        labels = taxonomy_release.confirm(ROOT, batch, request, result)
+        if labels:
+            result['taxonomy'] = labels
+    except Exception as exc:
+        result['taxonomy'] = {'status': 'local-confirmation-failed', 'reason': str(exc)}
+        write_json(batch/'publication-audit.json', result)
+        raise RuntimeError('Site already activated. Resolve local taxonomy and rerun verify, not publish.') from exc
     write_json(batch/'publication-audit.json', result)
     return result
 
@@ -299,6 +312,7 @@ def publish(batch, connection):
     prepared = json.loads((batch/'prepare.json').read_text(encoding='utf8'))
     request = json.loads((batch/'deployment.json').read_text(encoding='utf8'))
     payloads = request['packages']
+    taxonomy_release.preflight(ROOT, batch, request)
     for name, expected in payloads.items():
         if metadata(batch/name) != expected:
             raise ValueError('Local upload payload changed after verification: '+name)

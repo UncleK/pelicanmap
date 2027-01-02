@@ -24,11 +24,12 @@ export function bootMotion(main) {
   toggle.type='button';toggle.className='floating-motion';toggle.dataset.motionToggle='';
   toggle.innerHTML='<span class="motion-label"></span><svg class="motion-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="motion-pause" d="M8 5v14M16 5v14"/><path class="motion-play" d="m8 5 11 7-11 7Z"/></svg>';
   const caption=toggle.querySelector('.motion-label');
-  toggle.hidden=true;document.body.append(toggle);
+  toggle.hidden=true;(document.querySelector('.site-head .head-inner')||document.body).append(toggle);
   function label() {
     toggle.hidden=!managed.size;
     const text=enabled?t('Ⅱ 暂停动态预览','Ⅱ Pause motion'):t('▶ 播放动态预览','▶ Play motion');
     if(caption.textContent!==text)caption.textContent=text;
+    toggle.title=text.replace(/^[Ⅱ▶] /,'');
     toggle.setAttribute('aria-pressed',String(enabled));
     toggle.setAttribute('aria-label',enabled?t('自动播放已开启；暂停本页动态媒体','Autoplay is on; pause moving media on this page'):t('自动播放已暂停；播放本页动态媒体','Autoplay is paused; play moving media on this page'));
   }
@@ -66,11 +67,21 @@ export function bootMotion(main) {
     }
     state.active=false;
   }
+  // Heavy interactive documents share one visible preview slot. Retain their
+  // poster until loaded and give pointer or keyboard intent first choice.
+  let chosenFrame=null,requestedFrame=null,frameTimer;
+  const eligible=([node,state])=>state.kind==='iframe' && state.visible && node.isConnected &&
+    !node.closest('details:not([open]),dialog:not([open]),[hidden]') && (!main.querySelector('dialog[open]')||node.closest('dialog[open]'));
+  function chooseFrame(){
+    const candidates=[...managed].filter(eligible);
+    chosenFrame=(candidates.find(([n])=>n===requestedFrame)||
+      candidates.find(([n])=>n===chosenFrame)||candidates.sort((a,b)=>b[1].ratio-a[1].ratio)[0])?.[0]||null;
+  }
   function update(node,state) {
     const closed=!!node.closest('details:not([open]),dialog:not([open]),[hidden]');
     const dialog=main.querySelector('dialog[open]');
     const covered=!!dialog&&!dialog.contains(node);
-    const active=motionAllowed({enabled,visible:state.visible,hidden:document.hidden,closed,covered,manualPaused:state.manualPaused});
+    const active=(state.kind!=='iframe'||node===chosenFrame)&&motionAllowed({enabled,visible:state.visible,hidden:document.hidden,closed,covered,manualPaused:state.manualPaused});
     if(active===state.active)return;
     if(!active){pause(node,state);return;}
     state.active=true;
@@ -103,9 +114,11 @@ export function bootMotion(main) {
       const state=managed.get(node);
       if(!state)continue;
       state.visible=entry.isIntersecting && entry.intersectionRect.width>8 && entry.intersectionRect.height>8;
-      update(node,state);
+      state.ratio=entry.intersectionRatio;
+      if(!state.visible&&node===requestedFrame)requestedFrame=null;
     }
-  },{threshold:[0,0.01]});
+    refresh();
+  },{threshold:[0,0.01,0.5,0.95]});
   const size=new ResizeObserver(entries=>{
     for(const {target} of entries) {
       const rect=target.getBoundingClientRect();
@@ -148,7 +161,18 @@ export function bootMotion(main) {
     }
     label();
   }
-  const refresh=()=>{for(const [node,state] of managed)update(node,state);};
+  function refresh(){
+    chooseFrame();
+    for(const [node,state] of managed)update(node,state);
+  }
+  function prefer(event){
+    const node=event.target.closest('.card')?.querySelector('iframe[data-motion-kind]');
+    clearTimeout(frameTimer);
+    if(!node||node===requestedFrame)return;
+    frameTimer=setTimeout(()=>{if(managed.get(node)?.visible){requestedFrame=node;refresh();}},event.type==='pointerover'?140:0);
+  }
+  main.addEventListener('pointerover',prefer);
+  main.addEventListener('focusin',prefer);
   toggle.addEventListener('click',()=>{
     enabled=!enabled;
     for(const state of managed.values())state.manualPaused=false;
@@ -172,4 +196,4 @@ export function bootMotion(main) {
   watch();
 }
 
-if(typeof document!=='undefined')bootMotion(document.querySelector('main'));
+if(typeof document!=='undefined'&&!document.querySelector('#atlas'))bootMotion(document.querySelector('main'));

@@ -151,12 +151,19 @@ test('MCP initializes and exposes only the archive read tools', async () => {
   const init=await rpc('initialize',{protocolVersion:'2025-03-26',capabilities:{},clientInfo:{name:'archive-test',version:'1'}});
   assert.equal(init.result.serverInfo.name,'pelican-map');
   const list=await rpc('tools/list',{});
-  assert.deepEqual(list.result.tools.map(x=>x.name).sort(),['get_specimen','get_timeline','search_specimens']);
+  assert.deepEqual(list.result.tools.map(x=>x.name).sort(),['get_overview','get_specimen','get_timeline','search_specimens']);
+  const item=list.result.tools.find(t=>t.name==='get_overview');
+  assert.equal(item.annotations.readOnlyHint,true);
+  assert.equal(item.annotations.destructiveHint,false);
+  const args={lang:'pt-BR',family:'GPT',form:'static',year:'2026',quarter:2,limit:3};
+  const overview=await rpc('tools/call',{name:'get_overview',arguments:args});
+  const response=await w.fetch(new Request('https://pelicanmap.aveniqa.com/api/v1/overview?'+new URLSearchParams(args)),{});
+  assert.deepEqual(JSON.parse(overview.result.content[0].text),await response.json());
   const search=await rpc('tools/call',{name:'search_specimens',arguments:{q:'Gemini',limit:2}});
   assert.ok(!search.result.isError);
   assert.equal(JSON.parse(search.result.content[0].text).items.length,2);
 });
-test('MCP instructions and bilingual resources share current counting and date policy',async()=>{
+test('MCP instructions and four locale resources share current counting and date policy',async()=>{
   const w=await worker();
   const catalog=JSON.parse(fs.readFileSync(new URL('./catalog.json',import.meta.url)));
   const rpc=async(method,params)=>{
@@ -171,6 +178,9 @@ test('MCP instructions and bilingual resources share current counting and date p
   assert.deepEqual(resources.resources.map(x=>x.uri).sort(),['https://pelicanmap.aveniqa.com/en/llms.txt','https://pelicanmap.aveniqa.com/llms.txt','https://pelicanmap.aveniqa.com/pt-BR/llms.txt','https://pelicanmap.aveniqa.com/ru/llms.txt']);
   for(const resource of resources.resources){
     const guide=(await rpc('resources/read',{uri:resource.uri})).contents[0].text;
+    if(resource.uri.includes('/ru/'))assert.ok(guide.includes('В архиве PelicanMap'));
+    if(resource.uri.includes('/pt-BR/'))assert.ok(guide.includes('O PelicanMap reúne'));
+    assert.ok(guide.includes('get_overview'));
     const english=resource.uri!=='https://pelicanmap.aveniqa.com/llms.txt';
     assert.ok(guide.includes(catalog.counts.cases+(english?' independent works':' 个独立作品')));
     assert.ok(guide.includes(catalog.counts.timeline+(english?' classic timeline works across all media are a subset':' 件时间线常规作品为其中子集')));
@@ -229,4 +239,40 @@ test('MCP rejects untrusted browser origins and excessive request bodies', async
   assert.equal(cross.status,403);
   const large=await w.fetch(new Request('https://pelicanmap.aveniqa.com/mcp',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json, text/event-stream'},body:'x'.repeat(40000)}),{});
   assert.equal(large.status,413);
+});
+test('Atlas facets reconcile every independent work and preserve the recorded artwork date in all editions',async()=>{
+  const w=await worker(),base='https://pelicanmap.aveniqa.com/api/v1/overview';
+  const catalog=JSON.parse(fs.readFileSync(new URL('./catalog.json',import.meta.url)));
+  const atlas=JSON.parse(fs.readFileSync(new URL('./atlas.json',import.meta.url)));
+  const all=catalog.items.filter(x=>!x.referenceOnly&&x.caseVisible!==false);
+  const coordinates=new Map(atlas.coordinates.map(([id,family,form])=>[id,{family,form}]));
+  const data=await(await w.fetch(new Request(base),{})).json();
+  assert.equal(data.total,all.length);
+  assert.deepEqual([...coordinates.keys()].sort(),all.map(x=>x.id).sort());
+  for(const facet of Object.values(data.facets))
+    assert.equal(facet.reduce((a,b)=>a+b.total,0),all.length);
+  assert.equal(data.facets.scopes.find(x=>x.key==='standard').total,catalog.counts.timeline);
+  const focus=all.filter(x=>x.date>='2026-04'&&x.date<'2026-07'&&coordinates.get(x.id).family==='GPT'&&coordinates.get(x.id).form==='static');
+  assert.ok(focus.length>3);
+  const set=new Set(focus.map(x=>x.id));
+  const ids=[];
+  for(const lang of ['zh','en','ru','pt-BR']){
+    const result=await(await w.fetch(new Request(base+'?lang='+lang+'&family=GPT&form=static&year=2026&quarter=2&limit=3'),{})).json();
+    assert.equal(result.total,focus.length);
+    assert.equal(result.axes.Z,'quarter');
+    assert.equal(result.facets.quarters.length,1);
+    const hash=new URLSearchParams(new URL(result.viewUrl).hash.slice(1));
+    for(const [key,value] of Object.entries({year:'2026',Z:'2',Y:'static',f:'GPT'}))assert.equal(hash.get(key),value);
+    assert.equal(result.items.length,3);
+    assert.ok(result.items.every(x=>set.has(x.id)&&x.sourceUrl&&x.url.includes(lang==='zh'?'/specimens/':'/'+lang+'/specimens/')));
+    ids.push(result.items.map(x=>x.id));
+  }
+  assert.equal(new Set(ids.map(x=>x.join(','))).size,1);
+  for(const invalid of ['?lang=zz','?foo=1','?family=GPT&family=Qwen','?form=movie','?quarter=2','?year=2025&quarter=5','?limit=1000'])
+    assert.equal((await w.fetch(new Request(base+invalid),{})).status,400,invalid);
+  assert.equal((await w.fetch(new Request(base,{method:'POST'}),{})).status,405);
+  assert.equal(await(await w.fetch(new Request(base,{method:'HEAD'}),{})).text(),'');
+  const env={CATALOGS:{zh:catalog,en:catalog,atlas:{...atlas,coordinates:atlas.coordinates.slice(1)}}};
+  assert.equal((await w.fetch(new Request(base),env)).status,503);
+  assert.equal((await w.fetch(new Request('https://pelicanmap.aveniqa.com/api/v1/stats'),env)).status,200);
 });

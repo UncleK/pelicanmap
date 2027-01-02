@@ -6,14 +6,19 @@ import tarfile
 import urllib.error
 import urllib.request
 
-from check_delta_release import check_live_bytes
+from check_delta_release import check_live_bytes, read_complete
 
 BASE = 'https://pelicanmap.aveniqa.com'
 ENTRIES = ('index.html', 'en/index.html', 'data/catalog.json', 'en/data/catalog.json',
            'data/catalog.csv', 'en/data/catalog.csv', 'llms.txt', 'en/llms.txt',
            'ru/data/catalog.json', 'ru/data/catalog.csv',
            'pt-BR/data/catalog.json', 'pt-BR/data/catalog.csv',
-           'index.md', 'en/index.md', 'openapi.json', 'feed.xml', 'en/feed.xml', 'sitemap.xml')
+           'index.md', 'en/index.md', 'openapi.json', 'feed.xml', 'en/feed.xml', 'sitemap.xml',
+           'ru/index.html', 'pt-BR/index.html', 'ru/index.md', 'pt-BR/index.md',
+           'about/index.html', 'en/about/index.html', 'ru/about/index.html', 'pt-BR/about/index.html',
+           'sources/index.html', 'en/sources/index.html', 'ru/sources/index.html', 'pt-BR/sources/index.html',
+           'ru/llms.txt', 'pt-BR/llms.txt', 'ru/feed.xml', 'pt-BR/feed.xml',
+           'data/atlas/coordinates.json', '.well-known/agent-card.json')
 
 
 def check_cache(archive):
@@ -29,9 +34,8 @@ def check_cache(archive):
         headers = {}
         try:
             request = urllib.request.Request(url, headers={'User-Agent': 'PelicanMap-Canonical-Verify/1.0'})
-            with urllib.request.urlopen(request, timeout=30) as response:
-                data = response.read()
-                headers = {key: response.headers.get(key) for key in ['CF-Cache-Status', 'Age', 'Cache-Control']}
+            data, response_headers = read_complete(request)
+            headers = {key: response_headers.get(key) for key in ['CF-Cache-Status', 'Age', 'Cache-Control']}
             check_live_bytes(key, data, manifest['changed'][key])
             checked.append({'url': url, 'headers': headers})
         except (ValueError, urllib.error.HTTPError) as error:

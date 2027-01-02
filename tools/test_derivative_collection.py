@@ -64,7 +64,7 @@ class DerivativeCollectionTests(unittest.TestCase):
         self.assertFalse(is_derivative({'title':'tower-shaped bicycle','promptCategory':'classic'}))
 
     def test_bilingual_collection_and_original_towers(self):
-        for prefix,label in [('', '衍生作品'),('en/','Derivative works')]:
+        for prefix,label in [('', '衍生作品'),('en/','Variations')]:
             cat=json.loads((OUT/prefix/'data/catalog.json').read_text(encoding='utf8'))
             selected=[x for x in cat['items'] if is_case(x) and 'derivative' in x.get('topicTags',[])]
             ids={x['id'] for x in selected}
@@ -75,6 +75,7 @@ class DerivativeCollectionTests(unittest.TestCase):
             soup=BeautifulSoup((OUT/prefix/'derivatives/index.html').read_text(encoding='utf8'),'html.parser')
             nav=soup.select('.nav a');labels=[a.text for a in nav]
             self.assertEqual(labels[3],label)
+            self.assertEqual(nav[3]['href'],'/'+prefix+'derivatives/')
             self.assertEqual(nav[3]['aria-current'],'page')
             self.assertEqual(soup.select_one('[data-browser]')['data-scope'],'derivative')
             for selector in ['[data-search]','[data-sort-toggle]','[data-density-toggle]','[data-pagination]']:
